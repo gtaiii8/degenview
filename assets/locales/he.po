@@ -7679,7 +7679,7 @@ msgstr "שיחות קודמות"
 #: src/ui/fundamentals/event_popover.rs
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Earnings"
-msgstr "רווחים"
+msgstr "דוחות רווחים"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Earnings and financials"
@@ -8336,7 +8336,7 @@ msgstr "כל הנתונים שהתקבלו יוסרו. נתונים שהשרת �
 #: src/ui/fundamentals/financials/dividends.rs
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Ex-dividend date"
-msgstr "תאריך האקס־דיבידנד"
+msgstr "תאריך אקס־דיבידנד"
 
 #: src/ui/chart/settings/appearance.rs
 #: src/ui/webhook/picker.rs
@@ -16072,7 +16072,7 @@ msgstr "Print values as percentages."
 
 #: src/ui/calendar/mod.rs
 msgid "Prior"
-msgstr "Prior"
+msgstr "קודם"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Prior day"
@@ -16256,7 +16256,7 @@ msgstr "Quantity precision"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Quarterly"
-msgstr "Quarterly"
+msgstr "רבעוני"
 
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
@@ -19655,7 +19655,7 @@ msgstr "Spend an amount of {unit}"
 #: src/ui/chart/card/events.rs
 #: src/ui/fundamentals/event_popover.rs
 msgid "Split"
-msgstr "פיצול"
+msgstr "פיצול מניות"
 
 #: src/ui/chart/settings/events.rs
 msgid "Splits"
@@ -28734,7 +28734,7 @@ msgstr "צרכנות"
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "GDP"
-msgstr "GDP"
+msgstr "תוצר מקומי גולמי (GDP)"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
