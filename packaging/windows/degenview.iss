@@ -11,8 +11,8 @@
 #ifndef ExePath
   #error Pass /DExePath=<path to degenview.exe>
 #endif
-; The CPU the exe in ExePath is built for. One script makes both installers; they share the AppId below,
-; so installing the arm64 one over an x64 install is an in-place move to the native build.
+; The CPU the exe in ExePath is built for. The Hebrew build has its own AppId and install folder,
+; so it can be installed beside the original DegenView.
 #ifndef Arch
   #define Arch "x64"
 #endif
@@ -31,12 +31,12 @@
 ; makes the next installer install beside the old one instead of over it. The app writes the same
 ; id (`INSTALLER_APP_ID` in src/service/update/install/installed_version.rs, kept in step by a test) to keep
 ; the displayed version current after a self-update.
-AppId={{79717C79-2D1E-4206-B25A-F3E626438640}
-AppName=DegenView
+AppId={{9D6E0A8A-4CCB-4A4C-9F72-4E6FCE8C2B31}
+AppName=DegenView Hebrew
 AppVersion={#AppVersion}
 AppPublisher=Nico Oelgart
-AppPublisherURL=https://github.com/degenview/degenview
-AppSupportURL=https://github.com/degenview/degenview/issues
+AppPublisherURL=https://github.com/gtaiii8/degenview
+AppSupportURL=https://github.com/gtaiii8/degenview/issues
 ; Per-user only, on purpose. With no admin rights {autopf} is %LOCALAPPDATA%\Programs, a folder the
 ; app can write to, which is what the self-updater needs; an all-users install under Program Files
 ; could not update itself. So there is no PrivilegesRequiredOverridesAllowed.
@@ -55,7 +55,7 @@ SolidCompression=yes
 CloseApplications=yes
 RestartApplications=no
 OutputDir=..\..\dist
-OutputBaseFilename=DegenView-{#Tag}-windows-{#Arch}-setup
+OutputBaseFilename=DegenView-Hebrew-{#Tag}-windows-{#Arch}-setup
 ShowLanguageDialog=auto
 ; Set by tools/windows-installer.sh, which names the `sign` tool. The uninstaller is signed too.
 #ifdef Sign
@@ -85,6 +85,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 ; The exe carries no version resource, so Inno cannot compare versions: install what this setup holds.
 Source: "{#ExePath}"; DestDir: "{app}"; DestName: "degenview.exe"; Flags: ignoreversion
+Source: "Run-DegenView-Hebrew.bat"; DestDir: "{app}"; Flags: ignoreversion
 ; The fonts built into the app are under the SIL OFL, which wants its text to come with them.
 Source: "..\..\assets\fonts\OFL-JetBrainsMono.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
 Source: "..\..\assets\fonts\OFL-NotoSansSymbols2.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
