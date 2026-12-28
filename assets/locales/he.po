@@ -7234,19 +7234,19 @@ msgstr "Dollar"
 
 #: src/ui/settings/sync.rs
 msgid "Don't Sync"
-msgstr "Don't Sync"
+msgstr "אל תסנכרן"
 
 #: src/workspace/drawing/mod.rs
 msgid "Don't show again"
-msgstr "Don't show again"
+msgstr "אל תציג שוב"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Don't stop at this bar"
-msgstr "Don't stop at this bar"
+msgstr "אל תעצור בנר הזה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Donchian Channels"
-msgstr "Donchian Channels"
+msgstr "ערוצי Donchian"
 
 #: src/ui/chart/settings/mod.rs
 #: src/ui/chart/settings/templates/mod.rs
@@ -7271,20 +7271,20 @@ msgstr "אל תשמור"
 
 #: src/model/cursor/mod.rs
 msgid "Dot"
-msgstr "Dot"
+msgstr "נקודה"
 
 #: src/model/labels.rs
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Dotted"
-msgstr "Dotted"
+msgstr "מנוקד"
 
 #: src/model/drawings/tool.rs
 msgid "Double curve"
-msgstr "Double curve"
+msgstr "עקומה כפולה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Double-click a row for its transactions."
-msgstr "Double-click a row for its transactions."
+msgstr "לחץ פעמיים על שורה כדי לראות את העסקאות שלה."
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Down"
@@ -7292,61 +7292,61 @@ msgstr "ירידה"
 
 #: src/model/app_theme/color.rs
 msgid "Down and sell"
-msgstr "Down and sell"
+msgstr "ירידה ומכירה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Down bars"
-msgstr "Down bars"
+msgstr "נרות יורדים"
 
 #: src/ui/chart/settings/style.rs
 msgid "Down body"
-msgstr "Down body"
+msgstr "גוף נר יורד"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Down border"
-msgstr "Down border"
+msgstr "גבול של נר יורד"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Down candle"
-msgstr "Down candle"
+msgstr "נר יורד"
 
 #: src/ui/chart/settings/style.rs
 msgid "Down columns"
-msgstr "Down columns"
+msgstr "עמודות יורדות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Down volume"
-msgstr "Down volume"
+msgstr "נפח בירידה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Down wick"
-msgstr "Down wick"
+msgstr "פתיל תחתון של נר יורד"
 
 #: src/ui/snapshot_studio/window/footer.rs
 #: src/ui/snapshot_studio/window/tests.rs
 msgid "Download PNG"
-msgstr "Download PNG"
+msgstr "הורד PNG"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Download and open the DegenView MT5 Bridge"
-msgstr "Download and open the DegenView MT5 Bridge"
+msgstr "הורד ופתח את גשר החיבור של DegenView ל־MT5"
 
 #: src/ui/settings/tiingo.rs
 msgid "Download history in the background"
-msgstr "Download history in the background"
+msgstr "הורד היסטוריה ברקע"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Download image"
-msgstr "Download image"
+msgstr "הורד תמונה"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Download the bridge"
-msgstr "Download the bridge"
+msgstr "הורד את גשר החיבור"
 
 #: src/ui/settings/storage.rs
 msgid "Downloaded logos and saved lookups are deleted and fetched again as needed. Your charts, watchlists, portfolios, alerts and scripts are not affected."
-msgstr "Downloaded logos and saved lookups are deleted and fetched again as needed. Your charts, watchlists, portfolios, alerts and scripts are not affected."
+msgstr "סמלי החברות שהורדו והחיפושים השמורים יימחקו ויורדו מחדש לפי הצורך. הגרפים, רשימות המעקב, תיקי ההשקעות, ההתראות והסקריפטים שלך לא יושפעו."
 
 #: src/service/update/install/mod.rs
 msgid "Downloading the new version…"
@@ -8030,131 +8030,131 @@ msgstr "הזן שם."
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Enter a new name."
-msgstr "Enter a new name."
+msgstr "הזן שם חדש."
 
 #: src/model/paper/ticket.rs
 #: src/model/portfolio/editor.rs
 #: src/ui/paper/account_sheet.rs
 msgid "Enter a number."
-msgstr "Enter a number."
+msgstr "הזן מספר."
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Enter a percent, for example 0.5"
-msgstr "Enter a percent, for example 0.5"
+msgstr "הזן אחוז, לדוגמה 0.5"
 
 #: src/ui/settings/ibkr.rs
 msgid "Enter a port number between 1 and 65535, or leave it empty."
-msgstr "Enter a port number between 1 and 65535, or leave it empty."
+msgstr "הזן מספר פורט בין 1 ל־65535, או השאר את השדה ריק."
 
 #: src/model/broker/ticket.rs
 #: src/ui/trade/order_sheet/status.rs
 msgid "Enter a price."
-msgstr "Enter a price."
+msgstr "הזן מחיר."
 
 #: src/model/broker/ticket.rs
 msgid "Enter a size."
-msgstr "Enter a size."
+msgstr "הזן כמות."
 
 #: src/model/broker/ticket.rs
 #: src/ui/trade/order_sheet/status.rs
 msgid "Enter a stop price."
-msgstr "Enter a stop price."
+msgstr "הזן מחיר Stop."
 
 #: src/model/broker/ticket.rs
 msgid "Enter a time in force."
-msgstr "Enter a time in force."
+msgstr "הזן תוקף הוראה (Time in Force)."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Enter a timeframe such as 15m, 1h or 1D."
-msgstr "Enter a timeframe such as 15m, 1h or 1D."
+msgstr "הזן טווח זמן, כגון 15m,‏ 1h או 1D."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Enter a whole number, 1 or more."
-msgstr "Enter a whole number, 1 or more."
+msgstr "הזן מספר שלם, 1 או יותר."
 
 #: src/ui/trade/order_sheet/status.rs
 msgid "Enter an amount."
-msgstr "Enter an amount."
+msgstr "הזן סכום."
 
 #: src/ui/settings/sec_edgar.rs
 msgid "Enter an email address, such as name@example.com."
-msgstr "Enter an email address, such as name@example.com."
+msgstr "הזן כתובת דוא״ל, כגון name@example.com."
 
 #: src/model/broker/ticket.rs
 msgid "Enter an order type."
-msgstr "Enter an order type."
+msgstr "הזן סוג הוראה."
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Enter its upload address below. Add the access token if the host asks for one."
-msgstr "Enter its upload address below. Add the access token if the host asks for one."
+msgstr "הזן למטה את כתובת ההעלאה שלו. הוסף אסימון גישה אם השרת מבקש זאת."
 
 #: src/platform.rs
 msgid "Enter the address of this Mac to listen on"
-msgstr "Enter the address of this Mac to listen on"
+msgstr "הזן את הכתובת של מחשב Mac זה להאזנה"
 
 #: src/platform.rs
 msgid "Enter the address of this computer to listen on"
-msgstr "Enter the address of this computer to listen on"
+msgstr "הזן את הכתובת של המחשב הזה להאזנה"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Enter the address uploads are sent to."
-msgstr "Enter the address uploads are sent to."
+msgstr "הזן את הכתובת שאליה נשלחות ההעלאות."
 
 #: src/ui/settings/network/mod.rs
 msgid "Enter the proxy's host name or address."
-msgstr "Enter the proxy's host name or address."
+msgstr "הזן את שם המארח או הכתובת של שרת ה־Proxy."
 
 #: src/ui/settings/network/mod.rs
 msgid "Enter the proxy's port."
-msgstr "Enter the proxy's port."
+msgstr "הזן את הפורט של שרת ה־Proxy."
 
 #: src/model/webhook/policy.rs
 msgid "Enter the secret."
-msgstr "Enter the secret."
+msgstr "הזן את הערך הסודי."
 
 #: src/ui/settings/ai.rs
 msgid "Enter the server's base URL above to see its models."
-msgstr "Enter the server's base URL above to see its models."
+msgstr "הזן למעלה את כתובת ה־URL הבסיסית של השרת כדי להציג את המודלים שלו."
 
 #: src/ui/settings/ai.rs
 msgid "Enter the server's base URL."
-msgstr "Enter the server's base URL."
+msgstr "הזן את כתובת ה־URL הבסיסית של השרת."
 
 #: src/ui/settings/network/mod.rs
 msgid "Enter the server's host and port to start using it."
-msgstr "Enter the server's host and port to start using it."
+msgstr "הזן את שם המארח ואת הפורט של השרת כדי להתחיל להשתמש בו."
 
 #: src/ui/settings/dxfeed.rs
 msgid "Enter the whole address, starting with wss://"
-msgstr "Enter the whole address, starting with wss://"
+msgstr "הזן את הכתובת המלאה, שמתחילה ב־wss://"
 
 #: src/ui/settings/ai.rs
 msgid "Enter your API key above to see the models you can use."
-msgstr "Enter your API key above to see the models you can use."
+msgstr "הזן למעלה את מפתח ה־API שלך כדי להציג את המודלים הזמינים לשימוש."
 
 #: src/ui/doji/transcript.rs
 msgid "Enter your server's address in Settings ▸ AI."
-msgstr "Enter your server's address in Settings ▸ AI."
+msgstr "הזן את כתובת השרת שלך בהגדרות ▸ בינה מלאכותית."
 
 #: src/pine_studio/ai/host.rs
 msgid "Enter your server's address to start"
-msgstr "Enter your server's address to start"
+msgstr "הזן את כתובת השרת שלך כדי להתחיל"
 
 #: src/ui/settings/brokers.rs
 msgid "Entered ({count} character). Hidden."
 msgid_plural "Entered ({count} characters). Hidden."
-msgstr[0] "Entered ({count} character). Hidden."
-msgstr[1] "Entered ({count} characters). Hidden."
-msgstr[2] "Entered ({count} characters). Hidden."
-msgstr[3] "Entered ({count} characters). Hidden."
+msgstr[0] "הוזן תו אחד ({count}). מוסתר."
+msgstr[1] "הוזנו שני תווים ({count}). מוסתרים."
+msgstr[2] "הוזנו {count} תווים. מוסתרים."
+msgstr[3] "הוזנו {count} תווים. מוסתרים."
 
 #: src/ui/fundamentals/labels.rs
 msgid "Enterprise value"
-msgstr "Enterprise value"
+msgstr "שווי פעילות (EV)"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Entire layout"
-msgstr "Entire layout"
+msgstr "הפריסה כולה"
 
 #: src/ui/broker/positions.rs
 #: src/ui/drawing/properties/coordinates.rs
@@ -8164,15 +8164,15 @@ msgstr "כניסה"
 
 #: src/ui/mcp/activity.rs
 msgid "Entry id: {id}"
-msgstr "Entry id: {id}"
+msgstr "מזהה רשומה: {id}"
 
 #: src/ui/settings/api_keys.rs
 msgid "Environment"
-msgstr "Environment"
+msgstr "סביבה"
 
 #: src/ui/settings/window.rs
 msgid "Ephemeral"
-msgstr "Ephemeral"
+msgstr "זמני"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/trading/broker/backend.rs
@@ -8184,7 +8184,7 @@ msgstr "הון עצמי"
 
 #: src/model/cursor/mod.rs
 msgid "Eraser"
-msgstr "Eraser"
+msgstr "מחק"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Error"
@@ -8192,19 +8192,19 @@ msgstr "שגיאה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Error underline"
-msgstr "Error underline"
+msgstr "קו תחתי לשגיאה"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Errors and warnings are listed here, errors first."
-msgstr "Errors and warnings are listed here, errors first."
+msgstr "שגיאות ואזהרות מופיעות כאן, תחילה השגיאות."
 
 #: src/model/editor_theme/roles.rs
 msgid "Escape sequences"
-msgstr "Escape sequences"
+msgstr "רצפי Escape"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Ethereum price"
-msgstr "Ethereum price"
+msgstr "מחיר Ethereum"
 
 #: src/model/alert/mod.rs
 #: src/model/drawings/style.rs
@@ -8214,24 +8214,24 @@ msgstr "Euro"
 
 #: src/ui/settings/broker_words.rs
 msgid "European Economic Area (my.okx.com)"
-msgstr "European Economic Area (my.okx.com)"
+msgstr "האזור הכלכלי האירופי (my.okx.com)"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Evaluate Pine expressions"
-msgstr "Evaluate Pine expressions"
+msgstr "חשב ביטויי Pine"
 
 #: src/ui/settings/window.rs
 msgid "Evaluate armed alerts and deliver them when their conditions are met."
-msgstr "Evaluate armed alerts and deliver them when their conditions are met."
+msgstr "בדוק התראות שנדרכו ושלח אותן כאשר התנאים שלהן מתקיימים."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Evaluate…"
-msgstr "Evaluate…"
+msgstr "חשב…"
 
 #: src/pine_studio/preview/state.rs
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Evaluating…"
-msgstr "Evaluating…"
+msgstr "מחשב…"
 
 #: src/ui/paper/tables.rs
 msgid "Event"
@@ -8244,104 +8244,104 @@ msgstr "אירועים"
 
 #: src/ui/chart/settings/events.rs
 msgid "Events breaks"
-msgstr "Events breaks"
+msgstr "הפרעות באירועים"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Every change a remote credential makes waits for your approval here. Failed sign-ins are limited and logged by address."
-msgstr "Every change a remote credential makes waits for your approval here. Failed sign-ins are limited and logged by address."
+msgstr "כל שינוי שמבצע משתמש מרוחק באמצעות פרטי גישה מרחוק ממתין כאן לאישורך. ניסיונות התחברות שנכשלים מוגבלים ונרשמים לפי כתובת."
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Every chart, as the window arranges them"
-msgstr "Every chart, as the window arranges them"
+msgstr "כל הגרפים, לפי סידור החלונות"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Every color and the typography of “{name}” go back to the theme it started from. Reset Changes will bring them back until you press Done."
-msgstr "Every color and the typography of “{name}” go back to the theme it started from. Reset Changes will bring them back until you press Done."
+msgstr "כל הצבעים והטיפוגרפיה של „{name}” יחזרו לערכת הנושא המקורית. האפשרות איפוס שינויים תשחזר אותם עד שתלחץ על סיום."
 
 #: src/ui/settings/app_themes/mod.rs
 msgid "Every color of “{name}” goes back to the theme it started from. Reset Changes will bring them back until you leave the editor."
-msgstr "Every color of “{name}” goes back to the theme it started from. Reset Changes will bring them back until you leave the editor."
+msgstr "כל הצבעים של „{name}” יחזרו לערכת הנושא המקורית. האפשרות איפוס שינויים תשחזר אותם עד שתצא מהעורך."
 
 #: src/pine_studio/debug/mod.rs
 msgid "Every nth hit"
-msgstr "Every nth hit"
+msgstr "כל פגיעה מספר n"
 
 #: src/ui/portfolio/empty.rs
 msgid "Every position in one table"
-msgstr "Every position in one table"
+msgstr "כל הפוזיציות בטבלה אחת"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Every position, order, fill, history and journal entry in this account is removed."
-msgstr "Every position, order, fill, history and journal entry in this account is removed."
+msgstr "כל הפוזיציות, ההוראות, הביצועים, ההיסטוריה והרישומים בחשבון הזה יוסרו."
 
 #: src/ui/paper/header.rs
 msgid "Every position, order, fill, history and journal entry in this account is removed. This can't be undone."
-msgstr "Every position, order, fill, history and journal entry in this account is removed. This can't be undone."
+msgstr "כל הפוזיציות, ההוראות, הביצועים, ההיסטוריה והרישומים בחשבון הזה יוסרו. לא ניתן לבטל פעולה זו."
 
 #: src/ui/webhook/picker.rs
 msgid "Every selected webhook is turned off in Settings, so nothing will be sent."
-msgstr "Every selected webhook is turned off in Settings, so nothing will be sent."
+msgstr "כל Webhook שנבחר יכובה בהגדרות, ולכן לא יישלח דבר."
 
 #: src/pine_studio/debug/mod.rs
 #: src/ui/alert/editor.rs
 msgid "Every time"
-msgstr "Every time"
+msgstr "בכל פעם"
 
 #: src/ui/alert/center.rs
 msgid "Every time an alert fires it is logged here."
-msgstr "Every time an alert fires it is logged here."
+msgstr "בכל פעם שהתראה מופעלת, האירוע נרשם כאן."
 
 #: src/model/alert/pine.rs
 #: src/ui/alert/pine_editor.rs
 msgid "Every update"
-msgstr "Every update"
+msgstr "בכל עדכון"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Everything"
-msgstr "Everything"
+msgstr "הכול"
 
 #: src/model/editor_theme/roles.rs
 msgid "Everything after // on a line."
-msgstr "Everything after // on a line."
+msgstr "כל מה שמופיע אחרי // באותה שורה."
 
 #: src/trading/broker/backend.rs
 msgid "Everything held except {currency}, at the latest prices"
-msgstr "Everything held except {currency}, at the latest prices"
+msgstr "כל ההחזקות למעט {currency}, לפי המחירים העדכניים ביותר"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Everything imported is removed and the file is read again. The file itself is not touched."
-msgstr "Everything imported is removed and the file is read again. The file itself is not touched."
+msgstr "כל הנתונים שיובאו יוסרו והקובץ ייקרא מחדש. הקובץ עצמו לא ישתנה."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Everything imported is removed. Charts of these symbols are empty until the file is read again. The file itself is not touched."
-msgstr "Everything imported is removed. Charts of these symbols are empty until the file is read again. The file itself is not touched."
+msgstr "כל הנתונים שיובאו יוסרו. הגרפים של הסמלים האלה יהיו ריקים עד לקריאה מחדש של הקובץ. הקובץ עצמו לא ישתנה."
 
 #: src/ui/setup/finish_page.rs
 msgid "Everything is ready."
-msgstr "Everything is ready."
+msgstr "הכול מוכן."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Everything received is removed and asked for again. What the server no longer gives is lost."
-msgstr "Everything received is removed and asked for again. What the server no longer gives is lost."
+msgstr "כל הנתונים שהתקבלו יוסרו ותישלח בקשה לקבל אותם מחדש. נתונים שהשרת כבר אינו מספק יאבדו."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Everything received is removed. It comes back only if your program sends it again."
-msgstr "Everything received is removed. It comes back only if your program sends it again."
+msgstr "כל הנתונים שהתקבלו יוסרו. הם יחזרו רק אם התוכנה שלך תשלח אותם שוב."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Everything received is removed. What the server no longer gives is lost."
-msgstr "Everything received is removed. What the server no longer gives is lost."
+msgstr "כל הנתונים שהתקבלו יוסרו. נתונים שהשרת כבר אינו מספק יאבדו."
 
 #: src/ui/fundamentals/event_popover.rs
 #: src/ui/fundamentals/financials/dividends.rs
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Ex-dividend date"
-msgstr "Ex-dividend date"
+msgstr "תאריך האקס־דיבידנד"
 
 #: src/ui/chart/settings/appearance.rs
 #: src/ui/webhook/picker.rs
 msgid "Example"
-msgstr "Example"
+msgstr "דוגמה"
 
 #: src/model/watchlist/mod.rs
 #: src/ui/portfolio/transactions.rs
@@ -8350,24 +8350,24 @@ msgstr "בורסה"
 
 #: src/model/session_stats/mod.rs
 msgid "Exchange days"
-msgstr "Exchange days"
+msgstr "ימי מסחר בבורסה"
 
 #: src/service/portfolio/quotes.rs
 msgid "Exchange rate from {from} to {to} is unavailable."
-msgstr "Exchange rate from {from} to {to} is unavailable."
+msgstr "שער החליפין מ־{from} ל־{to} אינו זמין."
 
 #: src/pine_studio/profiler/marks.rs
 #: src/pine_studio/profiler/ui.rs
 msgid "Executions"
-msgstr "Executions"
+msgstr "ביצועים"
 
 #: src/ui/broker/panel.rs
 msgid "Executions of your orders are listed here."
-msgstr "Executions of your orders are listed here."
+msgstr "ביצועי ההוראות שלך מופיעים כאן."
 
 #: src/ui/fundamentals/financials/filings.rs
 msgid "Exhibits"
-msgstr "Exhibits"
+msgstr "נספחים"
 
 #: src/ui/paper/tables.rs
 msgid "Exit"
@@ -8375,39 +8375,39 @@ msgstr "יציאה"
 
 #: src/native_bridge.rs
 msgid "Exit Full Screen"
-msgstr "Exit Full Screen"
+msgstr "צא ממסך מלא"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Expand Section"
-msgstr "Expand Section"
+msgstr "הרחב מקטע"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "Expand all"
-msgstr "Expand all"
+msgstr "הרחב הכול"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Expand group"
-msgstr "Expand group"
+msgstr "הרחב קבוצה"
 
 #: src/ui/chart/buttons.rs
 msgid "Expand pane"
-msgstr "Expand pane"
+msgstr "הרחב חלונית"
 
 #: src/ui/watchlist/rows.rs
 msgid "Expand section"
-msgstr "Expand section"
+msgstr "הרחב מקטע"
 
 #: src/trading/broker/backend.rs
 msgid "Experimental: reads your {broker} account. Orders are not placed from here."
-msgstr "Experimental: reads your {broker} account. Orders are not placed from here."
+msgstr "ניסיוני: קורא נתונים מחשבון {broker} שלך. לא ניתן לשלוח מכאן הוראות מסחר."
 
 #: src/trading/broker/backend.rs
 msgid "Experimental: real orders on your {broker} account. Not yet checked with a real key."
-msgstr "Experimental: real orders on your {broker} account. Not yet checked with a real key."
+msgstr "ניסיוני: שליחת הוראות מסחר אמיתיות לחשבון {broker} שלך. עדיין לא נבדק באמצעות מפתח אמיתי."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Expiration"
-msgstr "Expiration"
+msgstr "תאריך תפוגה"
 
 #: src/model/broker/ticket.rs
 #: src/model/mcp/activity.rs
@@ -8416,7 +8416,7 @@ msgstr "Expiration"
 #: src/ui/broker/panel.rs
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Expired"
-msgstr "Expired"
+msgstr "פג תוקף"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Expires"
@@ -8425,26 +8425,26 @@ msgstr "תפוגה"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Expires in {count} day"
 msgid_plural "Expires in {count} days"
-msgstr[0] "Expires in {count} day"
-msgstr[1] "Expires in {count} days"
-msgstr[2] "Expires in {count} days"
-msgstr[3] "Expires in {count} days"
+msgstr[0] "יפוג בעוד יום אחד"
+msgstr[1] "יפוג בעוד יומיים"
+msgstr[2] "יפוג בעוד {count} ימים"
+msgstr[3] "יפוג בעוד {count} ימים"
 
 #: src/ui/mcp/confirmation.rs
 msgid "Expires in {time}."
-msgstr "Expires in {time}."
+msgstr "יפוג בעוד {time}."
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Expires today"
-msgstr "Expires today"
+msgstr "יפוג היום"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Expires tomorrow"
-msgstr "Expires tomorrow"
+msgstr "יפוג מחר"
 
 #: src/ui/chart/symbol_picker/tabs.rs
 msgid "Expiry date"
-msgstr "Expiry date"
+msgstr "תאריך תפוגה"
 
 #: src/ui/doji/transcript.rs
 msgid "Explain the Pine script on this chart"
@@ -29027,7 +29027,7 @@ msgstr "מבטל"
 #: src/trading/paper/backend.rs
 msgctxt "order status"
 msgid "Expired"
-msgstr "Expired"
+msgstr "פג תוקף"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
