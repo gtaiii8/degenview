@@ -34,6 +34,8 @@ for arch in x64 arm64; do
   # OFL, which wants its text to come with them.
   7z a "$zip" "$exe" \
     ./assets/fonts/OFL-JetBrainsMono.txt ./assets/fonts/OFL-NotoSansSymbols2.txt ./assets/fonts/OFL-Inter.txt ./assets/fonts/OFL-NotoSansSC.txt ./assets/fonts/OFL-NotoSansDevanagari.txt ./assets/fonts/README.md
+  # Put the isolated-profile launcher at the archive root beside degenview.exe.
+  7z a "$zip" -w"packaging/windows" "Run-DegenView-Hebrew.bat"
   # `$q` is a quote and `$f` the file, both filled in by Inno Setup.
   DEGENVIEW_SIGNTOOL="\$q${ssign}\$q \$f" ./tools/windows-installer.sh "$tag" "$exe" "$arch"
 done
