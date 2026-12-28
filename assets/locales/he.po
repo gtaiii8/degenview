@@ -12064,7 +12064,7 @@ msgstr "צור עותק…"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Make a copy"
-msgstr "יצירת עותק"
+msgstr "צור עותק"
 
 #: src/model/mcp/mod.rs
 msgid "Make a data source read again"
@@ -12662,7 +12662,7 @@ msgstr "העבר למעלה"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Move down"
-msgstr "הזז למטה"
+msgstr "העבר למטה"
 
 #: src/ui/workspace/favorites_bar.rs
 msgid "Move favorites toolbar"
@@ -12698,7 +12698,7 @@ msgstr "העבר לחלונית נפרדת"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Move up"
-msgstr "הזז למעלה"
+msgstr "העבר למעלה"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Move, collapse, maximize and remove, on each script pane."
