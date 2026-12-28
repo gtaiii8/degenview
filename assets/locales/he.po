@@ -26908,23 +26908,23 @@ msgstr "{count}-second candles"
 
 #: src/model/labels.rs
 msgid "{count}-week candles"
-msgstr "{count}-week candles"
+msgstr "נרות בטווח של {count} שבועות"
 
 #: src/trading/broker/backend.rs
 msgid "{currency} free to spend"
-msgstr "{currency} free to spend"
+msgstr "{currency} זמינים להוצאה"
 
 #: src/ui/paper/account_sheet.rs
 msgid "{currency} per contract"
-msgstr "{currency} per contract"
+msgstr "{currency} לכל חוזה"
 
 #: src/ui/paper/account_sheet.rs
 msgid "{currency} per order"
-msgstr "{currency} per order"
+msgstr "{currency} לכל הוראה"
 
 #: src/pine_studio/editor/find.rs
 msgid "{current} of {count}"
-msgstr "{current} of {count}"
+msgstr "{current} מתוך {count}"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "{date} · {value} {zone}"
@@ -26932,32 +26932,32 @@ msgstr "{date} · {value} {zone}"
 
 #: src/ui/settings/about.rs
 msgid "{days} d ago"
-msgstr "{days} d ago"
+msgstr "לפני {days} ימים"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "{days}D HISTORY"
-msgstr "{days}D HISTORY"
+msgstr "היסטוריה של {days} ימים"
 
 #: src/ui/drawing/render.rs
 msgid "{days}d"
-msgstr "{days}d"
+msgstr "{days} ימים"
 
 #: src/model/chart/countdown/mod.rs
 #: src/ui/drawing/render.rs
 msgid "{days}d {hours}h"
-msgstr "{days}d {hours}h"
+msgstr "{days} ימים ו־{hours} שעות"
 
 #: src/ui/chart/settings/compare.rs
 msgid "{details} · Hidden"
-msgstr "{details} · Hidden"
+msgstr "{details} · מוסתר"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "{done} of {total} bars"
-msgstr "{done} of {total} bars"
+msgstr "{done} מתוך {total} נרות"
 
 #: src/ui/pine/report.rs
 msgid "{entry} → {exit} · qty {quantity}"
-msgstr "{entry} → {exit} · qty {quantity}"
+msgstr "{entry} → {exit} · כמות {quantity}"
 
 #: src/mcp/transport/tls.rs
 msgid "{error} ({path})"
@@ -26965,39 +26965,39 @@ msgstr "{error} ({path})"
 
 #: src/ui/settings/brokers.rs
 msgid "{error} Enter a new key below, or disconnect."
-msgstr "{error} Enter a new key below, or disconnect."
+msgstr "{error} הזן מפתח חדש למטה או התנתק."
 
 #: src/ui/settings/sync.rs
 msgid "{error} Nothing was deleted."
-msgstr "{error} Nothing was deleted."
+msgstr "{error} לא נמחק דבר."
 
 #: src/trading/edit/mod.rs
 msgid "{error} The order is being read again to see what happened."
-msgstr "{error} The order is being read again to see what happened."
+msgstr "{error} ההוראה נקראת שוב כדי לבדוק מה קרה."
 
 #: src/ui/market_flow/book/mod.rs
 msgid "{exchange} does not list {symbol}."
-msgstr "{exchange} does not list {symbol}."
+msgstr "{exchange} אינה מציגה את {symbol}."
 
 #: src/model/labels.rs
 msgid "{exchange} perp"
-msgstr "{exchange} perp"
+msgstr "חוזה תמידי ב־{exchange}"
 
 #: src/model/labels.rs
 msgid "{exchange} spot"
-msgstr "{exchange} spot"
+msgstr "Spot ב־{exchange}"
 
 #: src/ui/market_flow/mod.rs
 msgid "{exchange} {symbol}: long liquidated, {quantity} at {price}, {worth}"
-msgstr "{exchange} {symbol}: long liquidated, {quantity} at {price}, {worth}"
+msgstr "{exchange} {symbol}: פוזיציית לונג חוסלה, {quantity} במחיר {price}, שווי {worth}"
 
 #: src/ui/market_flow/mod.rs
 msgid "{exchange} {symbol}: short liquidated, {quantity} at {price}, {worth}"
-msgstr "{exchange} {symbol}: short liquidated, {quantity} at {price}, {worth}"
+msgstr "{exchange} {symbol}: פוזיציית שורט חוסלה, {quantity} במחיר {price}, שווי {worth}"
 
 #: src/ui/chart/settings/compare.rs
 msgid "{exchange} · No data"
-msgstr "{exchange} · No data"
+msgstr "{exchange} · אין נתונים"
 
 #: src/ui/chart/settings/compare.rs
 msgid "{exchange} · {note}"
@@ -27009,55 +27009,55 @@ msgstr "{exchange} · {price}"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "{family} (default)"
-msgstr "{family} (default)"
+msgstr "{family} (ברירת מחדל)"
 
 #: src/ui/indicator_picker/card.rs
 msgid "{family} · Overlay"
-msgstr "{family} · Overlay"
+msgstr "{family} · שכבת־על"
 
 #: src/ui/indicator_picker/card.rs
 msgid "{family} · Separate pane"
-msgstr "{family} · Separate pane"
+msgstr "{family} · חלונית נפרדת"
 
 #: src/host/paper/mod.rs
 msgid "{first} (and {count} more)"
 msgid_plural "{first} (and {count} more)"
-msgstr[0] "{first} (and {count} more)"
-msgstr[1] "{first} (and {count} more)"
-msgstr[2] "{first} (and {count} more)"
-msgstr[3] "{first} (and {count} more)"
+msgstr[0] "{first} (ועוד פריט אחד)"
+msgstr[1] "{first} (ועוד שני פריטים)"
+msgstr[2] "{first} (ועוד {count} פריטים)"
+msgstr[3] "{first} (ועוד {count} פריטים)"
 
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "{first} and {second}"
-msgstr "{first} and {second}"
+msgstr "{first} ו־{second}"
 
 #: src/ui/kit/timeframe_picker/warning.rs
 msgid "{first} and {second} can't chart {timeframe}"
-msgstr "{first} and {second} can't chart {timeframe}"
+msgstr "לא ניתן להציג בגרף של {first} ושל {second} את טווח הזמן {timeframe}"
 
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "{first}, {second} and {more} more"
-msgstr "{first}, {second} and {more} more"
+msgstr "{first},‏ {second} ועוד {more}"
 
 #: src/service/update/install/app_bundle.rs
 msgid "{folder} is not writable."
-msgstr "{folder} is not writable."
+msgstr "לא ניתן לכתוב לתיקייה {folder}."
 
 #: src/service/update/install/portable_binary.rs
 msgid "{folder} is not writable. Install DegenView in a folder you own, such as ~/.local/bin."
-msgstr "{folder} is not writable. Install DegenView in a folder you own, such as ~/.local/bin."
+msgstr "לא ניתן לכתוב לתיקייה {folder}. התקן את DegenView בתיקייה שבבעלותך, כגון ~/.local/bin."
 
 #: src/service/update/install/portable_binary.rs
 msgid "{folder} is not writable. Move DegenView to a folder you own, such as Documents."
-msgstr "{folder} is not writable. Move DegenView to a folder you own, such as Documents."
+msgstr "לא ניתן לכתוב לתיקייה {folder}. העבר את DegenView לתיקייה שבבעלותך, כגון Documents."
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "{form} filed {date}"
-msgstr "{form} filed {date}"
+msgstr "טופס {form} הוגש בתאריך {date}"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "{from} to {to}"
-msgstr "{from} to {to}"
+msgstr "מ־{from} עד {to}"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/ui/calendar/panel.rs
@@ -27068,11 +27068,11 @@ msgstr "{from} – {to}"
 
 #: src/ui/portfolio/transactions.rs
 msgid "{from}–{to} of {total}"
-msgstr "{from}–{to} of {total}"
+msgstr "{from}–{to} מתוך {total}"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "{good} of {total} sample rows read"
-msgstr "{good} of {total} sample rows read"
+msgstr "נקראו {good} מתוך {total} שורות לדוגמה"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "{hidden} more"
@@ -27080,31 +27080,31 @@ msgstr "עוד {hidden}"
 
 #: src/ui/settings/snapshots.rs
 msgid "{host} needs setting up"
-msgstr "{host} needs setting up"
+msgstr "יש להגדיר את {host}"
 
 #: src/ui/chart/session_menu.rs
 msgid "{hours} New York time"
-msgstr "{hours} New York time"
+msgstr "{hours} לפי שעון ניו יורק"
 
 #: src/ui/settings/about.rs
 msgid "{hours} h ago"
-msgstr "{hours} h ago"
+msgstr "לפני {hours} שעות"
 
 #: src/ui/drawing/render.rs
 msgid "{hours}h"
-msgstr "{hours}h"
+msgstr "{hours} שעות"
 
 #: src/ui/drawing/render.rs
 msgid "{hours}h {minutes}m"
-msgstr "{hours}h {minutes}m"
+msgstr "{hours} שעות ו־{minutes} דקות"
 
 #: src/mcp/mod.rs
 msgid "{ip} is this machine's own address: use loopback"
-msgstr "{ip} is this machine's own address: use loopback"
+msgstr "{ip} היא הכתובת של המחשב הזה עצמו: השתמש בכתובת Loopback"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "{iterations} (about {average} per entry)"
-msgstr "{iterations} (about {average} per entry)"
+msgstr "{iterations} (כ־{average} לכל ערך)"
 
 #: src/ui/portfolio/transactions.rs
 msgid "{kind} {count}"
@@ -27116,31 +27116,31 @@ msgstr "{kind} {label}"
 
 #: src/ui/portfolio/transactions.rs
 msgid "{kind} {ticker}, {quantity}, {date}"
-msgstr "{kind} {ticker}, {quantity}, {date}"
+msgstr "{kind} {ticker},‏ {quantity},‏ {date}"
 
 #: src/ui/settings/provider_card.rs
 msgid "{label} accepted a test image."
-msgstr "{label} accepted a test image."
+msgstr "{label} אישר קבלת תמונת בדיקה."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "{label} did not return a link."
-msgstr "{label} did not return a link."
+msgstr "{label} לא החזיר קישור."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "{label} failed (HTTP {code})."
-msgstr "{label} failed (HTTP {code})."
+msgstr "{label} נכשל (HTTP ‏{code})."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "{label} refused the credentials. Check Settings ▸ Snapshots."
-msgstr "{label} refused the credentials. Check Settings ▸ Snapshots."
+msgstr "{label} דחה את פרטי הגישה. בדוק בהגדרות ▸ תמונות מצב."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "{label} says the image is too large."
-msgstr "{label} says the image is too large."
+msgstr "{label} מדווח שהתמונה גדולה מדי."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "{label} took too long to answer."
-msgstr "{label} took too long to answer."
+msgstr "{label} השתהה זמן רב מדי במתן תשובה."
 
 #: src/ui/kit/markdown_view.rs
 msgid "{label} …"
@@ -27149,22 +27149,22 @@ msgstr "{label} …"
 #: src/ui/chart/object_tree/mod.rs
 msgid "{label}, {count} item, collapsed"
 msgid_plural "{label}, {count} items, collapsed"
-msgstr[0] "{label}, {count} item, collapsed"
-msgstr[1] "{label}, {count} items, collapsed"
-msgstr[2] "{label}, {count} items, collapsed"
-msgstr[3] "{label}, {count} items, collapsed"
+msgstr[0] "{label}, פריט אחד ({count}), מכווץ"
+msgstr[1] "{label}, שני פריטים ({count}), מכווץ"
+msgstr[2] "{label}, {count} פריטים, מכווץ"
+msgstr[3] "{label}, {count} פריטים, מכווץ"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "{label}, {count} item, expanded"
 msgid_plural "{label}, {count} items, expanded"
-msgstr[0] "{label}, {count} item, expanded"
-msgstr[1] "{label}, {count} items, expanded"
-msgstr[2] "{label}, {count} items, expanded"
-msgstr[3] "{label}, {count} items, expanded"
+msgstr[0] "{label}, פריט אחד ({count}), מורחב"
+msgstr[1] "{label}, שני פריטים ({count}), מורחב"
+msgstr[2] "{label}, {count} פריטים, מורחב"
+msgstr[3] "{label}, {count} פריטים, מורחב"
 
 #: src/ui/mcp/activity.rs
 msgid "{label}: no limit. Set one"
-msgstr "{label}: no limit. Set one"
+msgstr "{label}: אין מגבלה. הגדר אחת."
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/chart/session_stats_view/parts.rs
@@ -27177,11 +27177,11 @@ msgstr "{label}: {value}, {note}"
 
 #: src/ui/workspace/toolbar.rs
 msgid "{layout} — Autosave could not save; choose Save layout"
-msgstr "{layout} — Autosave could not save; choose Save layout"
+msgstr "{layout} — השמירה האוטומטית נכשלה; בחר באפשרות שמור פריסה"
 
 #: src/ui/workspace/toolbar.rs
 msgid "{layout} — unsaved changes"
-msgstr "{layout} — unsaved changes"
+msgstr "{layout} — שינויים שלא נשמרו"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "{layout}, {subtitle}"
@@ -27197,19 +27197,19 @@ msgstr "{low} → {high}"
 
 #: src/ui/chart/settings/indicators.rs
 msgid "{market} doesn't report per-candle volume, so bars aren't available for this chart."
-msgstr "{market} doesn't report per-candle volume, so bars aren't available for this chart."
+msgstr "{market} אינו מספק נפח מסחר לכל נר, ולכן נרות אינם זמינים בגרף הזה."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{market} on {venue}"
-msgstr "{market} on {venue}"
+msgstr "{market} ב־{venue}"
 
 #: src/host/mcp/confirmation.rs
 msgid "{market} on “{account}”"
-msgstr "{market} on “{account}”"
+msgstr "{market} בחשבון „{account}”"
 
 #: src/ui/chart/settings/mod.rs
 msgid "{market} · Changes apply as you make them"
-msgstr "{market} · Changes apply as you make them"
+msgstr "{market} · השינויים מוחלים מיד עם ביצועם"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "{market}, {subtitle}"
@@ -27217,165 +27217,165 @@ msgstr "{market}, {subtitle}"
 
 #: src/ui/kit/matching.rs
 msgid "{matched} of {total}"
-msgstr "{matched} of {total}"
+msgstr "{matched} מתוך {total}"
 
 #: src/ui/mcp/activity.rs
 msgid "{matching} of {count} entry"
 msgid_plural "{matching} of {count} entries"
-msgstr[0] "{matching} of {count} entry"
-msgstr[1] "{matching} of {count} entries"
-msgstr[2] "{matching} of {count} entries"
-msgstr[3] "{matching} of {count} entries"
+msgstr[0] "{matching} מתוך רשומה אחת ({count})"
+msgstr[1] "{matching} מתוך שתי רשומות ({count})"
+msgstr[2] "{matching} מתוך {count} רשומות"
+msgstr[3] "{matching} מתוך {count} רשומות"
 
 #: src/pine_studio/inputs.rs
 msgid "{max} or less"
-msgstr "{max} or less"
+msgstr "{max} או פחות"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "{message}\n\nNo transactions were imported. Correct the source data, or restart the CoinMarketCap import and skip the affected ticker or item."
-msgstr "{message}\n\nNo transactions were imported. Correct the source data, or restart the CoinMarketCap import and skip the affected ticker or item."
+msgstr "{message}\n\nלא יובאו עסקאות. תקן את נתוני המקור או הפעל מחדש את הייבוא מ־CoinMarketCap ודלג על סמל המסחר או הפריט הבעייתי."
 
 #: src/ui/paper/tables.rs
 msgid "{message}\nOrder {id}"
-msgstr "{message}\nOrder {id}"
+msgstr "{message}\nהוראה {id}"
 
 #: src/ui/window/update_indicator.rs
 msgid "{message} Click to try again."
-msgstr "{message} Click to try again."
+msgstr "{message} לחץ כדי לנסות שוב."
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "{message} Review them in the Transactions tab."
-msgstr "{message} Review them in the Transactions tab."
+msgstr "{message} בדוק אותן בלשונית עסקאות."
 
 #: src/ui/market_flow/flow.rs
 msgid "{minutes} min"
-msgstr "{minutes} min"
+msgstr "{minutes} דקות"
 
 #: src/ui/settings/about.rs
 msgid "{minutes} min ago"
-msgstr "{minutes} min ago"
+msgstr "לפני {minutes} דקות"
 
 #: src/ui/market_flow/flow.rs
 msgid "{minutes} min {seconds} s"
-msgstr "{minutes} min {seconds} s"
+msgstr "{minutes} דקות ו־{seconds} שניות"
 
 #: src/ui/drawing/render.rs
 msgid "{minutes}m"
-msgstr "{minutes}m"
+msgstr "{minutes} דקות"
 
 #: src/pine_studio/inputs.rs
 msgid "{min} or more"
-msgstr "{min} or more"
+msgstr "{min} ומעלה"
 
 #: src/pine_studio/inputs.rs
 msgid "{min} to {max}"
-msgstr "{min} to {max}"
+msgstr "מ־{min} עד {max}"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "{min} to {max} points."
-msgstr "{min} to {max} points."
+msgstr "מ־{min} עד {max} נקודות."
 
 #: src/ui/mcp/activity.rs
 #: src/ui/webhook/settings.rs
 msgid "{ms} ms"
-msgstr "{ms} ms"
+msgstr "{ms} אלפיות השנייה"
 
 #: src/pine_studio/drawer/logs/mod.rs
 msgid "{name} (debugger)"
-msgstr "{name} (debugger)"
+msgstr "{name} (מנפה שגיאות)"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "{name} (default)"
-msgstr "{name} (default)"
+msgstr "{name} (ברירת מחדל)"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "{name} (hypothetical)"
-msgstr "{name} (hypothetical)"
+msgstr "{name} (היפותטי)"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "{name} (not installed)"
-msgstr "{name} (not installed)"
+msgstr "{name} (לא מותקן)"
 
 #: src/ui/snapshot_studio/window/swatches.rs
 msgid "{name} background"
-msgstr "{name} background"
+msgstr "רקע של {name}"
 
 #: src/pine_studio/library/disk_banner.rs
 msgid "{name} changed outside the app"
-msgstr "{name} changed outside the app"
+msgstr "{name} השתנה מחוץ ליישום"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/workspace/layout/mod.rs
 msgid "{name} copy"
-msgstr "{name} copy"
+msgstr "עותק של {name}"
 
 #: src/ui/trade/order_sheet/status.rs
 msgid "{name} could not check this order: {text}"
-msgstr "{name} could not check this order: {text}"
+msgstr "{name} לא הצליח לבדוק את ההוראה הזו: {text}"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "{name} custom colour"
-msgstr "{name} custom colour"
+msgstr "צבע מותאם אישית של {name}"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "{name} editor theme"
-msgstr "{name} editor theme"
+msgstr "ערכת נושא של העורך: {name}"
 
 #: src/host/snapshot/mod.rs
 msgid "{name} has no secret called {key}."
-msgstr "{name} has no secret called {key}."
+msgstr "ל־{name} אין ערך סודי בשם {key}."
 
 #: src/host/snapshot/mod.rs
 msgid "{name} has no setting called {key}."
-msgstr "{name} has no setting called {key}."
+msgstr "ל־{name} אין הגדרה בשם {key}."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "{name} in the data"
-msgstr "{name} in the data"
+msgstr "{name} בנתונים"
 
 #: src/ui/tradingview/words.rs
 msgid "{name} is added with its default settings"
-msgstr "{name} is added with its default settings"
+msgstr "{name} נוסף עם הגדרות ברירת המחדל שלו"
 
 #: src/ui/doji/composer.rs
 msgid "{name} is empty."
-msgstr "{name} is empty."
+msgstr "{name} ריק."
 
 #: src/ui/doji/composer.rs
 msgid "{name} is not a text file, so Doji cannot read it."
-msgstr "{name} is not a text file, so Doji cannot read it."
+msgstr "{name} אינו קובץ טקסט, ולכן Doji אינו יכול לקרוא אותו."
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "{name} is not connected"
-msgstr "{name} is not connected"
+msgstr "{name} אינו מחובר"
 
 #: src/ui/doji/composer.rs
 msgid "{name} is {size} KB. Doji reads files up to {limit} KB."
-msgstr "{name} is {size} KB. Doji reads files up to {limit} KB."
+msgstr "גודל {name} הוא {size} KB. ‏Doji קורא קבצים בגודל של עד {limit} KB."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "{name} looks like a secret. A key cannot be kept in the request body: set it under Sign-in."
-msgstr "{name} looks like a secret. A key cannot be kept in the request body: set it under Sign-in."
+msgstr "נראה ש־{name} הוא ערך סודי. אין לשמור מפתח בגוף הבקשה: הגדר אותו תחת התחברות (Sign-in)."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "{name} looks like a secret. Set it under Sign-in instead of as a header."
-msgstr "{name} looks like a secret. Set it under Sign-in instead of as a header."
+msgstr "נראה ש־{name} הוא ערך סודי. הגדר אותו תחת התחברות (Sign-in) במקום ככותרת."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "{name} looks like a secret. Take it out of the address and set it under Sign-in."
-msgstr "{name} looks like a secret. Take it out of the address and set it under Sign-in."
+msgstr "נראה ש־{name} הוא ערך סודי. הסר אותו מהכתובת והגדר אותו תחת התחברות (Sign-in)."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "{name} looks like a secret. Write {placeholder} in its place and set the key under Sign-in."
-msgstr "{name} looks like a secret. Write {placeholder} in its place and set the key under Sign-in."
+msgstr "נראה ש־{name} הוא ערך סודי. כתוב במקומו {placeholder} והגדר את המפתח תחת התחברות (Sign-in)."
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "{name} needs attention"
-msgstr "{name} needs attention"
+msgstr "{name} דורש טיפול"
 
 #: src/model/chart/context/mod.rs
 msgid "{name} settings…"
-msgstr "{name} settings…"
+msgstr "הגדרות {name}…"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "{name} {share}"
@@ -27383,7 +27383,7 @@ msgstr "{name} {share}"
 
 #: src/ui/alert/pine_editor.rs
 msgid "{name} · line {line}:{column}"
-msgstr "{name} · line {line}:{column}"
+msgstr "{name} · שורה {line}:{column}"
 
 #: src/ui/trade/venue_pill.rs
 msgid "{name} · {kind}"
@@ -27395,43 +27395,43 @@ msgstr "{name} · {source}"
 
 #: src/pine_studio/mod.rs
 msgid "{name} — Edited"
-msgstr "{name} — Edited"
+msgstr "{name} — נערך"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "{name}() · {calls} calls"
-msgstr "{name}() · {calls} calls"
+msgstr "{name}() · {calls} קריאות"
 
 #: src/ui/kit/card.rs
 #: src/ui/kit/disclosure.rs
 #: src/ui/settings/fold_card.rs
 msgid "{name}, collapsed"
-msgstr "{name}, collapsed"
+msgstr "{name}, מכווץ"
 
 #: src/ui/kit/card.rs
 #: src/ui/kit/disclosure.rs
 #: src/ui/settings/fold_card.rs
 msgid "{name}, expanded"
-msgstr "{name}, expanded"
+msgstr "{name}, מורחב"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "{name}, hidden"
-msgstr "{name}, hidden"
+msgstr "{name}, מוסתר"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "{name}, hidden, locked"
-msgstr "{name}, hidden, locked"
+msgstr "{name}, מוסתר, נעול"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "{name}, locked"
-msgstr "{name}, locked"
+msgstr "{name}, נעול"
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "{name}, off"
-msgstr "{name}, off"
+msgstr "{name}, כבוי"
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "{name}, on"
-msgstr "{name}, on"
+msgstr "{name}, פעיל"
 
 #: src/ui/webhook/picker.rs
 msgid "{name}, {detail}"
@@ -27439,7 +27439,7 @@ msgstr "{name}, {detail}"
 
 #: src/ui/portfolio/charts.rs
 msgid "{name}, {share} of portfolio"
-msgstr "{name}, {share} of portfolio"
+msgstr "{name}, {share} מתיק ההשקעות"
 
 #: src/ui/settings/provider_card.rs
 msgid "{name}, {state}, {fold}"
@@ -27455,11 +27455,11 @@ msgstr "{name}: {offset}"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "{name}: {offset}, Amount: {amount}"
-msgstr "{name}: {offset}, Amount: {amount}"
+msgstr "{name}: {offset}, כמות: {amount}"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "{note} — could not load: {message}"
-msgstr "{note} — could not load: {message}"
+msgstr "{note} — לא ניתן לטעון: {message}"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "{note} — {status}"
@@ -27467,180 +27467,180 @@ msgstr "{note} — {status}"
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "{n} priced"
-msgstr "{n} priced"
+msgstr "{n} נכסים עם מחיר"
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "{n} unpriced"
-msgstr "{n} unpriced"
+msgstr "{n} נכסים ללא מחיר"
 
 #: src/ui/trade/tables.rs
 msgid "{open} working"
-msgstr "{open} working"
+msgstr "{open} פעילות"
 
 #: src/model/paper/export.rs
 msgid "{orders}, {fills} and {trades}"
-msgstr "{orders}, {fills} and {trades}"
+msgstr "{orders},‏ {fills} ו־{trades}"
 
 #: src/ui/pine/style_view.rs
 msgid "{output} color"
-msgstr "{output} color"
+msgstr "צבע {output}"
 
 #: src/mcp/transport/tls.rs
 msgid "{path} can be read by others and could not be made private: {error}"
-msgstr "{path} can be read by others and could not be made private: {error}"
+msgstr "אחרים יכולים לקרוא את {path}, ולא ניתן היה להפוך אותו לפרטי: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "{path} is not a regular file, so it was not used"
-msgstr "{path} is not a regular file, so it was not used"
+msgstr "{path} אינו קובץ רגיל, ולכן לא נעשה בו שימוש"
 
 #: src/service/system/file_dialog.rs
 msgid "{path} is {size} KB, which is too large to be what was asked for (the limit is {limit} KB)."
-msgstr "{path} is {size} KB, which is too large to be what was asked for (the limit is {limit} KB)."
+msgstr "הגודל של {path} הוא {size} KB, והוא גדול מדי עבור הבקשה (המגבלה היא {limit} KB)."
 
 #: src/ui/portfolio/statistics/range.rs
 msgid "{percent}% of the way up"
-msgstr "{percent}% of the way up"
+msgstr "{percent}% מהדרך כלפי מעלה"
 
 #: src/ui/drawing/render.rs
 msgid "{periods} periods"
-msgstr "{periods} periods"
+msgstr "{periods} תקופות"
 
 #: src/ui/chart/settings/indicators.rs
 msgid "{period}-period average with bands {multiplier} standard deviations either side — wide when volatile, tight when calm."
-msgstr "{period}-period average with bands {multiplier} standard deviations either side — wide when volatile, tight when calm."
+msgstr "ממוצע של {period} תקופות, עם רצועות במרחק {multiplier} סטיות תקן משני הצדדים — רחבות בשוק תנודתי וצרות בשוק רגוע."
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "{position} of {total}"
-msgstr "{position} of {total}"
+msgstr "{position} מתוך {total}"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "{prefix} isn't supported · matches from other venues"
-msgstr "{prefix} isn't supported · matches from other venues"
+msgstr "הקידומת {prefix} אינה נתמכת · מוצגות התאמות מזירות מסחר אחרות"
 
 #: src/model/labels.rs
 msgid "{prefix} isn't supported."
-msgstr "{prefix} isn't supported."
+msgstr "הקידומת {prefix} אינה נתמכת."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "{prefix} isn't supported. Searched: {searched}."
-msgstr "{prefix} isn't supported. Searched: {searched}."
+msgstr "הקידומת {prefix} אינה נתמכת. מקומות החיפוש: {searched}."
 
 #: src/ui/fundamentals/message.rs
 msgid "{provider} answered with an error ({status}). Trying again shortly."
-msgstr "{provider} answered with an error ({status}). Trying again shortly."
+msgstr "{provider} השיב בשגיאה ({status}). ניסיון נוסף יתבצע בקרוב."
 
 #: src/service/provider_message.rs
 msgid "{provider} cannot serve a time range of candles"
-msgstr "{provider} cannot serve a time range of candles"
+msgstr "{provider} אינו יכול לספק נרות לטווח הזמן המבוקש"
 
 #: src/ui/fundamentals/message.rs
 msgid "{provider} could not be reached. Trying again shortly."
-msgstr "{provider} could not be reached. Trying again shortly."
+msgstr "לא ניתן להתחבר אל {provider}. ניסיון נוסף יתבצע בקרוב."
 
 #: src/ui/fundamentals/message.rs
 msgid "{provider} did not accept the saved login."
-msgstr "{provider} did not accept the saved login."
+msgstr "{provider} לא אישר את פרטי ההתחברות השמורים."
 
 #: src/service/provider_message.rs
 msgid "{provider} does not list this market"
-msgstr "{provider} does not list this market"
+msgstr "{provider} אינו מציג את השוק הזה"
 
 #: src/service/provider_message.rs
 msgid "{provider} error: {message}"
-msgstr "{provider} error: {message}"
+msgstr "שגיאת {provider}: ‏{message}"
 
 #: src/service/provider_message.rs
 msgid "{provider} has no older candles for this market"
-msgstr "{provider} has no older candles for this market"
+msgstr "ל־{provider} אין נרות ישנים יותר עבור השוק הזה"
 
 #: src/service/provider_message.rs
 msgid "{provider} has no price history for this market"
-msgstr "{provider} has no price history for this market"
+msgstr "ל־{provider} אין היסטוריית מחירים עבור השוק הזה"
 
 #: src/service/provider_message.rs
 msgid "{provider} has no {timeframe} history"
-msgstr "{provider} has no {timeframe} history"
+msgstr "ל־{provider} אין היסטוריה בטווח הזמן {timeframe}"
 
 #: src/service/provider_message.rs
 msgid "{provider} is limiting requests from this computer: wait {seconds} s before asking again"
-msgstr "{provider} is limiting requests from this computer: wait {seconds} s before asking again"
+msgstr "{provider} מגביל בקשות מהמחשב הזה: המתן {seconds} שניות לפני שליחת בקשה נוספת"
 
 #: src/ui/fundamentals/message.rs
 msgid "{provider} is limiting requests. Trying again shortly."
-msgstr "{provider} is limiting requests. Trying again shortly."
+msgstr "{provider} מגביל את קצב הבקשות. ניסיון נוסף יתבצע בקרוב."
 
 #: src/ui/chart/card/error_state.rs
 msgid "{provider} isn't set up"
-msgstr "{provider} isn't set up"
+msgstr "{provider} עדיין לא הוגדר"
 
 #: src/service/provider_message.rs
 #: src/ui/chart/card/error_state.rs
 msgid "{provider} refused the request"
-msgstr "{provider} refused the request"
+msgstr "{provider} דחה את הבקשה"
 
 #: src/service/provider_message.rs
 msgid "{provider} refused the request (HTTP 403): it is not available in every country, and it refuses a client that asks too often"
-msgstr "{provider} refused the request (HTTP 403): it is not available in every country, and it refuses a client that asks too often"
+msgstr "{provider} דחה את הבקשה (HTTP 403): השירות אינו זמין בכל המדינות, והוא דוחה לקוחות ששולחים בקשות בתדירות גבוהה מדי."
 
 #: src/service/provider_message.rs
 msgid "{provider} refused the request, and the markets at fault could not be singled out"
-msgstr "{provider} refused the request, and the markets at fault could not be singled out"
+msgstr "{provider} דחה את הבקשה, ולא ניתן היה לזהות אילו שווקים גרמו לכך"
 
 #: src/service/provider_message.rs
 msgid "{provider} refused your API key. Check it in Settings"
-msgstr "{provider} refused your API key. Check it in Settings"
+msgstr "{provider} דחה את מפתח ה־API שלך. בדוק אותו בהגדרות."
 
 #: src/ui/chart/card/error_state.rs
 msgid "{provider} refused your credentials"
-msgstr "{provider} refused your credentials"
+msgstr "{provider} דחה את פרטי הגישה שלך"
 
 #: src/ui/fundamentals/message.rs
 msgid "{provider} sent an answer DegenView cannot read."
-msgstr "{provider} sent an answer DegenView cannot read."
+msgstr "{provider} שלח תשובה ש־DegenView אינה יכולה לקרוא."
 
 #: src/service/provider_message.rs
 msgid "{provider} sent an answer DegenView could not read"
-msgstr "{provider} sent an answer DegenView could not read"
+msgstr "{provider} שלח תשובה ש־DegenView לא הצליחה לקרוא"
 
 #: src/ui/chart/card/error_state.rs
 msgid "{provider} turned this request away"
-msgstr "{provider} turned this request away"
+msgstr "{provider} דחה את הבקשה הזו"
 
 #: src/ui/portfolio/empty.rs
 msgid "{quantity} at {price}"
-msgstr "{quantity} at {price}"
+msgstr "{quantity} במחיר {price}"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "{question} on {filter}"
-msgstr "{question} on {filter}"
+msgstr "{question} על {filter}"
 
 #: src/service/update/archive.rs
 msgid "{relative} links outside the app"
-msgstr "{relative} links outside the app"
+msgstr "{relative} מפנה לקישורים מחוץ ליישום"
 
 #: src/model/annotation/table.rs
 msgid "{rows} × {columns} table"
-msgstr "{rows} × {columns} table"
+msgstr "טבלה של {rows} × {columns}"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "{runs} runs, each drawing {trades} of the closed trades at random, repeats allowed. Profits add up as money, so position sizing does not compound."
-msgstr "{runs} runs, each drawing {trades} of the closed trades at random, repeats allowed. Profits add up as money, so position sizing does not compound."
+msgstr "{runs} ריצות; בכל אחת נבחרות באקראי {trades} מהעסקאות הסגורות, כולל אפשרות לחזרה על עסקאות. הרווחים מצטברים כסכום כספי, ולכן גודל הפוזיציה אינו גדל בריבית דריבית."
 
 #: src/ui/portfolio/cards/value.rs
 msgid "{scope} · {count} asset"
 msgid_plural "{scope} · {count} assets"
-msgstr[0] "{scope} · {count} asset"
-msgstr[1] "{scope} · {count} assets"
-msgstr[2] "{scope} · {count} assets"
-msgstr[3] "{scope} · {count} assets"
+msgstr[0] "{scope} · נכס אחד ({count})"
+msgstr[1] "{scope} · שני נכסים ({count})"
+msgstr[2] "{scope} · {count} נכסים"
+msgstr[3] "{scope} · {count} נכסים"
 
 #: src/host/mcp/confirmation.rs
 msgid "{script} on {chart}"
-msgstr "{script} on {chart}"
+msgstr "{script} בגרף {chart}"
 
 #: src/ui/chart/card/table.rs
 msgid "{script}: plot {number}"
-msgstr "{script}: plot {number}"
+msgstr "{script}: שרטוט {number}"
 
 #: src/ui/chart/card/table.rs
 msgid "{script}: {plot}"
