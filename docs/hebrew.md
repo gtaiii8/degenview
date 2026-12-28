@@ -14,6 +14,8 @@ The Hebrew launcher sets `DEGENVIEW_DATA_DIR` and `DEGENVIEW_CACHE_DIR` before s
 
 The Hebrew launcher's Windows notifications are disabled so that notification activation cannot be routed to the original installation. This does not disable notifications in the original DegenView.
 
+The Hebrew build's default MCP server port is **8766**; the original keeps **8765**. If you copy the original database into the Hebrew data folder and both instances have MCP enabled, check the Hebrew instance under **Settings → MCP Server** and set its port to 8766 before enabling both servers. A copied database can retain the old saved port, overriding the new default.
+
 **Use the Hebrew installer or the `Run-DegenView-Hebrew.bat` launcher. Do not install the Hebrew build over the original DegenView directory.** The Hebrew installer has its own uninstaller entry and Start menu shortcut.
 
 ## Language file location
