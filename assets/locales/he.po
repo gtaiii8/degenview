@@ -11347,7 +11347,7 @@ msgstr "דומה ל־RSI, אך מחושב לפי המחיר האופייני כ�
 
 #: src/model/broker/ticket.rs
 msgid "Limit"
-msgstr "Limit"
+msgstr "הגבלה"
 
 #: src/trading/confirm.rs
 #: src/trading/edit/mod.rs
@@ -11930,7 +11930,7 @@ msgstr "לונגים {long} · שורטים {short}"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Look"
-msgstr "Look"
+msgstr "מראה"
 
 #: src/ui/settings/about.rs
 msgid "Look for a newer version"
@@ -14324,7 +14324,7 @@ msgstr "On-Balance Volume ‏(OBV): סכום מצטבר של נפח המסחר, 
 
 #: src/ui/settings/data_sources/words.rs
 msgid "On-chain"
-msgstr "On-chain"
+msgstr "על השרשרת"
 
 #: src/ui/alert/editor.rs
 msgid "Once"
@@ -14702,7 +14702,7 @@ msgstr "שיעור רווח תפעולי"
 
 #: src/model/editor_theme/roles.rs
 msgid "Operators"
-msgstr "Operators"
+msgstr "אופרטורים"
 
 #: src/ui/portfolio/transaction_editor.rs
 #: src/ui/setup/words.rs
@@ -14726,7 +14726,7 @@ msgstr "או הקלד את הנתיב שלה"
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
 msgid "Orange"
-msgstr "Orange"
+msgstr "כתום"
 
 #: src/ui/broker/panel.rs
 msgid "Order"
@@ -14807,16 +14807,16 @@ msgstr "פקודות אינן זמינות"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Orientation"
-msgstr "Orientation"
+msgstr "כיוון"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Origin"
-msgstr "Origin"
+msgstr "נקודת מוצא"
 
 #: src/model/chart/snapshot/studio.rs
 #: src/model/drawings/mod.rs
 msgid "Original"
-msgstr "Original"
+msgstr "מקורי"
 
 #: src/model/broker/ticket.rs
 #: src/ui/portfolio/transaction_editor.rs
@@ -14866,7 +14866,7 @@ msgstr "במהלך {period}"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Overlays"
-msgstr "Overlays"
+msgstr "שכבות על"
 
 #: src/model/labels.rs
 msgid "Overnight"
@@ -14903,7 +14903,7 @@ msgstr "רווח/הפסד · {period}"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "P&L: —"
-msgstr "P&L: —"
+msgstr "רווח/הפסד: —"
 
 #: src/model/paper/note.rs
 msgid "PAPER OCO counterpart canceled"
@@ -15996,7 +15996,7 @@ msgstr "מחיר {price}"
 
 #: src/model/labels.rs
 msgid "Price-Based"
-msgstr "Price-Based"
+msgstr "מבוסס מחיר"
 
 #: src/ui/portfolio/cards/allocation.rs
 #: src/ui/portfolio/charts.rs
@@ -16145,7 +16145,7 @@ msgstr "מתבצע ניתוח ביצועי הטיוטה"
 #: src/pine_studio/profiler/mod.rs
 #: src/pine_studio/profiler/ui.rs
 msgid "Profiling…"
-msgstr "Profiling…"
+msgstr "מנתח ביצועים…"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profiling… {done} of {total} bars"
@@ -16179,7 +16179,7 @@ msgstr "הפרשה להפסדי אשראי"
 
 #: src/ui/settings/window.rs
 msgid "Provisional"
-msgstr "Provisional"
+msgstr "זמני"
 
 #: src/ui/settings/network/mod.rs
 msgid "Proxy"
@@ -16215,7 +16215,7 @@ msgstr "נמשכה כמות של {size} במהלך 10 השניות האחרונ�
 
 #: src/model/editor_theme/roles.rs
 msgid "Punctuation"
-msgstr "Punctuation"
+msgstr "סימני פיסוק"
 
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
@@ -16277,7 +16277,7 @@ msgstr "פרמטר שאילתה"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Question"
-msgstr "Question"
+msgstr "שאלה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Quick ratio"
@@ -16297,7 +16297,7 @@ msgstr "RSI"
 
 #: src/model/drawings/style.rs
 msgid "Radiation"
-msgstr "Radiation"
+msgstr "קרינה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Radius and first arm"
@@ -16318,7 +16318,7 @@ msgstr "משטחים מוגבהים"
 #: src/ui/replay/bar.rs
 #: src/ui/replay/date_sheet.rs
 msgid "Random"
-msgstr "Random"
+msgstr "אקראי"
 
 #: src/model/labels.rs
 #: src/ui/chart/settings/style.rs
@@ -16353,7 +16353,7 @@ msgstr "ספק השירות הגביל את קצב הבקשות"
 #: src/ui/drawing/properties/levels.rs
 #: src/ui/fundamentals/event_popover.rs
 msgid "Ratio"
-msgstr "Ratio"
+msgstr "יחס"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/levels.rs
@@ -16366,12 +16366,12 @@ msgstr "קרן"
 
 #: src/ui/alert/center.rs
 msgid "Re-arming"
-msgstr "Re-arming"
+msgstr "דריכה מחדש"
 
 #: src/ui/alert/center.rs
 #: src/ui/alert/script_list.rs
 msgid "Re-enable"
-msgstr "Re-enable"
+msgstr "הפעל מחדש"
 
 #: src/model/alert/notification.rs
 msgid "Reached {price}"
@@ -16622,11 +16622,11 @@ msgstr "יחס הקבלה אינו ידוע"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Receivables"
-msgstr "Receivables"
+msgstr "חייבים"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Receiving"
-msgstr "Receiving"
+msgstr "מקבל"
 
 #: src/ui/chart/picker_kit/widgets.rs
 #: src/ui/chart/symbol_picker/mod.rs
@@ -16645,19 +16645,19 @@ msgstr "הצבע האחרון {hex}"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Recents"
-msgstr "Recents"
+msgstr "אחרונים"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Recession"
-msgstr "Recession"
+msgstr "מיתון"
 
 #: src/ui/settings/market_data.rs
 msgid "Recommended"
-msgstr "Recommended"
+msgstr "מומלץ"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Reconnect"
-msgstr "Reconnect"
+msgstr "התחבר מחדש"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Reconnect after seconds of silence"
@@ -16665,7 +16665,7 @@ msgstr "התחבר מחדש לאחר מספר שניות ללא פעילות"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Reconnecting"
-msgstr "Reconnecting"
+msgstr "מתחבר מחדש"
 
 #: src/trading/broker/backend.rs
 msgid "Reconnecting ({reason}). New orders are paused."
@@ -16681,7 +16681,7 @@ msgstr "מתחבר מחדש אל {exchange}"
 
 #: src/ui/settings/brokers.rs
 msgid "Reconnecting…"
-msgstr "Reconnecting…"
+msgstr "מתחבר מחדש…"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Record a buy, sell or transfer of this asset."
@@ -16698,7 +16698,7 @@ msgstr "מלבן"
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
 msgid "Red"
-msgstr "Red"
+msgstr "אדום"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Redo"
@@ -16760,7 +16760,7 @@ msgstr "מדד החוזק היחסי (RSI), ‏14 תקופות, בטווח 0 ע�
 
 #: src/model/editor_theme/typography.rs
 msgid "Relaxed"
-msgstr "Relaxed"
+msgstr "מרווח"
 
 #: src/ui/settings/about.rs
 msgid "Release Notes"
@@ -16776,7 +16776,7 @@ msgstr "פורסם בתור"
 
 #: src/ui/tradingview/choose/mod.rs
 msgid "Reload"
-msgstr "Reload"
+msgstr "טען מחדש"
 
 #: src/pine_studio/library/disk_banner.rs
 msgid "Reload from disk"
@@ -17713,7 +17713,7 @@ msgstr "בדוק מה יתווסף לתיק ההשקעות שלך."
 
 #: src/ui/alert/script_list.rs
 msgid "Review…"
-msgstr "Review…"
+msgstr "בדוק…"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Revise"
@@ -17783,7 +17783,7 @@ msgstr "לחץ לחיצה ימנית להצגת אפשרויות"
 
 #: src/model/alert/draft/mod.rs
 msgid "Rises"
-msgstr "Rises"
+msgstr "עולה"
 
 #: src/ui/alert/center.rs
 msgid "Rises {percent}"
@@ -17932,7 +17932,7 @@ msgstr "SELL"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "SYMBOL"
-msgstr "SYMBOL"
+msgstr "סמל"
 
 #: src/model/timezone.rs
 msgid "Same as system"
@@ -18202,7 +18202,7 @@ msgstr "קני מידה"
 
 #: src/model/drawings/mod.rs
 msgid "Schiff"
-msgstr "Schiff"
+msgstr "שיף"
 
 #: src/model/drawings/tool.rs
 msgid "Schiff pitchfork"
@@ -18437,7 +18437,7 @@ msgstr "מספר השניות חייב להיות בין 1 ל־{max}"
 
 #: src/ui/webhook/editor.rs
 msgid "Secret"
-msgstr "Secret"
+msgstr "סוד"
 
 #: src/ui/settings/api_keys.rs
 msgid "Secret Key"
@@ -19427,7 +19427,7 @@ msgstr "התנתקות אינה מסירה את DegenView מרשימת Connected
 
 #: src/model/drawings/tool.rs
 msgid "Signpost"
-msgstr "Signpost"
+msgstr "תמרור"
 
 #: src/ui/trade/connect_list.rs
 msgid "Simulated"
@@ -19439,7 +19439,7 @@ msgstr "כסף מדומה."
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Simulation"
-msgstr "Simulation"
+msgstr "סימולציה"
 
 #: src/model/watchlist/daily_change.rs
 msgid "Since the previous close"
@@ -19517,7 +19517,7 @@ msgstr[3] "דולגו {count} עסקאות עבור סמלים שלא מופו: 
 
 #: src/model/drawings/style.rs
 msgid "Skull"
-msgstr "Skull"
+msgstr "גולגולת"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Slowest"
@@ -19541,7 +19541,7 @@ msgstr "צעד המחיר הקטן ביותר"
 
 #: src/ui/settings/graphics.rs
 msgid "Smoother"
-msgstr "Smoother"
+msgstr "מחליק"
 
 #: src/ui/settings/graphics.rs
 msgid "Snappy"
@@ -19557,11 +19557,11 @@ msgstr "תמונות מצב"
 
 #: src/model/drawings/style.rs
 msgid "Snowman"
-msgstr "Snowman"
+msgstr "איש שלג"
 
 #: src/model/labels.rs
 msgid "Solid"
-msgstr "Solid"
+msgstr "אחיד"
 
 #: src/ui/mcp/activity.rs
 msgid "Some activity was not recorded"
@@ -19637,12 +19637,12 @@ msgstr "דיבידנד מיוחד במזומן"
 
 #: src/ui/replay/bar.rs
 msgid "Speed"
-msgstr "Speed"
+msgstr "מהירות"
 
 #: src/trading/confirm.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Spend"
-msgstr "Spend"
+msgstr "הוצאה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Spend an amount"
@@ -19680,11 +19680,11 @@ msgstr "מרווח {spread}"
 #: src/model/chart/snapshot/studio.rs
 #: src/model/drawings/style.rs
 msgid "Square"
-msgstr "Square"
+msgstr "ריבוע"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Stack"
-msgstr "Stack"
+msgstr "ערימה"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Stacked {size} in the last 10 s"
@@ -19703,7 +19703,7 @@ msgstr "מיושן"
 
 #: src/model/labels.rs
 msgid "Standard"
-msgstr "Standard"
+msgstr "רגיל"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Standard (1×)"
@@ -19727,7 +19727,7 @@ msgstr "סטיות תקן ביחס לקו; ערך שלילי מציין מתחת
 
 #: src/model/drawings/style.rs
 msgid "Star"
-msgstr "Star"
+msgstr "כוכב"
 
 #: src/ui/workspace/empty_state/tabs.rs
 msgid "Star a market in the watchlist and it will show up here."
@@ -19853,14 +19853,14 @@ msgstr "מתחיל ב־AK עבור חשבון אמיתי וב־PK עבור חש�
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Statements"
-msgstr "Statements"
+msgstr "דוחות"
 
 #: src/ui/drawing/properties/style.rs
 #: src/ui/fundamentals/financials/mod.rs
 #: src/ui/fundamentals/labels.rs
 #: src/ui/portfolio/tab/mod.rs
 msgid "Statistics"
-msgstr "Statistics"
+msgstr "סטטיסטיקה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Statistics need a transaction to start from."
@@ -19868,7 +19868,7 @@ msgstr "כדי לחשב סטטיסטיקה נדרשת עסקה ראשונה."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stats"
-msgstr "Stats"
+msgstr "סטטיסטיקות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stats plate"
@@ -20034,7 +20034,7 @@ msgstr "Stop-Limit"
 
 #: src/model/broker/ticket.rs
 msgid "Stop-market"
-msgstr "Stop-market"
+msgstr "סטופ מרקט"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Stopped"
@@ -20051,12 +20051,12 @@ msgstr "נעצר."
 
 #: src/mcp/state.rs
 msgid "Stopping"
-msgstr "Stopping"
+msgstr "עוצר"
 
 #: src/pine_studio/debug/panel/mod.rs
 #: src/ui/doji/transcript.rs
 msgid "Stopping…"
-msgstr "Stopping…"
+msgstr "עוצר…"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Stops at bar {index}"
@@ -20118,10 +20118,10 @@ msgstr "דוח אסטרטגיה"
 #: src/pine_studio/drawer/mod.rs
 msgid "Strategy · {count} trade"
 msgid_plural "Strategy · {count} trades"
-msgstr[0] "Strategy · {count} trade"
-msgstr[1] "Strategy · {count} trades"
-msgstr[2] "Strategy · {count} trades"
-msgstr[3] "Strategy · {count} trades"
+msgstr[0] "אסטרטגיה · עסקה אחת"
+msgstr[1] "אסטרטגיה · {count} עסקאות"
+msgstr[2] "אסטרטגיה · {count} עסקאות"
+msgstr[3] "אסטרטגיה · {count} עסקאות"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Stream"
@@ -20137,7 +20137,7 @@ msgstr "מאריך את הקו לכיוון שבו המחיר עולה."
 
 #: src/model/editor_theme/roles.rs
 msgid "Strings"
-msgstr "Strings"
+msgstr "מחרוזות"
 
 #: src/model/drawings/tool.rs
 msgid "Strong magnet"
@@ -20145,12 +20145,12 @@ msgstr "הצמדה חזקה"
 
 #: src/model/indicators/catalog.rs
 msgid "Structure"
-msgstr "Structure"
+msgstr "מבנה"
 
 #: src/ui/snapshot_studio/window/mod.rs
 #: src/ui/snapshot_studio/window/tests.rs
 msgid "Studio"
-msgstr "Studio"
+msgstr "סטודיו"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/mod.rs
@@ -20162,7 +20162,7 @@ msgstr "סגנון"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Styled"
-msgstr "Styled"
+msgstr "מעוצב"
 
 #: src/model/pattern/elliott.rs
 msgid "Subminuette"
@@ -20171,10 +20171,10 @@ msgstr "Subminuette"
 #: src/pine_studio/ai/tools.rs
 msgid "Submitted the plan · {count} step"
 msgid_plural "Submitted the plan · {count} steps"
-msgstr[0] "Submitted the plan · {count} step"
-msgstr[1] "Submitted the plan · {count} steps"
-msgstr[2] "Submitted the plan · {count} steps"
-msgstr[3] "Submitted the plan · {count} steps"
+msgstr[0] "התוכנית נשלחה · שלב אחד"
+msgstr[1] "התוכנית נשלחה · {count} שלבים"
+msgstr[2] "התוכנית נשלחה · {count} שלבים"
+msgstr[3] "התוכנית נשלחה · {count} שלבים"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -22582,7 +22582,7 @@ msgstr "שלושה רבעים לפי"
 
 #: src/model/alert/mod.rs
 msgid "Tick"
-msgstr "Tick"
+msgstr "טיק"
 
 #: src/ui/settings/broker_words.rs
 msgid "Tick Enable Reading, and Enable Spot & Margin Trading only if you want to place orders from DegenView."
@@ -22929,7 +22929,7 @@ msgstr "עמודת מזהה עסקה"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Traded"
-msgstr "Traded"
+msgstr "נסחר"
 
 #: src/ui/settings/metatrader.rs
 msgid "Traded volume"
@@ -23001,7 +23001,7 @@ msgstr "לא ניתן היה לקרוא את הנתונים של TradingView: �
 
 #: src/model/labels.rs
 msgid "Traditional"
-msgstr "Traditional"
+msgstr "מסורתי"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Transaction"
@@ -23037,7 +23037,7 @@ msgstr "העברה יוצאת"
 
 #: src/ui/kit/color_picker/inline.rs
 msgid "Transparency"
-msgstr "Transparency"
+msgstr "שקיפות"
 
 #: src/model/indicators/catalog.rs
 msgid "Trend"
@@ -23089,7 +23089,7 @@ msgstr "הפעלה"
 #: src/ui/alert/center.rs
 #: src/ui/alert/script_list.rs
 msgid "Triggered"
-msgstr "Triggered"
+msgstr "הופעל"
 
 #: src/ui/alert/center.rs
 msgid "Triggers every time"
@@ -24047,11 +24047,11 @@ msgstr "צפייה"
 
 #: src/model/tab/link/mod.rs
 msgid "Violet"
-msgstr "Violet"
+msgstr "סגול"
 
 #: src/ui/drawing/properties/mod.rs
 msgid "Visibility"
-msgstr "Visibility"
+msgstr "נראות"
 
 #: src/model/chart/canvas/mod.rs
 msgid "Visible on mouse over"
@@ -24068,7 +24068,7 @@ msgstr "סדר חזותי"
 
 #: src/model/watchlist/mod.rs
 msgid "Vol"
-msgstr "Vol"
+msgstr "נפח"
 
 #: src/model/indicators/catalog.rs
 msgid "Volatility"
@@ -24102,7 +24102,7 @@ msgstr "מחיר ממוצע משוקלל לפי נפח (VWAP), מתאפס בכל
 
 #: src/model/drawings/tool.rs
 msgid "Volume-based"
-msgstr "Volume-based"
+msgstr "מבוסס נפח"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "Volume: {volume}"
@@ -24193,7 +24193,7 @@ msgstr "ארנק"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Warning"
-msgstr "Warning"
+msgstr "אזהרה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Warning underline"
@@ -24217,7 +24217,7 @@ msgstr "מעקבים"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Watching"
-msgstr "Watching"
+msgstr "עוקב"
 
 #: src/ui/alert/center.rs
 msgid "Watching the market."
@@ -24269,7 +24269,7 @@ msgstr "רשימות מעקב, פריסות, ציורים, תבניות וסקר
 #: src/model/app_theme/color.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Watermark"
-msgstr "Watermark"
+msgstr "סימן מים"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Wave"
@@ -24337,7 +24337,7 @@ msgstr "הצמדה חלשה"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Weather"
-msgstr "Weather"
+msgstr "מזג אוויר"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Web API"
@@ -24724,10 +24724,10 @@ msgstr "מציג את היום בשבוע לפני התאריך."
 #: src/pine_studio/ai/panel.rs
 msgid "Writing the script… {count} line so far"
 msgid_plural "Writing the script… {count} lines so far"
-msgstr[0] "Writing the script… {count} line so far"
-msgstr[1] "Writing the script… {count} lines so far"
-msgstr[2] "Writing the script… {count} lines so far"
-msgstr[3] "Writing the script… {count} lines so far"
+msgstr[0] "כותב את הסקריפט… שורה אחת עד כה"
+msgstr[1] "כותב את הסקריפט… {count} שורות עד כה"
+msgstr[2] "כותב את הסקריפט… {count} שורות עד כה"
+msgstr[3] "כותב את הסקריפט… {count} שורות עד כה"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Writing up the plan"
@@ -24740,10 +24740,10 @@ msgstr "נכתב בתור"
 #: src/pine_studio/ai/panel.rs
 msgid "Wrote a script · {count} line"
 msgid_plural "Wrote a script · {count} lines"
-msgstr[0] "Wrote a script · {count} line"
-msgstr[1] "Wrote a script · {count} lines"
-msgstr[2] "Wrote a script · {count} lines"
-msgstr[3] "Wrote a script · {count} lines"
+msgstr[0] "נכתב סקריפט · שורה אחת"
+msgstr[1] "נכתב סקריפט · {count} שורות"
+msgstr[2] "נכתב סקריפט · {count} שורות"
+msgstr[3] "נכתב סקריפט · {count} שורות"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "X"
@@ -24777,11 +24777,11 @@ msgstr "נרות שנתיים"
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
 msgid "Yellow"
-msgstr "Yellow"
+msgstr "צהוב"
 
 #: src/model/drawings/style.rs
 msgid "Yen"
-msgstr "Yen"
+msgstr "ין"
 
 #: src/workspace/drawing/mod.rs
 msgid "Yes, remove them"
@@ -24798,7 +24798,7 @@ msgstr "יין ויאנג"
 
 #: src/model/indicators/catalog.rs
 msgid "You"
-msgstr "You"
+msgstr "אתה"
 
 #: src/ui/settings/snapshots.rs
 msgid "You agreed to upload to {hosts}. DegenView asks again for any other host."
@@ -28211,18 +28211,18 @@ msgstr[3] "„{name}” עם {count} שווקים"
 #: src/host/mcp/confirmation.rs
 msgid "“{name}”: {count} market"
 msgid_plural "“{name}”: {count} markets"
-msgstr[0] "“{name}”: {count} market"
-msgstr[1] "“{name}”: {count} markets"
-msgstr[2] "“{name}”: {count} markets"
-msgstr[3] "“{name}”: {count} markets"
+msgstr[0] "„{name}”: שוק אחד"
+msgstr[1] "„{name}”: {count} שווקים"
+msgstr[2] "„{name}”: {count} שווקים"
+msgstr[3] "„{name}”: {count} שווקים"
 
 #: src/host/mcp/confirmation.rs
 msgid "“{name}”: {count} section"
 msgid_plural "“{name}”: {count} sections"
-msgstr[0] "“{name}”: {count} section"
-msgstr[1] "“{name}”: {count} sections"
-msgstr[2] "“{name}”: {count} sections"
-msgstr[3] "“{name}”: {count} sections"
+msgstr[0] "„{name}”: מקטע אחד"
+msgstr[1] "„{name}”: {count} מקטעים"
+msgstr[2] "„{name}”: {count} מקטעים"
+msgstr[3] "„{name}”: {count} מקטעים"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "↑↓  navigate      ↵  open      esc  close"
@@ -28247,10 +28247,10 @@ msgstr "≥ {amount}"
 #: src/pine_studio/ai/review_view.rs
 msgid "⋯  {count} unchanged line  ·  click to show"
 msgid_plural "⋯  {count} unchanged lines  ·  click to show"
-msgstr[0] "⋯  {count} unchanged line  ·  click to show"
-msgstr[1] "⋯  {count} unchanged lines  ·  click to show"
-msgstr[2] "⋯  {count} unchanged lines  ·  click to show"
-msgstr[3] "⋯  {count} unchanged lines  ·  click to show"
+msgstr[0] "⋯ שורה אחת ללא שינוי · לחץ להצגה"
+msgstr[1] "⋯ {count} שורות ללא שינוי · לחץ להצגה"
+msgstr[2] "⋯ {count} שורות ללא שינוי · לחץ להצגה"
+msgstr[3] "⋯ {count} שורות ללא שינוי · לחץ להצגה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "✓ Accepted"
@@ -28278,7 +28278,7 @@ msgstr "אמיתי"
 #: src/model/labels.rs
 msgctxt "Oanda environment"
 msgid "Practice"
-msgstr "Practice"
+msgstr "תרגול"
 
 #: src/model/tradingview/plan/drawings.rs
 #: src/ui/chart/object_tree/mod.rs
@@ -28299,7 +28299,7 @@ msgstr "פער"
 #: src/model/chart/canvas/mod.rs
 msgctxt "background"
 msgid "Solid"
-msgstr "Solid"
+msgstr "אחיד"
 
 #: src/model/paper/format.rs
 msgctxt "badge"
@@ -28309,7 +28309,7 @@ msgstr "קנייה"
 #: src/model/paper/format.rs
 msgctxt "badge"
 msgid "ENTRY"
-msgstr "ENTRY"
+msgstr "כניסה"
 
 #: src/model/paper/format.rs
 msgctxt "badge"
@@ -28329,7 +28329,7 @@ msgstr "MKT"
 #: src/model/paper/format.rs
 msgctxt "badge"
 msgid "SELL"
-msgstr "SELL"
+msgstr "מכירה"
 
 #: src/model/paper/format.rs
 msgctxt "badge"
@@ -28359,7 +28359,7 @@ msgstr "TP"
 #: src/model/labels.rs
 msgctxt "badge beside a delayed price"
 msgid "D"
-msgstr "D"
+msgstr "מושהה"
 
 #: src/ui/settings/brokers.rs
 msgctxt "badge on a broker not yet checked with a real key"
@@ -28809,7 +28809,7 @@ msgstr "תצוגה מקדימה"
 #: src/model/indicators/mod.rs
 msgctxt "indicator chip"
 msgid "Vol"
-msgstr "Vol"
+msgstr "נפח"
 
 #: src/pine_studio/inputs.rs
 msgctxt "input timeframe"
@@ -28992,12 +28992,12 @@ msgstr "כניסה"
 #: src/model/paper/note.rs
 msgctxt "order role in a sentence"
 msgid "StopLoss"
-msgstr "StopLoss"
+msgstr "סטופ־לוס"
 
 #: src/model/paper/note.rs
 msgctxt "order role in a sentence"
 msgid "TakeProfit"
-msgstr "TakeProfit"
+msgstr "טייק־פרופיט"
 
 #: src/model/paper/note.rs
 msgctxt "order side in a sentence"
@@ -29007,7 +29007,7 @@ msgstr "קנייה"
 #: src/model/paper/note.rs
 msgctxt "order side in a sentence"
 msgid "SELL"
-msgstr "SELL"
+msgstr "מכירה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgctxt "order size"
@@ -29043,7 +29043,7 @@ msgstr "פתיחה"
 #: src/trading/paper/backend.rs
 msgctxt "order status"
 msgid "Partly filled"
-msgstr "Partly filled"
+msgstr "בוצעה חלקית"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
@@ -29070,7 +29070,7 @@ msgstr "לא אושר"
 #: src/trading/paper/backend.rs
 msgctxt "order type"
 msgid "Limit"
-msgstr "Limit"
+msgstr "לימיט"
 
 #: src/model/broker/ticket.rs
 #: src/trading/broker/backend.rs
@@ -29085,7 +29085,7 @@ msgstr "שוק"
 #: src/trading/paper/backend.rs
 msgctxt "order type"
 msgid "Stop"
-msgstr "Stop"
+msgstr "סטופ"
 
 #: src/trading/model.rs
 msgctxt "order type"
@@ -29101,7 +29101,7 @@ msgstr "Stop-Limit"
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
 msgid "Limit"
-msgstr "Limit"
+msgstr "לימיט"
 
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
@@ -29111,12 +29111,12 @@ msgstr "שוק"
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
 msgid "Stop"
-msgstr "Stop"
+msgstr "סטופ"
 
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
 msgid "StopLimit"
-msgstr "StopLimit"
+msgstr "סטופ־לימיט"
 
 #: src/model/labels.rs
 msgctxt "overnight price tag"
@@ -29163,17 +29163,17 @@ msgstr "פתיחה"
 #: src/model/paper/note.rs
 msgctxt "price a fill used"
 msgid "BarFallback"
-msgstr "BarFallback"
+msgstr "מחיר נר חלופי"
 
 #: src/model/paper/note.rs
 msgctxt "price a fill used"
 msgid "BidAsk"
-msgstr "BidAsk"
+msgstr "הצעה/בקשה"
 
 #: src/model/paper/note.rs
 msgctxt "price a fill used"
 msgid "LastPriceFallback"
-msgstr "LastPriceFallback"
+msgstr "מחיר אחרון חלופי"
 
 #: src/model/watchlist/mod.rs
 msgctxt "price change, column header"
@@ -29218,7 +29218,7 @@ msgstr "אל"
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
 msgid "Vol"
-msgstr "Vol"
+msgstr "נפח"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label: close"
@@ -29337,7 +29337,7 @@ msgstr "חודש אחד"
 #: src/ui/doji/composer.rs
 msgctxt "stop button"
 msgid "Stop"
-msgstr "Stop"
+msgstr "עצור"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgctxt "symbol picker tab"
@@ -29360,7 +29360,7 @@ msgstr "כמות"
 #: src/model/labels.rs
 msgctxt "trading session"
 msgid "23 hours"
-msgstr "23 hours"
+msgstr "23 שעות"
 
 #: src/model/labels.rs
 msgctxt "trading session"
@@ -29410,7 +29410,7 @@ msgstr "הערה"
 #: src/model/watchlist/mod.rs
 msgctxt "watchlist column, extended hours"
 msgid "Ext"
-msgstr "Ext"
+msgstr "מורחבות"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
