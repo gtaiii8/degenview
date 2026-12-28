@@ -967,7 +967,7 @@ msgstr "בפועל"
 #: src/ui/settings/data_sources/sheet/mod.rs
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Add"
-msgstr "הוספה"
+msgstr "הוסף"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Add Another Copy"
@@ -1165,7 +1165,7 @@ msgstr "הוסף כרטיס"
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Add chart"
-msgstr "הוספת גרף"
+msgstr "הוסף גרף"
 
 #: src/model/mcp/mod.rs
 msgid "Add charts to a workspace"
@@ -1269,7 +1269,7 @@ msgstr "הוסף טווח זמן"
 
 #: src/pine_studio/library/script_actions.rs
 msgid "Add to Chart"
-msgstr "הוספה לגרף"
+msgstr "הוסף לגרף"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "Add to Favorites"
@@ -1282,11 +1282,11 @@ msgstr "הוסף לרשימת המעקב"
 #: src/ui/chart/card/header_buttons.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Add to Watchlist"
-msgstr "הוספה לרשימת המעקב"
+msgstr "הוסף לרשימת המעקב"
 
 #: src/ui/chart/indicator_host.rs
 msgid "Add to chart"
-msgstr "הוספה לגרף"
+msgstr "הוסף לגרף"
 
 #: src/ui/indicator_picker/card.rs
 #: src/ui/kit/star.rs
@@ -1309,7 +1309,7 @@ msgstr "הוסף ללשונית הזו"
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Add to watchlist"
-msgstr "הוספה לרשימת המעקב"
+msgstr "הוסף לרשימת המעקב"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Add to {list}"
@@ -2200,7 +2200,7 @@ msgstr "חל על כל השווקים. ‎1× פירושו ללא מינוף א�
 #: src/ui/settings/mcp/security.rs
 #: src/ui/settings/mcp/server.rs
 msgid "Apply"
-msgstr "החלה"
+msgstr "החל"
 
 #: src/model/mcp/mod.rs
 msgid "Apply a saved script to a chart, change its inputs or visibility, and remove it."
@@ -2682,7 +2682,7 @@ msgstr "קנייה"
 #: src/ui/tradingview/preview/mod.rs
 #: src/ui/tradingview/result.rs
 msgid "Back"
-msgstr "חזרה"
+msgstr "חזור"
 
 #: src/ui/replay/bar.rs
 msgid "Back to start"
@@ -2727,7 +2727,7 @@ msgstr "הסוכן ברקע פעיל"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Background color"
-msgstr "צבע רקע"
+msgstr "צבע הרקע"
 
 #: src/ui/alert/center.rs
 msgid "Background monitoring available"
@@ -2804,7 +2804,7 @@ msgstr "נר {time}"
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/chart/settings/style.rs
 msgid "Bars"
-msgstr "עמודות"
+msgstr "נרות"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Bars and shares appear beside the code."
@@ -3038,7 +3038,7 @@ msgstr "ערך ספרים למניה"
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Border"
-msgstr "גבול"
+msgstr "מסגרת"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/style.rs
@@ -3285,7 +3285,7 @@ msgstr "כפתורים ופקדי הגדלה והקטנה"
 
 #: src/ui/trade/fields.rs
 msgid "Buy"
-msgstr "קנייה"
+msgstr "קנה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Buy BTC"
@@ -3492,7 +3492,7 @@ msgstr "דולר קנדי"
 #: src/ui/workspace/layout_prompts.rs
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Cancel"
-msgstr "ביטול"
+msgstr "בטל"
 
 #: src/ui/replay/bar.rs
 msgid "Cancel (Esc)"
@@ -3964,7 +3964,7 @@ msgstr "תבניות גרפיות"
 #: src/ui/chart/card/header.rs
 #: src/ui/workspace/toolbar.rs
 msgid "Chart settings"
-msgstr "הגדרות גרף"
+msgstr "הגדרות הגרף"
 
 #: src/ui/workspace/snapshot_menu.rs
 msgid "Chart snapshot"
@@ -3981,7 +3981,7 @@ msgstr "אזור הזמן של הגרף"
 #: src/ui/alert/pine_editor.rs
 #: src/ui/chart/settings/style.rs
 msgid "Chart type"
-msgstr "סוג גרף"
+msgstr "סוג הגרף"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Chart type: {chart_type}"
@@ -28384,7 +28384,7 @@ msgstr "B"
 #: src/pine_studio/menu_bar/edit.rs
 msgctxt "changed lines of the script"
 msgid "Change"
-msgstr "שינוי"
+msgstr "שנה"
 
 #: src/model/labels.rs
 msgctxt "chart type"
@@ -28898,7 +28898,7 @@ msgstr "1m"
 #: src/ui/replay/bar.rs
 msgctxt "number of bars"
 msgid "Bars"
-msgstr "עמודות"
+msgstr "נרות"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
@@ -29178,12 +29178,12 @@ msgstr "LastPriceFallback"
 #: src/model/watchlist/mod.rs
 msgctxt "price change, column header"
 msgid "Change"
-msgstr "שינוי"
+msgstr "שנה"
 
 #: src/model/watchlist/mod.rs
 msgctxt "price change, spoken in full"
 msgid "Change"
-msgstr "שינוי"
+msgstr "שנה"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
@@ -29313,7 +29313,7 @@ msgstr "הגדר"
 #: src/ui/trade/order_sheet/open_orders.rs
 msgctxt "side"
 msgid "Buy"
-msgstr "קנייה"
+msgstr "קנה"
 
 #: src/model/broker/ticket.rs
 #: src/model/paper/format.rs
