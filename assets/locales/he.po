@@ -10498,7 +10498,7 @@ msgstr "אינדיקטור"
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Indicator inputs"
-msgstr "קלטי אינדיקטור"
+msgstr "קלטי האינדיקטור"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
@@ -10508,7 +10508,7 @@ msgstr "כותרות אינדיקטורים"
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Indicator values"
-msgstr "ערכי אינדיקטורים"
+msgstr "ערכי האינדיקטור"
 
 #: src/model/chart/object_tree/mod.rs
 #: src/ui/chart/indicator_host.rs
@@ -10745,7 +10745,7 @@ msgstr "יומן מסחר"
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/pine/report.rs
 msgid "Kagi"
-msgstr "קאגי"
+msgstr "Kagi"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Kalshi cannot list its busiest markets. Search for one, or pick a topic."
@@ -10850,7 +10850,7 @@ msgstr "שומר על אותן רשימות מעקב, פריסות, ציורים
 
 #: src/model/pine/bundled/mod.rs
 msgid "Keltner Channels"
-msgstr "רצועות Keltner"
+msgstr "ערוצי Keltner"
 
 #: src/platform.rs
 msgid "Kept in Windows Credential Manager and inserted wherever you place it, in the URL or a header."
@@ -11090,7 +11090,7 @@ msgstr "תאריך התשלום האחרון"
 #: src/model/watchlist/mod.rs
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Last price"
-msgstr "מחיר אחרון"
+msgstr "המחיר האחרון"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/canvas.rs
@@ -11131,7 +11131,7 @@ msgstr "מאוחר יותר"
 #: src/ui/pine/logs_view/mod.rs
 #: src/ui/settings/data_sources/detail.rs
 msgid "Latest"
-msgstr "האחרון"
+msgstr "העדכני ביותר"
 
 #: src/ui/doji/transcript.rs
 msgid "Latest message"
@@ -11347,13 +11347,13 @@ msgstr "דומה ל־RSI, אך מחושב לפי המחיר האופייני כ�
 
 #: src/model/broker/ticket.rs
 msgid "Limit"
-msgstr "הגבלה"
+msgstr "Limit"
 
 #: src/trading/confirm.rs
 #: src/trading/edit/mod.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Limit price"
-msgstr "מחיר לימיט"
+msgstr "מחיר Limit"
 
 #: src/model/broker/ticket.rs
 msgid "Limit, post-only"
@@ -11446,7 +11446,7 @@ msgstr "קו עולה"
 #: src/ui/chart/settings/style.rs
 #: src/ui/pine/style_view.rs
 msgid "Line width"
-msgstr "רוחב הקו"
+msgstr "עובי הקו"
 
 #: src/model/labels.rs
 msgid "Line with Markers"
@@ -11578,7 +11578,7 @@ msgstr "שורות {first}–{last}: שונו מאז השמירה האחרונה
 
 #: src/ui/drawing/properties/mod.rs
 msgid "Link"
-msgstr "Link"
+msgstr "קישור"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Link Color"
@@ -11590,7 +11590,7 @@ msgstr "קשר לשוניות"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Link charts"
-msgstr "קישור גרפים"
+msgstr "קשר גרפים"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Link header"
@@ -11836,7 +11836,7 @@ msgstr "טוען את „{name}”…"
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Loading…"
-msgstr "בטעינה…"
+msgstr "טוען…"
 
 #: src/ui/replay/date_sheet.rs
 msgid "Local time"
@@ -11849,7 +11849,7 @@ msgstr "מיקום"
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Lock"
-msgstr "נעילה"
+msgstr "נעל"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Lock all drawings"
@@ -29070,7 +29070,7 @@ msgstr "לא אושר"
 #: src/trading/paper/backend.rs
 msgctxt "order type"
 msgid "Limit"
-msgstr "הגבלה"
+msgstr "Limit"
 
 #: src/model/broker/ticket.rs
 #: src/trading/broker/backend.rs
@@ -29101,7 +29101,7 @@ msgstr "Stop-Limit"
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
 msgid "Limit"
-msgstr "הגבלה"
+msgstr "Limit"
 
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
