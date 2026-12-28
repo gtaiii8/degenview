@@ -3012,28 +3012,28 @@ msgstr "רצועות בולינגר"
 
 #: src/model/indicators/catalog.rs
 msgid "Bollinger Bands, 20 periods and 2 deviations."
-msgstr "Bollinger Bands, 20 periods and 2 deviations."
+msgstr "רצועות בולינגר, 20 תקופות ו־2 סטיות תקן."
 
 #: src/ui/chart/card/table.rs
 msgid "Bollinger basis"
-msgstr "Bollinger basis"
+msgstr "קו האמצע של Bollinger"
 
 #: src/ui/chart/card/table.rs
 msgid "Bollinger lower"
-msgstr "Bollinger lower"
+msgstr "הקו התחתון של Bollinger"
 
 #: src/ui/chart/card/table.rs
 msgid "Bollinger upper"
-msgstr "Bollinger upper"
+msgstr "הקו העליון של Bollinger"
 
 #: src/ui/market_flow/mod.rs
 #: src/ui/market_flow/tests.rs
 msgid "Book"
-msgstr "Book"
+msgstr "ספר פקודות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Book value per share"
-msgstr "Book value per share"
+msgstr "ערך ספרים למניה"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/style.rs
@@ -3043,20 +3043,20 @@ msgstr "גבול"
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Border color"
-msgstr "Border color"
+msgstr "צבע המסגרת"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Border style"
-msgstr "Border style"
+msgstr "סגנון המסגרת"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Border thickness"
-msgstr "Border thickness"
+msgstr "עובי המסגרת"
 
 #: src/model/app_theme/color.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Borders"
-msgstr "Borders"
+msgstr "מסגרות"
 
 #: src/model/drawings/style.rs
 #: src/ui/chart/settings/canvas.rs
@@ -3065,24 +3065,24 @@ msgstr "תחתון"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Bottom labels"
-msgstr "Bottom labels"
+msgstr "תוויות בתחתית"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Bottom puts the text on the line, top under it."
-msgstr "Bottom puts the text on the line, top under it."
+msgstr "במצב תחתון הטקסט מופיע על הקו, ובמצב עליון מתחתיו."
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Bought {bought}, sold {sold}"
-msgstr "Bought {bought}, sold {sold}"
+msgstr "נקנו {bought}, נמכרו {sold}"
 
 #: src/ui/drawing/properties/style.rs
 #: src/ui/drawing/properties/text.rs
 msgid "Box"
-msgstr "Box"
+msgstr "תיבה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Box outlines"
-msgstr "Box outlines"
+msgstr "קווי מתאר של תיבות"
 
 #: src/ui/chart/settings/style.rs
 msgid "Box size"
@@ -3090,19 +3090,19 @@ msgstr "גודל תיבה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Boxes against a column that start the next one."
-msgstr "Boxes against a column that start the next one."
+msgstr "תיבות שממוקמות מול עמודה ומתחילות את העמודה הבאה."
 
 #: src/model/editor_theme/roles.rs
 msgid "Brackets, parentheses, commas and dots."
-msgstr "Brackets, parentheses, commas and dots."
+msgstr "סוגריים מרובעים, סוגריים עגולים, פסיקים ונקודות."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Branches taken"
-msgstr "Branches taken"
+msgstr "ענפים שבוצעו"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Break long lines to fit a box of the width below."
-msgstr "Break long lines to fit a box of the width below."
+msgstr "שבור שורות ארוכות כדי להתאים אותן לתיבה ברוחב שמופיע למטה."
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "Break-even"
@@ -3118,7 +3118,7 @@ msgstr "נקודת עצירה"
 
 #: src/pine_studio/editor/gutter/breakpoints.rs
 msgid "Breakpoint gutter: click a line to set a breakpoint"
-msgstr "Breakpoint gutter: click a line to set a breakpoint"
+msgstr "שולי נקודות העצירה: לחץ על שורה כדי להגדיר נקודת עצירה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Breakpoints"
@@ -3126,19 +3126,19 @@ msgstr "נקודות עצירה"
 
 #: src/model/session_stats/mod.rs
 msgid "Breaks first bar high"
-msgstr "Breaks first bar high"
+msgstr "פורץ את השיא של הנר הראשון"
 
 #: src/model/session_stats/mod.rs
 msgid "Breaks first bar low"
-msgstr "Breaks first bar low"
+msgstr "פורץ את השפל של הנר הראשון"
 
 #: src/model/session_stats/mod.rs
 msgid "Breaks prior day high"
-msgstr "Breaks prior day high"
+msgstr "פורץ את השיא של היום הקודם"
 
 #: src/model/session_stats/mod.rs
 msgid "Breaks prior day low"
-msgstr "Breaks prior day low"
+msgstr "פורץ את השפל של היום הקודם"
 
 #: src/ui/chart/card/overlay_card.rs
 #: src/ui/chart/object_tree/mod.rs
@@ -3149,7 +3149,7 @@ msgstr "העבר לחזית"
 
 #: src/ui/setup/words.rs
 msgid "Bring layouts, drawings, watchlists and scripts over"
-msgstr "Bring layouts, drawings, watchlists and scripts over"
+msgstr "העבר פריסות, ציורים, רשימות מעקב וסקריפטים"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Bring to Front"
@@ -3161,17 +3161,17 @@ msgstr "העבר לחזית"
 #: src/ui/chart/settings/compare.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Bring to front"
-msgstr "Bring to front"
+msgstr "העבר לחזית"
 
 #: src/ui/setup/step_page.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "Bring your TradingView setup with you"
-msgstr "Bring your TradingView setup with you"
+msgstr "העבר איתך את ההגדרות שלך מ־TradingView"
 
 #: src/model/alert/mod.rs
 #: src/model/portfolio/mod.rs
 msgid "British Pound"
-msgstr "British Pound"
+msgstr "לירה שטרלינג"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Broker"
@@ -3179,11 +3179,11 @@ msgstr "ברוקר"
 
 #: src/ui/settings/metatrader.rs
 msgid "Broker clock"
-msgstr "Broker clock"
+msgstr "שעון הברוקר"
 
 #: src/ui/broker/panel.rs
 msgid "Broker's figure for the changed order: {total}"
-msgstr "Broker's figure for the changed order: {total}"
+msgstr "הנתון של הברוקר עבור ההוראה ששונתה: {total}"
 
 #: src/ui/settings/window.rs
 msgid "Brokers"
@@ -3191,15 +3191,15 @@ msgstr "ברוקרים"
 
 #: src/ui/broker/panel.rs
 msgid "Brokers settings"
-msgstr "Brokers settings"
+msgstr "הגדרות ברוקרים"
 
 #: src/ui/indicator_picker/footer.rs
 msgid "Browse"
-msgstr "Browse"
+msgstr "עיין"
 
 #: src/pine_studio/library/picker.rs
 msgid "Browse community scripts on TradingView"
-msgstr "Browse community scripts on TradingView"
+msgstr "עיין בסקריפטים של הקהילה ב־TradingView"
 
 #: src/model/drawings/tool.rs
 msgid "Brush"
@@ -3207,7 +3207,7 @@ msgstr "מברשת"
 
 #: src/model/drawings/tool.rs
 msgid "Brushes"
-msgstr "Brushes"
+msgstr "מברשות"
 
 #: src/ui/settings/graphics.rs
 msgid "Buffering"
@@ -3220,19 +3220,19 @@ msgstr "מידע על הבנייה"
 #: src/ui/portfolio/cards/value_chart.rs
 #: src/ui/portfolio/overview/history.rs
 msgid "Building history…"
-msgstr "Building history…"
+msgstr "בונה היסטוריה…"
 
 #: src/ui/chart/settings/style.rs
 msgid "Builds its own bars from the market's. Scripts and indicators run over those bars."
-msgstr "Builds its own bars from the market's. Scripts and indicators run over those bars."
+msgstr "בונה נרות משלו על בסיס נרות השוק. הסקריפטים והאינדיקטורים פועלים על הנרות האלה."
 
 #: src/platform.rs
 msgid "Built in: JetBrains Mono. Or any monospaced font installed on this Mac."
-msgstr "Built in: JetBrains Mono. Or any monospaced font installed on this Mac."
+msgstr "מובנה: JetBrains Mono. ניתן להשתמש גם בכל גופן ברוחב קבוע שמותקן במחשב Mac זה."
 
 #: src/platform.rs
 msgid "Built in: JetBrains Mono. Or any monospaced font installed on this computer."
-msgstr "Built in: JetBrains Mono. Or any monospaced font installed on this computer."
+msgstr "מובנה: JetBrains Mono. ניתן להשתמש גם בכל גופן ברוחב קבוע שמותקן במחשב הזה."
 
 #: src/pine_studio/library/picker.rs
 #: src/ui/chart/indicator_host.rs
@@ -3244,23 +3244,23 @@ msgstr "מובנה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Built-in constants"
-msgstr "Built-in constants"
+msgstr "קבועים מובנים"
 
 #: src/model/editor_theme/roles.rs
 msgid "Built-in functions"
-msgstr "Built-in functions"
+msgstr "פונקציות מובנות"
 
 #: src/model/chart/template/mod.rs
 msgid "Built-in templates cannot be changed. Duplicate it first."
-msgstr "Built-in templates cannot be changed. Duplicate it first."
+msgstr "לא ניתן לשנות תבניות מובנות. תחילה יש לשכפל אותן."
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Built-in themes can't be changed. Duplicate & Customize makes a copy that is yours to edit."
-msgstr "Built-in themes can't be changed. Duplicate & Customize makes a copy that is yours to edit."
+msgstr "לא ניתן לשנות ערכות נושא מובנות. האפשרות שכפל והתאם אישית יוצרת עותק שתוכל לערוך."
 
 #: src/model/editor_theme/roles.rs
 msgid "Built-in variables"
-msgstr "Built-in variables"
+msgstr "משתנים מובנים"
 
 #: src/model/chart/table.rs
 #: src/ui/chart/card/paint.rs
@@ -3269,11 +3269,11 @@ msgstr "שורי"
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Bullish and bearish markers from {period}-period ATR × {multiplier}. Signals appear after the candle closes and can whipsaw in sideways markets."
-msgstr "Bullish and bearish markers from {period}-period ATR × {multiplier}. Signals appear after the candle closes and can whipsaw in sideways markets."
+msgstr "סמנים למגמות עלייה וירידה המבוססים על ATR של {period} תקופות כפול {multiplier}. האותות מופיעים לאחר סגירת הנר ועלולים להתחלף בתדירות גבוהה בשוק מדשדש."
 
 #: src/ui/chart/card/values_tooltip.rs
 msgid "Bullish flip"
-msgstr "Bullish flip"
+msgstr "היפוך למגמת עלייה"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Buttons"
@@ -3281,7 +3281,7 @@ msgstr "כפתורים"
 
 #: src/model/app_theme/color.rs
 msgid "Buttons and steppers"
-msgstr "Buttons and steppers"
+msgstr "כפתורים ופקדי הגדלה והקטנה"
 
 #: src/ui/trade/fields.rs
 msgid "Buy"
@@ -3293,39 +3293,39 @@ msgstr "קניית BTC"
 
 #: src/ui/portfolio/empty.rs
 msgid "Buy an asset, or import a ledger."
-msgstr "Buy an asset, or import a ledger."
+msgstr "קנה נכס או ייבא יומן עסקאות."
 
 #: src/ui/settings/about.rs
 msgid "Buy me a coffee. It keeps development going"
-msgstr "Buy me a coffee. It keeps development going"
+msgstr "קנה לי קפה. כך הפיתוח יכול להימשך"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Buy {asset}"
-msgstr "Buy {asset}"
+msgstr "קנה את {asset}"
 
 #: src/model/chart/context/mod.rs
 msgid "Buy {quantity}{symbol} @ {price} limit"
-msgstr "Buy {quantity}{symbol} @ {price} limit"
+msgstr "קנה {quantity}{symbol} במחיר לימיט {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Buy {quantity}{symbol} @ {price} market"
-msgstr "Buy {quantity}{symbol} @ {price} market"
+msgstr "קנה {quantity}{symbol} במחיר השוק {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Buy {quantity}{symbol} @ {price} stop"
-msgstr "Buy {quantity}{symbol} @ {price} stop"
+msgstr "קנה {quantity}{symbol} בהוראת Stop במחיר {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Buy {quantity}{symbol} @ {price} stop limit"
-msgstr "Buy {quantity}{symbol} @ {price} stop limit"
+msgstr "קנה {quantity}{symbol} בהוראת Stop-Limit במחיר {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Buy {symbol} stop"
-msgstr "Buy {symbol} stop"
+msgstr "הוראת קנייה מסוג Stop עבור {symbol}"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Buying and selling pressure over N bars, -1 to +1."
-msgstr "Buying and selling pressure over N bars, -1 to +1."
+msgstr "לחץ קנייה ומכירה לאורך N נרות, בטווח ‎-1 עד ‎+1."
 
 #: src/ui/portfolio/import_preview.rs
 #: src/ui/portfolio/transactions.rs
@@ -3334,7 +3334,7 @@ msgstr "לפי סוג"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "By allowing DegenView to access your Alpaca account, you are granting DegenView access to your account information and authorization to place transactions in your account at your direction. Alpaca does not warrant or guarantee that DegenView will work as advertised or expected."
-msgstr "By allowing DegenView to access your Alpaca account, you are granting DegenView access to your account information and authorization to place transactions in your account at your direction. Alpaca does not warrant or guarantee that DegenView will work as advertised or expected."
+msgstr "באישור הגישה של DegenView לחשבון Alpaca שלך, אתה מעניק ל־DegenView גישה למידע על החשבון והרשאה לבצע בו פעולות בהתאם להוראותיך. Alpaca אינה מתחייבת ואינה מבטיחה ש־DegenView תפעל כמתואר או כמצופה."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "By year"
@@ -3342,7 +3342,7 @@ msgstr "לפי שנה"
 
 #: src/ui/indicator_picker/detail.rs
 msgid "By {author} · {license}"
-msgstr "By {author} · {license}"
+msgstr "מאת {author} · {license}"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "C"
@@ -3358,35 +3358,35 @@ msgstr "CFD"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "CMC Altcoin Season Index, {value} out of 100, {classification}."
-msgstr "CMC Altcoin Season Index, {value} out of 100, {classification}."
+msgstr "מדד עונת האלטקוינים של CMC: ‏{value} מתוך 100, {classification}."
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "CMC Crypto Fear and Greed Index, {value} out of 100, {classification}."
-msgstr "CMC Crypto Fear and Greed Index, {value} out of 100, {classification}."
+msgstr "מדד הפחד והחמדנות של שוק הקריפטו ב־CMC: ‏{value} מתוך 100, {classification}."
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "COMPARED SYMBOLS"
-msgstr "COMPARED SYMBOLS"
+msgstr "סמלים להשוואה"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "CSV, JSON, JSON Lines and Parquet files. The file stays where it is and is only read."
-msgstr "CSV, JSON, JSON Lines and Parquet files. The file stays where it is and is only read."
+msgstr "קובצי CSV,‏ JSON,‏ JSON Lines ו־Parquet. הקובץ נשאר במיקומו המקורי ונקרא בלבד."
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "CSV, JSON, JSON Lines or Parquet, read where it is."
-msgstr "CSV, JSON, JSON Lines or Parquet, read where it is."
+msgstr "CSV,‏ JSON,‏ JSON Lines או Parquet, נקראים מהמיקום המקורי שלהם."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "CSV, comma-separated"
-msgstr "CSV, comma-separated"
+msgstr "CSV, מופרד בפסיקים"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "CSV, semicolon-separated"
-msgstr "CSV, semicolon-separated"
+msgstr "CSV, מופרד בנקודה־פסיק"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "CSV, separated by {delimiter}"
-msgstr "CSV, separated by {delimiter}"
+msgstr "CSV, מופרד באמצעות {delimiter}"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "CURRENT"
@@ -4061,84 +4061,84 @@ msgstr "בדוק כל (שניות)"
 
 #: src/native_bridge.rs
 msgid "Check for Updates…"
-msgstr "Check for Updates…"
+msgstr "בדוק אם קיימים עדכונים…"
 
 #: src/model/labels.rs
 msgid "Check the formula at “{text}”."
-msgstr "Check the formula at “{text}”."
+msgstr "בדוק את הנוסחה ב„{text}”."
 
 #: src/ui/settings/brokers.rs
 msgid "Check the key, then try again"
-msgstr "Check the key, then try again"
+msgstr "בדוק את המפתח ולאחר מכן נסה שוב"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Check the setup"
-msgstr "Check the setup"
+msgstr "בדוק את ההגדרה"
 
 #: src/ui/alert/center.rs
 #: src/ui/portfolio/asset_picker.rs
 #: src/ui/portfolio/holdings.rs
 msgid "Check the spelling or try a new search."
-msgstr "Check the spelling or try a new search."
+msgstr "בדוק את האיות או נסה חיפוש חדש."
 
 #: src/ui/chart/card/error_state.rs
 msgid "Check them in Settings, then try again."
-msgstr "Check them in Settings, then try again."
+msgstr "בדוק אותם בהגדרות ולאחר מכן נסה שוב."
 
 #: src/ui/settings/about.rs
 msgid "Checked {ago}"
-msgstr "Checked {ago}"
+msgstr "נבדק {ago}"
 
 #: src/ui/settings/provider_card.rs
 msgid "Checking"
-msgstr "Checking"
+msgstr "בודק"
 
 #: src/ui/settings/about.rs
 msgid "Checking for updates…"
-msgstr "Checking for updates…"
+msgstr "בודק אם קיימים עדכונים…"
 
 #: src/ui/settings/sync.rs
 msgid "Checking iCloud…"
-msgstr "Checking iCloud…"
+msgstr "בודק את iCloud…"
 
 #: src/ui/settings/brokers.rs
 msgid "Checking the key…"
-msgstr "Checking the key…"
+msgstr "בודק את המפתח…"
 
 #: src/ui/trade/order_sheet/status.rs
 msgid "Checking the order first."
-msgstr "Checking the order first."
+msgstr "בודק תחילה את ההוראה."
 
 #: src/service/update/install/mod.rs
 msgid "Checking the release signature…"
-msgstr "Checking the release signature…"
+msgstr "בודק את חתימת הגרסה…"
 
 #: src/ui/settings/snapshots.rs
 msgid "Checking the saved key"
-msgstr "Checking the saved key"
+msgstr "בודק את המפתח השמור"
 
 #: src/ui/settings/network/dns.rs
 msgid "Checking the server…"
-msgstr "Checking the server…"
+msgstr "בודק את השרת…"
 
 #: src/host/update/mod.rs
 msgid "Checking whether this copy can update itself…"
-msgstr "Checking whether this copy can update itself…"
+msgstr "בודק אם העותק הזה יכול לעדכן את עצמו…"
 
 #: src/ui/trade/order_sheet/status.rs
 msgid "Checking with {name}…"
-msgstr "Checking with {name}…"
+msgstr "בודק מול {name}…"
 
 #: src/host/snapshot/mod.rs
 msgid "Checking your saved key. Try again in a moment."
-msgstr "Checking your saved key. Try again in a moment."
+msgstr "בודק את המפתח השמור שלך. נסה שוב בעוד רגע."
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/settings/about.rs
 #: src/ui/settings/ai.rs
 #: src/ui/settings/provider_card.rs
 msgid "Checking…"
-msgstr "Checking…"
+msgstr "בודק…"
 
 #: src/model/watchlist/mod.rs
 msgid "Chg"
@@ -4146,143 +4146,143 @@ msgstr "שינוי"
 
 #: src/model/watchlist/mod.rs
 msgid "Chg%"
-msgstr "Chg%"
+msgstr "שינוי %"
 
 #: src/model/alert/mod.rs
 msgid "Chime"
-msgstr "Chime"
+msgstr "צלצול"
 
 #: src/ui/tradingview/choose/mod.rs
 #: src/ui/tradingview/result.rs
 msgid "Choose Folder…"
-msgstr "Choose Folder…"
+msgstr "בחר תיקייה…"
 
 #: src/ui/settings/broker_words.rs
 msgid "Choose Read-Only, or Read-Write and tick Spot Trade if you want to place orders from DegenView."
-msgstr "Choose Read-Only, or Read-Write and tick Spot Trade if you want to place orders from DegenView."
+msgstr "בחר הרשאת קריאה בלבד (Read-Only), או קריאה וכתיבה (Read-Write) וסמן Spot Trade אם ברצונך לשלוח הוראות מסחר דרך DegenView."
 
 #: src/host/tradingview/mod.rs
 msgid "Choose TradingView’s data folder"
-msgstr "Choose TradingView’s data folder"
+msgstr "בחר את תיקיית הנתונים של TradingView"
 
 #: src/service/tradingview/mod.rs
 msgid "Choose TradingView’s data folder: usually snap/tradingview/current/.config/TradingView or .config/TradingView in your home folder. Press Ctrl+H to see hidden folders."
-msgstr "Choose TradingView’s data folder: usually snap/tradingview/current/.config/TradingView or .config/TradingView in your home folder. Press Ctrl+H to see hidden folders."
+msgstr "בחר את תיקיית הנתונים של TradingView: בדרך כלל snap/tradingview/current/.config/TradingView או ‎.config/TradingView בתיקיית הבית שלך. לחץ על Ctrl+H כדי להציג תיקיות מוסתרות."
 
 #: src/ui/setup/mod.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "Choose What to Import"
-msgstr "Choose What to Import"
+msgstr "בחר מה לייבא"
 
 #: src/host/portfolio/import_flow.rs
 msgid "Choose a CoinMarketCap transactions export"
-msgstr "Choose a CoinMarketCap transactions export"
+msgstr "בחר קובץ ייצוא עסקאות של CoinMarketCap"
 
 #: src/workspace/trade/broker.rs
 msgid "Choose a broker in the trading panel first."
-msgstr "Choose a broker in the trading panel first."
+msgstr "תחילה בחר ברוקר בחלונית המסחר."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Choose a column for the bid or the ask."
-msgstr "Choose a column for the bid or the ask."
+msgstr "בחר עמודה עבור מחיר הקנייה או מחיר המכירה."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Choose a condition…"
-msgstr "Choose a condition…"
+msgstr "בחר תנאי…"
 
 #: src/host/custom/mod.rs
 msgid "Choose a data file"
-msgstr "Choose a data file"
+msgstr "בחר קובץ נתונים"
 
 #: src/host/custom/mod.rs
 msgid "Choose a database file"
-msgstr "Choose a database file"
+msgstr "בחר קובץ מסד נתונים"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Choose a market…"
-msgstr "Choose a market…"
+msgstr "בחר שוק…"
 
 #: src/ui/settings/ai.rs
 msgid "Choose a model"
-msgstr "Choose a model"
+msgstr "בחר מודל"
 
 #: src/ui/doji/transcript.rs
 msgid "Choose a model in Settings ▸ AI."
-msgstr "Choose a model in Settings ▸ AI."
+msgstr "בחר מודל בהגדרות ▸ בינה מלאכותית."
 
 #: src/pine_studio/ai/host.rs
 msgid "Choose a model to start"
-msgstr "Choose a model to start"
+msgstr "בחר מודל כדי להתחיל"
 
 #: src/app/alert/window.rs
 msgid "Choose a new expiration before resuming the alert."
-msgstr "Choose a new expiration before resuming the alert."
+msgstr "בחר תאריך תפוגה חדש לפני חידוש ההתראה."
 
 #: src/pine_studio/sheets.rs
 msgid "Choose a new name for “{name}”."
-msgstr "Choose a new name for “{name}”."
+msgstr "בחר שם חדש עבור „{name}”."
 
 #: src/ui/replay/bar.rs
 msgid "Choose a new starting point"
-msgstr "Choose a new starting point"
+msgstr "בחר נקודת התחלה חדשה"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Choose a part of the charts; the window comes back with it"
-msgstr "Choose a part of the charts; the window comes back with it"
+msgstr "בחר אזור בגרפים; החלון יחזור יחד איתו"
 
 #: src/workspace/drawing/content.rs
 msgid "Choose a picture"
-msgstr "Choose a picture"
+msgstr "בחר תמונה"
 
 #: src/host/mcp/mod.rs
 msgid "Choose a port between 1024 and 65535"
-msgstr "Choose a port between 1024 and 65535"
+msgstr "בחר פורט בין 1024 ל־65535"
 
 #: src/host/custom/mod.rs
 msgid "Choose a saved setup"
-msgstr "Choose a saved setup"
+msgstr "בחר הגדרה שמורה"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Choose a script to see its alert conditions."
-msgstr "Choose a script to see its alert conditions."
+msgstr "בחר סקריפט כדי לראות את תנאי ההתראות שלו."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Choose a script…"
-msgstr "Choose a script…"
+msgstr "בחר סקריפט…"
 
 #: src/ui/replay/bar.rs
 msgid "Choose a start"
-msgstr "Choose a start"
+msgstr "בחר נקודת התחלה"
 
 #: src/host/portfolio/import_flow.rs
 msgid "Choose a transactions CSV to import"
-msgstr "Choose a transactions CSV to import"
+msgstr "בחר קובץ CSV של עסקאות לייבוא"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Choose at least one column of numbers."
-msgstr "Choose at least one column of numbers."
+msgstr "בחר לפחות עמודה אחת של מספרים."
 
 #: src/ui/drawing/content/sheet.rs
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Choose file…"
-msgstr "Choose file…"
+msgstr "בחר קובץ…"
 
 #: src/ui/settings/window.rs
 msgid "Choose how DegenView delivers price alerts and check on background delivery."
-msgstr "Choose how DegenView delivers price alerts and check on background delivery."
+msgstr "בחר כיצד DegenView שולחת התראות מחיר ובדוק את אפשרויות השליחה ברקע."
 
 #: src/ui/settings/app_themes/mod.rs
 msgid "Choose how DegenView looks across every window and chart."
-msgstr "Choose how DegenView looks across every window and chart."
+msgstr "בחר כיצד DegenView תיראה בכל החלונות והגרפים."
 
 #: src/ui/settings/sync.rs
 msgid "Choose how to combine data"
-msgstr "Choose how to combine data"
+msgstr "בחר כיצד לשלב נתונים"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Choose how your Pine Script editor looks."
-msgstr "Choose how your Pine Script editor looks."
+msgstr "בחר את המראה של עורך Pine Script שלך."
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Choose portfolio"
