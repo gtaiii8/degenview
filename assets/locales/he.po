@@ -856,19 +856,19 @@ msgstr "About {statement} per statement and {call} per function call, mostly ins
 
 #: src/model/alert/draft/mod.rs
 msgid "Above"
-msgstr "Above"
+msgstr "מעל"
 
 #: src/pine_studio/library/prefs.rs
 msgid "Above Code"
-msgstr "Above Code"
+msgstr "מעל הקוד"
 
 #: src/model/app_theme/color.rs
 msgid "Accent"
-msgstr "Accent"
+msgstr "צבע הדגשה"
 
 #: src/model/paper/format.rs
 msgid "Accepted"
-msgstr "Accepted"
+msgstr "התקבל"
 
 #: src/ui/settings/brokers.rs
 msgid "Access"
@@ -876,15 +876,15 @@ msgstr "גישה"
 
 #: src/ui/settings/api_keys.rs
 msgid "Access Token"
-msgstr "Access Token"
+msgstr "אסימון גישה"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Access token (optional)"
-msgstr "Access token (optional)"
+msgstr "אסימון גישה (אופציונלי)"
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "Accession {number}"
-msgstr "Accession {number}"
+msgstr "מספר מזהה {number}"
 
 #: src/trading/confirm.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -895,48 +895,48 @@ msgstr "חשבון"
 
 #: src/ui/settings/api_keys.rs
 msgid "Account ID"
-msgstr "Account ID"
+msgstr "מזהה חשבון"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Account name"
-msgstr "Account name"
+msgstr "שם החשבון"
 
 #: src/ui/settings/broker_words.rs
 msgid "Account region"
-msgstr "Account region"
+msgstr "אזור החשבון"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Account size"
-msgstr "Account size"
+msgstr "גודל החשבון"
 
 #: src/ui/doji/composer.rs
 msgid "Act"
-msgstr "Act"
+msgstr "בצע"
 
 #: src/ui/doji/composer.rs
 msgid "Act: Doji may also draw, edit scripts and change your charts. Deleting anything asks you first."
-msgstr "Act: Doji may also draw, edit scripts and change your charts. Deleting anything asks you first."
+msgstr "במצב ביצוע, Doji יכול גם לצייר, לערוך סקריפטים ולשנות את הגרפים שלך. לפני מחיקה של פריט כלשהו תתבקש לאשר זאת."
 
 #: src/trading/edit/mod.rs
 msgid "Action"
-msgstr "Action"
+msgstr "פעולה"
 
 #: src/ui/portfolio/asset_detail.rs
 msgid "Actions for {kind}"
-msgstr "Actions for {kind}"
+msgstr "פעולות עבור {kind}"
 
 #: src/ui/settings/theme_parts.rs
 #: src/ui/watchlist/sidebar/content.rs
 msgid "Actions for {name}"
-msgstr "Actions for {name}"
+msgstr "פעולות עבור {name}"
 
 #: src/ui/portfolio/holdings.rs
 msgid "Actions for {ticker}"
-msgstr "Actions for {ticker}"
+msgstr "פעולות עבור {ticker}"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Actions for {ticker} {kind}"
-msgstr "Actions for {ticker} {kind}"
+msgstr "פעולות עבור {ticker} מסוג {kind}"
 
 #: src/ui/alert/center.rs
 #: src/ui/alert/script_list.rs
@@ -946,19 +946,19 @@ msgstr "פעיל"
 
 #: src/model/editor_theme/roles.rs
 msgid "Active indent guide"
-msgstr "Active indent guide"
+msgstr "קו הנחיה פעיל להזחה"
 
 #: src/ui/mcp/activity.rs
 msgid "Activity log"
-msgstr "Activity log"
+msgstr "יומן פעילות"
 
 #: src/ui/mcp/activity.rs
 msgid "Activity log cleared"
-msgstr "Activity log cleared"
+msgstr "יומן הפעילות נוקה"
 
 #: src/ui/calendar/mod.rs
 msgid "Actual"
-msgstr "Actual"
+msgstr "בפועל"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/ui/chart/indicator_host.rs
@@ -971,7 +971,7 @@ msgstr "הוספה"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Add Another Copy"
-msgstr "Add Another Copy"
+msgstr "הוסף עותק נוסף"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Add Asset"
@@ -979,34 +979,34 @@ msgstr "הוספת נכס"
 
 #: src/pine_studio/editor/gutter/breakpoints.rs
 msgid "Add Breakpoint"
-msgstr "Add Breakpoint"
+msgstr "הוסף נקודת עצירה"
 
 #: src/pine_studio/editor/gutter/breakpoints.rs
 msgid "Add Conditional Breakpoint…"
-msgstr "Add Conditional Breakpoint…"
+msgstr "הוסף נקודת עצירה מותנית…"
 
 #: src/pine_studio/library/empty_library.rs
 #: src/pine_studio/menu_bar/file.rs
 msgid "Add Example Scripts"
-msgstr "Add Example Scripts"
+msgstr "הוסף סקריפטים לדוגמה"
 
 #: src/pine_studio/editor/gutter/breakpoints.rs
 msgid "Add Logpoint…"
-msgstr "Add Logpoint…"
+msgstr "הוסף נקודת רישום…"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Add MetaTrader 5…"
-msgstr "Add MetaTrader 5…"
+msgstr "הוסף MetaTrader 5…"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Add Section…"
-msgstr "Add Section…"
+msgstr "הוסף מקטע…"
 
 #: src/ui/watchlist/sidebar/content.rs
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Add Symbol"
-msgstr "Add Symbol"
+msgstr "הוסף סמל"
 
 #: src/ui/portfolio/tab/bar.rs
 #: src/ui/portfolio/tab/mod.rs
@@ -1018,31 +1018,31 @@ msgstr "הוספת עסקה"
 #: src/ui/webhook/editor.rs
 #: src/ui/webhook/settings.rs
 msgid "Add Webhook"
-msgstr "Add Webhook"
+msgstr "הוסף Webhook"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Add a Bitpanda Fusion API key to search and chart Bitpanda's markets."
-msgstr "Add a Bitpanda Fusion API key to search and chart Bitpanda's markets."
+msgstr "הוסף מפתח API של Bitpanda Fusion כדי לחפש ולהציג בגרף את השווקים של Bitpanda."
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Add a Pine script that calls the log functions and its messages appear here."
-msgstr "Add a Pine script that calls the log functions and its messages appear here."
+msgstr "הוסף סקריפט Pine שמשתמש בפונקציות הרישום, וההודעות שלו יופיעו כאן."
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Add a Twelve Data API key to search and chart US stocks and ETFs, forex pairs, metals and coins. The free plan is enough."
-msgstr "Add a Twelve Data API key to search and chart US stocks and ETFs, forex pairs, metals and coins. The free plan is enough."
+msgstr "הוסף מפתח API של Twelve Data כדי לחפש ולהציג בגרף מניות וקרנות סל אמריקאיות, צמדי מטבעות, מתכות ומטבעות דיגיטליים. התוכנית החינמית מספיקה."
 
 #: src/ui/portfolio/empty.rs
 msgid "Add a buy or sell, or import your history."
-msgstr "Add a buy or sell, or import your history."
+msgstr "הוסף פעולת קנייה או מכירה, או ייבא את היסטוריית הפעילות שלך."
 
 #: src/model/mcp/operation.rs
 msgid "Add a chart"
-msgstr "Add a chart"
+msgstr "הוסף גרף"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Add a copy of this transaction, then adjust it."
-msgstr "Add a copy of this transaction, then adjust it."
+msgstr "הוסף עותק של העסקה הזו ולאחר מכן ערוך אותו."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Add a data source"
@@ -1058,24 +1058,24 @@ msgstr "הוספת קובץ…"
 
 #: src/ui/webhook/editor.rs
 msgid "Add a header"
-msgstr "Add a header"
+msgstr "הוסף כותרת"
 
 #: src/model/mcp/mod.rs
 msgid "Add a new saved script to your library."
-msgstr "Add a new saved script to your library."
+msgstr "הוסף לספרייה שלך סקריפט שמור חדש."
 
 #: src/ui/alert/editor.rs
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Add a note (optional)"
-msgstr "Add a note (optional)"
+msgstr "הוסף הערה (אופציונלי)"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Add a push source"
-msgstr "Add a push source"
+msgstr "הוסף מקור Push"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Add a push source…"
-msgstr "Add a push source…"
+msgstr "הוסף מקור Push…"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Add a source"
@@ -1083,7 +1083,7 @@ msgstr "הוספת מקור"
 
 #: src/ui/watchlist/sidebar/content.rs
 msgid "Add a stock, crypto, or prediction-market item to follow it here."
-msgstr "Add a stock, crypto, or prediction-market item to follow it here."
+msgstr "הוסף כאן מניה, נכס קריפטו או פריט משוק תחזיות כדי לעקוב אחריו."
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Add a stream…"
@@ -1095,11 +1095,11 @@ msgstr "הוספת עסקה"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Add a transaction or import a CSV to get started."
-msgstr "Add a transaction or import a CSV to get started."
+msgstr "הוסף עסקה או ייבא קובץ CSV כדי להתחיל."
 
 #: src/ui/portfolio/empty.rs
 msgid "Add a transaction to see what it is worth."
-msgstr "Add a transaction to see what it is worth."
+msgstr "הוסף עסקה כדי לראות מה השווי שלה."
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Add a web API…"
@@ -1107,60 +1107,60 @@ msgstr "הוספת API אינטרנטי…"
 
 #: src/ui/webhook/picker.rs
 msgid "Add a webhook to choose where to post."
-msgstr "Add a webhook to choose where to post."
+msgstr "הוסף Webhook כדי לבחור לאן לפרסם."
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Add alert at this price"
-msgstr "Add alert at this price"
+msgstr "הוסף התראה במחיר הזה"
 
 #: src/model/chart/context/mod.rs
 msgid "Add alert on {symbol} at {price}…"
-msgstr "Add alert on {symbol} at {price}…"
+msgstr "הוסף התראה עבור {symbol} במחיר {price}…"
 
 #: src/model/chart/context/mod.rs
 msgid "Add alert on {symbol}…"
-msgstr "Add alert on {symbol}…"
+msgstr "הוסף התראה עבור {symbol}…"
 
 #: src/ui/settings/brokers.rs
 msgid "Add an API key to trade"
-msgstr "Add an API key to trade"
+msgstr "הוסף מפתח API כדי לבצע מסחר"
 
 #: src/ui/settings/brokers.rs
 msgid "Add an API key to view your account"
-msgstr "Add an API key to view your account"
+msgstr "הוסף מפתח API כדי להציג את החשבון שלך"
 
 #: src/model/mcp/operation.rs
 msgid "Add an indicator to a chart"
-msgstr "Add an indicator to a chart"
+msgstr "הוסף אינדיקטור לגרף"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Add an input for the length"
-msgstr "Add an input for the length"
+msgstr "הוסף קלט עבור האורך"
 
 #: src/model/mcp/mod.rs
 msgid "Add and configure indicators"
-msgstr "Add and configure indicators"
+msgstr "הוסף אינדיקטורים והגדר אותם"
 
 #: src/model/mcp/mod.rs
 msgid "Add and remove your own symbols"
-msgstr "Add and remove your own symbols"
+msgstr "הוסף והסר סמלים משלך"
 
 #: src/ui/chart/indicator_host.rs
 msgid "Add another copy"
-msgstr "Add another copy"
+msgstr "הוסף עותק נוסף"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Add as New Chart"
-msgstr "Add as New Chart"
+msgstr "הוסף כגרף חדש"
 
 #: src/ui/trade/venue_pill.rs
 msgid "Add broker…"
-msgstr "Add broker…"
+msgstr "הוסף ברוקר…"
 
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Add card"
-msgstr "Add card"
+msgstr "הוסף כרטיס"
 
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/footer.rs
@@ -1169,65 +1169,65 @@ msgstr "הוספת גרף"
 
 #: src/model/mcp/mod.rs
 msgid "Add charts to a workspace"
-msgstr "Add charts to a workspace"
+msgstr "הוסף גרפים לסביבת עבודה"
 
 #: src/model/mcp/mod.rs
 msgid "Add charts to a workspace."
-msgstr "Add charts to a workspace."
+msgstr "הוסף גרפים לסביבת עבודה."
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Add column"
-msgstr "Add column"
+msgstr "הוסף עמודה"
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Add context to the chart without changing its underlying data."
-msgstr "Add context to the chart without changing its underlying data."
+msgstr "הוסף הקשר לגרף בלי לשנות את הנתונים הבסיסיים שלו."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Add expression, e.g. close - open"
-msgstr "Add expression, e.g. close - open"
+msgstr "הוסף ביטוי, לדוגמה: close - open"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 #: src/ui/webhook/editor.rs
 msgid "Add header"
-msgstr "Add header"
+msgstr "הוסף כותרת"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Add image"
-msgstr "Add image"
+msgstr "הוסף תמונה"
 
 #: src/ui/webhook/picker.rs
 msgid "Add in Settings"
-msgstr "Add in Settings"
+msgstr "הוסף דרך ההגדרות"
 
 #: src/ui/chart/symbol_picker/quotes.rs
 msgid "Add it to see its price"
-msgstr "Add it to see its price"
+msgstr "הוסף אותו כדי לראות את המחיר שלו"
 
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/drawing/properties/tests.rs
 msgid "Add level"
-msgstr "Add level"
+msgstr "הוסף רמה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Add one by hand, or import many at once."
-msgstr "Add one by hand, or import many at once."
+msgstr "הוסף פריטים ידנית או ייבא כמה פריטים בבת אחת."
 
 #: src/model/chart/context/mod.rs
 msgid "Add order on {symbol} at {price}…"
-msgstr "Add order on {symbol} at {price}…"
+msgstr "הוסף הוראה עבור {symbol} במחיר {price}…"
 
 #: src/model/chart/context/mod.rs
 msgid "Add order on {symbol}…"
-msgstr "Add order on {symbol}…"
+msgstr "הוסף הוראה עבור {symbol}…"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Add post"
-msgstr "Add post"
+msgstr "הוסף פרסום"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Add row"
-msgstr "Add row"
+msgstr "הוסף שורה"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Add symbol…"
@@ -1237,35 +1237,35 @@ msgstr "הוספת סימול…"
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/layer/text_edit.rs
 msgid "Add text"
-msgstr "Add text"
+msgstr "הוסף טקסט"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Add text to this drawing"
-msgstr "Add text to this drawing"
+msgstr "הוסף טקסט לציור הזה"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Add the address of your snapshot host in Settings ▸ Snapshots to share."
-msgstr "Add the address of your snapshot host in Settings ▸ Snapshots to share."
+msgstr "כדי לשתף, הוסף בהגדרות ▸ תמונות מצב את הכתובת של שרת תמונות המצב שלך."
 
 #: src/ui/portfolio/empty.rs
 msgid "Add the buys and sells you have made."
-msgstr "Add the buys and sells you have made."
+msgstr "הוסף את פעולות הקנייה והמכירה שביצעת."
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Add the indicator to the chart."
-msgstr "Add the indicator to the chart."
+msgstr "הוסף את האינדיקטור לגרף."
 
 #: src/ui/webhook/editor.rs
 msgid "Add the secret value that {token} stands for."
-msgstr "Add the secret value that {token} stands for."
+msgstr "הוסף את הערך הסודי שאליו {token} מפנה."
 
 #: src/service/provider_message.rs
 msgid "Add this provider's API key in Settings to see its quotes"
-msgstr "Add this provider's API key in Settings to see its quotes"
+msgstr "כדי לראות את הציטוטים של ספק זה, הוסף את מפתח ה־API שלו בהגדרות."
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Add timeframe"
-msgstr "Add timeframe"
+msgstr "הוסף טווח זמן"
 
 #: src/pine_studio/library/script_actions.rs
 msgid "Add to Chart"
@@ -1273,11 +1273,11 @@ msgstr "הוספה לגרף"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "Add to Favorites"
-msgstr "Add to Favorites"
+msgstr "הוסף למועדפים"
 
 #: src/pine_studio/debug/panel/tree.rs
 msgid "Add to Watches"
-msgstr "Add to Watches"
+msgstr "הוסף לרשימת המעקב"
 
 #: src/ui/chart/card/header_buttons.rs
 #: src/ui/watchlist/sidebar/menus.rs
@@ -1293,17 +1293,17 @@ msgstr "הוספה לגרף"
 #: src/ui/kit/timeframe_picker/chip_menu.rs
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Add to favorites"
-msgstr "Add to favorites"
+msgstr "הוסף למועדפים"
 
 #: src/ui/webhook/editor.rs
 msgid "Add to the URL as ?token="
-msgstr "Add to the URL as ?token="
+msgstr "הוסף לכתובת ה־URL בפרמטר ?token="
 
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/footer.rs
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Add to this tab"
-msgstr "Add to this tab"
+msgstr "הוסף ללשונית הזו"
 
 #: src/ui/chart/card/header.rs
 #: src/ui/chart/symbol_picker/detail/action.rs
@@ -1313,71 +1313,71 @@ msgstr "הוספה לרשימת המעקב"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Add to {list}"
-msgstr "Add to {list}"
+msgstr "הוסף אל {list}"
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "Add transactions to see how your assets perform."
-msgstr "Add transactions to see how your assets perform."
+msgstr "הוסף עסקאות כדי לראות את ביצועי הנכסים שלך."
 
 #: src/ui/portfolio/empty.rs
 msgid "Add transactions, or import a CSV or CoinMarketCap export."
-msgstr "Add transactions, or import a CSV or CoinMarketCap export."
+msgstr "הוסף עסקאות או ייבא קובץ CSV או קובץ ייצוא של CoinMarketCap."
 
 #: src/model/mcp/operation.rs
 msgid "Add values to your own data"
-msgstr "Add values to your own data"
+msgstr "הוסף ערכים לנתונים שלך"
 
 #: src/model/mcp/mod.rs
 msgid "Add values to your own symbols"
-msgstr "Add values to your own symbols"
+msgstr "הוסף ערכים לסמלים שלך"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Add vertex here"
-msgstr "Add vertex here"
+msgstr "הוסף נקודת צומת כאן"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Add your ImgBB API key in Settings ▸ Snapshots to share."
-msgstr "Add your ImgBB API key in Settings ▸ Snapshots to share."
+msgstr "כדי לשתף, הוסף את מפתח ה־API של ImgBB בהגדרות ▸ תמונות מצב."
 
 #: src/service/provider_message.rs
 msgid "Add your Oanda credentials in Settings to see Oanda quotes"
-msgstr "Add your Oanda credentials in Settings to see Oanda quotes"
+msgstr "כדי לראות ציטוטי מחיר מ־Oanda, הוסף את פרטי הגישה שלך בהגדרות."
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Add your Oanda credentials to search forex, metals and index CFDs."
-msgstr "Add your Oanda credentials to search forex, metals and index CFDs."
+msgstr "הוסף את פרטי הגישה שלך ל־Oanda כדי לחפש צמדי מטבעות, מתכות וחוזי הפרשים על מדדים."
 
 #: src/service/provider_message.rs
 msgid "Add your Tiingo API key in Settings to see Tiingo quotes"
-msgstr "Add your Tiingo API key in Settings to see Tiingo quotes"
+msgstr "כדי לראות ציטוטי מחיר מ־Tiingo, הוסף את מפתח ה־API שלו בהגדרות."
 
 #: src/service/provider_message.rs
 msgid "Add your Twelve Data API key in Settings to see Twelve Data quotes"
-msgstr "Add your Twelve Data API key in Settings to see Twelve Data quotes"
+msgstr "כדי לראות ציטוטי מחיר מ־Twelve Data, הוסף את מפתח ה־API שלו בהגדרות."
 
 #: src/ui/chart/card/error_state.rs
 msgid "Add your credentials in Settings to chart its markets."
-msgstr "Add your credentials in Settings to chart its markets."
+msgstr "הוסף את פרטי הגישה שלך בהגדרות כדי להציג בגרף את השווקים של הספק."
 
 #: src/service/provider_message.rs
 msgid "Add your dxFeed address and token in Settings"
-msgstr "Add your dxFeed address and token in Settings"
+msgstr "הוסף בהגדרות את כתובת dxFeed ואת האסימון שלך."
 
 #: src/ui/fundamentals/message.rs
 msgid "Add your email under Settings ▸ Market Data ▸ SEC EDGAR to load earnings and filings."
-msgstr "Add your email under Settings ▸ Market Data ▸ SEC EDGAR to load earnings and filings."
+msgstr "כדי לטעון דוחות כספיים ומסמכים, הוסף את כתובת הדוא״ל שלך בהגדרות ▸ נתוני שוק ▸ SEC EDGAR."
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Add your free Tiingo API key to search and chart forex, metals and index CFDs."
-msgstr "Add your free Tiingo API key to search and chart forex, metals and index CFDs."
+msgstr "הוסף את מפתח ה־API החינמי של Tiingo כדי לחפש ולהציג בגרף צמדי מטבעות, מתכות וחוזי הפרשים על מדדים."
 
 #: src/ui/doji/transcript.rs
 msgid "Add your {provider} API key in Settings ▸ AI."
-msgstr "Add your {provider} API key in Settings ▸ AI."
+msgstr "הוסף את מפתח ה־API של {provider} בהגדרות ▸ בינה מלאכותית."
 
 #: src/pine_studio/ai/host.rs
 msgid "Add your {provider} API key to start"
-msgstr "Add your {provider} API key to start"
+msgstr "הוסף את מפתח ה־API של {provider} כדי להתחיל"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Add {count} choice"
@@ -1389,51 +1389,51 @@ msgstr[3] "הוספת {count} אפשרויות"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "Add {market} to this tab"
-msgstr "Add {market} to this tab"
+msgstr "הוסף את {market} ללשונית הזו"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Add {market} to {list}"
-msgstr "Add {market} to {list}"
+msgstr "הוסף את {market} אל {list}"
 
 #: src/ui/kit/pill.rs
 msgid "Add {name}"
-msgstr "Add {name}"
+msgstr "הוסף את {name}"
 
 #: src/ui/webhook/picker.rs
 msgid "Add {token} to the message"
-msgstr "Add {token} to the message"
+msgstr "הוסף את {token} להודעה"
 
 #: src/model/mcp/mod.rs
 msgid "Add, correct and delete values of data sources that receive values from programs."
-msgstr "Add, correct and delete values of data sources that receive values from programs."
+msgstr "הוסף, תקן ומחק ערכים במקורות נתונים שמקבלים נתונים מתוכנות."
 
 #: src/ui/chart/indicator_host.rs
 msgid "Add, keep open"
-msgstr "Add, keep open"
+msgstr "הוסף והשאר פתוח"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Added line {line}"
-msgstr "Added line {line}"
+msgstr "נוספה שורה {line}"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Added lines {first}–{last}"
-msgstr "Added lines {first}–{last}"
+msgstr "נוספו שורות {first}–{last}"
 
 #: src/ui/tradingview/done.rs
 msgid "Added to DegenView"
-msgstr "Added to DegenView"
+msgstr "נוסף ל־DegenView"
 
 #: src/model/watchlist/text.rs
 msgid "Added {count} symbol"
 msgid_plural "Added {count} symbols"
-msgstr[0] "Added {count} symbol"
-msgstr[1] "Added {count} symbols"
-msgstr[2] "Added {count} symbols"
-msgstr[3] "Added {count} symbols"
+msgstr[0] "נוסף סמל אחד ({count})"
+msgstr[1] "נוספו שני סמלים ({count})"
+msgstr[2] "נוספו {count} סמלים"
+msgstr[3] "נוספו {count} סמלים"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Added {market}"
-msgstr "Added {market}"
+msgstr "נוסף {market}"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 #: src/ui/settings/mcp/server.rs
@@ -1442,19 +1442,19 @@ msgstr "כתובת"
 
 #: src/ui/settings/network/mod.rs
 msgid "Address ranges such as {range} are not supported; list the hosts or a prefix like 10.1.*"
-msgstr "Address ranges such as {range} are not supported; list the hosts or a prefix like 10.1.*"
+msgstr "טווחי כתובות כגון {range} אינם נתמכים. יש לרשום את שמות המארחים או קידומת כגון 10.1.*"
 
 #: src/ui/settings/sec_edgar.rs
 msgid "Address saved"
-msgstr "Address saved"
+msgstr "הכתובת נשמרה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Adds the bar's volume on an up close and subtracts it on a down close, with a moving average of the total as its signal. Rising OBV while price is flat suggests accumulation."
-msgstr "Adds the bar's volume on an up close and subtracts it on a down close, with a moving average of the total as its signal. Rising OBV while price is flat suggests accumulation."
+msgstr "מוסיף את נפח המסחר של הנר כאשר הוא נסגר בעלייה ומחסיר אותו כאשר הוא נסגר בירידה. הממוצע הנע של הסכום המצטבר משמש כקו האות. עלייה ב־OBV בזמן שהמחיר מדשדש עשויה להעיד על צבירה."
 
 #: src/ui/portfolio/transactions.rs
 msgid "Adjustment"
-msgstr "Adjustment"
+msgstr "התאמה"
 
 #: src/ui/settings/metatrader.rs
 msgid "Advanced"
@@ -1467,18 +1467,18 @@ msgstr "אפשרויות מתקדמות"
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "After line {line}: {count} line deleted since last save"
 msgid_plural "After line {line}: {count} lines deleted since last save"
-msgstr[0] "After line {line}: {count} line deleted since last save"
-msgstr[1] "After line {line}: {count} lines deleted since last save"
-msgstr[2] "After line {line}: {count} lines deleted since last save"
-msgstr[3] "After line {line}: {count} lines deleted since last save"
+msgstr[0] "אחרי שורה {line}: נמחקה שורה אחת מאז השמירה האחרונה"
+msgstr[1] "אחרי שורה {line}: נמחקו שתי שורות מאז השמירה האחרונה"
+msgstr[2] "אחרי שורה {line}: נמחקו {count} שורות מאז השמירה האחרונה"
+msgstr[3] "אחרי שורה {line}: נמחקו {count} שורות מאז השמירה האחרונה"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "After market close"
-msgstr "After market close"
+msgstr "לאחר סגירת המסחר"
 
 #: src/pine_studio/debug/mod.rs
 msgid "After the nth hit"
-msgstr "After the nth hit"
+msgstr "לאחר הפגיעה ה־n"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "After {count} trade"
@@ -1490,11 +1490,11 @@ msgstr[3] "לאחר {count} עסקאות"
 
 #: src/ui/settings/window.rs
 msgid "Agent not embedded"
-msgstr "Agent not embedded"
+msgstr "הסוכן אינו מוטמע"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Aggregate"
-msgstr "Aggregate"
+msgstr "מצטבר"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Airdrop"
@@ -1506,7 +1506,7 @@ msgstr "התראה"
 
 #: src/ui/alert/center.rs
 msgid "Alert action failed"
-msgstr "Alert action failed"
+msgstr "פעולת ההתראה נכשלה"
 
 #: src/ui/alert/editor.rs
 msgid "Alert me when the price"
