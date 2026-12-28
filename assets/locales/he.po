@@ -25406,7 +25406,7 @@ msgstr "כבוי"
 
 #: src/ui/settings/provider_card.rs
 msgid "on"
-msgstr "מופעל"
+msgstr "פעיל"
 
 #: src/ui/portfolio/statistics/hero.rs
 msgid "on cost basis"
