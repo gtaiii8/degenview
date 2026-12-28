@@ -411,9 +411,9 @@ so. Drop it once egui fixes [egui#8576](https://github.com/emilk/egui/issues/857
 
 ### Hebrew
 
-`assets/locales/he.po` is an experimental first-pass catalog for modern Israeli Hebrew (`he`; `he-IL` falls back to it). It translates common navigation, settings, charting and trading labels. Every source message is present, but entries not yet translated intentionally repeat the English source; this is not yet a complete Hebrew translation.
+`assets/locales/he.po` is an experimental catalog for modern Israeli Hebrew (`he`; `he-IL` falls back to it). At this revision it contains all 6,732 source messages, with 553 messages translated into Hebrew; the remaining entries intentionally retain their English source text. The language appears in Settings ▸ Appearance ▸ Language as `עברית`. The catalog is compiled into the app with `include_str!`, not loaded from the installed executable's folder. See [Hebrew interface setup](hebrew.md) for the file location, build instructions and current limitations.
 
-The application applies the active BCP 47 tag to egui with `Context::set_locale`. Hebrew uses the pinned egui implementation from [PR #8836](https://github.com/emilk/egui/pull/8836) for bidirectional text shaping and mirrored layouts. This pin is temporary and should be replaced when the equivalent implementation is released on crates.io. See [Hebrew interface setup](hebrew.md).
+The app applies the active BCP 47 tag to egui with `Context::set_locale`. Hebrew uses the pinned egui implementation from [PR #8836](https://github.com/emilk/egui/pull/8836) for bidirectional text shaping, cursor/selection handling and mirrored widget layouts. The exact source revision is temporary and unmerged upstream; replace it with an equivalent released version when available.
 
 ## Not done yet
 
