@@ -10197,44 +10197,44 @@ msgstr "INDICATORS"
 
 #: src/model/mcp/mod.rs
 msgid "IPv6 link-local addresses are not supported"
-msgstr "IPv6 link-local addresses are not supported"
+msgstr "כתובות IPv6 מסוג Link-Local אינן נתמכות."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Ichimoku Cloud"
-msgstr "Ichimoku Cloud"
+msgstr "ענן Ichimoku"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Ichimoku Kinko Hyo draws a conversion and a base line and a cloud between two leading spans shifted forward. Price above the cloud is bullish, below is bearish, inside is indecision. The lagging span is the close, drawn back by the same distance."
-msgstr "Ichimoku Kinko Hyo draws a conversion and a base line and a cloud between two leading spans shifted forward. Price above the cloud is bullish, below is bearish, inside is indecision. The lagging span is the close, drawn back by the same distance."
+msgstr "Ichimoku Kinko Hyo מציג קו המרה, קו בסיס וענן בין שני קווים מובילים שמוזזים קדימה. מחיר מעל הענן מצביע על מגמת עלייה, מתחתיו על מגמת ירידה, ובתוכו על חוסר הכרעה. הקו המפגר הוא מחיר הסגירה, שמוזז לאחור באותו מרחק."
 
 #: src/model/app_theme/color.rs
 msgid "Idle tab text"
-msgstr "Idle tab text"
+msgstr "טקסט לשונית לא פעילה"
 
 #: src/ui/settings/window.rs
 msgid "If the background item is disabled or unavailable, alerts keep evaluating while DegenView is open."
-msgstr "If the background item is disabled or unavailable, alerts keep evaluating while DegenView is open."
+msgstr "אם רכיב הרקע מושבת או אינו זמין, ההתראות ימשיכו להיבדק כל עוד DegenView פתוחה."
 
 #: src/ui/settings/window.rs
 msgid "If the mouse feels sticky inside DegenView, try turning VSync off."
-msgstr "If the mouse feels sticky inside DegenView, try turning VSync off."
+msgstr "אם העכבר מגיב באיטיות בתוך DegenView, נסה לכבות את VSync."
 
 #: src/ui/settings/broker_words.rs
 msgid "If you restrict the key to certain IP addresses, add the address of this computer, or Bitvavo refuses every request."
-msgstr "If you restrict the key to certain IP addresses, add the address of this computer, or Bitvavo refuses every request."
+msgstr "אם תגביל את המפתח לכתובות IP מסוימות, הוסף את כתובת ה־IP של המחשב הזה, אחרת Bitvavo תדחה כל בקשה."
 
 #: src/model/drawings/tool.rs
 #: src/ui/drawing/properties/mod.rs
 msgid "Image"
-msgstr "Image"
+msgstr "תמונה"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Image hosting with your own API key"
-msgstr "Image hosting with your own API key"
+msgstr "אחסון תמונות באמצעות מפתח API משלך"
 
 #: src/ui/drawing/layer/draw.rs
 msgid "Image unavailable (waiting to sync)"
-msgstr "Image unavailable (waiting to sync)"
+msgstr "התמונה אינה זמינה (ממתינה לסנכרון)"
 
 #: src/ui/settings/snapshots.rs
 msgid "Images"
@@ -10242,15 +10242,15 @@ msgstr "תמונות"
 
 #: src/ui/settings/snapshots.rs
 msgid "Images are drawn again at the scale, not enlarged, so text stays sharp."
-msgstr "Images are drawn again at the scale, not enlarged, so text stays sharp."
+msgstr "התמונות מצוירות מחדש בקנה המידה הנדרש ולא מוגדלות, כך שהטקסט נשאר חד."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Images are uploaded to ImgBB with your API key. Anyone who has the link can open the image, and ImgBB's terms apply. ImgBB is asked to delete the image after the time you choose; with Never it keeps it."
-msgstr "Images are uploaded to ImgBB with your API key. Anyone who has the link can open the image, and ImgBB's terms apply. ImgBB is asked to delete the image after the time you choose; with Never it keeps it."
+msgstr "התמונות מועלות ל־ImgBB באמצעות מפתח ה־API שלך. כל מי שמחזיק בקישור יכול לפתוח את התמונה, ותנאי השימוש של ImgBB חלים עליה. ImgBB מתבקשת למחוק את התמונה לאחר פרק הזמן שתבחר; באפשרות לעולם לא, היא שומרת אותה."
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Images go to the host you enter, which you run or trust. Whoever has a link can open the image, and the host decides how long it keeps it."
-msgstr "Images go to the host you enter, which you run or trust. Whoever has a link can open the image, and the host decides how long it keeps it."
+msgstr "התמונות מועלות לשרת שתזין, שאותו אתה מפעיל או נותן בו אמון. כל מי שמחזיק בקישור יכול לפתוח את התמונה, והשרת קובע כמה זמן היא תישמר."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "ImgBB"
@@ -10258,27 +10258,27 @@ msgstr "ImgBB"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "ImgBB API key"
-msgstr "ImgBB API key"
+msgstr "מפתח API של ImgBB"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "ImgBB is asked to delete the image after this time, and the link stops working then."
-msgstr "ImgBB is asked to delete the image after this time, and the link stops working then."
+msgstr "ImgBB מתבקשת למחוק את התמונה לאחר פרק זמן זה, ואז הקישור מפסיק לפעול."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "ImgBB privacy policy"
-msgstr "ImgBB privacy policy"
+msgstr "מדיניות הפרטיות של ImgBB"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "ImgBB terms of service"
-msgstr "ImgBB terms of service"
+msgstr "תנאי השימוש של ImgBB"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Implement this plan"
-msgstr "Implement this plan"
+msgstr "יישם את התוכנית הזו"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Implied volatility"
-msgstr "Implied volatility"
+msgstr "תנודתיות גלומה"
 
 #: src/ui/tradingview/preview/mod.rs
 #: src/ui/watchlist/sidebar/modals.rs
@@ -10287,33 +10287,33 @@ msgstr "ייבוא"
 
 #: src/ui/tradingview/mod.rs
 msgid "Import Complete"
-msgstr "Import Complete"
+msgstr "הייבוא הושלם"
 
 #: src/ui/portfolio/import_preview.rs
 #: src/ui/tradingview/mod.rs
 msgid "Import Preview"
-msgstr "Import Preview"
+msgstr "תצוגה מקדימה של הייבוא"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Import Symbols…"
-msgstr "Import Symbols…"
+msgstr "ייבא סמלים…"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Import Transactions"
-msgstr "Import Transactions"
+msgstr "ייבא עסקאות"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Import Transactions…"
-msgstr "Import Transactions…"
+msgstr "ייבא עסקאות…"
 
 #: src/service/editor_theme/files.rs
 msgid "Import a theme"
-msgstr "Import a theme"
+msgstr "ייבא ערכת נושא"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Import failed"
-msgstr "Import failed"
+msgstr "הייבוא נכשל"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Import from CoinMarketCap"
@@ -11159,7 +11159,7 @@ msgstr "שם הפריסה"
 
 #: src/model/tab/title.rs
 msgid "Layout name only"
-msgstr "Layout name only"
+msgstr "שם הפריסה בלבד"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Layout: {help}"
@@ -11167,7 +11167,7 @@ msgstr "פריסה: {help}"
 
 #: src/model/tab/title.rs
 msgid "Layout: {name}"
-msgstr "Layout: {name}"
+msgstr "פריסה: {name}"
 
 #: src/ui/tradingview/choose/cards.rs
 #: src/ui/tradingview/done.rs
@@ -11179,116 +11179,116 @@ msgstr "פריסות"
 
 #: src/ui/setup/words.rs
 msgid "Layouts and drawings"
-msgstr "Layouts and drawings"
+msgstr "פריסות וציורים"
 
 #: src/ui/setup/words.rs
 #: src/ui/tradingview/mod.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "Layouts, drawings, watchlists and scripts the TradingView app has loaded."
-msgstr "Layouts, drawings, watchlists and scripts the TradingView app has loaded."
+msgstr "פריסות, ציורים, רשימות מעקב וסקריפטים שאפליקציית TradingView טענה."
 
 #: src/ui/settings/ibkr.rs
 msgid "Leave Read-Only API on: DegenView only reads prices and never places orders."
-msgstr "Leave Read-Only API on: DegenView only reads prices and never places orders."
+msgstr "השאר את ה־API במצב קריאה בלבד: DegenView קוראת מחירים בלבד ולעולם אינה שולחת הוראות מסחר."
 
 #: src/ui/settings/ibkr.rs
 msgid "Leave empty for this computer."
-msgstr "Leave empty for this computer."
+msgstr "השאר ריק עבור מחשב זה."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Leave empty to follow the smallest price step, or the size of each value without one."
-msgstr "Leave empty to follow the smallest price step, or the size of each value without one."
+msgstr "השאר ריק כדי להשתמש במדרגת המחיר הקטנה ביותר, או בגודל של כל ערך אם אין מדרגה כזו."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Leave empty to keep the stored one."
-msgstr "Leave empty to keep the stored one."
+msgstr "השאר ריק כדי לשמור על הערך שכבר נשמר."
 
 #: src/ui/settings/ibkr.rs
 msgid "Leave empty to look on 7496, 7497, 4001 and 4002, the ports the two programs use."
-msgstr "Leave empty to look on 7496, 7497, 4001 and 4002, the ports the two programs use."
+msgstr "השאר ריק כדי לחפש בפורטים 7496,‏ 7497,‏ 4001 ו־4002, שבהם משתמשות שתי התוכנות."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Leave empty where the address or body already names it."
-msgstr "Leave empty where the address or body already names it."
+msgstr "השאר ריק כאשר הכתובת או גוף הבקשה כבר מציינים אותו."
 
 #: src/ui/replay/bar.rs
 msgid "Leave replay and return to the live market"
-msgstr "Leave replay and return to the live market"
+msgstr "צא מההפעלה החוזרת וחזור לשוק בזמן אמת"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Leave the user name and password out of the address."
-msgstr "Leave the user name and password out of the address."
+msgstr "אל תכלול את שם המשתמש והסיסמה בכתובת."
 
 #: src/ui/settings/broker_words.rs
 msgid "Leave trading, withdrawals and every transfer permission off. If BingX then refuses to show your futures account, enable perpetual futures trading for the key: BingX may require it even to read. DegenView still sends no order."
-msgstr "Leave trading, withdrawals and every transfer permission off. If BingX then refuses to show your futures account, enable perpetual futures trading for the key: BingX may require it even to read. DegenView still sends no order."
+msgstr "השאר את הרשאות המסחר, המשיכה וכל סוגי העברת הכספים כבויות. אם BingX עדיין מסרבת להציג את חשבון החוזים העתידיים שלך, הפעל עבור המפתח הרשאת מסחר בחוזים תמידיים: ייתכן ש־BingX דורשת זאת אפילו לצורך קריאה בלבד. DegenView עדיין אינה שולחת הוראות מסחר."
 
 #: src/model/drawings/style.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Left"
-msgstr "Left"
+msgstr "שמאל"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Left edge"
-msgstr "Left edge"
+msgstr "הקצה השמאלי"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Left labels"
-msgstr "Left labels"
+msgstr "תוויות משמאל"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Left neckline"
-msgstr "Left neckline"
+msgstr "קו הצוואר השמאלי"
 
 #: src/pine_studio/library/prefs.rs
 msgid "Left of Code"
-msgstr "Left of Code"
+msgstr "משמאל לקוד"
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Left out of the import"
-msgstr "Left out of the import"
+msgstr "הושאר מחוץ לייבוא"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Left shoulder"
-msgstr "Left shoulder"
+msgstr "כתף שמאל"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Length of one candle"
-msgstr "Length of one candle"
+msgstr "משך הזמן של נר אחד"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Length of one window (minutes)"
-msgstr "Length of one window (minutes)"
+msgstr "משך הזמן של חלון אחד (בדקות)"
 
 #: src/platform.rs
 msgid "Let AI assistants and automation on this Mac inspect DegenView, with permissions you control."
-msgstr "Let AI assistants and automation on this Mac inspect DegenView, with permissions you control."
+msgstr "אפשר לעוזרי בינה מלאכותית ולכלי אוטומציה במחשב Mac זה לבדוק את DegenView, בכפוף להרשאות שתגדיר."
 
 #: src/platform.rs
 msgid "Let AI assistants and automation on this computer inspect DegenView, with permissions you control."
-msgstr "Let AI assistants and automation on this computer inspect DegenView, with permissions you control."
+msgstr "אפשר לעוזרי בינה מלאכותית ולכלי אוטומציה במחשב הזה לבדוק את DegenView, בכפוף להרשאות שתגדיר."
 
 #: src/platform.rs
 msgid "Lets AI assistants and automation on this Mac inspect DegenView, within the permissions below. Off until you turn it on."
-msgstr "Lets AI assistants and automation on this Mac inspect DegenView, within the permissions below. Off until you turn it on."
+msgstr "מאפשר לעוזרי בינה מלאכותית ולכלי אוטומציה במחשב Mac זה לבדוק את DegenView במסגרת ההרשאות שלמטה. כבוי עד שתפעיל זאת."
 
 #: src/platform.rs
 msgid "Lets AI assistants and automation on this computer inspect DegenView, within the permissions below. Off until you turn it on."
-msgstr "Lets AI assistants and automation on this computer inspect DegenView, within the permissions below. Off until you turn it on."
+msgstr "מאפשר לעוזרי בינה מלאכותית ולכלי אוטומציה במחשב הזה לבדוק את DegenView במסגרת ההרשאות שלמטה. כבוי עד שתפעיל זאת."
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Level"
-msgstr "Level"
+msgstr "רמה"
 
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/drawing/properties/levels.rs
 msgid "Level color"
-msgstr "Level color"
+msgstr "צבע הרמה"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Level {ratio}"
-msgstr "Level {ratio}"
+msgstr "רמה {ratio}"
 
 #: src/model/fib/gann.rs
 #: src/model/fib/mod.rs
@@ -11296,11 +11296,11 @@ msgstr "Level {ratio}"
 #: src/ui/drawing/properties/mod.rs
 #: src/ui/pine/logs_view/mod.rs
 msgid "Levels"
-msgstr "Levels"
+msgstr "רמות"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Levels based on log scale"
-msgstr "Levels based on log scale"
+msgstr "רמות המבוססות על קנה מידה לוגריתמי"
 
 #: src/ui/broker/positions.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -11311,16 +11311,16 @@ msgstr "מינוף"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Liabilities to assets"
-msgstr "Liabilities to assets"
+msgstr "יחס התחייבויות לנכסים"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Libraries"
-msgstr "Libraries"
+msgstr "ספריות"
 
 #: src/pine_studio/preview/chart.rs
 #: src/pine_studio/preview/state.rs
 msgid "Libraries export functions — they don't draw on a chart."
-msgstr "Libraries export functions — they don't draw on a chart."
+msgstr "ספריות מייצאות פונקציות — הן אינן מציירות על הגרף."
 
 #: src/model/pine/script.rs
 #: src/pine_studio/library/picker.rs
@@ -11335,15 +11335,15 @@ msgstr "רישיון"
 #: src/model/app_theme/builtin.rs
 #: src/model/app_theme/mode.rs
 msgid "Light"
-msgstr "Light"
+msgstr "בהיר"
 
 #: src/ui/settings/app_themes/mod.rs
 msgid "Light appearance"
-msgstr "Light appearance"
+msgstr "מראה בהיר"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Like RSI but built from the typical price times volume. Above 80 is overbought and below 20 oversold; a new price extreme that MFI does not confirm is a divergence. It needs volume."
-msgstr "Like RSI but built from the typical price times volume. Above 80 is overbought and below 20 oversold; a new price extreme that MFI does not confirm is a divergence. It needs volume."
+msgstr "דומה ל־RSI, אך מחושב לפי המחיר האופייני כפול נפח המסחר. מעל 80 מציין קניית יתר ומתחת ל־20 מכירת יתר; קיצון חדש במחיר שאינו מאושר על ידי MFI מצביע על סטייה. נדרשים נתוני נפח."
 
 #: src/model/broker/ticket.rs
 msgid "Limit"
@@ -11353,15 +11353,15 @@ msgstr "הגבלה"
 #: src/trading/edit/mod.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Limit price"
-msgstr "Limit price"
+msgstr "מחיר לימיט"
 
 #: src/model/broker/ticket.rs
 msgid "Limit, post-only"
-msgstr "Limit, post-only"
+msgstr "Limit, פרסום בלבד (Post-Only)"
 
 #: src/model/mcp/activity.rs
 msgid "Limited"
-msgstr "Limited"
+msgstr "מוגבל"
 
 #: src/ui/chart/settings/overlay.rs
 #: src/ui/drawing/properties/style.rs
@@ -11370,23 +11370,23 @@ msgstr "קו"
 
 #: src/model/pattern/bars.rs
 msgid "Line - Close"
-msgstr "Line - Close"
+msgstr "קו – סגירה"
 
 #: src/model/pattern/bars.rs
 msgid "Line - HL/2"
-msgstr "Line - HL/2"
+msgstr "קו – אמצע השיא והשפל"
 
 #: src/model/pattern/bars.rs
 msgid "Line - High"
-msgstr "Line - High"
+msgstr "קו – שיא"
 
 #: src/model/pattern/bars.rs
 msgid "Line - Low"
-msgstr "Line - Low"
+msgstr "קו – שפל"
 
 #: src/model/pattern/bars.rs
 msgid "Line - Open"
-msgstr "Line - Open"
+msgstr "קו – פתיחה"
 
 #: src/model/labels.rs
 #: src/ui/pine/report.rs
@@ -11395,76 +11395,76 @@ msgstr "Line Break"
 
 #: src/ui/chart/settings/style.rs
 msgid "Line above"
-msgstr "Line above"
+msgstr "קו מעל"
 
 #: src/ui/chart/settings/style.rs
 msgid "Line below"
-msgstr "Line below"
+msgstr "קו מתחת"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/levels.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Line color"
-msgstr "Line color"
+msgstr "צבע הקו"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Line down"
-msgstr "Line down"
+msgstr "קו יורד"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Line height"
-msgstr "Line height"
+msgstr "גובה שורה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Line numbers"
-msgstr "Line numbers"
+msgstr "מספרי שורות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Line numbers in the gutter."
-msgstr "Line numbers in the gutter."
+msgstr "מספרי שורות בשולי העורך."
 
 #: src/model/app_theme/color.rs
 msgid "Line series"
-msgstr "Line series"
+msgstr "סדרת קו"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/drawing/properties/levels.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Line style"
-msgstr "Line style"
+msgstr "סגנון הקו"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Line time"
-msgstr "Line time"
+msgstr "זמן שורה"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Line up"
-msgstr "Line up"
+msgstr "קו עולה"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/pine/style_view.rs
 msgid "Line width"
-msgstr "Line width"
+msgstr "רוחב הקו"
 
 #: src/model/labels.rs
 msgid "Line with Markers"
-msgstr "Line with Markers"
+msgstr "קו עם סמנים"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/editor/gutter/breakpoints.rs
 #: src/pine_studio/profiler/marks.rs
 msgid "Line {line}"
-msgstr "Line {line}"
+msgstr "שורה {line}"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Line {line} modified — Click to compare"
-msgstr "Line {line} modified — Click to compare"
+msgstr "שורה {line} שונתה — לחץ כדי להשוות"
 
 #: src/ui/watchlist/sidebar/modals.rs
 msgid "Line {line} · {reason}"
-msgstr "Line {line} · {reason}"
+msgstr "שורה {line} · {reason}"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Line {line} · {token} · {fee} {currency}"
