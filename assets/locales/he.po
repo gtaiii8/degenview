@@ -5959,119 +5959,119 @@ msgstr "Create Your First Script"
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a System-generated API key (HMAC). Self-generated (RSA) keys are not supported."
-msgstr "Create a System-generated API key (HMAC). Self-generated (RSA) keys are not supported."
+msgstr "צור מפתח API שנוצר על ידי המערכת (HMAC). מפתחות שנוצרו באופן עצמאי (RSA) אינם נתמכים."
 
 #: src/ui/settings/api_keys.rs
 msgid "Create a free Alpaca account."
-msgstr "Create a free Alpaca account."
+msgstr "צור חשבון Alpaca בחינם."
 
 #: src/ui/settings/api_keys.rs
 msgid "Create a free Twelve Data account."
-msgstr "Create a free Twelve Data account."
+msgstr "צור חשבון Twelve Data בחינם."
 
 #: src/ui/settings/api_keys.rs
 msgid "Create a free account at tiingo.com."
-msgstr "Create a free account at tiingo.com."
+msgstr "צור חשבון בחינם באתר tiingo.com."
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Create a group of drawings"
-msgstr "Create a group of drawings"
+msgstr "צור קבוצת ציורים"
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a key with the Read scope. Add the Trade scope only if you want to trade from DegenView. Leave Transfer off."
-msgstr "Create a key with the Read scope. Add the Trade scope only if you want to trade from DegenView. Leave Transfer off."
+msgstr "צור מפתח עם הרשאת קריאה (Read). הוסף את הרשאת המסחר (Trade) רק אם ברצונך לסחור דרך DegenView. השאר את הרשאת ההעברה (Transfer) כבויה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a new API key, preferably on a sub-account: BingX uses the same key for its demo and for real trading."
-msgstr "Create a new API key, preferably on a sub-account: BingX uses the same key for its demo and for real trading."
+msgstr "צור מפתח API חדש, רצוי בחשבון משנה: BingX משתמשת באותו מפתח למסחר מדומה ולמסחר אמיתי."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a new API key. BingX makes a new key read-only, and that is what DegenView needs: it only reads your futures account."
-msgstr "Create a new API key. BingX makes a new key read-only, and that is what DegenView needs: it only reads your futures account."
+msgstr "צור מפתח API חדש. BingX יוצרת מפתח חדש לקריאה בלבד, וזה כל מה ש־DegenView צריכה: היא קוראת נתונים מחשבון החוזים העתידיים שלך בלבד."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a new API key. BingX makes a new key read-only: it can read balances and orders and nothing else."
-msgstr "Create a new API key. BingX makes a new key read-only: it can read balances and orders and nothing else."
+msgstr "צור מפתח API חדש. BingX יוצרת מפתח חדש לקריאה בלבד: הוא יכול לקרוא יתרות והוראות, ולא לבצע פעולות אחרות."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a new API key. Tick View and Trade digital assets. Do not tick Withdraw digital assets: DegenView never moves funds, and a key that cannot withdraw cannot be used to empty the account."
-msgstr "Create a new API key. Tick View and Trade digital assets. Do not tick Withdraw digital assets: DegenView never moves funds, and a key that cannot withdraw cannot be used to empty the account."
+msgstr "צור מפתח API חדש. סמן את ההרשאות View ו־Trade עבור נכסים דיגיטליים. אל תסמן Withdraw digital assets: ‏DegenView לעולם אינה מעבירה כספים, ומפתח שאינו מאפשר משיכה לא יכול לשמש לריקון החשבון."
 
 #: src/pine_studio/library/picker.rs
 msgid "Create a new script"
-msgstr "Create a new script"
+msgstr "צור סקריפט חדש"
 
 #: src/ui/paper/panel/mod.rs
 msgid "Create a paper account first; there is nothing to export yet."
-msgstr "Create a paper account first; there is nothing to export yet."
+msgstr "תחילה צור חשבון מסחר מדומה; עדיין אין נתונים לייצוא."
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "Create a portfolio in the Portfolio tab to see it here."
-msgstr "Create a portfolio in the Portfolio tab to see it here."
+msgstr "צור תיק השקעות בלשונית תיק השקעות כדי לראות אותו כאן."
 
 #: src/ui/portfolio/empty.rs
 msgid "Create a portfolio to get started."
-msgstr "Create a portfolio to get started."
+msgstr "צור תיק השקעות כדי להתחיל."
 
 #: src/ui/portfolio/sheets.rs
 msgid "Create a portfolio to start tracking investments."
-msgstr "Create a portfolio to start tracking investments."
+msgstr "צור תיק השקעות כדי להתחיל לעקוב אחר ההשקעות שלך."
 
 #: src/model/mcp/operation.rs
 msgid "Create a price alert"
-msgstr "Create a price alert"
+msgstr "צור התראת מחיר"
 
 #: src/model/mcp/operation.rs
 msgid "Create a script"
-msgstr "Create a script"
+msgstr "צור סקריפט"
 
 #: src/pine_studio/sheets.rs
 msgid "Create a script file in your library."
-msgstr "Create a script file in your library."
+msgstr "צור קובץ סקריפט בספרייה שלך."
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Create a script, or start from the examples."
-msgstr "Create a script, or start from the examples."
+msgstr "צור סקריפט או התחל מאחת הדוגמאות."
 
 #: src/model/mcp/operation.rs
 msgid "Create a watchlist"
-msgstr "Create a watchlist"
+msgstr "צור רשימת מעקב"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Create a watchlist from the menu above."
-msgstr "Create a watchlist from the menu above."
+msgstr "צור רשימת מעקב מהתפריט שלמעלה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create an API key and choose System generated (HMAC). Other key types are not supported."
-msgstr "Create an API key and choose System generated (HMAC). Other key types are not supported."
+msgstr "צור מפתח API ובחר באפשרות System generated (HMAC). סוגי מפתחות אחרים אינם נתמכים."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create an API key for trading (not a demo key). Choose a passphrase and keep it: OKX asks for it with every request and cannot show it again."
-msgstr "Create an API key for trading (not a demo key). Choose a passphrase and keep it: OKX asks for it with every request and cannot show it again."
+msgstr "צור מפתח API למסחר (לא מפתח לחשבון הדגמה). בחר משפט סיסמה ושמור אותו: OKX מבקשת אותו בכל בקשה ולא תוכל להציג אותו שוב."
 
 #: src/ui/settings/broker_words.rs
 msgid "Create an API key. Tick Query Funds, Query open orders & trades and Query closed orders & trades: DegenView reads balances, orders and fills with them."
-msgstr "Create an API key. Tick Query Funds, Query open orders & trades and Query closed orders & trades: DegenView reads balances, orders and fills with them."
+msgstr "צור מפתח API. סמן את Query Funds, את Query open orders & trades ואת Query closed orders & trades: באמצעותן DegenView קוראת יתרות, הוראות ועסקאות שבוצעו."
 
 #: src/ui/settings/api_keys.rs
 msgid "Create an Oanda account."
-msgstr "Create an Oanda account."
+msgstr "צור חשבון Oanda."
 
 #: src/model/mcp/mod.rs
 msgid "Create and edit watchlists"
-msgstr "Create and edit watchlists"
+msgstr "צור וערוך רשימות מעקב"
 
 #: src/model/mcp/mod.rs
 msgid "Create new scripts"
-msgstr "Create new scripts"
+msgstr "צור סקריפטים חדשים"
 
 #: src/ui/paper/header.rs
 msgid "Create one to practise trading with simulated money."
-msgstr "Create one to practise trading with simulated money."
+msgstr "צור חשבון כדי להתאמן במסחר בכסף מדומה."
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Create one with the button below, or start from the examples."
-msgstr "Create one with the button below, or start from the examples."
+msgstr "צור אחד באמצעות הכפתור שלמטה או התחל מאחת הדוגמאות."
 
 #: src/ui/workspace/toolbar.rs
 msgid "Create price alert"
@@ -6079,99 +6079,99 @@ msgstr "יצירת התראת מחיר"
 
 #: src/model/mcp/mod.rs
 msgid "Create price alerts"
-msgstr "Create price alerts"
+msgstr "צור התראות מחיר"
 
 #: src/model/mcp/mod.rs
 msgid "Create price alerts."
-msgstr "Create price alerts."
+msgstr "צור התראות מחיר."
 
 #: src/model/mcp/mod.rs
 msgid "Create watchlists, rename them, and add or remove markets."
-msgstr "Create watchlists, rename them, and add or remove markets."
+msgstr "צור רשימות מעקב, שנה את שמן והוסף או הסר מהן שווקים."
 
 #: src/ui/settings/mcp/clients.rs
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Created {created} · last used {used}"
-msgstr "Created {created} · last used {used}"
+msgstr "נוצר {created} · שימוש אחרון {used}"
 
 #: src/ui/settings/mcp/clients.rs
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Created {created} · never used"
-msgstr "Created {created} · never used"
+msgstr "נוצר {created} · טרם נעשה בו שימוש"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Created {time}"
-msgstr "Created {time}"
+msgstr "נוצר {time}"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Credential created for {name}"
-msgstr "Credential created for {name}"
+msgstr "נוצרו פרטי גישה עבור {name}"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Credentials"
-msgstr "Credentials"
+msgstr "פרטי גישה"
 
 #: src/platform.rs
 msgid "Credentials are stored in your system's secure storage and never leave this Mac. They are not synced, and no script, alert or other program can use them to trade."
-msgstr "Credentials are stored in your system's secure storage and never leave this Mac. They are not synced, and no script, alert or other program can use them to trade."
+msgstr "פרטי הגישה נשמרים באחסון המאובטח של המערכת ואינם יוצאים ממחשב Mac זה. הם אינם מסונכרנים, ואף סקריפט, התראה או תוכנה אחרת אינם יכולים להשתמש בהם לביצוע מסחר."
 
 #: src/platform.rs
 msgid "Credentials are stored in your system's secure storage and never leave this computer. They are not synced, and no script, alert or other program can use them to trade."
-msgstr "Credentials are stored in your system's secure storage and never leave this computer. They are not synced, and no script, alert or other program can use them to trade."
+msgstr "פרטי הגישה נשמרים באחסון המאובטח של המערכת ואינם יוצאים מהמחשב הזה. הם אינם מסונכרנים, ואף סקריפט, התראה או תוכנה אחרת אינם יכולים להשתמש בהם לביצוע מסחר."
 
 #: src/ui/settings/api_keys.rs
 msgid "Credentials removed. Oanda charts need them to load."
-msgstr "Credentials removed. Oanda charts need them to load."
+msgstr "פרטי הגישה הוסרו. הם דרושים כדי לטעון גרפים של Oanda."
 
 #: src/ui/settings/api_keys.rs
 msgid "Credentials saved"
-msgstr "Credentials saved"
+msgstr "פרטי הגישה נשמרו"
 
 #: src/model/cursor/mod.rs
 msgid "Cross"
-msgstr "Cross"
+msgstr "צלב"
 
 #: src/ui/alert/center.rs
 msgid "Crossed above"
-msgstr "Crossed above"
+msgstr "חצה כלפי מעלה"
 
 #: src/ui/alert/center.rs
 msgid "Crossed below"
-msgstr "Crossed below"
+msgstr "חצה כלפי מטה"
 
 #: src/ui/alert/center.rs
 msgid "Crosses a level"
-msgstr "Crosses a level"
+msgstr "חוצה רמה"
 
 #: src/ui/alert/center.rs
 msgid "Crosses above"
-msgstr "Crosses above"
+msgstr "חוצה כלפי מעלה"
 
 #: src/ui/alert/center.rs
 msgid "Crosses below"
-msgstr "Crosses below"
+msgstr "חוצה כלפי מטה"
 
 #: src/model/app_theme/color.rs
 #: src/model/drawings/tool.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Crosshair"
-msgstr "Crosshair"
+msgstr "כוונת"
 
 #: src/model/app_theme/color.rs
 msgid "Crosshair labels"
-msgstr "Crosshair labels"
+msgstr "תוויות הכוונת"
 
 #: src/model/alert/draft/mod.rs
 msgid "Crossing"
-msgstr "Crossing"
+msgstr "חצייה"
 
 #: src/model/drawings/tool.rs
 msgid "Crossline"
-msgstr "Crossline"
+msgstr "קו צולב"
 
 #: src/model/drawings/style.rs
 msgid "Crown"
-msgstr "Crown"
+msgstr "כתר"
 
 #: src/ui/chart/symbol_picker/search.rs
 #: src/ui/portfolio/asset_picker.rs
@@ -6180,35 +6180,35 @@ msgstr "קריפטו"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Crypto and stocks you add to a watchlist show up here."
-msgstr "Crypto and stocks you add to a watchlist show up here."
+msgstr "נכסי קריפטו ומניות שתוסיף לרשימת מעקב יופיעו כאן."
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Crypto exchanges"
-msgstr "Crypto exchanges"
+msgstr "בורסות קריפטו"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Crypto market cap"
-msgstr "Crypto market cap"
+msgstr "שווי שוק הקריפטו"
 
 #: src/model/watchlist/text.rs
 msgid "Crypto market caps are written TOTAL, TOTAL2, TOTAL3, BTC.D, ETH.D or USDT.D"
-msgstr "Crypto market caps are written TOTAL, TOTAL2, TOTAL3, BTC.D, ETH.D or USDT.D"
+msgstr "מדדי שווי שוק הקריפטו נכתבים כך: TOTAL, TOTAL2, TOTAL3, BTC.D, ETH.D או USDT.D"
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Crypto market caps count the same 125 coins as TradingView, from CoinMarketCap’s data. Recent values agree closely and older ones can differ by a few percent, so levels, and drawings placed on them, can land a little differently."
-msgstr "Crypto market caps count the same 125 coins as TradingView, from CoinMarketCap’s data. Recent values agree closely and older ones can differ by a few percent, so levels, and drawings placed on them, can land a little differently."
+msgstr "מדדי שווי שוק הקריפטו כוללים את אותם 125 מטבעות כמו ב־TradingView, על בסיס נתוני CoinMarketCap. הערכים העדכניים דומים מאוד, אך נתונים ישנים עשויים להיות שונים בכמה אחוזים; לכן רמות וציורים שמוצמדים אליהם עשויים להופיע במיקום מעט שונה."
 
 #: src/trading/paper/backend.rs
 msgid "Crypto market caps have no tradable price, so paper trading skips them."
-msgstr "Crypto market caps have no tradable price, so paper trading skips them."
+msgstr "למדדי שווי שוק הקריפטו אין מחיר שניתן לסחור לפיו, ולכן המסחר המדומה מדלג עליהם."
 
 #: src/ui/settings/market_data.rs
 msgid "Crypto markets"
-msgstr "Crypto markets"
+msgstr "שווקי קריפטו"
 
 #: src/ui/chart/symbol_picker/dashboards.rs
 msgid "Crypto sentiment"
-msgstr "Crypto sentiment"
+msgstr "סנטימנט שוק הקריפטו"
 
 #: src/ui/alert/editor.rs
 #: src/ui/paper/account_sheet.rs
@@ -6218,72 +6218,72 @@ msgstr "מטבע"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Currency differs"
-msgstr "Currency differs"
+msgstr "המטבע שונה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Currency market week"
-msgstr "Currency market week"
+msgstr "שבוע המסחר בשוק המטבעות"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Currency pairs"
-msgstr "Currency pairs"
+msgstr "צמדי מטבעות"
 
 #: src/ui/alert/editor.rs
 msgid "Currency the alert is checked in"
-msgstr "Currency the alert is checked in"
+msgstr "המטבע שבו נבדקת ההתראה"
 
 #: src/ui/chart/symbol_picker/dashboards.rs
 msgid "Current Bitcoin/Altcoin season reading"
-msgstr "Current Bitcoin/Altcoin season reading"
+msgstr "המדד הנוכחי לעונת הביטקוין/אלטקוינים"
 
 #: src/ui/portfolio/asset_detail.rs
 msgid "Current Price"
-msgstr "Current Price"
+msgstr "מחיר נוכחי"
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/statistics/mod.rs
 msgid "Current Value"
-msgstr "Current Value"
+msgstr "שווי נוכחי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Current assets"
-msgstr "Current assets"
+msgstr "נכסים שוטפים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Current liabilities"
-msgstr "Current liabilities"
+msgstr "התחייבויות שוטפות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Current line"
-msgstr "Current line"
+msgstr "שורה נוכחית"
 
 #: src/model/editor_theme/roles.rs
 msgid "Current line number"
-msgstr "Current line number"
+msgstr "מספר השורה הנוכחית"
 
 #: src/ui/alert/editor.rs
 msgid "Current price"
-msgstr "Current price"
+msgstr "המחיר הנוכחי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Current ratio"
-msgstr "Current ratio"
+msgstr "יחס שוטף"
 
 #: src/model/editor_theme/roles.rs
 msgid "Current search match"
-msgstr "Current search match"
+msgstr "תוצאת החיפוש הנוכחית"
 
 #: src/ui/chart/symbol_picker/dashboards.rs
 msgid "Current sentiment gauge"
-msgstr "Current sentiment gauge"
+msgstr "מד הסנטימנט הנוכחי"
 
 #: src/model/drawings/tool.rs
 msgid "Cursor"
-msgstr "Cursor"
+msgstr "סמן"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Cursor in the answer"
-msgstr "Cursor in the answer"
+msgstr "מיקום הסמן בתשובה"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Cursors"
@@ -6291,11 +6291,11 @@ msgstr "סמנים"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Curvature point"
-msgstr "Curvature point"
+msgstr "נקודת עקמומיות"
 
 #: src/model/drawings/tool.rs
 msgid "Curve"
-msgstr "Curve"
+msgstr "עקומה"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/chart/settings/overlay.rs
@@ -6312,24 +6312,24 @@ msgstr "מקורות מותאמים אישית"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Custom pattern"
-msgstr "Custom pattern"
+msgstr "תבנית מותאמת אישית"
 
 #: src/model/mcp/activity.rs
 msgid "Custom range…"
-msgstr "Custom range…"
+msgstr "טווח מותאם אישית…"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Custom · {count} change"
 msgid_plural "Custom · {count} changes"
-msgstr[0] "Custom · {count} change"
-msgstr[1] "Custom · {count} changes"
-msgstr[2] "Custom · {count} changes"
-msgstr[3] "Custom · {count} changes"
+msgstr[0] "מותאם אישית · שינוי אחד ({count})"
+msgstr[1] "מותאם אישית · שני שינויים ({count})"
+msgstr[2] "מותאם אישית · {count} שינויים"
+msgstr[3] "מותאם אישית · {count} שינויים"
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "Customize"
-msgstr "Customize"
+msgstr "התאם אישית"
 
 #: src/native_bridge.rs
 #: src/pine_studio/editor/navigation.rs
@@ -6340,24 +6340,24 @@ msgstr "גזירה"
 
 #: src/model/tab/link/mod.rs
 msgid "Cyan"
-msgstr "Cyan"
+msgstr "ציאן"
 
 #: src/model/drawings/style.rs
 #: src/model/pattern/elliott.rs
 msgid "Cycle"
-msgstr "Cycle"
+msgstr "מחזור"
 
 #: src/model/drawings/tool.rs
 msgid "Cycles"
-msgstr "Cycles"
+msgstr "מחזורים"
 
 #: src/model/drawings/tool.rs
 msgid "Cyclic lines"
-msgstr "Cyclic lines"
+msgstr "קווים מחזוריים"
 
 #: src/model/drawings/tool.rs
 msgid "Cypher pattern"
-msgstr "Cypher pattern"
+msgstr "תבנית Cypher"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "D"
@@ -6365,11 +6365,11 @@ msgstr "D"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "DEX"
-msgstr "DEX"
+msgstr "בורסה מבוזרת (DEX)"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "DEX & aggregators"
-msgstr "DEX & aggregators"
+msgstr "בורסות מבוזרות (DEX) ומאגדי נתונים"
 
 #: src/ui/settings/network/dns.rs
 msgid "DNS over HTTPS"
@@ -6377,38 +6377,38 @@ msgstr "DNS over HTTPS"
 
 #: src/ui/settings/network/dns.rs
 msgid "DNS server URL"
-msgstr "DNS server URL"
+msgstr "כתובת URL של שרת DNS"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "DRAWINGS"
-msgstr "DRAWINGS"
+msgstr "ציורים"
 
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
 msgid "Daily candles"
-msgstr "Daily candles"
+msgstr "נרות יומיים"
 
 #: src/ui/settings/appearance.rs
 msgid "Daily change"
-msgstr "Daily change"
+msgstr "שינוי יומי"
 
 #: src/model/app_theme/builtin.rs
 #: src/model/app_theme/mode.rs
 msgid "Dark"
-msgstr "Dark"
+msgstr "כהה"
 
 #: src/ui/settings/app_themes/mod.rs
 msgid "Dark appearance"
-msgstr "Dark appearance"
+msgstr "מראה כהה"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Dashboards"
-msgstr "Dashboards"
+msgstr "לוחות מחוונים"
 
 #: src/model/labels.rs
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Dashed"
-msgstr "Dashed"
+msgstr "מקווקו"
 
 #: src/ui/settings/metatrader.rs
 msgid "Data"
@@ -6416,24 +6416,24 @@ msgstr "נתונים"
 
 #: src/ui/chart/card/header.rs
 msgid "Data is delayed"
-msgstr "Data is delayed"
+msgstr "הנתונים מושהים"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Data your own programs send to DegenView."
-msgstr "Data your own programs send to DegenView."
+msgstr "נתונים שהתוכנות שלך שולחות אל DegenView."
 
 #: src/ui/settings/data_sources/kinds.rs
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Database"
-msgstr "Database"
+msgstr "מסד נתונים"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Database file"
-msgstr "Database file"
+msgstr "קובץ מסד הנתונים"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Database name"
-msgstr "Database name"
+msgstr "שם מסד הנתונים"
 
 #: src/ui/chart/settings/appearance.rs
 #: src/ui/portfolio/asset_detail.rs
@@ -6444,76 +6444,76 @@ msgstr "תאריך"
 
 #: src/ui/replay/bar.rs
 msgid "Date & Time"
-msgstr "Date & Time"
+msgstr "תאריך ושעה"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Date & time"
-msgstr "Date & time"
+msgstr "תאריך ושעה"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Date (UTC)"
-msgstr "Date (UTC)"
+msgstr "תאריך (UTC)"
 
 #: src/model/drawings/tool.rs
 msgid "Date and price range"
-msgstr "Date and price range"
+msgstr "טווח תאריכים ומחירים"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Date and time"
-msgstr "Date and time"
+msgstr "תאריך ושעה"
 
 #: src/ui/kit/date_picker.rs
 msgid "Date and time, {label}"
-msgstr "Date and time, {label}"
+msgstr "תאריך ושעה, {label}"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Date format"
-msgstr "Date format"
+msgstr "תבנית תאריך"
 
 #: src/model/drawings/tool.rs
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Date range"
-msgstr "Date range"
+msgstr "טווח תאריכים"
 
 #: src/model/session_stats/mod.rs
 msgid "Day closes up"
-msgstr "Day closes up"
+msgstr "היום הסתיים בעלייה"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Day of week on labels"
-msgstr "Day of week on labels"
+msgstr "הצג את יום השבוע בתוויות"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Days"
-msgstr "Days"
+msgstr "ימים"
 
 #: src/ui/kit/timeframe_picker/grid.rs
 msgid "Days and up"
-msgstr "Days and up"
+msgstr "ימים ומעלה"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Days counted"
-msgstr "Days counted"
+msgstr "מספר הימים שנספרו"
 
 #: src/model/labels.rs
 msgid "Days go from 1 to {max}"
-msgstr "Days go from 1 to {max}"
+msgstr "מספר הימים נע בין 1 ל־{max}"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Days it happened"
-msgstr "Days it happened"
+msgstr "הימים שבהם זה התרחש"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Days start at midnight in"
-msgstr "Days start at midnight in"
+msgstr "הימים מתחילים בחצות לפי אזור הזמן"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Debt to assets"
-msgstr "Debt to assets"
+msgstr "יחס חוב לנכסים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Debt to equity"
-msgstr "Debt to equity"
+msgstr "יחס חוב להון עצמי"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Debugger"
@@ -6521,36 +6521,36 @@ msgstr "מנפה שגיאות"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Decimal comma"
-msgstr "Decimal comma"
+msgstr "פסיק עשרוני"
 
 #: src/ui/chart/settings/appearance.rs
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Decimal places"
-msgstr "Decimal places"
+msgstr "ספרות אחרי הנקודה העשרונית"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Decimal places must be a whole number."
-msgstr "Decimal places must be a whole number."
+msgstr "מספר הספרות אחרי הנקודה העשרונית חייב להיות מספר שלם."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Decimal places of a ratio."
-msgstr "Decimal places of a ratio."
+msgstr "מספר הספרות אחרי הנקודה העשרונית של היחס."
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Declaration date"
-msgstr "Declaration date"
+msgstr "תאריך ההכרזה"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Declare one in the script with input.int(), input.bool() and friends."
-msgstr "Declare one in the script with input.int(), input.bool() and friends."
+msgstr "הגדר אחד כזה בסקריפט באמצעות input.int(),‏ input.bool() ופונקציות דומות."
 
 #: src/model/mcp/activity.rs
 msgid "Declined"
-msgstr "Declined"
+msgstr "נדחה"
 
 #: src/ui/trade/fields.rs
 msgid "Decrease"
-msgstr "Decrease"
+msgstr "הפחת"
 
 #: src/model/editor_theme/typography.rs
 msgid "Default"
@@ -6558,79 +6558,79 @@ msgstr "ברירת מחדל"
 
 #: src/ui/doji/engine.rs
 msgid "Default model"
-msgstr "Default model"
+msgstr "מודל ברירת מחדל"
 
 #: src/model/editor_theme/roles.rs
 msgid "Default text"
-msgstr "Default text"
+msgstr "טקסט ברירת מחדל"
 
 #: src/native_bridge.rs
 msgid "DegenView Documentation"
-msgstr "DegenView Documentation"
+msgstr "התיעוד של DegenView"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "DegenView Snapshots on GitHub"
-msgstr "DegenView Snapshots on GitHub"
+msgstr "תמונות מצב של DegenView ב־GitHub"
 
 #: src/ui/settings/snapshots.rs
 msgid "DegenView asks before the first upload to a host, and never uploads on its own."
-msgstr "DegenView asks before the first upload to a host, and never uploads on its own."
+msgstr "DegenView מבקשת אישור לפני ההעלאה הראשונה לשרת, ולעולם אינה מעלה נתונים מיוזמתה."
 
 #: src/ui/settings/storage.rs
 msgid "DegenView could not find a folder to cache in, so nothing is saved between launches."
-msgstr "DegenView could not find a folder to cache in, so nothing is saved between launches."
+msgstr "DegenView לא הצליחה למצוא תיקייה לשמירת מטמון, ולכן דבר לא נשמר בין הפעלות."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "DegenView could not start the sign-in on this computer."
-msgstr "DegenView could not start the sign-in on this computer."
+msgstr "DegenView לא הצליחה להתחיל את תהליך ההתחברות במחשב הזה."
 
 #: src/app/window.rs
 msgid "DegenView couldn’t save which tabs are open, so they may not reopen after a restart. It keeps trying in the background."
-msgstr "DegenView couldn’t save which tabs are open, so they may not reopen after a restart. It keeps trying in the background."
+msgstr "DegenView לא הצליחה לשמור אילו לשוניות פתוחות, ולכן ייתכן שהן לא ייפתחו מחדש לאחר הפעלה מחדש. התוכנה ממשיכה לנסות ברקע."
 
 #: src/service/update/install/mod.rs
 msgid "DegenView is missing from {target} and the previous version is in {old}. Move it back, then try the update again."
-msgstr "DegenView is missing from {target} and the previous version is in {old}. Move it back, then try the update again."
+msgstr "DegenView חסרה במיקום {target}, והגרסה הקודמת נמצאת ב־{old}. החזר אותה למקומה ולאחר מכן נסה לעדכן שוב."
 
 #: src/ui/settings/sync.rs
 msgid "DegenView is not allowed to use iCloud"
-msgstr "DegenView is not allowed to use iCloud"
+msgstr "ל־DegenView אין הרשאה להשתמש ב־iCloud"
 
 #: src/service/update/install/app_bundle.rs
 msgid "DegenView is not running from an app bundle."
-msgstr "DegenView is not running from an app bundle."
+msgstr "DegenView אינה פועלת מתוך חבילת יישום."
 
 #: src/ui/settings/about.rs
 msgid "DegenView is up to date"
-msgstr "DegenView is up to date"
+msgstr "DegenView מעודכנת לגרסה האחרונה"
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "DegenView mark"
-msgstr "DegenView mark"
+msgstr "סמל DegenView"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "DegenView never sees your Alpaca password."
-msgstr "DegenView never sees your Alpaca password."
+msgstr "DegenView לעולם אינה נחשפת לסיסמת Alpaca שלך."
 
 #: src/native_bridge.rs
 msgid "DegenView on GitHub"
-msgstr "DegenView on GitHub"
+msgstr "DegenView ב־GitHub"
 
 #: src/ui/settings/broker_words.rs
 msgid "DegenView only reads the demo account. The same key also reaches your real account and may trade there, so restrict it to your IP address and keep it private."
-msgstr "DegenView only reads the demo account. The same key also reaches your real account and may trade there, so restrict it to your IP address and keep it private."
+msgstr "DegenView קוראת נתונים מחשבון ההדגמה בלבד. אותו מפתח מאפשר גישה גם לחשבון האמיתי שלך ועלול לאפשר מסחר בו, לכן הגבל אותו לכתובת ה־IP שלך ושמור עליו בסוד."
 
 #: src/ui/settings/broker_words.rs
 msgid "DegenView only reads this account. Withdrawal and transfer permissions are never needed."
-msgstr "DegenView only reads this account. Withdrawal and transfer permissions are never needed."
+msgstr "DegenView קוראת נתונים מהחשבון הזה בלבד. אין צורך בהרשאות משיכה או העברת כספים."
 
 #: src/ui/setup/words.rs
 msgid "DegenView reads TradingView’s data only when you choose to import."
-msgstr "DegenView reads TradingView’s data only when you choose to import."
+msgstr "DegenView קוראת נתונים מ־TradingView רק כאשר אתה בוחר לייבא אותם."
 
 #: src/ui/settings/sec_edgar.rs
 msgid "DegenView sends this to sec.gov with each request, and nowhere else."
-msgstr "DegenView sends this to sec.gov with each request, and nowhere else."
+msgstr "DegenView שולחת את המידע הזה אל sec.gov בכל בקשה, ולא לשום יעד אחר."
 
 #: src/model/webhook/policy.rs
 msgid "DegenView sets this header itself."
@@ -28834,7 +28834,7 @@ msgstr "log"
 #: src/ui/broker/positions.rs
 msgctxt "margin mode"
 msgid "Cross"
-msgstr "Cross"
+msgstr "צלב"
 
 #: src/ui/broker/positions.rs
 msgctxt "margin mode"
