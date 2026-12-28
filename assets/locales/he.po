@@ -23121,7 +23121,7 @@ msgstr "Try Again…"
 #: src/ui/trade/order_sheet/status.rs
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Try again"
-msgstr "Try again"
+msgstr "נסה שוב"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Tune a script without editing it"
