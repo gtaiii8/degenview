@@ -4286,59 +4286,59 @@ msgstr "בחר את המראה של עורך Pine Script שלך."
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Choose portfolio"
-msgstr "Choose portfolio"
+msgstr "בחר תיק השקעות"
 
 #: src/ui/settings/window.rs
 msgid "Choose the AI behind Doji, with your Claude subscription or your own key, and what it may do on its own."
-msgstr "Choose the AI behind Doji, with your Claude subscription or your own key, and what it may do on its own."
+msgstr "בחר את מנוע הבינה המלאכותית שמפעיל את Doji — באמצעות מינוי Claude שלך או מפתח משלך — וקבע אילו פעולות הוא רשאי לבצע בעצמו."
 
 #: src/ui/settings/broker_words.rs
 msgid "Choose the ECDSA signature algorithm if you are offered one."
-msgstr "Choose the ECDSA signature algorithm if you are offered one."
+msgstr "בחר באלגוריתם חתימה ECDSA אם הוא מוצע לך."
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Choose the asset this transaction is for."
-msgstr "Choose the asset this transaction is for."
+msgstr "בחר את הנכס שאליו שייכת העסקה הזו."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Choose the column for {role}."
-msgstr "Choose the column for {role}."
+msgstr "בחר את העמודה עבור {role}."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Choose the column with the time."
-msgstr "Choose the column with the time."
+msgstr "בחר את העמודה שמכילה את השעה."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Choose the database file."
-msgstr "Choose the database file."
+msgstr "בחר את קובץ מסד הנתונים."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Choose the length of one candle."
-msgstr "Choose the length of one candle."
+msgstr "בחר את משך הזמן של נר אחד."
 
 #: src/pine_studio/bar.rs
 msgid "Choose the market to test on"
-msgstr "Choose the market to test on"
+msgstr "בחר את השוק שעליו תתבצע הבדיקה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Choose the model"
-msgstr "Choose the model"
+msgstr "בחר את המודל"
 
 #: src/workspace/watchlist.rs
 msgid "Choose watchlist symbols"
-msgstr "Choose watchlist symbols"
+msgstr "בחר סמלים לרשימת המעקב"
 
 #: src/ui/replay/bar.rs
 msgid "Choose where the replay starts"
-msgstr "Choose where the replay starts"
+msgstr "בחר היכן תתחיל ההפעלה החוזרת"
 
 #: src/ui/webhook/picker.rs
 msgid "Choose where to post."
-msgstr "Choose where to post."
+msgstr "בחר לאן לפרסם."
 
 #: src/ui/trade/connect_list.rs
 msgid "Choose where to trade"
-msgstr "Choose where to trade"
+msgstr "בחר היכן לסחור"
 
 #: src/model/drawings/style.rs
 #: src/model/drawings/tool.rs
@@ -4347,7 +4347,7 @@ msgstr "עיגול"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Claims & benefits"
-msgstr "Claims & benefits"
+msgstr "תביעות והטבות"
 
 #: src/pine_studio/ai/host.rs
 #: src/pine_studio/ai/panel.rs
@@ -4357,39 +4357,39 @@ msgstr "Claude Code"
 
 #: src/ui/settings/ai.rs
 msgid "Claude Code cannot be run here."
-msgstr "Claude Code cannot be run here."
+msgstr "לא ניתן להפעיל כאן את Claude Code."
 
 #: src/ui/doji/transcript.rs
 msgid "Claude Code cannot be used from this build."
-msgstr "Claude Code cannot be used from this build."
+msgstr "לא ניתן להשתמש ב־Claude Code בגרסה הזו."
 
 #: src/ui/settings/ai.rs
 msgid "Claude Code is installed but not signed in. Run `claude auth login` in Terminal, then check again."
-msgstr "Claude Code is installed but not signed in. Run `claude auth login` in Terminal, then check again."
+msgstr "Claude Code מותקן אך לא מחובר. הרץ `claude auth login` ב־Terminal ולאחר מכן בדוק שוב."
 
 #: src/ui/doji/transcript.rs
 msgid "Claude Code is not set to use your Claude subscription."
-msgstr "Claude Code is not set to use your Claude subscription."
+msgstr "Claude Code אינו מוגדר להשתמש במינוי Claude שלך."
 
 #: src/ui/doji/transcript.rs
 msgid "Claude Code was not found on this computer."
-msgstr "Claude Code was not found on this computer."
+msgstr "Claude Code לא נמצא במחשב הזה."
 
 #: src/ui/settings/ai.rs
 msgid "Claude Code was not found. Install it, run `claude auth login`, then check again."
-msgstr "Claude Code was not found. Install it, run `claude auth login`, then check again."
+msgstr "Claude Code לא נמצא. התקן אותו, הרץ `claude auth login` ולאחר מכן בדוק שוב."
 
 #: src/ui/settings/ai.rs
 msgid "Claude Code {version} is installed and signed in ({path})."
-msgstr "Claude Code {version} is installed and signed in ({path})."
+msgstr "Claude Code בגרסה {version} מותקן ומחובר ({path})."
 
 #: src/ui/settings/ai.rs
 msgid "Claude Code {version} is too old. Run `claude update`, then check again."
-msgstr "Claude Code {version} is too old. Run `claude update`, then check again."
+msgstr "גרסת Claude Code‏ {version} ישנה מדי. הרץ `claude update` ולאחר מכן בדוק שוב."
 
 #: src/ui/settings/ai.rs
 msgid "Claude subscription"
-msgstr "Claude subscription"
+msgstr "מינוי Claude"
 
 #: src/ui/chart/picker_kit/widgets.rs
 #: src/ui/chart/session_stats_view/mod.rs
@@ -4401,169 +4401,169 @@ msgstr "ניקוי"
 
 #: src/ui/settings/storage.rs
 msgid "Clear Cache"
-msgstr "Clear Cache"
+msgstr "נקה מטמון"
 
 #: src/ui/settings/storage.rs
 msgid "Clear Cache…"
-msgstr "Clear Cache…"
+msgstr "נקה מטמון…"
 
 #: src/ui/watchlist/sidebar/content.rs
 msgid "Clear Filter"
-msgstr "Clear Filter"
+msgstr "נקה מסנן"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Clear Filters"
-msgstr "Clear Filters"
+msgstr "נקה מסננים"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Clear Flag"
-msgstr "Clear Flag"
+msgstr "נקה דגל"
 
 #: src/ui/alert/center.rs
 msgid "Clear History"
-msgstr "Clear History"
+msgstr "נקה היסטוריה"
 
 #: src/ui/mcp/activity.rs
 msgid "Clear Log"
-msgstr "Clear Log"
+msgstr "נקה יומן"
 
 #: src/ui/alert/center.rs
 msgid "Clear all trigger history?"
-msgstr "Clear all trigger history?"
+msgstr "לנקות את כל היסטוריית ההפעלות?"
 
 #: src/ui/settings/storage.rs
 msgid "Clear cache"
-msgstr "Clear cache"
+msgstr "נקה מטמון"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Clear conditions"
-msgstr "Clear conditions"
+msgstr "נקה תנאים"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Clear data"
-msgstr "Clear data"
+msgstr "נקה נתונים"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Clear data…"
-msgstr "Clear data…"
+msgstr "נקה נתונים…"
 
 #: src/pine_studio/debug/panel/widgets.rs
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Clear filter"
-msgstr "Clear filter"
+msgstr "נקה מסנן"
 
 #: src/ui/mcp/activity.rs
 #: src/ui/pine/logs_view/mod.rs
 msgid "Clear filters"
-msgstr "Clear filters"
+msgstr "נקה מסננים"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Clear logs"
-msgstr "Clear logs"
+msgstr "נקה יומנים"
 
 #: src/ui/settings/ai.rs
 msgid "Clear saved conversations"
-msgstr "Clear saved conversations"
+msgstr "נקה שיחות שמורות"
 
 #: src/ui/kit/field.rs
 #: src/ui/kit/search_box.rs
 #: src/ui/pine/logs_view/mod.rs
 msgid "Clear search"
-msgstr "Clear search"
+msgstr "נקה חיפוש"
 
 #: src/ui/settings/storage.rs
 msgid "Clear the cache?"
-msgstr "Clear the cache?"
+msgstr "לנקות את המטמון?"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Clear the console"
-msgstr "Clear the console"
+msgstr "נקה את המסוף"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Clear the data of {name}?"
-msgstr "Clear the data of {name}?"
+msgstr "לנקות את הנתונים של {name}?"
 
 #: src/ui/mcp/activity.rs
 msgid "Clear the whole log?"
-msgstr "Clear the whole log?"
+msgstr "לנקות את כל היומן?"
 
 #: src/ui/mcp/activity.rs
 msgid "Cleared"
-msgstr "Cleared"
+msgstr "נוקה"
 
 #: src/ui/settings/storage.rs
 msgid "Cleared {size}, but {count} item could not be removed."
 msgid_plural "Cleared {size}, but {count} items could not be removed."
-msgstr[0] "Cleared {size}, but {count} item could not be removed."
-msgstr[1] "Cleared {size}, but {count} items could not be removed."
-msgstr[2] "Cleared {size}, but {count} items could not be removed."
-msgstr[3] "Cleared {size}, but {count} items could not be removed."
+msgstr[0] "נוקה נפח של {size}, אך פריט אחד ({count}) לא ניתן להסיר."
+msgstr[1] "נוקה נפח של {size}, אך שני פריטים ({count}) לא ניתן להסיר."
+msgstr[2] "נוקה נפח של {size}, אך {count} פריטים לא ניתן להסיר."
+msgstr[3] "נוקה נפח של {size}, אך {count} פריטים לא ניתן להסיר."
 
 #: src/ui/settings/storage.rs
 msgid "Cleared {size}."
-msgstr "Cleared {size}."
+msgstr "נוקה נפח של {size}."
 
 #: src/ui/settings/storage.rs
 msgid "Clearing…"
-msgstr "Clearing…"
+msgstr "מנקה…"
 
 #: src/ui/mcp/activity.rs
 msgid "Clear…"
-msgstr "Clear…"
+msgstr "נקה…"
 
 #: src/ui/replay/bar.rs
 msgid "Click a candle"
-msgstr "Click a candle"
+msgstr "לחץ על נר"
 
 #: src/ui/replay/bar.rs
 msgid "Click a candle on a chart to start the replay there"
-msgstr "Click a candle on a chart to start the replay there"
+msgstr "לחץ על נר בגרף כדי להתחיל ממנו את ההפעלה החוזרת"
 
 #: src/ui/replay/bar.rs
 msgid "Click a candle on a chart to start the replay there (Esc cancels)"
-msgstr "Click a candle on a chart to start the replay there (Esc cancels)"
+msgstr "לחץ על נר בגרף כדי להתחיל ממנו את ההפעלה החוזרת (Esc לביטול)"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Click a candle on the preview chart to stop at its bar"
-msgstr "Click a candle on the preview chart to stop at its bar"
+msgstr "לחץ על נר בגרף התצוגה המקדימה כדי לעצור בנר שלו"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Click a candle on the preview chart, or press Esc to cancel"
-msgstr "Click a candle on the preview chart, or press Esc to cancel"
+msgstr "לחץ על נר בגרף התצוגה המקדימה, או הקש Esc כדי לבטל"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Click a candle…"
-msgstr "Click a candle…"
+msgstr "לחץ על נר…"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Click a line number to stop there, or press the breakpoint key on the caret's line."
-msgstr "Click a line number to stop there, or press the breakpoint key on the caret's line."
+msgstr "לחץ על מספר שורה כדי לעצור בה, או הקש על מקש נקודת העצירה בשורה שבה נמצא הסמן."
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Click a row to go to its line."
-msgstr "Click a row to go to its line."
+msgstr "לחץ על שורה כדי לעבור לשורת הקוד שלה."
 
 #: src/ui/alert/center.rs
 msgid "Click the bell on a chart to alert on a price."
-msgstr "Click the bell on a chart to alert on a price."
+msgstr "לחץ על סמל הפעמון בגרף כדי ליצור התראת מחיר."
 
 #: src/ui/chart/card/points/pick.rs
 msgid "Click the price chart above"
-msgstr "Click the price chart above"
+msgstr "לחץ על גרף המחירים שלמעלה"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Click the swatch to change it. The picker takes #RRGGBB, #RRGGBBAA, RGB values and system colors."
-msgstr "Click the swatch to change it. The picker takes #RRGGBB, #RRGGBBAA, RGB values and system colors."
+msgstr "לחץ על דוגמת הצבע כדי לשנות אותו. בוחר הצבעים תומך בפורמטים ‎#RRGGBB ו־‎#RRGGBBAA, בערכי RGB ובצבעי מערכת."
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Client name, e.g. Claude Desktop"
-msgstr "Client name, e.g. Claude Desktop"
+msgstr "שם הלקוח, לדוגמה Claude Desktop"
 
 #: src/ui/mcp/activity.rs
 msgid "Client: {name} ({id})"
-msgstr "Client: {name} ({id})"
+msgstr "לקוח: {name} ({id})"
 
 #: src/ui/settings/mcp/clients.rs
 msgid "Clients"
@@ -4571,11 +4571,11 @@ msgstr "לקוחות"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Clients with write access will delete alerts, charts, drawings, watchlists and saved scripts, and place paper orders, without asking you first. The activity log still records every call."
-msgstr "Clients with write access will delete alerts, charts, drawings, watchlists and saved scripts, and place paper orders, without asking you first. The activity log still records every call."
+msgstr "לקוחות בעלי הרשאת כתיבה יוכלו למחוק התראות, גרפים, ציורים, רשימות מעקב וסקריפטים שמורים, וכן לשלוח הוראות מסחר מדומות, ללא בקשת אישור ממך. יומן הפעילות עדיין יתעד כל קריאה."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Clock resolution"
-msgstr "Clock resolution"
+msgstr "רזולוציית השעון"
 
 #: src/pine_studio/editor/diff_view.rs
 #: src/pine_studio/editor/find.rs
@@ -4594,19 +4594,19 @@ msgstr "סגירה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Close (Esc)"
-msgstr "Close (Esc)"
+msgstr "סגור (Esc)"
 
 #: src/ui/paper/header.rs
 msgid "Close All"
-msgstr "Close All"
+msgstr "סגור הכול"
 
 #: src/ui/doji/body.rs
 msgid "Close Doji"
-msgstr "Close Doji"
+msgstr "סגור את Doji"
 
 #: src/ui/window/tab_bar/menu.rs
 msgid "Close Other Tabs"
-msgstr "Close Other Tabs"
+msgstr "סגור לשוניות אחרות"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Close Pine logs"
@@ -5329,205 +5329,205 @@ msgstr "העתק מקור"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Copy Original Lines"
-msgstr "Copy Original Lines"
+msgstr "העתק את השורות המקוריות"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Copy Qualified Symbol"
-msgstr "Copy Qualified Symbol"
+msgstr "העתק סמל מלא"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Copy Symbol"
-msgstr "Copy Symbol"
+msgstr "העתק סמל"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/debug/panel/tree.rs
 msgid "Copy Value"
-msgstr "Copy Value"
+msgstr "העתק ערך"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Copy all problems"
-msgstr "Copy all problems"
+msgstr "העתק את כל הבעיות"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Copy as Text"
-msgstr "Copy as Text"
+msgstr "העתק כטקסט"
 
 #: src/ui/settings/api_keys.rs
 msgid "Copy both values here."
-msgstr "Copy both values here."
+msgstr "העתק לכאן את שני הערכים."
 
 #: src/ui/settings/about.rs
 msgid "Copy build info"
-msgstr "Copy build info"
+msgstr "העתק פרטי בנייה"
 
 #: src/ui/kit/markdown_view.rs
 msgid "Copy code"
-msgstr "Copy code"
+msgstr "העתק קוד"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Copy commands"
-msgstr "Copy commands"
+msgstr "העתק פקודות"
 
 #: src/ui/kit/error_notice.rs
 msgid "Copy details"
-msgstr "Copy details"
+msgstr "העתק פרטים"
 
 #: src/model/chart/snapshot/mod.rs
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/snapshot_studio/window/footer.rs
 #: src/ui/snapshot_studio/window/tests.rs
 msgid "Copy image"
-msgstr "Copy image"
+msgstr "העתק תמונה"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Copy it now. It is not stored and cannot be shown again."
-msgstr "Copy it now. It is not stored and cannot be shown again."
+msgstr "העתק אותו עכשיו. הוא אינו נשמר ולא ניתן יהיה להציג אותו שוב."
 
 #: src/model/chart/snapshot/mod.rs
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/content.rs
 msgid "Copy link"
-msgstr "Copy link"
+msgstr "העתק קישור"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/ui/pine/logs_view/mod.rs
 msgid "Copy message"
-msgstr "Copy message"
+msgstr "העתק הודעה"
 
 #: src/model/chart/context/mod.rs
 msgid "Copy price"
-msgstr "Copy price"
+msgstr "העתק מחיר"
 
 #: src/model/chart/context/mod.rs
 msgid "Copy price {price}"
-msgstr "Copy price {price}"
+msgstr "העתק מחיר {price}"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Copy problem"
-msgstr "Copy problem"
+msgstr "העתק בעיה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Copy reply"
-msgstr "Copy reply"
+msgstr "העתק תשובה"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Copy style"
-msgstr "Copy style"
+msgstr "העתק סגנון"
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the API key Robinhood shows you."
-msgstr "Copy the API key Robinhood shows you."
+msgstr "העתק את מפתח ה־API ש־Robinhood מציגה לך."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the API key and the API secret now. Bitvavo shows the secret only once."
-msgstr "Copy the API key and the API secret now. Bitvavo shows the secret only once."
+msgstr "העתק עכשיו את מפתח ה־API ואת המפתח הסודי. Bitvavo מציגה את המפתח הסודי פעם אחת בלבד."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the API key and the private key (shown once) into the fields below."
-msgstr "Copy the API key and the private key (shown once) into the fields below."
+msgstr "העתק את מפתח ה־API ואת המפתח הפרטי (שמוצג פעם אחת בלבד) לשדות שלמטה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the API key and the secret key (shown once) into the fields below."
-msgstr "Copy the API key and the secret key (shown once) into the fields below."
+msgstr "העתק את מפתח ה־API ואת המפתח הסודי (שמוצג פעם אחת בלבד) לשדות שלמטה."
 
 #: src/ui/settings/api_keys.rs
 msgid "Copy the API key from the developer dashboard."
-msgstr "Copy the API key from the developer dashboard."
+msgstr "העתק את מפתח ה־API מלוח הבקרה למפתחים."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the API key, the secret key (shown once) and the passphrase into the fields below."
-msgstr "Copy the API key, the secret key (shown once) and the passphrase into the fields below."
+msgstr "העתק את מפתח ה־API, את המפתח הסודי (שמוצג פעם אחת בלבד) ואת משפט הסיסמה לשדות שלמטה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the API key, the secret key (shown once) and your passphrase into the fields below."
-msgstr "Copy the API key, the secret key (shown once) and your passphrase into the fields below."
+msgstr "העתק את מפתח ה־API, את המפתח הסודי (שמוצג פעם אחת בלבד) ואת משפט הסיסמה שלך לשדות שלמטה."
 
 #: src/ui/settings/api_keys.rs
 msgid "Copy the account ID and the token here."
-msgstr "Copy the account ID and the token here."
+msgstr "העתק לכאן את מזהה החשבון ואת האסימון."
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Copy the answer"
-msgstr "Copy the answer"
+msgstr "העתק את התשובה"
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the key Bitpanda shows you, once, and paste it below."
-msgstr "Copy the key Bitpanda shows you, once, and paste it below."
+msgstr "העתק את המפתח ש־Bitpanda מציגה לך פעם אחת בלבד והדבק אותו למטה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the key ID and the secret now. Alpaca shows the secret only once."
-msgstr "Copy the key ID and the secret now. Alpaca shows the secret only once."
+msgstr "העתק עכשיו את מזהה המפתח ואת המפתח הסודי. Alpaca מציגה את המפתח הסודי פעם אחת בלבד."
 
 #: src/ui/settings/broker_words.rs
 msgid "Copy the key name and the private key (shown once) into the fields below."
-msgstr "Copy the key name and the private key (shown once) into the fields below."
+msgstr "העתק את שם המפתח ואת המפתח הפרטי (שמוצג פעם אחת בלבד) לשדות שלמטה."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Copy the token now. DegenView does not keep it and cannot show it again."
-msgstr "Copy the token now. DegenView does not keep it and cannot show it again."
+msgstr "העתק את האסימון עכשיו. DegenView אינה שומרת אותו ולא תוכל להציג אותו שוב."
 
 #: src/ui/settings/about.rs
 msgid "Copy the version and build date for a bug report"
-msgstr "Copy the version and build date for a bug report"
+msgstr "העתק את הגרסה ואת תאריך הבנייה לצורך דיווח על תקלה"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Copy token"
-msgstr "Copy token"
+msgstr "העתק אסימון"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Copy with time"
-msgstr "Copy with time"
+msgstr "העתק עם שעה"
 
 #: src/ui/settings/about.rs
 msgid "Copyright © 2026 Nico Oelgart. Licensed under GPL-3.0-only."
-msgstr "Copyright © 2026 Nico Oelgart. Licensed under GPL-3.0-only."
+msgstr "זכויות יוצרים © 2026 Nico Oelgart. מופץ ברישיון GPL-3.0-only."
 
 #: src/ui/portfolio/empty.rs
 #: src/ui/portfolio/overview/summary.rs
 #: src/ui/portfolio/statistics/mod.rs
 msgid "Cost Basis"
-msgstr "Cost Basis"
+msgstr "עלות רכישה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Cost basis, profit and fees are worked out for you."
-msgstr "Cost basis, profit and fees are worked out for you."
+msgstr "עלות הרכישה, הרווח והעמלות מחושבים עבורך."
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cost of goods sold"
-msgstr "Cost of goods sold"
+msgstr "עלות המכר"
 
 #: src/host/sync/mod.rs
 msgid "Could not act on that choice: {error}"
-msgstr "Could not act on that choice: {error}"
+msgstr "לא ניתן לבצע את הפעולה שנבחרה: {error}"
 
 #: src/host/custom/mod.rs
 msgid "Could not change the data sources: {error}"
-msgstr "Could not change the data sources: {error}"
+msgstr "לא ניתן לשנות את מקורות הנתונים: {error}"
 
 #: src/host/mcp/mod.rs
 msgid "Could not clear the activity log"
-msgstr "Could not clear the activity log"
+msgstr "לא ניתן לנקות את יומן הפעילות"
 
 #: src/host/settings/forms.rs
 msgid "Could not clear them: {error}"
-msgstr "Could not clear them: {error}"
+msgstr "לא ניתן לנקות אותם: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not clear {path}: {error}"
-msgstr "Could not clear {path}: {error}"
+msgstr "לא ניתן לנקות את {path}: ‏{error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not combine this Mac's data with iCloud's: {error}"
-msgstr "Could not combine this Mac's data with iCloud's: {error}"
+msgstr "לא ניתן לשלב את הנתונים ממחשב Mac זה עם הנתונים שב־iCloud: ‏{error}"
 
 #: src/service/update/check.rs
 msgid "Could not compare version {current}."
-msgstr "Could not compare version {current}."
+msgstr "לא ניתן להשוות לגרסה {current}."
 
 #: src/mcp/transport/tls.rs
 msgid "Could not configure TLS: {error}"
-msgstr "Could not configure TLS: {error}"
+msgstr "לא ניתן להגדיר TLS: ‏{error}"
 
 #: src/mcp/mod.rs
 msgid "Could not configure the listener: {error}"
