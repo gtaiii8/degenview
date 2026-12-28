@@ -9848,7 +9848,7 @@ msgstr "הסתרת קבוצת כפתורים מסתירה את הכפתורים 
 #: src/ui/portfolio/statistics/range.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "High"
-msgstr "גבוה"
+msgstr "שיא"
 
 #: src/ui/calendar/mod.rs
 msgid "High importance"
@@ -11090,7 +11090,7 @@ msgstr "תאריך התשלום האחרון"
 #: src/model/watchlist/mod.rs
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Last price"
-msgstr "המחיר האחרון"
+msgstr "מחיר אחרון"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/canvas.rs
@@ -11982,7 +11982,7 @@ msgstr "גודל Lot"
 #: src/ui/portfolio/statistics/range.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Low"
-msgstr "נמוך"
+msgstr "שפל"
 
 #: src/ui/calendar/mod.rs
 msgid "Low importance"
@@ -14481,7 +14481,7 @@ msgstr "Opacity percent"
 #: src/ui/settings/data_sources/words.rs
 #: src/ui/tradingview/done.rs
 msgid "Open"
-msgstr "פתח"
+msgstr "פתיחה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Open 24/5"
@@ -18473,7 +18473,7 @@ msgstr "Sections group symbols under a heading."
 
 #: src/model/drawings/tool.rs
 msgid "Sector"
-msgstr "Sector"
+msgstr "מגזר"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Security"
@@ -29038,7 +29038,7 @@ msgstr "בוצע"
 #: src/trading/paper/backend.rs
 msgctxt "order status"
 msgid "Open"
-msgstr "פתח"
+msgstr "פתיחה"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
@@ -29158,7 +29158,7 @@ msgstr "חינם"
 #: src/model/labels.rs
 msgctxt "price"
 msgid "Open"
-msgstr "פתח"
+msgstr "פתיחה"
 
 #: src/model/paper/note.rs
 msgctxt "price a fill used"
