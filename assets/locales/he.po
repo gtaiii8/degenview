@@ -441,323 +441,323 @@ msgstr "עותק שנשמר בתוך הציור; שינויים מאוחרים �
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "A date, used for {placeholder} and time windows. Later reads start at the newest data."
-msgstr "A date, used for {placeholder} and time windows. Later reads start at the newest data."
+msgstr "תאריך המשמש עבור {placeholder} וחלונות זמן. קריאות מאוחרות יותר מתחילות מהנתונים העדכניים ביותר."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "A date, used for {placeholder} until there is data."
-msgstr "A date, used for {placeholder} until there is data."
+msgstr "תאריך המשמש עבור {placeholder} עד שיהיו נתונים זמינים."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is a UTC date: the Colombian exchange trades from 09:30 to 16:00 in New York time."
-msgstr "A day is a UTC date: the Colombian exchange trades from 09:30 to 16:00 in New York time."
+msgstr "יום מוגדר כתאריך UTC: הבורסה הקולומביאנית נסחרת בין 09:30 ל־16:00 לפי שעון ניו יורק."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is a UTC date: the Saudi Exchange trades from 10:00 to 15:00 in Riyadh."
-msgstr "A day is a UTC date: the Saudi Exchange trades from 10:00 to 15:00 in Riyadh."
+msgstr "יום מוגדר כתאריך UTC: הבורסה הסעודית נסחרת בין 10:00 ל־15:00 לפי שעון ריאד."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is a UTC date: this exchange trades from 09:00 to 17:30 in Central European time."
-msgstr "A day is a UTC date: this exchange trades from 09:00 to 17:30 in Central European time."
+msgstr "יום מוגדר כתאריך UTC: הבורסה הזו נסחרת בין 09:00 ל־17:30 לפי שעון מרכז אירופה."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is a UTC date: this market trades round the clock."
-msgstr "A day is a UTC date: this market trades round the clock."
+msgstr "יום מוגדר כתאריך UTC: השוק הזה נסחר מסביב לשעון."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is the regular session in New York."
-msgstr "A day is the regular session in New York."
+msgstr "יום הוא סשן המסחר הרגיל בניו יורק."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is the regular session in Toronto."
-msgstr "A day is the regular session in Toronto."
+msgstr "יום הוא סשן המסחר הרגיל בטורונטו."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A day is the trading day, from 17:00 to 17:00 in New York."
-msgstr "A day is the trading day, from 17:00 to 17:00 in New York."
+msgstr "יום מסחר הוא התקופה שבין 17:00 ל־17:00 לפי שעון ניו יורק."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "A demo account works."
-msgstr "A demo account works."
+msgstr "חשבון הדגמה מתאים."
 
 #: src/service/update/install/portable_binary.rs
 msgid "A development build does not update itself."
-msgstr "A development build does not update itself."
+msgstr "גרסת פיתוח אינה מעדכנת את עצמה."
 
 #: src/service/system/entitlements.rs
 msgid "A development build must not use iCloud's Production environment."
-msgstr "A development build must not use iCloud's Production environment."
+msgstr "גרסת פיתוח אינה יכולה להשתמש בסביבת Production של iCloud."
 
 #: src/ui/settings/sync.rs
 msgid "A different Apple Account is signed in"
-msgstr "A different Apple Account is signed in"
+msgstr "מחובר חשבון Apple אחר"
 
 #: src/ui/drawing/properties/style.rs
 msgid "A dot halfway along the line."
-msgstr "A dot halfway along the line."
+msgstr "נקודה באמצע הקו."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "A drawing only: it never places an order, and what it says is hypothetical."
-msgstr "A drawing only: it never places an order, and what it says is hypothetical."
+msgstr "ציור בלבד: הוא לעולם אינו שולח הוראת מסחר, וכל מה שהוא מציג הוא היפותטי."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "A faint market name behind the candles. Off."
-msgstr "A faint market name behind the candles. Off."
+msgstr "שם שוק חלש ברקע מאחורי הנרות. כבוי."
 
 #: src/ui/setup/words.rs
 msgid "A few free keys unlock more markets and features. Every step is optional."
-msgstr "A few free keys unlock more markets and features. Every step is optional."
+msgstr "כמה מפתחות חינמיים פותחים גישה לשווקים ולתכונות נוספות. כל השלבים הם אופציונליים."
 
 #: src/ui/chart/settings/events.rs
 msgid "A flag at each important release of the economies behind the market's currencies."
-msgstr "A flag at each important release of the economies behind the market's currencies."
+msgstr "דגל בכל פרסום כלכלי חשוב של המדינות שמאחורי מטבעות השוק."
 
 #: src/model/labels.rs
 msgid "A formula can hold at most {count} market."
 msgid_plural "A formula can hold at most {count} markets."
-msgstr[0] "A formula can hold at most {count} market."
-msgstr[1] "A formula can hold at most {count} markets."
-msgstr[2] "A formula can hold at most {count} markets."
-msgstr[3] "A formula can hold at most {count} markets."
+msgstr[0] "נוסחה יכולה להכיל שוק אחד לכל היותר ({count})."
+msgstr[1] "נוסחה יכולה להכיל שני שווקים לכל היותר ({count})."
+msgstr[2] "נוסחה יכולה להכיל עד {count} שווקים."
+msgstr[3] "נוסחה יכולה להכיל עד {count} שווקים."
 
 #: src/model/labels.rs
 msgid "A formula can't hold another formula."
-msgstr "A formula can't hold another formula."
+msgstr "נוסחה אינה יכולה להכיל נוסחה אחרת."
 
 #: src/model/labels.rs
 msgid "A formula needs at least one market."
-msgstr "A formula needs at least one market."
+msgstr "נוסחה זקוקה לשוק אחד לפחות."
 
 #: src/ui/tradingview/words.rs
 msgid "A formula, not a single market"
-msgstr "A formula, not a single market"
+msgstr "נוסחה, לא שוק בודד"
 
 #: src/model/pine/bundled/mod.rs
 msgid "A fractal is a bar whose high (or low) is the highest (lowest) of the bars either side of it. Each is confirmed after those bars close, and the mark is placed back on the bar. Fractals are often used as support, resistance and stop levels."
-msgstr "A fractal is a bar whose high (or low) is the highest (lowest) of the bars either side of it. Each is confirmed after those bars close, and the mark is placed back on the bar. Fractals are often used as support, resistance and stop levels."
+msgstr "פרקטל הוא נר שהשיא (או השפל) שלו הוא הגבוה (או הנמוך) ביותר מבין הנרות שמשני צדדיו. הפרקטל מאושר לאחר שהנרות האלה נסגרים, והסימון מוצב בדיעבד על הנר עצמו. לעיתים קרובות משתמשים בפרקטלים כרמות תמיכה, התנגדות ו־Stop."
 
 #: src/model/alert/draft/mod.rs
 msgid "A fresh current price is required for percentage alerts."
-msgstr "A fresh current price is required for percentage alerts."
+msgstr "נדרש מחיר עדכני כדי ליצור התראות באחוזים."
 
 #: src/ui/settings/broker_words.rs
 msgid "A key created on the Fusion tab; shown once"
-msgstr "A key created on the Fusion tab; shown once"
+msgstr "מפתח שנוצר בלשונית Fusion; מוצג פעם אחת בלבד"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "A key in a message is only for streams."
-msgstr "A key in a message is only for streams."
+msgstr "מפתח בתוך הודעה מיועד לזרמי נתונים בלבד."
 
 #: src/ui/settings/api_keys.rs
 msgid "A key is optional"
-msgstr "A key is optional"
+msgstr "המפתח הוא אופציונלי"
 
 #: src/platform.rs
 msgid "A key is saved in Windows Credential Manager. Enter a new one to replace it."
-msgstr "A key is saved in Windows Credential Manager. Enter a new one to replace it."
+msgstr "המפתח נשמר במנהל האישורים של Windows. הזן מפתח חדש כדי להחליף אותו."
 
 #: src/platform.rs
 msgid "A key is saved in secure storage. Enter a new one to replace it."
-msgstr "A key is saved in secure storage. Enter a new one to replace it."
+msgstr "המפתח נשמר באחסון מאובטח. הזן מפתח חדש כדי להחליף אותו."
 
 #: src/platform.rs
 msgid "A key is saved in your Keychain. Enter a new one to replace it."
-msgstr "A key is saved in your Keychain. Enter a new one to replace it."
+msgstr "המפתח נשמר ב־Keychain שלך. הזן מפתח חדש כדי להחליף אותו."
 
 #: src/ui/chart/settings/overlay.rs
 msgid "A label at the end of the line with its latest value."
-msgstr "A label at the end of the line with its latest value."
+msgstr "תווית בקצה הקו המציגה את הערך העדכני שלו."
 
 #: src/model/session_stats/mod.rs
 msgid "A later bar trades above the day's first bar high. Needs the 1H timeframe."
-msgstr "A later bar trades above the day's first bar high. Needs the 1H timeframe."
+msgstr "נר מאוחר יותר נסחר מעל השיא של הנר הראשון ביום. נדרש טווח זמן של שעה (1H)."
 
 #: src/model/session_stats/mod.rs
 msgid "A later bar trades below the day's first bar low. Needs the 1H timeframe."
-msgstr "A later bar trades below the day's first bar low. Needs the 1H timeframe."
+msgstr "נר מאוחר יותר נסחר מתחת לשפל של הנר הראשון ביום. נדרש טווח זמן של שעה (1H)."
 
 #: src/model/session_stats/mod.rs
 msgid "A later bar's range touches the previous close. Only days that gapped count."
-msgstr "A later bar's range touches the previous close. Only days that gapped count."
+msgstr "טווח המחירים של נר מאוחר יותר נוגע במחיר הסגירה הקודם. נספרים רק ימים שבהם נוצר פער."
 
 #: src/ui/portfolio/empty.rs
 msgid "A ledger of every trade"
-msgstr "A ledger of every trade"
+msgstr "יומן של כל העסקאות"
 
 #: src/pine_studio/debug/host.rs
 #: src/pine_studio/profiler/host.rs
 msgid "A library exports functions; there is nothing to run."
-msgstr "A library exports functions; there is nothing to run."
+msgstr "ספרייה מייצאת פונקציות; אין מה להריץ."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "A library function: it is stepped over, not into."
-msgstr "A library function: it is stepped over, not into."
+msgstr "פונקציה של ספרייה: מדלגים מעליה בצעד, ולא נכנסים לתוכה."
 
 #: src/model/editor_theme/roles.rs
 msgid "A line between the gutter and the code. Fully transparent draws none."
-msgstr "A line between the gutter and the code. Fully transparent draws none."
+msgstr "קו בין שולי העורך לקוד. שקיפות מלאה פירושה שהקו אינו מוצג."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "A made-up run between the two points: not a forecast, and never real candles."
-msgstr "A made-up run between the two points: not a forecast, and never real candles."
+msgstr "תנועה מדומה בין שתי הנקודות: זו אינה תחזית, ולעולם לא מדובר בנרות אמיתיים."
 
 #: src/ui/doji/composer.rs
 msgid "A message takes up to {count} files."
-msgstr "A message takes up to {count} files."
+msgstr "הודעה יכולה לכלול עד {count} קבצים."
 
 #: src/model/indicators/catalog.rs
 msgid "A moving average that weights recent closes more. Choose its period from the chip on the chart (9, 20, 50, 100 or 200)."
-msgstr "A moving average that weights recent closes more. Choose its period from the chip on the chart (9, 20, 50, 100 or 200)."
+msgstr "ממוצע נע שמעניק משקל גדול יותר למחירי הסגירה האחרונים. בחר את התקופה שלו מתוך התווית בגרף (9, 20, 50, 100 או 200)."
 
 #: src/model/pine/bundled/mod.rs
 msgid "A moving average with bands set by the Average True Range, so the channel follows volatility. Closes outside the channel suggest a strong move; a flat, narrow channel suggests a range."
-msgstr "A moving average with bands set by the Average True Range, so the channel follows volatility. Closes outside the channel suggest a strong move; a flat, narrow channel suggests a range."
+msgstr "ממוצע נע עם רצועות שנקבעות לפי Average True Range ‏(ATR), כך שהערוץ מתאים את עצמו לתנודתיות. סגירות מחוץ לערוץ עשויות להעיד על תנועה חזקה; ערוץ שטוח וצר עשוי להעיד על דשדוש."
 
 #: src/model/mcp/mod.rs
 msgid "A multicast address cannot be listened on"
-msgstr "A multicast address cannot be listened on"
+msgstr "לא ניתן להאזין לכתובת Multicast"
 
 #: src/pine_studio/editor/symbols.rs
 msgid "A name is letters, digits and underscores, and does not start with a digit."
-msgstr "A name is letters, digits and underscores, and does not start with a digit."
+msgstr "שם יכול להכיל אותיות, ספרות וקווים תחתונים בלבד, ואסור לו להתחיל בספרה."
 
 #: src/model/alert/draft/mod.rs
 msgid "A percentage alert has nothing to count from while the value is zero."
-msgstr "A percentage alert has nothing to count from while the value is zero."
+msgstr "כאשר הערך הוא אפס, אין בסיס לחישוב התראת אחוזים."
 
 #: src/model/alert/draft/mod.rs
 msgid "A percentage alert needs a price above zero."
-msgstr "A percentage alert needs a price above zero."
+msgstr "התראת אחוזים דורשת מחיר הגבוה מאפס."
 
 #: src/ui/portfolio/sheets.rs
 msgid "A portfolio with this name already exists."
-msgstr "A portfolio with this name already exists."
+msgstr "כבר קיים תיק השקעות בשם הזה."
 
 #: src/workspace/drawing/links.rs
 msgid "A preview is already being fetched."
-msgstr "A preview is already being fetched."
+msgstr "תצוגה מקדימה כבר נמצאת בתהליך טעינה."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "A quarter by"
-msgstr "A quarter by"
+msgstr "רבעון לפי"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "A query of your own, asked again and again. DegenView only ever reads."
-msgstr "A query of your own, asked again and again. DegenView only ever reads."
+msgstr "שאילתה משלך שמתבצעת שוב ושוב. DegenView מבצעת קריאה בלבד."
 
 #: src/service/system/entitlements.rs
 msgid "A release build must not use iCloud's Development environment."
-msgstr "A release build must not use iCloud's Development environment."
+msgstr "גרסת הפצה אינה יכולה להשתמש בסביבת Development של iCloud."
 
 #: src/workspace/trade/broker.rs
 msgid "A replay started, so the live order was closed unsent."
-msgstr "A replay started, so the live order was closed unsent."
+msgstr "התחילה הפעלה חוזרת, ולכן הוראת המסחר האמיתית נסגרה לפני שנשלחה."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "A request was refused {when}: {error}"
-msgstr "A request was refused {when}: {error}"
+msgstr "בקשה נדחתה {when}: ‏{error}"
 
 #: src/model/portfolio/csv.rs
 msgid "A row is too long or has too many columns. Is a quote left open?"
-msgstr "A row is too long or has too many columns. Is a quote left open?"
+msgstr "שורה ארוכה מדי או שמכילה יותר מדי עמודות. ייתכן שמרכאות נפתחו ולא נסגרו?"
 
 #: src/store/app_theme/mod.rs
 msgid "A saved theme could not be read ({error}), so changes to themes are not saved."
-msgstr "A saved theme could not be read ({error}), so changes to themes are not saved."
+msgstr "לא ניתן לקרוא ערכת נושא שמורה ({error}), ולכן שינויים בערכות נושא אינם נשמרים."
 
 #: src/ui/settings/ai.rs
 msgid "A script, a web page or a news item it reads could steer it. Keep this off unless you trust what it reads."
-msgstr "A script, a web page or a news item it reads could steer it. Keep this off unless you trust what it reads."
+msgstr "סקריפט, עמוד אינטרנט או פריט חדשות שהוא קורא עלולים להשפיע על פעולותיו. השאר אפשרות זו כבויה, אלא אם אתה סומך על המידע שהוא קורא."
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "A second background, behind the other set of levels."
-msgstr "A second background, behind the other set of levels."
+msgstr "רקע שני, מאחורי קבוצת הרמות האחרת."
 
 #: src/platform.rs
 msgid "A secret is kept in Windows Credential Manager and added to the URL or a header where you place it."
-msgstr "A secret is kept in Windows Credential Manager and added to the URL or a header where you place it."
+msgstr "ערך סודי נשמר במנהל האישורים של Windows ומוכנס לכתובת ה־URL או לכותרת במקום שבו ציינת אותו."
 
 #: src/platform.rs
 msgid "A secret is kept in secure storage and added to the URL or a header where you place it."
-msgstr "A secret is kept in secure storage and added to the URL or a header where you place it."
+msgstr "ערך סודי נשמר באחסון מאובטח ומוכנס לכתובת ה־URL או לכותרת במקום שבו ציינת אותו."
 
 #: src/platform.rs
 msgid "A secret is kept in your Keychain and added to the URL or a header where you place it."
-msgstr "A secret is kept in your Keychain and added to the URL or a header where you place it."
+msgstr "ערך סודי נשמר ב־Keychain שלך ומוכנס לכתובת ה־URL או לכותרת במקום שבו ציינת אותו."
 
 #: src/ui/workspace/snapshot_menu.rs
 #: src/workspace/chart/snapshot/select.rs
 #: src/workspace/chart/snapshot/studio/mod.rs
 msgid "A snapshot is already being made."
-msgstr "A snapshot is already being made."
+msgstr "כבר מתבצע צילום מצב."
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "A symbol from an exchange DegenView doesn’t have is matched to the same pair elsewhere. Change or skip any of them."
-msgstr "A symbol from an exchange DegenView doesn’t have is matched to the same pair elsewhere. Change or skip any of them."
+msgstr "סמל מבורסה שאינה נתמכת ב־DegenView מותאם לצמד זהה בזירה אחרת. ניתן לשנות כל התאמה או לדלג עליה."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "A symbol is up to 32 letters, digits and underscores."
-msgstr "A symbol is up to 32 letters, digits and underscores."
+msgstr "סמל יכול להכיל עד 32 אותיות, ספרות וקווים תחתונים."
 
 #: src/ui/drawing/properties/style.rs
 msgid "A tag with the price on the price axis."
-msgstr "A tag with the price on the price axis."
+msgstr "תווית עם המחיר על ציר המחיר."
 
 #: src/ui/drawing/properties/style.rs
 msgid "A tag with the time on the time axis."
-msgstr "A tag with the time on the time axis."
+msgstr "תווית עם השעה על ציר הזמן."
 
 #: src/model/chart/template/mod.rs
 msgid "A template with that name already exists."
-msgstr "A template with that name already exists."
+msgstr "כבר קיימת תבנית בשם הזה."
 
 #: src/ui/drawing/properties/templates.rs
 msgid "A template with that name already exists. Replacing it gives it this drawing's style and text. Drawings that already use it keep theirs."
-msgstr "A template with that name already exists. Replacing it gives it this drawing's style and text. Drawings that already use it keep theirs."
+msgstr "כבר קיימת תבנית בשם הזה. החלפתה תעדכן אותה לסגנון ולטקסט של הציור הזה. ציורים שכבר משתמשים בתבנית ישמרו על העיצוב שלהם."
 
 #: src/ui/drawing/properties/templates.rs
 msgid "A template with that name already exists. Replacing it gives it this drawing's style. Drawings that already use it keep theirs."
-msgstr "A template with that name already exists. Replacing it gives it this drawing's style. Drawings that already use it keep theirs."
+msgstr "כבר קיימת תבנית בשם הזה. החלפתה תעדכן אותה לסגנון של הציור הזה. ציורים שכבר משתמשים בתבנית ישמרו על העיצוב שלהם."
 
 #: src/model/editor_theme/theme/mod.rs
 msgid "A theme with that name already exists."
-msgstr "A theme with that name already exists."
+msgstr "כבר קיימת ערכת נושא בשם הזה."
 
 #: src/model/labels.rs
 msgid "A timeframe can't be zero"
-msgstr "A timeframe can't be zero"
+msgstr "טווח הזמן אינו יכול להיות אפס"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "A token for one MCP client. It is shown once; only a hash is kept."
-msgstr "A token for one MCP client. It is shown once; only a hash is kept."
+msgstr "אסימון עבור לקוח MCP אחד. הוא מוצג פעם אחת בלבד; נשמר רק Hash שלו."
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "A token has no spaces and only plain letters, digits and symbols."
-msgstr "A token has no spaces and only plain letters, digits and symbols."
+msgstr "אסימון אינו מכיל רווחים, ורק אותיות, ספרות וסמלים רגילים מותרים בו."
 
 #: src/ui/paper/tables.rs
 msgid "A trade appears here once a position is closed."
-msgstr "A trade appears here once a position is closed."
+msgstr "עסקה תופיע כאן לאחר סגירת הפוזיציה."
 
 #: src/model/pine/bundled/mod.rs
 msgid "A trailing stop that accelerates toward price."
-msgstr "A trailing stop that accelerates toward price."
+msgstr "הוראת Trailing Stop שמתקרבת למחיר בקצב מואץ."
 
 #: src/model/pine/bundled/mod.rs
 msgid "A volume-weighted RSI, 0 to 100."
-msgstr "A volume-weighted RSI, 0 to 100."
+msgstr "מדד RSI המשוקלל לפי נפח המסחר, בטווח 0–100."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "A web address that answers with JSON, JSON Lines or CSV. It is asked again and again."
-msgstr "A web address that answers with JSON, JSON Lines or CSV. It is asked again and again."
+msgstr "כתובת אינטרנט שמחזירה JSON,‏ JSON Lines או CSV. נשלחת אליה בקשה שוב ושוב."
 
 #: src/model/drawings/tool.rs
 msgid "ABCD pattern"
-msgstr "ABCD pattern"
+msgstr "תבנית ABCD"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "ABOUT"
-msgstr "ABOUT"
+msgstr "אודות"
 
 #: src/model/pine/bundled/mod.rs
 msgid "ADX / DMI"
@@ -765,7 +765,7 @@ msgstr "ADX / DMI"
 
 #: src/model/pine/bundled/mod.rs
 msgid "ADX measures how strong a trend is, not which way: above about 25 there is a trend. +DI over -DI means the trend is up, the reverse that it is down."
-msgstr "ADX measures how strong a trend is, not which way: above about 25 there is a trend. +DI over -DI means the trend is up, the reverse that it is down."
+msgstr "ADX מודד את עוצמת המגמה ולא את כיוונה: מעל ערך של כ־25 קיימת מגמה. כאשר ‎+DI גבוה מ־‎-DI המגמה עולה, וכאשר ההפך מתקיים המגמה יורדת."
 
 #: src/ui/settings/window.rs
 msgid "AI Assistant"
@@ -773,7 +773,7 @@ msgstr "עוזר AI"
 
 #: src/ui/chart/symbol_picker/detail/related.rs
 msgid "ALSO TRADES AS"
-msgstr "ALSO TRADES AS"
+msgstr "נסחר גם תחת השמות"
 
 #: src/ui/settings/graphics.rs
 msgid "API"
@@ -786,16 +786,16 @@ msgstr "מפתח API"
 
 #: src/ui/settings/api_keys.rs
 msgid "API Key ID"
-msgstr "API Key ID"
+msgstr "מזהה מפתח API"
 
 #: src/ui/settings/ai.rs
 #: src/ui/settings/api_keys.rs
 msgid "API access"
-msgstr "API access"
+msgstr "גישה ל־API"
 
 #: src/ui/settings/api_keys.rs
 msgid "API credentials"
-msgstr "API credentials"
+msgstr "פרטי גישה ל־API"
 
 #: src/ui/doji/engine.rs
 #: src/ui/settings/broker_words.rs
@@ -804,31 +804,31 @@ msgstr "מפתח API"
 
 #: src/ui/settings/broker_words.rs
 msgid "API key ID"
-msgstr "API key ID"
+msgstr "מזהה מפתח API"
 
 #: src/ui/settings/api_keys.rs
 msgid "API key configured"
-msgstr "API key configured"
+msgstr "מפתח API הוגדר"
 
 #: src/ui/settings/broker_words.rs
 msgid "API key name"
-msgstr "API key name"
+msgstr "שם מפתח API"
 
 #: src/ui/settings/ai.rs
 msgid "API key saved"
-msgstr "API key saved"
+msgstr "מפתח API נשמר"
 
 #: src/ui/setup/words.rs
 msgid "API keys are never synced"
-msgstr "API keys are never synced"
+msgstr "מפתחות API לעולם אינם מסונכרנים"
 
 #: src/ui/settings/broker_words.rs
 msgid "API secret"
-msgstr "API secret"
+msgstr "מפתח סודי של API"
 
 #: src/ui/webhook/editor.rs
 msgid "API token or key"
-msgstr "API token or key"
+msgstr "אסימון או מפתח API"
 
 #: src/model/pine/bundled/mod.rs
 msgid "ATR"
@@ -836,7 +836,7 @@ msgstr "ATR"
 
 #: src/ui/chart/settings/style.rs
 msgid "ATR length"
-msgstr "ATR length"
+msgstr "אורך ATR"
 
 #: src/ui/settings/window.rs
 msgid "About"
@@ -844,15 +844,15 @@ msgstr "אודות"
 
 #: src/ui/settings/brokers.rs
 msgid "About this key"
-msgstr "About this key"
+msgstr "מידע על המפתח הזה"
 
 #: src/ui/setup/welcome_page.rs
 msgid "About two minutes"
-msgstr "About two minutes"
+msgstr "כשתי דקות"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "About {statement} per statement and {call} per function call, mostly inside the line measured; estimated, not subtracted"
-msgstr "About {statement} per statement and {call} per function call, mostly inside the line measured; estimated, not subtracted"
+msgstr "כ־{statement} לכל הוראה וכ־{call} לכל קריאה לפונקציה, ברובם בתוך השורה שנמדדת; מדובר באומדן שאינו מופחת מהמדידה."
 
 #: src/model/alert/draft/mod.rs
 msgid "Above"
@@ -1510,11 +1510,11 @@ msgstr "פעולת ההתראה נכשלה"
 
 #: src/ui/alert/editor.rs
 msgid "Alert me when the price"
-msgstr "Alert me when the price"
+msgstr "הודע לי כאשר המחיר"
 
 #: src/ui/doji/transcript.rs
 msgid "Alert me when this market closes above its 50-bar average"
-msgstr "Alert me when this market closes above its 50-bar average"
+msgstr "הודע לי כאשר השוק הזה נסגר מעל הממוצע של 50 הנרות האחרונים שלו"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Alert name"
@@ -1522,11 +1522,11 @@ msgstr "שם ההתראה"
 
 #: src/ui/alert/lines.rs
 msgid "Alert {direction} {price}"
-msgstr "Alert {direction} {price}"
+msgstr "התראה: {direction} {price}"
 
 #: src/ui/alert/lines.rs
 msgid "Alert {direction} {price} · paused"
-msgstr "Alert {direction} {price} · paused"
+msgstr "התראה: {direction} {price} · מושהית"
 
 #: src/app/alert/window.rs
 #: src/pine_studio/drawer/mod.rs
@@ -1536,51 +1536,51 @@ msgstr "התראות"
 
 #: src/workspace/chart/context/mod.rs
 msgid "Alerts are not available during replay."
-msgstr "Alerts are not available during replay."
+msgstr "התראות אינן זמינות במהלך הפעלה חוזרת."
 
 #: src/workspace/chart/context/mod.rs
 msgid "Alerts are not available for this chart."
-msgstr "Alerts are not available for this chart."
+msgstr "התראות אינן זמינות עבור הגרף הזה."
 
 #: src/ui/alert/center.rs
 msgid "Alerts are only checked while DegenView is open."
-msgstr "Alerts are only checked while DegenView is open."
+msgstr "בדיקת התראות מתבצעת רק כאשר DegenView פתוחה."
 
 #: src/ui/alert/center.rs
 msgid "Alerts keep being checked when DegenView is closed."
-msgstr "Alerts keep being checked when DegenView is closed."
+msgstr "בדיקת ההתראות נמשכת גם כאשר DegenView סגורה."
 
 #: src/ui/webhook/editor.rs
 msgid "Alerts post their message here over HTTP."
-msgstr "Alerts post their message here over HTTP."
+msgstr "ההתראות שולחות את ההודעה שלהן לכאן באמצעות HTTP."
 
 #: src/ui/alert/center.rs
 msgid "Alerts raised by your Pine scripts appear here."
-msgstr "Alerts raised by your Pine scripts appear here."
+msgstr "התראות שנוצרו על ידי סקריפטים של Pine יופיעו כאן."
 
 #: src/ui/webhook/settings.rs
 msgid "Alerts send their final message as the request body."
-msgstr "Alerts send their final message as the request body."
+msgstr "ההתראות שולחות את ההודעה הסופית שלהן בגוף הבקשה."
 
 #: src/platform.rs
 msgid "Alerts still fire and are logged here, but Windows will not show them. Turn on notifications for DegenView in Windows Settings."
-msgstr "Alerts still fire and are logged here, but Windows will not show them. Turn on notifications for DegenView in Windows Settings."
+msgstr "ההתראות עדיין מופעלות ונרשמות כאן, אך Windows לא יציג אותן. הפעל התראות עבור DegenView בהגדרות Windows."
 
 #: src/platform.rs
 msgid "Alerts still fire and are logged here, but macOS will not show them. Allow DegenView in System Settings."
-msgstr "Alerts still fire and are logged here, but macOS will not show them. Allow DegenView in System Settings."
+msgstr "ההתראות עדיין מופעלות ונרשמות כאן, אך macOS לא יציג אותן. אפשר הצגת התראות מ־DegenView בהגדרות המערכת."
 
 #: src/ui/webhook/editor.rs
 msgid "Alerts that use this webhook will post to it."
-msgstr "Alerts that use this webhook will post to it."
+msgstr "התראות שמשתמשות ב־Webhook הזה יישלחו אליו."
 
 #: src/ui/alert/center.rs
 msgid "Alerts unavailable: {error}"
-msgstr "Alerts unavailable: {error}"
+msgstr "ההתראות אינן זמינות: {error}"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Alignment"
-msgstr "Alignment"
+msgstr "יישור"
 
 #: src/ui/alert/center.rs
 #: src/ui/broker/panel.rs
@@ -1591,14 +1591,14 @@ msgstr "הכול"
 
 #: src/ui/portfolio/transactions.rs
 msgid "All Assets"
-msgstr "All Assets"
+msgstr "כל הנכסים"
 
 #: src/ui/chart/symbol_picker/tabs.rs
 #: src/ui/portfolio/overview/hero.rs
 #: src/ui/portfolio/tab/bar.rs
 #: src/ui/portfolio/tab/mod.rs
 msgid "All Portfolios"
-msgstr "All Portfolios"
+msgstr "כל תיקי ההשקעות"
 
 #: src/ui/portfolio/transactions.rs
 msgid "All Types"
@@ -1606,197 +1606,197 @@ msgstr "כל הסוגים"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "All bars"
-msgstr "All bars"
+msgstr "כל הנרות"
 
 #: src/ui/calendar/panel.rs
 msgid "All categories"
-msgstr "All categories"
+msgstr "כל הקטגוריות"
 
 #: src/ui/mcp/activity.rs
 msgid "All clients"
-msgstr "All clients"
+msgstr "כל הלקוחות"
 
 #: src/ui/chart/indicator_host.rs
 #: src/ui/indicator_picker/sections.rs
 msgid "All indicators"
-msgstr "All indicators"
+msgstr "כל האינדיקטורים"
 
 #: src/ui/mcp/activity.rs
 msgid "All outcomes"
-msgstr "All outcomes"
+msgstr "כל התוצאות"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/alert/script_list.rs
 msgid "All script alerts (legacy)"
-msgstr "All script alerts (legacy)"
+msgstr "כל התראות הסקריפטים (גרסה קודמת)"
 
 #: src/pine_studio/library/picker.rs
 msgid "All scripts"
-msgstr "All scripts"
+msgstr "כל הסקריפטים"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "All sources"
-msgstr "All sources"
+msgstr "כל המקורות"
 
 #: src/ui/drawing/properties/visibility.rs
 msgid "All timeframes"
-msgstr "All timeframes"
+msgstr "כל טווחי הזמן"
 
 #: src/ui/chart/symbol_picker/tabs.rs
 msgid "All venues"
-msgstr "All venues"
+msgstr "כל זירות המסחר"
 
 #: src/ui/settings/sync.rs
 msgid "All your data stays here. Sync turns off."
-msgstr "All your data stays here. Sync turns off."
+msgstr "כל הנתונים שלך נשארים כאן. הסנכרון יכובה."
 
 #: src/ui/settings/mcp/mod.rs
 msgid "All {count} area"
 msgid_plural "All {count} areas"
-msgstr[0] "All {count} area"
-msgstr[1] "All {count} areas"
-msgstr[2] "All {count} areas"
-msgstr[3] "All {count} areas"
+msgstr[0] "כל האזור ({count})"
+msgstr[1] "שני האזורים ({count})"
+msgstr[2] "כל {count} האזורים"
+msgstr[3] "כל {count} האזורים"
 
 #: src/ui/portfolio/overview/summary.rs
 msgid "All-time P&L"
-msgstr "All-time P&L"
+msgstr "רווח והפסד לכל התקופה"
 
 #: src/model/portfolio/card.rs
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/holdings.rs
 #: src/ui/portfolio/overview/mod.rs
 msgid "Allocation"
-msgstr "Allocation"
+msgstr "הקצאה"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Allow"
-msgstr "Allow"
+msgstr "אפשר"
 
 #: src/ui/doji/transcript.rs
 #: src/ui/mcp/confirmation.rs
 msgid "Allow Once"
-msgstr "Allow Once"
+msgstr "אפשר פעם אחת"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Allow an unencrypted connection"
-msgstr "Allow an unencrypted connection"
+msgstr "אפשר חיבור לא מוצפן"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Allow plain connections"
-msgstr "Allow plain connections"
+msgstr "אפשר חיבורים רגילים"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Allow plain http"
-msgstr "Allow plain http"
+msgstr "אפשר HTTP רגיל"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to add a chart?"
-msgstr "Allow “{client}” to add a chart?"
+msgstr "לאפשר ל־„{client}” להוסיף גרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to add an indicator to a chart?"
-msgstr "Allow “{client}” to add an indicator to a chart?"
+msgstr "לאפשר ל־„{client}” להוסיף אינדיקטור לגרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to add values to your own data?"
-msgstr "Allow “{client}” to add values to your own data?"
+msgstr "לאפשר ל־„{client}” להוסיף ערכים לנתונים שלך?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to apply a script to a chart?"
-msgstr "Allow “{client}” to apply a script to a chart?"
+msgstr "לאפשר ל־„{client}” להחיל סקריפט על גרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to cancel paper orders?"
-msgstr "Allow “{client}” to cancel paper orders?"
+msgstr "לאפשר ל־„{client}” לבטל הוראות מסחר מדומות?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change a drawing?"
-msgstr "Allow “{client}” to change a drawing?"
+msgstr "לאפשר ל־„{client}” לשנות ציור?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change a paper order?"
-msgstr "Allow “{client}” to change a paper order?"
+msgstr "לאפשר ל־„{client}” לשנות הוראת מסחר מדומה?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change a price alert?"
-msgstr "Allow “{client}” to change a price alert?"
+msgstr "לאפשר ל־„{client}” לשנות התראת מחיר?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change a script on a chart?"
-msgstr "Allow “{client}” to change a script on a chart?"
+msgstr "לאפשר ל־„{client}” לשנות סקריפט בגרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change a watchlist?"
-msgstr "Allow “{client}” to change a watchlist?"
+msgstr "לאפשר ל־„{client}” לשנות רשימת מעקב?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change the chart symbol?"
-msgstr "Allow “{client}” to change the chart symbol?"
+msgstr "לאפשר ל־„{client}” לשנות את סמל הגרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change the chart type?"
-msgstr "Allow “{client}” to change the chart type?"
+msgstr "לאפשר ל־„{client}” לשנות את סוג הגרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to change the timeframe?"
-msgstr "Allow “{client}” to change the timeframe?"
+msgstr "לאפשר ל־„{client}” לשנות את טווח הזמן?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to close paper positions?"
-msgstr "Allow “{client}” to close paper positions?"
+msgstr "לאפשר ל־„{client}” לסגור פוזיציות מסחר מדומות?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to control the replay?"
-msgstr "Allow “{client}” to control the replay?"
+msgstr "לאפשר ל־„{client}” לשלוט בהפעלה החוזרת?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to create a price alert?"
-msgstr "Allow “{client}” to create a price alert?"
+msgstr "לאפשר ל־„{client}” ליצור התראת מחיר?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to create a script?"
-msgstr "Allow “{client}” to create a script?"
+msgstr "לאפשר ל־„{client}” ליצור סקריפט?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to create a watchlist?"
-msgstr "Allow “{client}” to create a watchlist?"
+msgstr "לאפשר ל־„{client}” ליצור רשימת מעקב?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to delete a price alert?"
-msgstr "Allow “{client}” to delete a price alert?"
+msgstr "לאפשר ל־„{client}” למחוק התראת מחיר?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to delete a watchlist?"
-msgstr "Allow “{client}” to delete a watchlist?"
+msgstr "לאפשר ל־„{client}” למחוק רשימת מעקב?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to delete {count} drawing?"
 msgid_plural "Allow “{client}” to delete {count} drawings?"
-msgstr[0] "Allow “{client}” to delete {count} drawing?"
-msgstr[1] "Allow “{client}” to delete {count} drawings?"
-msgstr[2] "Allow “{client}” to delete {count} drawings?"
-msgstr[3] "Allow “{client}” to delete {count} drawings?"
+msgstr[0] "לאפשר ל־„{client}” למחוק ציור אחד ({count})?"
+msgstr[1] "לאפשר ל־„{client}” למחוק שני ציורים ({count})?"
+msgstr[2] "לאפשר ל־„{client}” למחוק {count} ציורים?"
+msgstr[3] "לאפשר ל־„{client}” למחוק {count} ציורים?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to draw on a chart?"
-msgstr "Allow “{client}” to draw on a chart?"
+msgstr "לאפשר ל־„{client}” לצייר על גרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to pause a price alert?"
-msgstr "Allow “{client}” to pause a price alert?"
+msgstr "לאפשר ל־„{client}” להשהות התראת מחיר?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to place a paper order?"
-msgstr "Allow “{client}” to place a paper order?"
+msgstr "לאפשר ל־„{client}” לשלוח הוראת מסחר מדומה?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to read a data source again?"
-msgstr "Allow “{client}” to read a data source again?"
+msgstr "לאפשר ל־„{client}” לקרוא מחדש מקור נתונים?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to register a symbol of your own data?"
-msgstr "Allow “{client}” to register a symbol of your own data?"
+msgstr "לאפשר ל־„{client}” לרשום סמל מתוך הנתונים שלך?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to remove a chart?"
