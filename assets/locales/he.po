@@ -8407,7 +8407,7 @@ msgstr "ניסיוני: שליחת הוראות מסחר אמיתיות לחשב
 
 #: src/ui/alert/pine_editor.rs
 msgid "Expiration"
-msgstr "תאריך תפוגה"
+msgstr "פקיעה"
 
 #: src/model/broker/ticket.rs
 #: src/model/mcp/activity.rs
@@ -12195,7 +12195,7 @@ msgstr "השוק לא נמצא"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Market open"
-msgstr "השוק פתוח"
+msgstr "פתיחת השוק"
 
 #: src/ui/settings/brokers.rs
 msgid "Market orders, changing an order and Cancel all always ask."
@@ -15570,7 +15570,7 @@ msgstr "הצג סמן כאשר האות חוצה את הרמה"
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/pine/report.rs
 msgid "Point & Figure"
-msgstr "נקודה ונתון (Point & Figure)"
+msgstr "Point & Figure"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point 1"
@@ -16252,7 +16252,7 @@ msgstr "כמות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Quantity precision"
-msgstr "Quantity precision"
+msgstr "דיוק הכמות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Quarterly"
@@ -18366,7 +18366,7 @@ msgstr "Search stocks and crypto"
 #: src/ui/chart/card/header.rs
 #: src/ui/workspace/toolbar.rs
 msgid "Search symbol"
-msgstr "חיפוש סימול"
+msgstr "חפש סמל"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Search symbol ({shortcut})"
@@ -18425,7 +18425,7 @@ msgstr "Secondary text"
 #: src/ui/kit/timeframe_picker/grid.rs
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Seconds"
-msgstr "Seconds"
+msgstr "שניות"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Seconds between those messages"
@@ -22964,7 +22964,7 @@ msgstr "Trading Bot"
 
 #: src/model/session_stats/mod.rs
 msgid "Trading days"
-msgstr "Trading days"
+msgstr "ימי מסחר"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Trading fee"
@@ -22980,7 +22980,7 @@ msgstr "שעות מסחר"
 
 #: src/model/chart/context/mod.rs
 msgid "Trading session"
-msgstr "Trading session"
+msgstr "סשן מסחר"
 
 #: src/ui/chart/session_menu.rs
 msgid "Trading session: {session}"
@@ -24375,7 +24375,7 @@ msgstr "נרות שבועיים"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Weeks"
-msgstr "Weeks"
+msgstr "שבועות"
 
 #: src/model/labels.rs
 msgid "Weeks go from 1 to {max}"
@@ -28967,7 +28967,7 @@ msgstr "שאל"
 #: src/trading/model.rs
 msgctxt "order duration"
 msgid "Day"
-msgstr "יומי"
+msgstr "יום"
 
 #: src/trading/model.rs
 msgctxt "order duration"
@@ -29331,7 +29331,7 @@ msgstr "מכירה"
 #: src/ui/watchlist/rows.rs
 msgctxt "sparkline column"
 msgid "1M"
-msgstr "1M"
+msgstr "חודש אחד"
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/doji/composer.rs
@@ -29342,7 +29342,7 @@ msgstr "Stop"
 #: src/ui/chart/symbol_picker/search.rs
 msgctxt "symbol picker tab"
 msgid "Options"
-msgstr "אפשרויות"
+msgstr "אופציות"
 
 #: src/ui/settings/brokers.rs
 #: src/ui/trade/connect_list.rs
@@ -29365,7 +29365,7 @@ msgstr "23 hours"
 #: src/model/labels.rs
 msgctxt "trading session"
 msgid "24 hours"
-msgstr "24 hours"
+msgstr "24 שעות"
 
 #: src/model/labels.rs
 msgctxt "trading session"
