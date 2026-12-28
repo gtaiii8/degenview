@@ -769,7 +769,7 @@ msgstr "ADX מודד את עוצמת המגמה ולא את כיוונה: מעל
 
 #: src/ui/settings/window.rs
 msgid "AI Assistant"
-msgstr "עוזר AI"
+msgstr "עוזר בינה מלאכותית"
 
 #: src/ui/chart/symbol_picker/detail/related.rs
 msgid "ALSO TRADES AS"
@@ -14674,7 +14674,7 @@ msgstr "Open, high, low and close above the chart, for the bar under the crossha
 
 #: src/service/llm/mod.rs
 msgid "OpenAI-compatible"
-msgstr "OpenAI-compatible"
+msgstr "תואם OpenAI"
 
 #: src/platform.rs
 msgid "OpenRouter, Ollama, LM Studio and similar. Use https://, or http:// for this Mac, a local network IP address or a .local name."
@@ -16183,7 +16183,7 @@ msgstr "Provisional"
 
 #: src/ui/settings/network/mod.rs
 msgid "Proxy"
-msgstr "פרוקסי"
+msgstr "שרת Proxy"
 
 #: src/ui/settings/network/mod.rs
 msgid "Proxy off"
