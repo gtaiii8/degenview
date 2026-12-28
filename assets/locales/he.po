@@ -22801,7 +22801,7 @@ msgstr "Too many closed trades to reshuffle here"
 
 #: src/ui/chart/card/error_state.rs
 msgid "Too many requests"
-msgstr "Too many requests"
+msgstr "יותר מדי בקשות"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Too many uploads. Try again in a moment."
