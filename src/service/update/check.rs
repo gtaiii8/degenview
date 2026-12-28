@@ -20,7 +20,7 @@ const MAX_PAGES: usize = 3;
 /// How long the notes file may take: a small file, and the update does not wait for it to be seen.
 const NOTES_TIMEOUT: Duration = Duration::from_secs(20);
 /// Where "view release" falls back to when the API reply carries no page URL.
-pub const RELEASES_URL: &str = "https://github.com/degenview/degenview/releases";
+pub const RELEASES_URL: &str = "https://github.com/gtaiii8/degenview/releases";
 
 /// Which releases the updater offers. A channel also takes everything more stable than itself, so
 /// a Release Candidate user moves on to `0.6.0` rather than staying on `0.6.0-rc.2`.
@@ -121,7 +121,7 @@ const MAX_ASSET_BYTES: u64 = 256 * 1024 * 1024;
 /// its own assets for a signed tag, with no workflow run and so no provenance attestation. A
 /// release made by hand is a manual download.
 const RELEASE_AUTHORS: &[&str] = &["github-actions[bot]"];
-const DOWNLOAD_PREFIX: &str = "https://github.com/degenview/degenview/releases/download/";
+const DOWNLOAD_PREFIX: &str = "https://github.com/gtaiii8/degenview/releases/download/";
 
 #[derive(Deserialize)]
 struct ReleaseDto {
@@ -441,7 +441,7 @@ mod tests {
         .collect();
         let prerelease = tag.contains('-');
         format!(
-            r#"{{"tag_name":"{tag}","prerelease":{prerelease},"immutable":{immutable},"author":{{"login":"{author}"}},"html_url":"https://github.com/degenview/degenview/releases/tag/{tag}","assets":[{}]}}"#,
+            r#"{{"tag_name":"{tag}","prerelease":{prerelease},"immutable":{immutable},"author":{{"login":"{author}"}},"html_url":"https://github.com/gtaiii8/degenview/releases/tag/{tag}","assets":[{}]}}"#,
             assets.join(",")
         )
     }
@@ -499,7 +499,7 @@ mod tests {
         assert_eq!(release.version, "0.2.0");
         assert_eq!(
             release.url,
-            "https://github.com/degenview/degenview/releases/tag/v0.2.0"
+            "https://github.com/gtaiii8/degenview/releases/tag/v0.2.0"
         );
         assert_eq!(release.manual_only, None);
         // An installable asset exists only on platforms the updater can replace in place.
