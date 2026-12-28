@@ -9,7 +9,7 @@ use serde::{Deserialize, Deserializer, Serialize, Serializer};
 use std::collections::BTreeSet;
 use std::net::{IpAddr, Ipv4Addr};
 
-pub const DEFAULT_PORT: u16 = 8765;
+pub const DEFAULT_PORT: u16 = 8766;
 /// Ports below this need elevated rights on most systems and are never a sensible choice.
 pub const MIN_PORT: u16 = 1024;
 pub const MAX_CLIENT_NAME_LEN: usize = 60;
@@ -926,7 +926,7 @@ pub const MAX_CIDRS: usize = 16;
 /// Where a connection came from, and whether that is this machine.
 ///
 /// "This machine" is not only loopback. A client on this Mac that uses the address the server
-/// listens on (`https://192.168.1.20:8765`, once the server is bound to that interface and not to
+/// listens on (`https://192.168.1.20:8766`, once the server is bound to that interface and not to
 /// loopback) arrives with that same address as its peer. A host elsewhere cannot do that: a
 /// connection from the server's own address would have its replies delivered to the server itself,
 /// so the handshake could never complete.
@@ -1652,7 +1652,7 @@ mod tests {
     fn fresh_settings_are_disabled_on_the_default_port() {
         let settings = McpSettings::default();
         assert!(!settings.enabled);
-        assert_eq!(settings.endpoint(), "http://127.0.0.1:8765/mcp");
+        assert_eq!(settings.endpoint(), "http://127.0.0.1:8766/mcp");
         let partial: McpSettings = serde_json::from_str("{}").unwrap();
         assert_eq!(partial, settings);
     }
