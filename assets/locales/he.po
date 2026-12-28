@@ -2682,7 +2682,7 @@ msgstr "קנייה"
 #: src/ui/tradingview/preview/mod.rs
 #: src/ui/tradingview/result.rs
 msgid "Back"
-msgstr "חזור"
+msgstr "חזרה"
 
 #: src/ui/replay/bar.rs
 msgid "Back to start"
@@ -3492,7 +3492,7 @@ msgstr "דולר קנדי"
 #: src/ui/workspace/layout_prompts.rs
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Cancel"
-msgstr "בטל"
+msgstr "ביטול"
 
 #: src/ui/replay/bar.rs
 msgid "Cancel (Esc)"
@@ -7050,7 +7050,7 @@ msgstr "מושבת: ההתראות מדלגות על Webhook זה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Discard"
-msgstr "השלכה"
+msgstr "בטל שינויים"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Discard all"
@@ -7108,7 +7108,7 @@ msgstr "ערוץ נפרד"
 #: src/ui/replay/bar.rs
 #: src/ui/settings/sync.rs
 msgid "Dismiss"
-msgstr "סגירה"
+msgstr "סגור"
 
 #: src/ui/settings/sync.rs
 msgid "Dismiss All"
@@ -10753,7 +10753,7 @@ msgstr "Kalshi אינה יכולה להציג את השווקים הפעילים
 
 #: src/ui/broker/panel.rs
 msgid "Keep"
-msgstr "שמור"
+msgstr "השאר"
 
 #: src/ui/settings/sync.rs
 msgid "Keep Local Only"
@@ -19483,7 +19483,7 @@ msgstr "Size in price units"
 #: src/ui/kit/matching.rs
 #: src/ui/setup/mod.rs
 msgid "Skip"
-msgstr "Skip"
+msgstr "דלג"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Skip Item"
