@@ -6909,7 +6909,7 @@ msgstr "שליחה"
 
 #: src/model/forecast/style.rs
 msgid "Delta"
-msgstr "Delta"
+msgstr "דלתא"
 
 #: src/ui/settings/broker_words.rs
 msgid "Demo keys read and trade the demo account only. No real money is involved."
@@ -7230,7 +7230,7 @@ msgstr "Doji ביצע 40 צעדים והושהה. שלח הודעה כדי לה�
 
 #: src/model/drawings/style.rs
 msgid "Dollar"
-msgstr "Dollar"
+msgstr "דולר"
 
 #: src/ui/settings/sync.rs
 msgid "Don't Sync"
@@ -8210,7 +8210,7 @@ msgstr "מחיר Ethereum"
 #: src/model/drawings/style.rs
 #: src/model/portfolio/mod.rs
 msgid "Euro"
-msgstr "Euro"
+msgstr "אירו"
 
 #: src/ui/settings/broker_words.rs
 msgid "European Economic Area (my.okx.com)"
@@ -10193,7 +10193,7 @@ msgstr "H{part} '{year}"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "INDICATORS"
-msgstr "INDICATORS"
+msgstr "אינדיקטורים"
 
 #: src/model/mcp/mod.rs
 msgid "IPv6 link-local addresses are not supported"
@@ -11468,19 +11468,19 @@ msgstr "שורה {line} · {reason}"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Line {line} · {token} · {fee} {currency}"
-msgstr "Line {line} · {token} · {fee} {currency}"
+msgstr "שורה {line} · {token} · עמלה {fee} {currency}"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Line {line}, {time} of line time"
-msgstr "Line {line}, {time} of line time"
+msgstr "שורה {line}, {time} מתוך זמן השורה"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Line {line}: Added since last save"
-msgstr "Line {line}: Added since last save"
+msgstr "שורה {line}: נוספה מאז השמירה האחרונה"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Line {line}: Modified since last save"
-msgstr "Line {line}: Modified since last save"
+msgstr "שורה {line}: שונתה מאז השמירה האחרונה"
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: fee currency is missing or unsupported."
@@ -11885,11 +11885,11 @@ msgstr "לוגואים"
 
 #: src/ui/settings/storage.rs
 msgid "Logos and lookups kept so they appear instantly and need fewer requests."
-msgstr "Logos and lookups kept so they appear instantly and need fewer requests."
+msgstr "סמלי חברות ותוצאות חיפוש נשמרים כדי שיופיעו מיד ולצמצם את מספר הבקשות."
 
 #: src/ui/settings/window.rs
 msgid "Logos and lookups saved on this computer so they appear instantly."
-msgstr "Logos and lookups saved on this computer so they appear instantly."
+msgstr "סמלי חברות ותוצאות חיפוש נשמרים במחשב הזה כדי שיופיעו מיד."
 
 #: src/pine_studio/drawer/mod.rs
 #: src/ui/chart/card/logs_range.rs
@@ -11899,11 +11899,11 @@ msgstr "יומני פעילות"
 
 #: src/ui/chart/card/logs_range.rs
 msgid "Logs · drag over the bars"
-msgstr "Logs · drag over the bars"
+msgstr "יומנים · גרור מעל הנרות"
 
 #: src/ui/chart/card/logs_range.rs
 msgid "Logs · {range}"
-msgstr "Logs · {range}"
+msgstr "יומנים · {range}"
 
 #: src/pine_studio/drawer/trades.rs
 #: src/ui/drawing/layer/forecast_shapes.rs
@@ -11914,19 +11914,19 @@ msgstr "לונג"
 
 #: src/model/drawings/tool.rs
 msgid "Long position"
-msgstr "Long position"
+msgstr "פוזיציית לונג"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Long-term debt"
-msgstr "Long-term debt"
+msgstr "חוב לטווח ארוך"
 
 #: src/ui/market_flow/mod.rs
 msgid "Longs liquidated"
-msgstr "Longs liquidated"
+msgstr "פוזיציות לונג שחוסלו"
 
 #: src/ui/market_flow/mod.rs
 msgid "Longs {long} · shorts {short}"
-msgstr "Longs {long} · shorts {short}"
+msgstr "לונגים {long} · שורטים {short}"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Look"
@@ -11934,35 +11934,35 @@ msgstr "Look"
 
 #: src/ui/settings/about.rs
 msgid "Look for a newer version"
-msgstr "Look for a newer version"
+msgstr "חפש גרסה חדשה יותר"
 
 #: src/ui/trade/tables.rs
 msgid "Look the order up at the venue; sends it again only if it is not there"
-msgstr "Look the order up at the venue; sends it again only if it is not there"
+msgstr "בדוק אם ההוראה קיימת בזירת המסחר; היא תישלח שוב רק אם אינה קיימת שם."
 
 #: src/ui/doji/transcript.rs
 msgid "Looking for Claude Code…"
-msgstr "Looking for Claude Code…"
+msgstr "מחפש את Claude Code…"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "Looking for installed fonts…"
-msgstr "Looking for installed fonts…"
+msgstr "מחפש גופנים מותקנים…"
 
 #: src/ui/broker/panel.rs
 msgid "Looking the order up at the broker…"
-msgstr "Looking the order up at the broker…"
+msgstr "בודק את ההוראה אצל הברוקר…"
 
 #: src/ui/tradingview/preview/mod.rs
 msgid "Looking up markets and prices…"
-msgstr "Looking up markets and prices…"
+msgstr "מחפש שווקים ומחירים…"
 
 #: src/ui/settings/network/dns.rs
 msgid "Looks up host names through an encrypted DNS server instead of your system's."
-msgstr "Looks up host names through an encrypted DNS server instead of your system's."
+msgstr "פותר שמות מארחים באמצעות שרת DNS מוצפן במקום באמצעות שרת ה־DNS של המערכת."
 
 #: src/ui/settings/network/dns.rs
 msgid "Looks up host names through an encrypted DNS server. While a proxy is in use, the proxy looks them up instead."
-msgstr "Looks up host names through an encrypted DNS server. While a proxy is in use, the proxy looks them up instead."
+msgstr "פותר שמות מארחים באמצעות שרת DNS מוצפן. כאשר נעשה שימוש בשרת Proxy, הוא מבצע את פתרון השמות במקום זאת."
 
 #: src/ui/settings/storage.rs
 msgid "Lookups"
@@ -11970,12 +11970,12 @@ msgstr "חיפושים"
 
 #: src/model/editor_theme/typography.rs
 msgid "Loose"
-msgstr "Loose"
+msgstr "רופף"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 #: src/ui/drawing/properties/tests.rs
 msgid "Lot size"
-msgstr "Lot size"
+msgstr "גודל Lot"
 
 #: src/model/chart/table.rs
 #: src/model/labels.rs
@@ -12804,74 +12804,74 @@ msgstr "תן שם לרשימת המעקב החדשה. {name} יתווסף אלי
 
 #: src/ui/drawing/properties/content.rs
 msgid "Name this image"
-msgstr "Name this image"
+msgstr "תן שם לתמונה הזו"
 
 #: src/ui/mcp/activity.rs
 msgid "Named: {targets}"
-msgstr "Named: {targets}"
+msgstr "בשם: {targets}"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Names"
-msgstr "Names"
+msgstr "שמות"
 
 #: src/model/chart/template/mod.rs
 #: src/model/editor_theme/theme/mod.rs
 msgid "Names are at most {max} characters."
-msgstr "Names are at most {max} characters."
+msgstr "השמות מוגבלים ל־{max} תווים לכל היותר."
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Names are for you: any characters, up to {max} of them."
-msgstr "Names are for you: any characters, up to {max} of them."
+msgstr "השמות מיועדים לשימושך: ניתן להשתמש בכל תו, עד {max} תווים."
 
 #: src/model/chart/template/mod.rs
 #: src/model/editor_theme/theme/mod.rs
 msgid "Names cannot contain control characters."
-msgstr "Names cannot contain control characters."
+msgstr "השמות אינם יכולים להכיל תווי בקרה."
 
 #: src/ui/settings/network/dns.rs
 msgid "Names your system looks up"
-msgstr "Names your system looks up"
+msgstr "שמות שהמערכת שלך פותרת"
 
 #: src/model/editor_theme/roles.rs
 msgid "Namespaces"
-msgstr "Namespaces"
+msgstr "מרחבי שמות"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Navigate"
-msgstr "Navigate"
+msgstr "נווט"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Navigation"
-msgstr "Navigation"
+msgstr "ניווט"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Near"
-msgstr "Near"
+msgstr "קרוב"
 
 #: src/ui/settings/ai.rs
 msgid "Needs an update"
-msgstr "Needs an update"
+msgstr "נדרש עדכון"
 
 #: src/ui/settings/window.rs
 msgid "Needs approval in Login Items"
-msgstr "Needs approval in Login Items"
+msgstr "נדרש אישור בהגדרות פריטי התחברות"
 
 #: src/ui/settings/brokers.rs
 msgid "Needs attention"
-msgstr "Needs attention"
+msgstr "דורש טיפול"
 
 #: src/ui/chart/scale_menu.rs
 msgid "Needs prices above zero; drawn linear until then."
-msgstr "Needs prices above zero; drawn linear until then."
+msgstr "נדרשים מחירים הגבוהים מאפס; עד אז הקו יוצג באופן ליניארי."
 
 #: src/ui/settings/sync.rs
 msgid "Needs your attention"
-msgstr "Needs your attention"
+msgstr "דורש את תשומת לבך"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Needs {min} closed trades, {have} so far"
-msgstr "Needs {min} closed trades, {have} so far"
+msgstr "נדרשות {min} עסקאות סגורות; עד כה יש {have}"
 
 #: src/ui/paper/tables.rs
 msgid "Net"
@@ -12879,48 +12879,48 @@ msgstr "נטו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Net change in cash"
-msgstr "Net change in cash"
+msgstr "השינוי נטו במזומן"
 
 #: src/ui/market_flow/flow.rs
 msgid "Net flow a minute, last 30 minutes"
-msgstr "Net flow a minute, last 30 minutes"
+msgstr "תזרים נטו לדקה, ב־30 הדקות האחרונות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Net income"
-msgstr "Net income"
+msgstr "רווח נקי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Net interest income"
-msgstr "Net interest income"
+msgstr "הכנסות ריבית נטו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Net investment income"
-msgstr "Net investment income"
+msgstr "הכנסות השקעה נטו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Net loans"
-msgstr "Net loans"
+msgstr "הלוואות נטו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Net margin"
-msgstr "Net margin"
+msgstr "שיעור רווח נקי"
 
 #: src/model/portfolio/editor.rs
 msgid "Net proceeds"
-msgstr "Net proceeds"
+msgstr "תמורה נטו"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Net profit"
-msgstr "Net profit"
+msgstr "רווח נקי"
 
 #: src/pine_studio/drawer/figures.rs
 msgid "Net profit {net}, {ret}"
-msgstr "Net profit {net}, {ret}"
+msgstr "רווח נקי {net}, ‏{ret}"
 
 #: src/ui/market_flow/flow.rs
 msgid "Net taker flow, all venues"
-msgstr "Net taker flow, all venues"
+msgstr "תזרים נטו של לוקחי נזילות, בכל זירות המסחר"
 
 #: src/ui/settings/window.rs
 msgid "Network"
@@ -12928,7 +12928,7 @@ msgstr "רשת"
 
 #: src/service/provider_message.rs
 msgid "Network error: {error}"
-msgstr "Network error: {error}"
+msgstr "שגיאת רשת: {error}"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Neutral"
@@ -12936,74 +12936,74 @@ msgstr "ניטרלי"
 
 #: src/model/app_theme/color.rs
 msgid "Neutral line"
-msgstr "Neutral line"
+msgstr "קו ניטרלי"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Never"
-msgstr "Never"
+msgstr "לעולם לא"
 
 #: src/ui/settings/sync.rs
 msgid "Never synced: market data caches, portfolio value history (rebuilt on each Mac), webhook endpoints and their secrets, API keys, MCP access, and which windows and tabs are open. Alerts you sync arrive switched off on your other Macs, so each one notifies from one Mac only."
-msgstr "Never synced: market data caches, portfolio value history (rebuilt on each Mac), webhook endpoints and their secrets, API keys, MCP access, and which windows and tabs are open. Alerts you sync arrive switched off on your other Macs, so each one notifies from one Mac only."
+msgstr "לעולם אינם מסונכרנים: מטמוני נתוני שוק, היסטוריית שווי תיק ההשקעות (נבנית מחדש בכל מחשב Mac), כתובות Webhook והערכים הסודיים שלהן, מפתחות API, גישת MCP והחלונות והלשוניות הפתוחים. התראות שסונכרנו מגיעות כשהן כבויות במחשבי Mac האחרים שלך, כך שכל התראה נשלחת ממחשב אחד בלבד."
 
 #: src/model/chart/canvas/mod.rs
 msgid "Never visible"
-msgstr "Never visible"
+msgstr "לעולם לא גלוי"
 
 #: src/ui/paper/header.rs
 msgid "New Account…"
-msgstr "New Account…"
+msgstr "חשבון חדש…"
 
 #: src/ui/paper/account_sheet.rs
 msgid "New Paper Account"
-msgstr "New Paper Account"
+msgstr "חשבון מסחר מדומה חדש"
 
 #: src/ui/portfolio/sheets.rs
 msgid "New Portfolio"
-msgstr "New Portfolio"
+msgstr "תיק השקעות חדש"
 
 #: src/ui/portfolio/sheets.rs
 msgid "New Portfolio…"
-msgstr "New Portfolio…"
+msgstr "תיק השקעות חדש…"
 
 #: src/native_bridge.rs
 #: src/pine_studio/library/picker.rs
 #: src/pine_studio/sheets.rs
 msgid "New Script"
-msgstr "New Script"
+msgstr "סקריפט חדש"
 
 #: src/pine_studio/menu_bar/file.rs
 msgid "New Script…"
-msgstr "New Script…"
+msgstr "סקריפט חדש…"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "New Section"
-msgstr "New Section"
+msgstr "מקטע חדש"
 
 #: src/native_bridge.rs
 #: src/ui/window/tab_bar/menu.rs
 msgid "New Tab"
-msgstr "New Tab"
+msgstr "לשונית חדשה"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "New Watchlist"
-msgstr "New Watchlist"
+msgstr "רשימת מעקב חדשה"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "New Watchlist…"
-msgstr "New Watchlist…"
+msgstr "רשימת מעקב חדשה…"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "New charts"
-msgstr "New charts"
+msgstr "גרפים חדשים"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "New charts start with this template. Click to stop."
-msgstr "New charts start with this template. Click to stop."
+msgstr "גרפים חדשים מתחילים עם התבנית הזו. לחץ כדי להפסיק."
 
 #: src/ui/doji/body.rs
 msgid "New chat"
-msgstr "New chat"
+msgstr "שיחה חדשה"
 
 #: src/ui/workspace/grid/drop.rs
 msgid "New column"
@@ -13011,27 +13011,27 @@ msgstr "עמודה חדשה"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "New data expected every (minutes)"
-msgstr "New data expected every (minutes)"
+msgstr "תדירות הנתונים הצפויה (בדקות)"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "New drawings start with the built-in style again"
-msgstr "New drawings start with the built-in style again"
+msgstr "ציורים חדשים יתחילו שוב בסגנון המובנה"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "New drawings: no sync"
-msgstr "New drawings: no sync"
+msgstr "ציורים חדשים: ללא סנכרון"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "New drawings: sync globally"
-msgstr "New drawings: sync globally"
+msgstr "ציורים חדשים: סנכרון גלובלי"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "New drawings: sync in layout"
-msgstr "New drawings: sync in layout"
+msgstr "ציורים חדשים: סנכרון בפריסה"
 
 #: src/ui/setup/progress.rs
 msgid "New in DegenView"
-msgstr "New in DegenView"
+msgstr "חדש ב־DegenView"
 
 #: src/ui/workspace/toolbar.rs
 msgid "New layout"
@@ -13039,36 +13039,36 @@ msgstr "פריסה חדשה"
 
 #: src/ui/trade/panel_header.rs
 msgid "New order"
-msgstr "New order"
+msgstr "הוראה חדשה"
 
 #: src/model/broker/chart.rs
 msgid "New orders are paused: the record of orders waiting for confirmation cannot be read. Cancelling still works."
-msgstr "New orders are paused: the record of orders waiting for confirmation cannot be read. Cancelling still works."
+msgstr "שליחת הוראות חדשות מושהית: לא ניתן לקרוא את רישום ההוראות שממתינות לאישור. ביטול הוראות עדיין פועל."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "New run"
-msgstr "New run"
+msgstr "ריצה חדשה"
 
 #: src/ui/window/tab_bar/mod.rs
 #: src/workspace/mod.rs
 msgid "New tab"
-msgstr "New tab"
+msgstr "לשונית חדשה"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "New timeframe"
-msgstr "New timeframe"
+msgstr "טווח זמן חדש"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "New token"
-msgstr "New token"
+msgstr "אסימון חדש"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "New token…"
-msgstr "New token…"
+msgstr "אסימון חדש…"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "New {tool} drawings start with this style"
-msgstr "New {tool} drawings start with this style"
+msgstr "ציורים חדשים של {tool} יתחילו בסגנון הזה"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Newer"
@@ -13076,70 +13076,70 @@ msgstr "חדשים יותר"
 
 #: src/ui/chart/table_view.rs
 msgid "Newest first"
-msgstr "Newest first"
+msgstr "החדשים ביותר תחילה"
 
 #: src/ui/chart/table_view.rs
 msgid "Newest first: click for oldest first"
-msgstr "Newest first: click for oldest first"
+msgstr "החדשים ביותר תחילה: לחץ כדי להציג את הישנים ביותר תחילה"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Next Change"
-msgstr "Next Change"
+msgstr "השינוי הבא"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Next address in the answer"
-msgstr "Next address in the answer"
+msgstr "הכתובת הבאה בתשובה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Next change (↓ or J)"
-msgstr "Next change (↓ or J)"
+msgstr "השינוי הבא (↓ או J)"
 
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Next dividend"
-msgstr "Next dividend"
+msgstr "הדיבידנד הבא"
 
 #: src/ui/fundamentals/financials/dividends.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Next ex-dividend date"
-msgstr "Next ex-dividend date"
+msgstr "תאריך האקס־דיבידנד הבא"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Next extreme"
-msgstr "Next extreme"
+msgstr "נקודת הקיצון הבאה"
 
 #: src/pine_studio/editor/find.rs
 msgid "Next match"
-msgstr "Next match"
+msgstr "התוצאה הבאה"
 
 #: src/ui/mcp/activity.rs
 msgid "Next page (Page Down)"
-msgstr "Next page (Page Down)"
+msgstr "העמוד הבא (Page Down)"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Nine in ten by"
-msgstr "Nine in ten by"
+msgstr "תשעה מתוך עשרה לפי"
 
 #: src/ui/settings/ai.rs
 msgid "No API key"
-msgstr "No API key"
+msgstr "אין מפתח API"
 
 #: src/ui/alert/center.rs
 msgid "No Active Alerts"
-msgstr "No Active Alerts"
+msgstr "אין התראות פעילות"
 
 #: src/ui/alert/center.rs
 msgid "No Alerts"
-msgstr "No Alerts"
+msgstr "אין התראות"
 
 #: src/ui/portfolio/cards/allocation.rs
 #: src/ui/portfolio/charts.rs
 msgid "No Allocations"
-msgstr "No Allocations"
+msgstr "אין הקצאות"
 
 #: src/ui/portfolio/cards/value_chart.rs
 #: src/ui/portfolio/charts.rs
 msgid "No History Yet"
-msgstr "No History Yet"
+msgstr "עדיין אין היסטוריה"
 
 #: src/ui/portfolio/cards/top_performers.rs
 #: src/ui/portfolio/holdings.rs
@@ -28920,7 +28920,7 @@ msgstr "נקודת איזון"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Delta"
-msgstr "Delta"
+msgstr "דלתא"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
