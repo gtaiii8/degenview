@@ -336,7 +336,7 @@ mod tests {
     #[test]
     fn the_target_name_joins_service_and_account() {
         assert_eq!(
-            target_name("es.nico.degenview.webhook", "endpoint-3").as_deref(),
+            target_name("es.nico.degenview.hebrew.webhook", "endpoint-3").as_deref(),
             Some("es.nico.degenview.webhook/endpoint-3")
         );
     }
