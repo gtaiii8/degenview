@@ -26319,10 +26319,10 @@ msgstr[3] "{count} שווקים · {hidden} מוסתרים"
 #: src/ui/tradingview/choose/mod.rs
 msgid "{count} matched"
 msgid_plural "{count} matched"
-msgstr[0] "{count} matched"
-msgstr[1] "{count} matched"
-msgstr[2] "{count} matched"
-msgstr[3] "{count} matched"
+msgstr[0] "התאמה אחת"
+msgstr[1] "{count} התאמות"
+msgstr[2] "{count} התאמות"
+msgstr[3] "{count} התאמות"
 
 #: src/model/labels.rs
 msgid "{count} min delayed"
@@ -26421,10 +26421,10 @@ msgstr[3] "{count} פקודות בעלות שם בחשבון „{account}”"
 #: src/ui/window/update_sheet/mod.rs
 msgid "{count} new"
 msgid_plural "{count} new"
-msgstr[0] "{count} new"
-msgstr[1] "{count} new"
-msgstr[2] "{count} new"
-msgstr[3] "{count} new"
+msgstr[0] "פריט חדש אחד"
+msgstr[1] "{count} פריטים חדשים"
+msgstr[2] "{count} פריטים חדשים"
+msgstr[3] "{count} פריטים חדשים"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "{count} new version"
@@ -26465,10 +26465,10 @@ msgstr "נבחרו {count} מתוך {total}"
 #: src/ui/paper/tables.rs
 msgid "{count} open · Unrealized {pnl}"
 msgid_plural "{count} open · Unrealized {pnl}"
-msgstr[0] "{count} open · Unrealized {pnl}"
-msgstr[1] "{count} open · Unrealized {pnl}"
-msgstr[2] "{count} open · Unrealized {pnl}"
-msgstr[3] "{count} open · Unrealized {pnl}"
+msgstr[0] "פוזיציה פתוחה אחת · רווח/הפסד לא ממומש {pnl}"
+msgstr[1] "{count} פוזיציות פתוחות · רווח/הפסד לא ממומש {pnl}"
+msgstr[2] "{count} פוזיציות פתוחות · רווח/הפסד לא ממומש {pnl}"
+msgstr[3] "{count} פוזיציות פתוחות · רווח/הפסד לא ממומש {pnl}"
 
 #: src/model/paper/export.rs
 msgid "{count} order"
@@ -26672,27 +26672,27 @@ msgstr[3] "{count} מכירות"
 #: src/ui/setup/progress.rs
 msgid "{count} set up"
 msgid_plural "{count} set up"
-msgstr[0] "{count} set up"
-msgstr[1] "{count} set up"
-msgstr[2] "{count} set up"
-msgstr[3] "{count} set up"
+msgstr[0] "פריט אחד הוגדר"
+msgstr[1] "{count} פריטים הוגדרו"
+msgstr[2] "{count} פריטים הוגדרו"
+msgstr[3] "{count} פריטים הוגדרו"
 
 #: src/ui/indicator_picker/footer.rs
 msgid "{count} shown"
 msgid_plural "{count} shown"
-msgstr[0] "{count} shown"
-msgstr[1] "{count} shown"
-msgstr[2] "{count} shown"
-msgstr[3] "{count} shown"
+msgstr[0] "פריט אחד מוצג"
+msgstr[1] "{count} פריטים מוצגים"
+msgstr[2] "{count} פריטים מוצגים"
+msgstr[3] "{count} פריטים מוצגים"
 
 #: src/ui/kit/matching.rs
 #: src/ui/portfolio/cmc_import.rs
 msgid "{count} skipped"
 msgid_plural "{count} skipped"
-msgstr[0] "{count} skipped"
-msgstr[1] "{count} skipped"
-msgstr[2] "{count} skipped"
-msgstr[3] "{count} skipped"
+msgstr[0] "פריט אחד דולג"
+msgstr[1] "{count} פריטים דולגו"
+msgstr[2] "{count} פריטים דולגו"
+msgstr[3] "{count} פריטים דולגו"
 
 #: src/ui/kit/timeframe_picker/warning.rs
 msgid "{count} source can't chart {timeframe}"
@@ -26793,10 +26793,10 @@ msgstr[3] "תועדו {count} טריגרים. ניקוי ההיסטוריה יש
 #: src/ui/alert/center.rs
 msgid "{count} triggered"
 msgid_plural "{count} triggered"
-msgstr[0] "{count} triggered"
-msgstr[1] "{count} triggered"
-msgstr[2] "{count} triggered"
-msgstr[3] "{count} triggered"
+msgstr[0] "הופעל פעם אחת"
+msgstr[1] "הופעלו {count} פעמים"
+msgstr[2] "הופעלו {count} פעמים"
+msgstr[3] "הופעלו {count} פעמים"
 
 #: src/trading/broker/backend.rs
 msgid "{count} unconfirmed order belongs to a different account. It is left untouched here and checked when that account is connected."
@@ -26853,10 +26853,10 @@ msgstr[3] "לפני {count} שבועות"
 #: src/ui/paper/tables.rs
 msgid "{count} working"
 msgid_plural "{count} working"
-msgstr[0] "{count} working"
-msgstr[1] "{count} working"
-msgstr[2] "{count} working"
-msgstr[3] "{count} working"
+msgstr[0] "פקודה פעילה אחת"
+msgstr[1] "{count} פקודות פעילות"
+msgstr[2] "{count} פקודות פעילות"
+msgstr[3] "{count} פקודות פעילות"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "{count} year ago"
@@ -27732,11 +27732,11 @@ msgstr "נשלחה פקודת {kind} מסוג {side} עבור {quantity} {symbol
 
 #: src/ui/broker/chart_trading.rs
 msgid "{side} {size} @ {price}"
-msgstr "{side} {size} @ {price}"
+msgstr "{side} {size} במחיר {price}"
 
 #: src/ui/broker/chart_trading.rs
 msgid "{side} {size} @ {price} · {note}"
-msgstr "{side} {size} @ {price} · {note}"
+msgstr "{side} {size} במחיר {price} · {note}"
 
 #: src/ui/broker/panel.rs
 msgid "{side} {size} {market}"
@@ -27744,11 +27744,11 @@ msgstr "{side} {size} {market}"
 
 #: src/model/broker/ticket.rs
 msgid "{side} {size} {market} at {price} on {broker}"
-msgstr "{side} {size} {market} at {price} on {broker}"
+msgstr "{side} {size} {market} במחיר {price} אצל {broker}"
 
 #: src/model/broker/ticket.rs
 msgid "{side} {size} {market} on {broker}"
-msgstr "{side} {size} {market} on {broker}"
+msgstr "{side} {size} {market} אצל {broker}"
 
 #: src/trading/edit/mod.rs
 msgid "{side} {size} {product} · {kind}"
@@ -27756,15 +27756,15 @@ msgstr "{side} {size} {product} · {kind}"
 
 #: src/model/alert/draft/mod.rs
 msgid "{signed} from now. The price is already above this level; it fires after dropping below and crossing back up."
-msgstr "{signed} from now. The price is already above this level; it fires after dropping below and crossing back up."
+msgstr "{signed} מעכשיו. המחיר כבר נמצא מעל הרמה הזאת; ההתראה תופעל לאחר שיירד מתחתיה ויחצה אותה שוב כלפי מעלה."
 
 #: src/model/alert/draft/mod.rs
 msgid "{signed} from now. The price is already below this level; it fires after rising above and crossing back down."
-msgstr "{signed} from now. The price is already below this level; it fires after rising above and crossing back down."
+msgstr "{signed} מעכשיו. המחיר כבר נמצא מתחת לרמה הזאת; ההתראה תופעל לאחר שיעלה מעליה ויחצה אותה שוב כלפי מטה."
 
 #: src/model/alert/draft/mod.rs
 msgid "{signed} from the current price"
-msgstr "{signed} from the current price"
+msgstr "{signed} ביחס למחיר הנוכחי"
 
 #: src/ui/broker/chart_trading.rs
 msgid "{size} @ {price}"
@@ -27772,7 +27772,7 @@ msgstr "{size} @ {price}"
 
 #: src/ui/broker/chart_trading.rs
 msgid "{size} @ {price} · out of date"
-msgstr "{size} @ {price} · out of date"
+msgstr "{size} במחיר {price} · לא עדכני"
 
 #: src/ui/doji/transcript.rs
 msgid "{size} KB"
@@ -27780,15 +27780,15 @@ msgstr "{size} KB"
 
 #: src/ui/settings/tiingo.rs
 msgid "{size} on this computer"
-msgstr "{size} on this computer"
+msgstr "{size} במחשב הזה"
 
 #: src/ui/portfolio/transactions.rs
 msgid "{size} per page"
-msgstr "{size} per page"
+msgstr "{size} בכל עמוד"
 
 #: src/model/watchlist/text.rs
 msgid "{skipped} skipped"
-msgstr "{skipped} skipped"
+msgstr "{skipped} דולגו"
 
 #: src/ui/alert/editor.rs
 msgid "{sound} · {repeat}"
@@ -27796,91 +27796,91 @@ msgstr "{sound} · {repeat}"
 
 #: src/ui/kit/timeframe_picker/warning.rs
 msgid "{source} can't chart {timeframe}"
-msgstr "{source} can't chart {timeframe}"
+msgstr "{source} אינו יכול להציג את מסגרת הזמן {timeframe}"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/tradingview/words.rs
 msgid "{source} has no {interval} candles"
-msgstr "{source} has no {interval} candles"
+msgstr "ל־{source} אין נרות במרווח {interval}"
 
 #: src/ui/chart/card/mod.rs
 msgid "{source} rate limit reached · showing the last result"
-msgstr "{source} rate limit reached · showing the last result"
+msgstr "הגעת למגבלת קצב הבקשות של {source} · מוצגת התוצאה האחרונה"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "{standing}, Qty: {quantity}"
-msgstr "{standing}, Qty: {quantity}"
+msgstr "{standing}, כמות: {quantity}"
 
 #: src/ui/setup/progress.rs
 msgid "{step}: not set up"
-msgstr "{step}: not set up"
+msgstr "{step}: לא הוגדר"
 
 #: src/ui/setup/progress.rs
 msgid "{step}: set up"
-msgstr "{step}: set up"
+msgstr "{step}: הוגדר"
 
 #: src/ui/setup/progress.rs
 msgid "{step}: skipped"
-msgstr "{step}: skipped"
+msgstr "{step}: דולג"
 
 #: src/pine_studio/ai/panel.rs
 msgid "{stored} The script is sent to the provider you pick."
-msgstr "{stored} The script is sent to the provider you pick."
+msgstr "{stored} הסקריפט נשלח לספק שתבחר."
 
 #: src/ui/settings/appearance.rs
 msgid "{style} tab title"
-msgstr "{style} tab title"
+msgstr "כותרת כרטיסיית {style}"
 
 #: src/ui/chart/card/frame.rs
 msgid "{subtitle} · Replay"
-msgstr "{subtitle} · Replay"
+msgstr "{subtitle} · הפעלה חוזרת"
 
 #: src/host/mcp/confirmation.rs
 msgid "{symbol} alert {price}"
-msgstr "{symbol} alert {price}"
+msgstr "התראת {symbol} במחיר {price}"
 
 #: src/ui/alert/center.rs
 msgid "{symbol} alert: {condition} {target}, {status}"
-msgstr "{symbol} alert: {condition} {target}, {status}"
+msgstr "התראת {symbol}: ‏{condition} ‏{target}, ‏{status}"
 
 #: src/host/mcp/confirmation.rs
 #: src/mcp/alert/mod.rs
 msgid "{symbol} crosses above {price}"
-msgstr "{symbol} crosses above {price}"
+msgstr "{symbol} חוצה כלפי מעלה את {price}"
 
 #: src/host/mcp/confirmation.rs
 #: src/mcp/alert/mod.rs
 msgid "{symbol} crosses below {price}"
-msgstr "{symbol} crosses below {price}"
+msgstr "{symbol} חוצה כלפי מטה את {price}"
 
 #: src/host/mcp/confirmation.rs
 #: src/mcp/alert/mod.rs
 msgid "{symbol} crosses {price}"
-msgstr "{symbol} crosses {price}"
+msgstr "{symbol} חוצה את {price}"
 
 #: src/host/mcp/confirmation.rs
 msgid "{symbol} falls by {price}"
-msgstr "{symbol} falls by {price}"
+msgstr "{symbol} יורד ב־{price}"
 
 #: src/app/financials/mod.rs
 msgid "{symbol} financials"
-msgstr "{symbol} financials"
+msgstr "נתונים פיננסיים של {symbol}"
 
 #: src/ui/chart/symbol_picker/list.rs
 msgid "{symbol} on {venue}"
-msgstr "{symbol} on {venue}"
+msgstr "{symbol} ב־{venue}"
 
 #: src/model/alert/notification.rs
 msgid "{symbol} price alert"
-msgstr "{symbol} price alert"
+msgstr "התראת מחיר עבור {symbol}"
 
 #: src/ui/alert/banner.rs
 msgid "{symbol} reached {price}"
-msgstr "{symbol} reached {price}"
+msgstr "{symbol} הגיע ל־{price}"
 
 #: src/host/mcp/confirmation.rs
 msgid "{symbol} rises by {price}"
-msgstr "{symbol} rises by {price}"
+msgstr "{symbol} עולה ב־{price}"
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "{symbol} · {industry}"
@@ -27888,11 +27888,11 @@ msgstr "{symbol} · {industry}"
 
 #: src/ui/market_flow/book/mod.rs
 msgid "{symbol}, {venue}. Sizes are in the base coin. No trades yet. Stack is size added or taken away over the last 10 seconds."
-msgstr "{symbol}, {venue}. Sizes are in the base coin. No trades yet. Stack is size added or taken away over the last 10 seconds."
+msgstr "{symbol}, ‏{venue}. הגדלים מוצגים במטבע הבסיס. עדיין אין עסקאות. הערימה מציגה את הכמות שנוספה או נגרעה במהלך 10 השניות האחרונות."
 
 #: src/ui/market_flow/book/mod.rs
 msgid "{symbol}, {venue}. Sizes are in the base coin. Traded since {time}. Stack is size added or taken away over the last 10 seconds."
-msgstr "{symbol}, {venue}. Sizes are in the base coin. Traded since {time}. Stack is size added or taken away over the last 10 seconds."
+msgstr "{symbol}, ‏{venue}. הגדלים מוצגים במטבע הבסיס. נתוני המסחר מאז {time}. הערימה מציגה את הכמות שנוספה או נגרעה במהלך 10 השניות האחרונות."
 
 #: src/ui/shortcut.rs
 msgid "{text} ({shortcut})"
@@ -27900,31 +27900,31 @@ msgstr "{text} ({shortcut})"
 
 #: src/ui/settings/app_themes/mod.rs
 msgid "{theme} theme"
-msgstr "{theme} theme"
+msgstr "ערכת הנושא {theme}"
 
 #: src/ui/portfolio/asset_detail.rs
 msgid "{ticker} Transactions"
-msgstr "{ticker} Transactions"
+msgstr "עסקאות {ticker}"
 
 #: src/model/alert/draft/mod.rs
 msgid "{ticker} crosses above {price}"
-msgstr "{ticker} crosses above {price}"
+msgstr "{ticker} חוצה כלפי מעלה את {price}"
 
 #: src/model/alert/draft/mod.rs
 msgid "{ticker} crosses below {price}"
-msgstr "{ticker} crosses below {price}"
+msgstr "{ticker} חוצה כלפי מטה את {price}"
 
 #: src/model/alert/draft/mod.rs
 msgid "{ticker} crosses {price}"
-msgstr "{ticker} crosses {price}"
+msgstr "{ticker} חוצה את {price}"
 
 #: src/model/alert/draft/mod.rs
 msgid "{ticker} falls {percent}% to {price}"
-msgstr "{ticker} falls {percent}% to {price}"
+msgstr "{ticker} יורד ב־{percent}% למחיר {price}"
 
 #: src/model/alert/draft/mod.rs
 msgid "{ticker} rises {percent}% to {price}"
-msgstr "{ticker} rises {percent}% to {price}"
+msgstr "{ticker} עולה ב־{percent}% למחיר {price}"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "{ticker} {change}"
@@ -27936,15 +27936,15 @@ msgstr "{ticker} · {change}"
 
 #: src/ui/portfolio/holdings.rs
 msgid "{ticker}, {name}, {value}"
-msgstr "{ticker}, {name}, {value}"
+msgstr "{ticker}, ‏{name}, ‏{value}"
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "{ticker}: {value} ({share} of portfolio)"
-msgstr "{ticker}: {value} ({share} of portfolio)"
+msgstr "{ticker}: ‏{value} ‏({share} מהתיק)"
 
 #: src/workspace/replay.rs
 msgid "{timeframe} history starts after the replay position, so the replay moved to its first bar."
-msgstr "{timeframe} history starts after the replay position, so the replay moved to its first bar."
+msgstr "ההיסטוריה של מסגרת הזמן {timeframe} מתחילה אחרי מיקום ההפעלה החוזרת, ולכן ההפעלה הועברה לנר הראשון שלה."
 
 #: src/ui/chart/card/frame.rs
 #: src/ui/chart/card/mod.rs
@@ -27957,51 +27957,51 @@ msgstr "{time} UTC"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "{time} per execution"
-msgstr "{time} per execution"
+msgstr "{time} לכל ביצוע"
 
 #: src/ui/market_flow/book/tape.rs
 msgid "{time}: buy {amount} at {price}, {worth}"
-msgstr "{time}: buy {amount} at {price}, {worth}"
+msgstr "{time}: קנה {amount} במחיר {price}, שווי {worth}"
 
 #: src/ui/market_flow/book/tape.rs
 msgid "{time}: sell {amount} at {price}, {worth}"
-msgstr "{time}: sell {amount} at {price}, {worth}"
+msgstr "{time}: מכור {amount} במחיר {price}, שווי {worth}"
 
 #: src/host/snapshot/mod.rs
 msgid "{title} is kept in the secure storage."
-msgstr "{title} is kept in the secure storage."
+msgstr "{title} נשמר באחסון המאובטח."
 
 #: src/ui/watchlist/rows.rs
 msgid "{title} section, {count} symbol"
 msgid_plural "{title} section, {count} symbols"
-msgstr[0] "{title} section, {count} symbol"
-msgstr[1] "{title} section, {count} symbols"
-msgstr[2] "{title} section, {count} symbols"
-msgstr[3] "{title} section, {count} symbols"
+msgstr[0] "מקטע {title}, סמל אחד"
+msgstr[1] "מקטע {title}, ‏{count} סמלים"
+msgstr[2] "מקטע {title}, ‏{count} סמלים"
+msgstr[3] "מקטע {title}, ‏{count} סמלים"
 
 #: src/ui/chart/card/body.rs
 msgid "{title} {source} chart"
-msgstr "{title} {source} chart"
+msgstr "גרף {source} של {title}"
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "{title} · {outcome} on {filter}"
-msgstr "{title} · {outcome} on {filter}"
+msgstr "{title} · {outcome} לפי {filter}"
 
 #: src/ui/chart/legend/mod.rs
 msgid "{title}, hidden"
-msgstr "{title}, hidden"
+msgstr "{title}, מוסתר"
 
 #: src/ui/chart/legend/mod.rs
 msgid "{title}, shown"
-msgstr "{title}, shown"
+msgstr "{title}, מוצג"
 
 #: src/ui/chart/symbol_picker/predictions/rows.rs
 msgid "{title}, {count} choice"
 msgid_plural "{title}, {count} choices"
-msgstr[0] "{title}, {count} choice"
-msgstr[1] "{title}, {count} choices"
-msgstr[2] "{title}, {count} choices"
-msgstr[3] "{title}, {count} choices"
+msgstr[0] "{title}, אפשרות אחת"
+msgstr[1] "{title}, ‏{count} אפשרויות"
+msgstr[2] "{title}, ‏{count} אפשרויות"
+msgstr[3] "{title}, ‏{count} אפשרויות"
 
 #: src/ui/settings/about.rs
 msgid "{title}, {hint}"
@@ -28009,87 +28009,87 @@ msgstr "{title}, {hint}"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "{title}, {scope} over {range}: {parts}"
-msgstr "{title}, {scope} over {range}: {parts}"
+msgstr "{title}, ‏{scope} לאורך {range}: ‏{parts}"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "{title}, {scope}: {parts}"
-msgstr "{title}, {scope}: {parts}"
+msgstr "{title}, ‏{scope}: ‏{parts}"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "{title}, {scope}: {value}"
-msgstr "{title}, {scope}: {value}"
+msgstr "{title}, ‏{scope}: ‏{value}"
 
 #: src/ui/paper/panel/mod.rs
 msgid "{total} failed: {first} (and {count} more)"
 msgid_plural "{total} failed: {first} (and {count} more)"
-msgstr[0] "{total} failed: {first} (and {count} more)"
-msgstr[1] "{total} failed: {first} (and {count} more)"
-msgstr[2] "{total} failed: {first} (and {count} more)"
-msgstr[3] "{total} failed: {first} (and {count} more)"
+msgstr[0] "{total} נכשלו: {first} (ועוד פריט אחד)"
+msgstr[1] "{total} נכשלו: {first} (ועוד {count} פריטים)"
+msgstr[2] "{total} נכשלו: {first} (ועוד {count} פריטים)"
+msgstr[3] "{total} נכשלו: {first} (ועוד {count} פריטים)"
 
 #: src/ui/mcp/activity.rs
 msgid "{total} in all"
-msgstr "{total} in all"
+msgstr "{total} בסך הכול"
 
 #: src/host/snapshot/mod.rs
 msgid "{value} is not a choice for {title}."
-msgstr "{value} is not a choice for {title}."
+msgstr "{value} אינה אפשרות תקפה עבור {title}."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "{venue} could not be searched"
-msgstr "{venue} could not be searched"
+msgstr "לא ניתן היה לחפש ב־{venue}"
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{venue} could not give prices for {assets}. DegenView tries again later."
-msgstr "{venue} could not give prices for {assets}. DegenView tries again later."
+msgstr "{venue} לא הצליחה לספק מחירים עבור {assets}. ‏DegenView ינסה שוב מאוחר יותר."
 
 #: src/ui/market_flow/flow.rs
 msgid "{venue} does not list this market."
-msgstr "{venue} does not list this market."
+msgstr "{venue} אינה מציגה את השוק הזה."
 
 #: src/model/labels.rs
 msgid "{venue} has no candles to calculate with."
-msgstr "{venue} has no candles to calculate with."
+msgstr "ל־{venue} אין נרות שמהם ניתן לבצע חישוב."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{venue} has no daily prices for {assets}, so this history cannot value it."
 msgid_plural "{venue} has no daily prices for {assets}, so this history cannot value them."
-msgstr[0] "{venue} has no daily prices for {assets}, so this history cannot value it."
-msgstr[1] "{venue} has no daily prices for {assets}, so this history cannot value them."
-msgstr[2] "{venue} has no daily prices for {assets}, so this history cannot value them."
-msgstr[3] "{venue} has no daily prices for {assets}, so this history cannot value them."
+msgstr[0] "ל־{venue} אין מחירים יומיים עבור {assets}, ולכן לא ניתן להעריך את שווי הנכס בהיסטוריה הזאת."
+msgstr[1] "ל־{venue} אין מחירים יומיים עבור {assets}, ולכן לא ניתן להעריך את שווי הנכסים בהיסטוריה הזאת."
+msgstr[2] "ל־{venue} אין מחירים יומיים עבור {assets}, ולכן לא ניתן להעריך את שווי הנכסים בהיסטוריה הזאת."
+msgstr[3] "ל־{venue} אין מחירים יומיים עבור {assets}, ולכן לא ניתן להעריך את שווי הנכסים בהיסטוריה הזאת."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{venue} has no daily prices for {assets}. Remap it in Holdings."
 msgid_plural "{venue} has no daily prices for {assets}. Remap them in Holdings."
-msgstr[0] "{venue} has no daily prices for {assets}. Remap it in Holdings."
-msgstr[1] "{venue} has no daily prices for {assets}. Remap them in Holdings."
-msgstr[2] "{venue} has no daily prices for {assets}. Remap them in Holdings."
-msgstr[3] "{venue} has no daily prices for {assets}. Remap them in Holdings."
+msgstr[0] "ל־{venue} אין מחירים יומיים עבור {assets}. מפה אותו מחדש תחת אחזקות."
+msgstr[1] "ל־{venue} אין מחירים יומיים עבור {assets}. מפה אותם מחדש תחת אחזקות."
+msgstr[2] "ל־{venue} אין מחירים יומיים עבור {assets}. מפה אותם מחדש תחת אחזקות."
+msgstr[3] "ל־{venue} אין מחירים יומיים עבור {assets}. מפה אותם מחדש תחת אחזקות."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "{venue} has no markets under {tab}. Try another tab."
-msgstr "{venue} has no markets under {tab}. Try another tab."
+msgstr "ל־{venue} אין שווקים תחת {tab}. נסה כרטיסייה אחרת."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{venue} has no prices for {assets} before {date}, so this history leaves it out before then."
 msgid_plural "{venue} has no prices for {assets} before {date}, so this history leaves them out before then."
-msgstr[0] "{venue} has no prices for {assets} before {date}, so this history leaves it out before then."
-msgstr[1] "{venue} has no prices for {assets} before {date}, so this history leaves them out before then."
-msgstr[2] "{venue} has no prices for {assets} before {date}, so this history leaves them out before then."
-msgstr[3] "{venue} has no prices for {assets} before {date}, so this history leaves them out before then."
+msgstr[0] "ל־{venue} אין מחירים עבור {assets} לפני {date}, ולכן הנכס אינו נכלל בהיסטוריה שלפני תאריך זה."
+msgstr[1] "ל־{venue} אין מחירים עבור {assets} לפני {date}, ולכן הנכסים אינם נכללים בהיסטוריה שלפני תאריך זה."
+msgstr[2] "ל־{venue} אין מחירים עבור {assets} לפני {date}, ולכן הנכסים אינם נכללים בהיסטוריה שלפני תאריך זה."
+msgstr[3] "ל־{venue} אין מחירים עבור {assets} לפני {date}, ולכן הנכסים אינם נכללים בהיסטוריה שלפני תאריך זה."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "{venue} lists no options on it."
-msgstr "{venue} lists no options on it."
+msgstr "{venue} אינה מציעה אופציות על הנכס הזה."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{venue} refused the request for {assets}. Check your key and plan in Settings."
-msgstr "{venue} refused the request for {assets}. Check your key and plan in Settings."
+msgstr "{venue} דחתה את הבקשה עבור {assets}. בדוק את המפתח ואת התוכנית שלך בהגדרות."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "{venue} refused the request for {assets}: it is not available in every country, and it refuses a client that asks too often. DegenView tries again later."
-msgstr "{venue} refused the request for {assets}: it is not available in every country, and it refuses a client that asks too often. DegenView tries again later."
+msgstr "{venue} דחתה את הבקשה עבור {assets}: השירות אינו זמין בכל המדינות, והוא דוחה לקוחות ששולחים בקשות בתדירות גבוהה מדי. ‏DegenView ינסה שוב מאוחר יותר."
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "{venue} · {kind}"
@@ -28097,19 +28097,19 @@ msgstr "{venue} · {kind}"
 
 #: src/ui/market_flow/flow.rs
 msgid "{venue}: in the last hour takers bought {bought} and sold {sold}"
-msgstr "{venue}: in the last hour takers bought {bought} and sold {sold}"
+msgstr "{venue}: במהלך השעה האחרונה לוקחי נזילות קנו {bought} ומכרו {sold}"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "{what}, off"
-msgstr "{what}, off"
+msgstr "{what}, כבוי"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "{what}, on"
-msgstr "{what}, on"
+msgstr "{what}, מופעל"
 
 #: src/model/broker/ticket.rs
 msgid "{what}. The broker has no record of it, so nothing was placed."
-msgstr "{what}. The broker has no record of it, so nothing was placed."
+msgstr "{what}. לברוקר אין רישום של הפקודה, ולכן לא נשלחה פקודה."
 
 #: src/model/broker/ticket.rs
 msgid "{what}. {reason}"
@@ -28117,11 +28117,11 @@ msgstr "{what}. {reason}"
 
 #: src/model/broker/ticket.rs
 msgid "{what}: {filled} filled."
-msgstr "{what}: {filled} filled."
+msgstr "{what}: בוצעו {filled}."
 
 #: src/ui/replay/bar.rs
 msgid "{when}  ·  Step {number} of {count}"
-msgstr "{when}  ·  Step {number} of {count}"
+msgstr "{when} · שלב {number} מתוך {count}"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "{width} px"
@@ -28145,11 +28145,11 @@ msgstr "{width}px dotted"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "{winners} in profit · {losers} at a loss"
-msgstr "{winners} in profit · {losers} at a loss"
+msgstr "{winners} ברווח · {losers} בהפסד"
 
 #: src/pine_studio/drawer/figures.rs
 msgid "{wins} of {total}"
-msgstr "{wins} of {total}"
+msgstr "{wins} מתוך {total}"
 
 #: src/ui/replay/overlay.rs
 msgid "{words} · {time}"
@@ -28157,56 +28157,56 @@ msgstr "{words} · {time}"
 
 #: src/ui/portfolio/statistics/hero.rs
 msgid "· All time"
-msgstr "· All time"
+msgstr "· כל התקופה"
 
 #: src/app/mcp.rs
 msgid "“{client}” is asking permission"
-msgstr "“{client}” is asking permission"
+msgstr "„{client}” מבקש הרשאה"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "“{name}” could not be loaded: {why}"
-msgstr "“{name}” could not be loaded: {why}"
+msgstr "לא ניתן היה לטעון את „{name}”: ‏{why}"
 
 #: src/model/watchlist/mod.rs
 msgid "“{name}” is already in this watchlist."
-msgstr "“{name}” is already in this watchlist."
+msgstr "„{name}” כבר נמצאת ברשימת המעקב הזאת."
 
 #: src/platform.rs
 msgid "“{name}” is not installed on this Mac, so the default is used until it is."
-msgstr "“{name}” is not installed on this Mac, so the default is used until it is."
+msgstr "„{name}” אינו מותקן במחשב Mac זה, ולכן נעשה שימוש בברירת המחדל עד להתקנתו."
 
 #: src/platform.rs
 msgid "“{name}” is not installed on this computer, so the default is used until it is."
-msgstr "“{name}” is not installed on this computer, so the default is used until it is."
+msgstr "„{name}” אינו מותקן במחשב הזה, ולכן נעשה שימוש בברירת המחדל עד להתקנתו."
 
 #: src/ui/webhook/editor.rs
 msgid "“{name}” looks like a credential"
-msgstr "“{name}” looks like a credential"
+msgstr "„{name}” נראה כמו פרטי גישה סודיים"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "“{name}” sets some of these itself. Change them under Edit ▸ Typography."
-msgstr "“{name}” sets some of these itself. Change them under Edit ▸ Typography."
+msgstr "„{name}” מגדיר בעצמו חלק מהאפשרויות האלה. שנה אותן תחת עריכה ▸ טיפוגרפיה."
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "“{name}” will be deleted. Nothing else changes."
-msgstr "“{name}” will be deleted. Nothing else changes."
+msgstr "„{name}” יימחק. שום דבר אחר לא ישתנה."
 
 #: src/ui/settings/app_themes/mod.rs
 msgid "“{name}” will be deleted. The built-in theme takes its place."
-msgstr "“{name}” will be deleted. The built-in theme takes its place."
+msgstr "„{name}” יימחק, וערכת הנושא המובנית תחליף אותו."
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "“{name}” will be deleted. The editor goes back to following the app."
-msgstr "“{name}” will be deleted. The editor goes back to following the app."
+msgstr "„{name}” יימחק, והעורך יחזור להשתמש בהגדרות של האפליקציה."
 
 #: src/host/mcp/confirmation.rs
 msgid "“{name}” with {count} market"
 msgid_plural "“{name}” with {count} markets"
-msgstr[0] "“{name}” with {count} market"
-msgstr[1] "“{name}” with {count} markets"
-msgstr[2] "“{name}” with {count} markets"
-msgstr[3] "“{name}” with {count} markets"
+msgstr[0] "„{name}” עם שוק אחד"
+msgstr[1] "„{name}” עם {count} שווקים"
+msgstr[2] "„{name}” עם {count} שווקים"
+msgstr[3] "„{name}” עם {count} שווקים"
 
 #: src/host/mcp/confirmation.rs
 msgid "“{name}”: {count} market"
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
