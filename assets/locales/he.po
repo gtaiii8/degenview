@@ -8737,7 +8737,7 @@ msgstr "Fib time zone"
 
 #: src/model/drawings/tool.rs
 msgid "Fib wedge"
-msgstr "Fib wedge"
+msgstr "טריז פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fibonacci"
@@ -8749,7 +8749,7 @@ msgstr "נתונים"
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Figures in {currency}"
-msgstr "Figures in {currency}"
+msgstr "נתונים במטבע {currency}"
 
 #: src/pine_studio/menu_bar/mod.rs
 #: src/ui/settings/data_sources/kinds.rs
@@ -8758,74 +8758,74 @@ msgstr "קובץ"
 
 #: src/workspace/watchlist.rs
 msgid "File Error"
-msgstr "File Error"
+msgstr "שגיאת קובץ"
 
 #: src/ui/fundamentals/financials/filings.rs
 msgid "Filed"
-msgstr "Filed"
+msgstr "הוגש"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Filing date"
-msgstr "Filing date"
+msgstr "תאריך הגשה"
 
 #: src/ui/fundamentals/financials/earnings.rs
 msgid "Filing only"
-msgstr "Filing only"
+msgstr "מסמכים בלבד"
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Filings"
-msgstr "Filings"
+msgstr "מסמכים שהוגשו"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Fill"
-msgstr "Fill"
+msgstr "מילוי"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill above"
-msgstr "Fill above"
+msgstr "מילוי מעל"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill above close"
-msgstr "Fill above close"
+msgstr "מילוי מעל מחיר הסגירה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill at the bottom"
-msgstr "Fill at the bottom"
+msgstr "מילוי בתחתית"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill at the line"
-msgstr "Fill at the line"
+msgstr "מילוי עד לקו"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill below"
-msgstr "Fill below"
+msgstr "מילוי מתחת"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill below close"
-msgstr "Fill below close"
+msgstr "מילוי מתחת למחיר הסגירה"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/style.rs
 #: src/ui/drawing/properties/tests.rs
 #: src/workspace/mod.rs
 msgid "Fill color"
-msgstr "Fill color"
+msgstr "צבע מילוי"
 
 #: src/platform.rs
 msgid "Fill in this Mac's address on the local network"
-msgstr "Fill in this Mac's address on the local network"
+msgstr "הזן את כתובת מחשב Mac זה ברשת המקומית."
 
 #: src/platform.rs
 msgid "Fill in this computer's address on the local network"
-msgstr "Fill in this computer's address on the local network"
+msgstr "הזן את כתובת המחשב הזה ברשת המקומית."
 
 #: src/ui/settings/window.rs
 msgid "Fill sound"
-msgstr "Fill sound"
+msgstr "צליל ביצוע"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Fill the bands"
-msgstr "Fill the bands"
+msgstr "מלא את הרצועות"
 
 #: src/model/broker/ticket.rs
 #: src/model/paper/format.rs
@@ -8836,89 +8836,89 @@ msgstr "בוצע"
 #: src/ui/broker/panel.rs
 #: src/ui/trade/tables.rs
 msgid "Filled / Size"
-msgstr "Filled / Size"
+msgstr "בוצע / כמות"
 
 #: src/model/paper/note.rs
 msgid "Filled {quantity} {symbol} @ {price} [{source}]; commission {commission}"
-msgstr "Filled {quantity} {symbol} @ {price} [{source}]; commission {commission}"
+msgstr "בוצעה עסקה: {quantity} {symbol} במחיר {price} [{source}]; עמלה {commission}"
 
 #: src/ui/broker/panel.rs
 msgid "Filled, cancelled, expired and rejected orders are listed here."
-msgstr "Filled, cancelled, expired and rejected orders are listed here."
+msgstr "הוראות שבוצעו, בוטלו, פג תוקפן או נדחו יופיעו כאן."
 
 #: src/ui/broker/panel.rs
 msgid "Fills"
-msgstr "Fills"
+msgstr "ביצועים"
 
 #: src/ui/paper/tables.rs
 msgid "Fills, rejections and account changes are written here."
-msgstr "Fills, rejections and account changes are written here."
+msgstr "ביצועים, דחיות ושינויים בחשבון נרשמים כאן."
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Filter by Flag"
-msgstr "Filter by Flag"
+msgstr "סנן לפי דגל"
 
 #: src/ui/chart/symbol_picker/tabs.rs
 msgid "Filter by exchange"
-msgstr "Filter by exchange"
+msgstr "סנן לפי בורסה"
 
 #: src/ui/chart/symbol_picker/tabs.rs
 msgid "Filter by portfolio"
-msgstr "Filter by portfolio"
+msgstr "סנן לפי תיק השקעות"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Filter levels"
-msgstr "Filter levels"
+msgstr "סנן רמות"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Filter objects"
-msgstr "Filter objects"
+msgstr "סנן אובייקטים"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Filter sentiment charts and portfolio views"
-msgstr "Filter sentiment charts and portfolio views"
+msgstr "סנן גרפי סנטימנט ותצוגות תיק השקעות"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Filter strikes of {symbol}"
-msgstr "Filter strikes of {symbol}"
+msgstr "סנן מחירי מימוש של {symbol}"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Filter symbols"
-msgstr "Filter symbols"
+msgstr "סנן סמלים"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Filter this watchlist"
-msgstr "Filter this watchlist"
+msgstr "סנן את רשימת המעקב הזו"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Filter variables"
-msgstr "Filter variables"
+msgstr "סנן משתנים"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Filter your watchlists"
-msgstr "Filter your watchlists"
+msgstr "סנן את רשימות המעקב שלך"
 
 #: src/ui/kit/menu/model.rs
 msgid "Filter, or type a model name"
-msgstr "Filter, or type a model name"
+msgstr "סנן או הקלד שם של מודל"
 
 #: src/ui/calendar/panel.rs
 msgid "Filters"
-msgstr "Filters"
+msgstr "מסננים"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Final equity"
-msgstr "Final equity"
+msgstr "הון עצמי סופי"
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Financials unavailable"
-msgstr "Financials unavailable"
+msgstr "נתונים כספיים אינם זמינים"
 
 #: src/model/chart/context/mod.rs
 msgid "Financials…"
-msgstr "Financials…"
+msgstr "נתונים כספיים…"
 
 #: src/pine_studio/editor/find.rs
 msgid "Find"
@@ -8926,28 +8926,28 @@ msgstr "חיפוש"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find Next"
-msgstr "Find Next"
+msgstr "מצא את הבא"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find Previous"
-msgstr "Find Previous"
+msgstr "מצא את הקודם"
 
 #: src/pine_studio/editor/navigation.rs
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find Usages"
-msgstr "Find Usages"
+msgstr "מצא שימושים"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Find what makes a script slow"
-msgstr "Find what makes a script slow"
+msgstr "מצא מה מאט את הסקריפט"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Find what makes this script slow"
-msgstr "Find what makes this script slow"
+msgstr "מצא מה מאט את הסקריפט הזה"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Finding {currency} markets — Binance, then Coinbase, CoinGecko and DEXScreener…"
-msgstr "Finding {currency} markets — Binance, then Coinbase, CoinGecko and DEXScreener…"
+msgstr "מחפש שווקים במטבע {currency} — תחילה ב־Binance, ולאחר מכן ב־Coinbase,‏ CoinGecko ו־DEXScreener…"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find…"
@@ -8955,40 +8955,40 @@ msgstr "חיפוש…"
 
 #: src/ui/settings/graphics.rs
 msgid "Fine-tune how frames are queued. Most people can leave these alone."
-msgstr "Fine-tune how frames are queued. Most people can leave these alone."
+msgstr "כוונן במדויק את אופן התזמון של פריימים. רוב המשתמשים יכולים להשאיר את ההגדרות האלה ללא שינוי."
 
 #: src/platform.rs
 msgid "Finish the rest any time from Help ▸ Setup Assistant… or in Settings."
-msgstr "Finish the rest any time from Help ▸ Setup Assistant… or in Settings."
+msgstr "אפשר להשלים את יתר השלבים בכל עת דרך עזרה ▸ אשף ההגדרה… או דרך ההגדרות."
 
 #: src/platform.rs
 msgid "Finish the rest any time from Settings ▸ About."
-msgstr "Finish the rest any time from Settings ▸ About."
+msgstr "אפשר להשלים את יתר השלבים בכל עת דרך הגדרות ▸ אודות."
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Finished — the script ran to the end of the bars"
-msgstr "Finished — the script ran to the end of the bars"
+msgstr "הסתיים — הסקריפט רץ עד לנר האחרון"
 
 #: src/ui/alert/center.rs
 #: src/ui/alert/script_list.rs
 msgid "Fired {time}"
-msgstr "Fired {time}"
+msgstr "הופעלה {time}"
 
 #: src/ui/alert/center.rs
 msgid "Fired. Re-enable it to watch again."
-msgstr "Fired. Re-enable it to watch again."
+msgstr "ההתראה הופעלה. הפעל אותה מחדש כדי להמשיך לעקוב."
 
 #: src/ui/alert/editor.rs
 msgid "Fires at {price}"
-msgstr "Fires at {price}"
+msgstr "מופעלת במחיר {price}"
 
 #: src/ui/alert/editor.rs
 msgid "Fires on each crossing, re-arming in between."
-msgstr "Fires on each crossing, re-arming in between."
+msgstr "מופעלת בכל חצייה, ונדרכת מחדש בין חצייה לחצייה."
 
 #: src/ui/alert/editor.rs
 msgid "Fires once, then waits until you turn it back on."
-msgstr "Fires once, then waits until you turn it back on."
+msgstr "מופעלת פעם אחת ולאחר מכן ממתינה עד שתפעיל אותה מחדש."
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "First"
@@ -8996,121 +8996,121 @@ msgstr "ראשון"
 
 #: src/ui/replay/bar.rs
 msgid "First Bar"
-msgstr "First Bar"
+msgstr "נר ראשון"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "First bar's close"
-msgstr "First bar's close"
+msgstr "מחיר הסגירה של הנר הראשון"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "First extreme"
-msgstr "First extreme"
+msgstr "נקודת הקיצון הראשונה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "First line"
-msgstr "First line"
+msgstr "הקו הראשון"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "First page number"
-msgstr "First page number"
+msgstr "מספר העמוד הראשון"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "First read starts at"
-msgstr "First read starts at"
+msgstr "הקריאה הראשונה מתחילה ב־"
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "First reported as {value}"
-msgstr "First reported as {value}"
+msgstr "דווח לראשונה כ־{value}"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Fits a straight line through the last N closes and draws bands a multiple of the standard deviation above and below it. The slope is the trend and the bands show how stretched price is from it."
-msgstr "Fits a straight line through the last N closes and draws bands a multiple of the standard deviation above and below it. The slope is the trend and the bands show how stretched price is from it."
+msgstr "מתאים קו ישר למחירי הסגירה של N הנרות האחרונים ומצייר מעליו ומתחתיו רצועות במכפלות של סטיית התקן. שיפוע הקו מייצג את המגמה, והרצועות מציגות עד כמה המחיר חורג ממנה."
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Fitted to the height of the chart. Its price is in the tag and the legend, not on the axis."
-msgstr "Fitted to the height of the chart. Its price is in the tag and the legend, not on the axis."
+msgstr "מותאם לגובה הגרף. המחיר שלו מוצג בתווית ובמקרא, ולא על הציר."
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Fitted together with another market, so they can be read against each other."
-msgstr "Fitted together with another market, so they can be read against each other."
+msgstr "מותאם יחד עם שוק נוסף כדי שניתן יהיה להשוות ביניהם."
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Fitted together with {owner}, so they can be read against each other."
-msgstr "Fitted together with {owner}, so they can be read against each other."
+msgstr "מותאם יחד עם {owner} כדי שניתן יהיה להשוות ביניהם."
 
 #: src/pine_studio/preview/chart.rs
 msgid "Fix the errors to update the chart — showing the last working version"
-msgstr "Fix the errors to update the chart — showing the last working version"
+msgstr "תקן את השגיאות כדי לעדכן את הגרף — מוצגת בינתיים הגרסה התקינה האחרונה"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Fix the source data and import again."
-msgstr "Fix the source data and import again."
+msgstr "תקן את נתוני המקור וייבא אותם שוב."
 
 #: src/ui/paper/account_sheet.rs
 msgid "Fixed"
-msgstr "Fixed"
+msgstr "קבוע"
 
 #: src/model/drawings/tool.rs
 msgid "Fixed range volume profile"
-msgstr "Fixed range volume profile"
+msgstr "פרופיל נפח בטווח קבוע"
 
 #: src/model/drawings/style.rs
 msgid "Flag"
-msgstr "Flag"
+msgstr "דגל"
 
 #: src/model/drawings/tool.rs
 msgid "Flag mark"
-msgstr "Flag mark"
+msgstr "סימון דגל"
 
 #: src/model/drawings/tool.rs
 msgid "Flat top/bottom"
-msgstr "Flat top/bottom"
+msgstr "חלק עליון/תחתון שטוח"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Flip the drawing round its anchors."
-msgstr "Flip the drawing round its anchors."
+msgstr "הפוך את הציור סביב נקודות העיגון שלו."
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Flipped"
-msgstr "Flipped"
+msgstr "התהפך"
 
 #: src/ui/doji/body.rs
 msgid "Floating window"
-msgstr "Floating window"
+msgstr "חלון צף"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Focus a market chart: an order is for the chart's market."
-msgstr "Focus a market chart: an order is for the chart's market."
+msgstr "בחר גרף שוק פעיל: ההוראה תתייחס לשוק שמוצג בגרף."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Follow changes to the file"
-msgstr "Follow changes to the file"
+msgstr "עקוב אחר שינויים בקובץ"
 
 #: src/ui/settings/network/mod.rs
 msgid "Follows the HTTP_PROXY and HTTPS_PROXY variables, then the proxy in System Settings ▸ Network."
-msgstr "Follows the HTTP_PROXY and HTTPS_PROXY variables, then the proxy in System Settings ▸ Network."
+msgstr "משתמש במשתני HTTP_PROXY ו־HTTPS_PROXY, ואם אינם מוגדרים — בשרת ה־Proxy שבהגדרות המערכת ▸ רשת."
 
 #: src/ui/settings/network/mod.rs
 msgid "Follows the HTTP_PROXY and HTTPS_PROXY variables, then the proxy in Windows Settings ▸ Network & internet ▸ Proxy."
-msgstr "Follows the HTTP_PROXY and HTTPS_PROXY variables, then the proxy in Windows Settings ▸ Network & internet ▸ Proxy."
+msgstr "משתמש במשתני HTTP_PROXY ו־HTTPS_PROXY, ואם אינם מוגדרים — בשרת ה־Proxy שבהגדרות Windows ▸ רשת ואינטרנט ▸ Proxy."
 
 #: src/ui/settings/network/mod.rs
 msgid "Follows the HTTP_PROXY, HTTPS_PROXY and ALL_PROXY variables."
-msgstr "Follows the HTTP_PROXY, HTTPS_PROXY and ALL_PROXY variables."
+msgstr "משתמש במשתני הסביבה HTTP_PROXY,‏ HTTPS_PROXY ו־ALL_PROXY."
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Follows the app"
-msgstr "Follows the app"
+msgstr "לפי הגדרות היישום"
 
 #: src/ui/chart/settings/style.rs
 msgid "Follows the bearish colour until set."
-msgstr "Follows the bearish colour until set."
+msgstr "משתמש בצבע של מגמת ירידה עד שיוגדר צבע אחר."
 
 #: src/ui/chart/settings/style.rs
 msgid "Follows the bullish colour until set."
-msgstr "Follows the bullish colour until set."
+msgstr "משתמש בצבע של מגמת עלייה עד שיוגדר צבע אחר."
 
 #: src/ui/drawing/properties/tests.rs
 #: src/ui/drawing/properties/text.rs
@@ -9121,55 +9121,55 @@ msgstr "גופן"
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Font size"
-msgstr "Font size"
+msgstr "גודל גופן"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Font size in points"
-msgstr "Font size in points"
+msgstr "גודל גופן בנקודות"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "Font: {label}"
-msgstr "Font: {label}"
+msgstr "גופן: {label}"
 
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Fonts are part of how the editor looks, so a theme can bring its own. Anything it does not set uses your own editor setting."
-msgstr "Fonts are part of how the editor looks, so a theme can bring its own. Anything it does not set uses your own editor setting."
+msgstr "הגופנים הם חלק ממראה העורך, ולכן ערכת נושא יכולה לכלול גופנים משלה. כל הגדרה שאינה מצוינת בערכת הנושא תשתמש בהגדרות העורך שלך."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "For a server that closes a connection that says nothing, such as {example}. Empty sends none."
-msgstr "For a server that closes a connection that says nothing, such as {example}. Empty sends none."
+msgstr "עבור שרת שסוגר חיבור שאינו שולח דבר, כגון {example}. ערך ריק פירושו שלא יישלח דבר."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "For a server that must accept the sign-in before it takes a subscription, such as {example}. Empty sends every message at once."
-msgstr "For a server that must accept the sign-in before it takes a subscription, such as {example}. Empty sends every message at once."
+msgstr "עבור שרת שחייב לאשר את ההתחברות לפני קבלת מנוי, כגון {example}. ערך ריק פירושו שכל ההודעות יישלחו בבת אחת."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "For figures released late. Charts and backtests see them only from then."
-msgstr "For figures released late. Charts and backtests see them only from then."
+msgstr "מיועד לנתונים שמתפרסמים באיחור. גרפים ובדיקות עבר יראו אותם רק ממועד הפרסום ואילך."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "For values that are money, such as USD."
-msgstr "For values that are money, such as USD."
+msgstr "עבור ערכים כספיים, כגון USD."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "For values that are not money, such as % or BTC."
-msgstr "For values that are not money, such as % or BTC."
+msgstr "עבור ערכים שאינם כספיים, כגון % או BTC."
 
 #: src/ui/calendar/mod.rs
 msgid "Forecast"
-msgstr "Forecast"
+msgstr "תחזית"
 
 #: src/model/drawings/tool.rs
 msgid "Forecasting and measurement"
-msgstr "Forecasting and measurement"
+msgstr "תחזיות ומדידות"
 
 #: src/ui/alert/center.rs
 msgid "Foreground evaluation only"
-msgstr "Foreground evaluation only"
+msgstr "הערכה בחזית בלבד"
 
 #: src/ui/settings/window.rs
 msgid "Foreground only"
-msgstr "Foreground only"
+msgstr "בחזית בלבד"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Forex"
@@ -9178,20 +9178,20 @@ msgstr "מט״ח"
 #: src/ui/settings/market_data.rs
 #: src/ui/setup/words.rs
 msgid "Forex history kept on this computer"
-msgstr "Forex history kept on this computer"
+msgstr "היסטוריית מט״ח שנשמרת במחשב הזה"
 
 #: src/ui/setup/words.rs
 msgid "Forex pairs, metals and index CFDs from Oanda"
-msgstr "Forex pairs, metals and index CFDs from Oanda"
+msgstr "צמדי מט״ח, מתכות וחוזי הפרשים על מדדים דרך Oanda"
 
 #: src/ui/setup/words.rs
 msgid "Forex pairs, metals and index CFDs, live and with history"
-msgstr "Forex pairs, metals and index CFDs, live and with history"
+msgstr "צמדי מט״ח, מתכות וחוזי הפרשים על מדדים, בזמן אמת ועם היסטוריה"
 
 #: src/ui/settings/market_data.rs
 #: src/ui/setup/words.rs
 msgid "Forex, metals and index CFDs"
-msgstr "Forex, metals and index CFDs"
+msgstr "מט״ח, מתכות וחוזי הפרשים על מדדים"
 
 #: src/ui/settings/snapshots.rs
 msgid "Forget"
@@ -9199,11 +9199,11 @@ msgstr "שכחה"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Forget my default"
-msgstr "Forget my default"
+msgstr "הסר את ברירת המחדל שלי"
 
 #: src/ui/fundamentals/financials/filings.rs
 msgid "Form"
-msgstr "Form"
+msgstr "טופס"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Formula"
@@ -9211,56 +9211,56 @@ msgstr "נוסחה"
 
 #: src/trading/paper/backend.rs
 msgid "Formulas have no tradable price, so paper trading skips them."
-msgstr "Formulas have no tradable price, so paper trading skips them."
+msgstr "לנוסחאות אין מחיר שניתן לסחור לפיו, ולכן המסחר המדומה מדלג עליהן."
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Forward split"
-msgstr "Forward split"
+msgstr "פיצול מניות קדימה"
 
 #: src/ui/setup/words.rs
 msgid "Free Basic plan"
-msgstr "Free Basic plan"
+msgstr "תוכנית Basic בחינם"
 
 #: src/ui/setup/words.rs
 msgid "Free account"
-msgstr "Free account"
+msgstr "חשבון בחינם"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Free cash flow"
-msgstr "Free cash flow"
+msgstr "תזרים מזומנים חופשי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Free cash flow margin"
-msgstr "Free cash flow margin"
+msgstr "שיעור תזרים מזומנים חופשי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Free cash flow yield"
-msgstr "Free cash flow yield"
+msgstr "תשואת תזרים מזומנים חופשי"
 
 #: src/ui/settings/market_data.rs
 #: src/ui/setup/words.rs
 msgid "Free demo"
-msgstr "Free demo"
+msgstr "חשבון הדגמה בחינם"
 
 #: src/ui/setup/words.rs
 msgid "Free plan"
-msgstr "Free plan"
+msgstr "תוכנית בחינם"
 
 #: src/ui/setup/words.rs
 msgid "Free practice account"
-msgstr "Free practice account"
+msgstr "חשבון אימון בחינם"
 
 #: src/trading/broker/backend.rs
 msgid "Free to open new positions"
-msgstr "Free to open new positions"
+msgstr "זמין לפתיחת פוזיציות חדשות"
 
 #: src/ui/setup/words.rs
 msgid "Free with your Apple Account"
-msgstr "Free with your Apple Account"
+msgstr "בחינם באמצעות חשבון Apple שלך"
 
 #: src/ui/setup/words.rs
 msgid "Free, no account"
-msgstr "Free, no account"
+msgstr "בחינם, ללא חשבון"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/fundamentals/financials/dividends.rs
@@ -9269,63 +9269,63 @@ msgstr "תדירות"
 
 #: src/ui/mcp/activity.rs
 msgid "From"
-msgstr "From"
+msgstr "מאת"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "From CoinMarketCap…"
-msgstr "From CoinMarketCap…"
+msgstr "מ־CoinMarketCap…"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "From a CSV File…"
-msgstr "From a CSV File…"
+msgstr "מקובץ CSV…"
 
 #: src/model/chart/object_tree/mod.rs
 msgid "From a newer version {number}"
-msgstr "From a newer version {number}"
+msgstr "מגרסה חדשה יותר {number}"
 
 #: src/ui/chart/card/crosshair.rs
 msgid "From candle"
-msgstr "From candle"
+msgstr "מנר"
 
 #: src/ui/tradingview/mod.rs
 msgid "From the TradingView app."
-msgstr "From the TradingView app."
+msgstr "מאפליקציית TradingView."
 
 #: src/ui/drawing/layer/volume_shapes.rs
 msgid "From the loaded bars only"
-msgstr "From the loaded bars only"
+msgstr "מהנרות שנטענו בלבד"
 
 #: src/ui/settings/dxfeed.rs
 msgid "From your dxFeed welcome letter."
-msgstr "From your dxFeed welcome letter."
+msgstr "מתוך מכתב ברוכים הבאים שקיבלת מ־dxFeed."
 
 #: src/ui/mcp/activity.rs
 msgid "From: {peer}"
-msgstr "From: {peer}"
+msgstr "מאת: {peer}"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Full chart"
-msgstr "Full chart"
+msgstr "גרף מלא"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Full circles"
-msgstr "Full circles"
+msgstr "מעגלים מלאים"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "Full release notes"
-msgstr "Full release notes"
+msgstr "הערות השחרור המלאות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Function parameters"
-msgstr "Function parameters"
+msgstr "פרמטרים של פונקציה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Functions"
-msgstr "Functions"
+msgstr "פונקציות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Functions and methods the script defines, where defined and called."
-msgstr "Functions and methods the script defines, where defined and called."
+msgstr "הפונקציות והמתודות שהסקריפט מגדיר, והמקומות שבהם הן מוגדרות ונקראות."
 
 #: src/ui/chart/symbol_picker/mod.rs
 #: src/ui/chart/symbol_picker/search.rs
@@ -9334,19 +9334,19 @@ msgstr "חוזים עתידיים"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Futures day"
-msgstr "Futures day"
+msgstr "יום מסחר בחוזים עתידיים"
 
 #: src/ui/settings/metatrader.rs
 msgid "GMT+2/+3, EU summer"
-msgstr "GMT+2/+3, EU summer"
+msgstr "GMT+2/+3, שעון קיץ אירופי"
 
 #: src/ui/settings/metatrader.rs
 msgid "GMT+2/+3, US summer"
-msgstr "GMT+2/+3, US summer"
+msgstr "GMT+2/+3, שעון קיץ אמריקאי"
 
 #: src/ui/settings/graphics.rs
 msgid "GPU"
-msgstr "GPU"
+msgstr "מעבד גרפי (GPU)"
 
 #: src/model/drawings/tool.rs
 msgid "Gann"
@@ -9354,162 +9354,162 @@ msgstr "Gann"
 
 #: src/model/drawings/tool.rs
 msgid "Gann box"
-msgstr "Gann box"
+msgstr "תיבת Gann"
 
 #: src/model/drawings/tool.rs
 msgid "Gann fan"
-msgstr "Gann fan"
+msgstr "מניפת Gann"
 
 #: src/model/drawings/tool.rs
 msgid "Gann square"
-msgstr "Gann square"
+msgstr "ריבוע Gann"
 
 #: src/model/drawings/tool.rs
 msgid "Gann square fixed"
-msgstr "Gann square fixed"
+msgstr "ריבוע Gann קבוע"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Gap"
-msgstr "Gap"
+msgstr "פער"
 
 #: src/model/session_stats/mod.rs
 msgid "Gap fill"
-msgstr "Gap fill"
+msgstr "סגירת פער"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Gap max percent"
-msgstr "Gap max percent"
+msgstr "אחוז פער מרבי"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Gap min percent"
-msgstr "Gap min percent"
+msgstr "אחוז פער מזערי"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Gap size"
-msgstr "Gap size"
+msgstr "גודל הפער"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Gaps ({count})"
-msgstr "Gaps ({count})"
+msgstr "פערים ({count})"
 
 #: src/model/drawings/style.rs
 msgid "Gear"
-msgstr "Gear"
+msgstr "גלגל שיניים"
 
 #: src/model/editor_theme/roles.rs
 msgid "General"
-msgstr "General"
+msgstr "כללי"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Generate"
-msgstr "Generate"
+msgstr "צור"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Generate Credential"
-msgstr "Generate Credential"
+msgstr "צור פרטי גישה"
 
 #: src/ui/settings/ai.rs
 msgid "Get API Key"
-msgstr "Get API Key"
+msgstr "קבל מפתח API"
 
 #: src/ui/settings/ai.rs
 msgid "Get Claude Code"
-msgstr "Get Claude Code"
+msgstr "הורד את Claude Code"
 
 #: src/ui/setup/mod.rs
 msgid "Get Started"
-msgstr "Get Started"
+msgstr "התחל"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Get an ImgBB API key"
-msgstr "Get an ImgBB API key"
+msgstr "קבל מפתח API של ImgBB"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Get deeper stock history with Alpaca"
-msgstr "Get deeper stock history with Alpaca"
+msgstr "קבל היסטוריית מחירים ארוכה יותר למניות באמצעות Alpaca"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Getting ready"
-msgstr "Getting ready"
+msgstr "מתכונן"
 
 #: src/ui/settings/ibkr.rs
 msgid "Getting set up"
-msgstr "Getting set up"
+msgstr "מכין את ההגדרה"
 
 #: src/ui/settings/api_keys.rs
 msgid "Getting your credentials"
-msgstr "Getting your credentials"
+msgstr "מקבל את פרטי הגישה שלך"
 
 #: src/ui/settings/api_keys.rs
 msgid "Getting your key"
-msgstr "Getting your key"
+msgstr "מקבל את המפתח שלך"
 
 #: src/ui/settings/api_keys.rs
 msgid "Getting your keys"
-msgstr "Getting your keys"
+msgstr "מקבל את המפתחות שלך"
 
 #: src/model/drawings/tool.rs
 msgid "Ghost feed"
-msgstr "Ghost feed"
+msgstr "הקרנת מסלול"
 
 #: src/service/update/check.rs
 #: src/service/update/tag_signature.rs
 msgid "GitHub is rate limiting requests. Try again later."
-msgstr "GitHub is rate limiting requests. Try again later."
+msgstr "GitHub מגבילה את קצב הבקשות. נסה שוב מאוחר יותר."
 
 #: src/service/update/check.rs
 msgid "GitHub sent an unreadable reply."
-msgstr "GitHub sent an unreadable reply."
+msgstr "GitHub שלחה תשובה שלא ניתן לקרוא."
 
 #: src/host/mcp/mod.rs
 msgid "Give the client a short name"
-msgstr "Give the client a short name"
+msgstr "תן ללקוח שם קצר"
 
 #: src/ui/settings/broker_words.rs
 msgid "Give the key read access to Unified account management, and read and write access to Unified account trade."
-msgstr "Give the key read access to Unified account management, and read and write access to Unified account trade."
+msgstr "הענק למפתח הרשאת קריאה לניהול חשבון מאוחד (Unified account management), והרשאות קריאה וכתיבה למסחר בחשבון מאוחד (Unified account trade)."
 
 #: src/ui/settings/broker_words.rs
 msgid "Give the key read-only access to Unified account management and Unified account trade. To place orders from DegenView, make Unified account trade read and write."
-msgstr "Give the key read-only access to Unified account management and Unified account trade. To place orders from DegenView, make Unified account trade read and write."
+msgstr "הענק למפתח הרשאת קריאה בלבד לניהול חשבון מאוחד ולמסחר בחשבון מאוחד. כדי לשלוח הוראות דרך DegenView, הענק למסחר בחשבון מאוחד הרשאות קריאה וכתיבה."
 
 #: src/model/chart/template/mod.rs
 msgid "Give the template a name."
-msgstr "Give the template a name."
+msgstr "תן לתבנית שם."
 
 #: src/model/editor_theme/theme/mod.rs
 msgid "Give the theme a name."
-msgstr "Give the theme a name."
+msgstr "תן לערכת הנושא שם."
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Gives every chart in this workspace this chart's colors and canvas. Each keeps its own chart type, symbol, timeframe, indicators, scripts, alerts and drawings."
-msgstr "Gives every chart in this workspace this chart's colors and canvas. Each keeps its own chart type, symbol, timeframe, indicators, scripts, alerts and drawings."
+msgstr "מחיל על כל גרף בסביבת העבודה את הצבעים ואת משטח הגרף של הגרף הזה. כל גרף שומר על סוג הגרף, הסמל, טווח הזמן, האינדיקטורים, הסקריפטים, ההתראות והציורים שלו."
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Gives every chart in this workspace this chart's type, colors and canvas. Symbols, timeframes, indicators, scripts, alerts and drawings stay as they are."
-msgstr "Gives every chart in this workspace this chart's type, colors and canvas. Symbols, timeframes, indicators, scripts, alerts and drawings stay as they are."
+msgstr "מחיל על כל גרף בסביבת העבודה את סוג הגרף, הצבעים ומשטח הגרף של הגרף הזה. הסמלים, טווחי הזמן, האינדיקטורים, הסקריפטים, ההתראות והציורים נשארים ללא שינוי."
 
 #: src/ui/settings/broker_words.rs
 msgid "Global (okx.com)"
-msgstr "Global (okx.com)"
+msgstr "גלובלי (okx.com)"
 
 #: src/ui/settings/broker_words.rs
 msgid "Go to API keys and create a Secret API key for the portfolio you want to trade."
-msgstr "Go to API keys and create a Secret API key for the portfolio you want to trade."
+msgstr "עבור אל מפתחות API וצור מפתח API סודי עבור תיק ההשקעות שבו ברצונך לסחור."
 
 #: src/native_bridge.rs
 #: src/pine_studio/editor/navigation.rs
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Go to Definition"
-msgstr "Go to Definition"
+msgstr "עבור להגדרה"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Go to line {line}"
-msgstr "Go to line {line}"
+msgstr "עבור לשורה {line}"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Goes to the Logs tab. {example} shows its value; {open} and {close} are braces."
-msgstr "Goes to the Logs tab. {example} shows its value; {open} and {close} are braces."
+msgstr "מעביר ללשונית Logs. ‏{example} מציג את הערך שלו; {open} ו־{close} הם סוגריים מסולסלים."
 
 #: src/ui/doji/transcript.rs
 msgid "Got it"
@@ -28294,7 +28294,7 @@ msgstr "Post"
 #: src/ui/mcp/activity.rs
 msgctxt "audit log row"
 msgid "Gap"
-msgstr "Gap"
+msgstr "פער"
 
 #: src/model/chart/canvas/mod.rs
 msgctxt "background"
@@ -29198,7 +29198,7 @@ msgstr "Chg"
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
 msgid "From"
-msgstr "From"
+msgstr "מאת"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
@@ -29243,7 +29243,7 @@ msgstr "O"
 #: src/ui/window/update_sheet/mod.rs
 msgctxt "release notes heading"
 msgid "Fixed"
-msgstr "Fixed"
+msgstr "קבוע"
 
 #: src/ui/window/update_sheet/mod.rs
 msgctxt "release notes heading"
