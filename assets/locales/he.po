@@ -8448,19 +8448,19 @@ msgstr "תאריך תפוגה"
 
 #: src/ui/doji/transcript.rs
 msgid "Explain the Pine script on this chart"
-msgstr "Explain the Pine script on this chart"
+msgstr "הסבר את סקריפט Pine שבגרף הזה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Explain what this script does"
-msgstr "Explain what this script does"
+msgstr "הסבר מה הסקריפט הזה עושה"
 
 #: src/model/indicators/catalog.rs
 msgid "Exponential moving average of the close."
-msgstr "Exponential moving average of the close."
+msgstr "ממוצע נע מעריכי של מחירי הסגירה."
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Exponential moving average over the closes, drawn on the price scale."
-msgstr "Exponential moving average over the closes, drawn on the price scale."
+msgstr "ממוצע נע מעריכי של מחירי הסגירה, המוצג בקנה המידה של המחיר."
 
 #: src/host/portfolio/import_flow.rs
 #: src/ui/paper/panel/mod.rs
@@ -8469,57 +8469,57 @@ msgstr "ייצוא"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Export Current Holdings…"
-msgstr "Export Current Holdings…"
+msgstr "ייצא החזקות נוכחיות…"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Export Portfolio History…"
-msgstr "Export Portfolio History…"
+msgstr "ייצא היסטוריית תיק השקעות…"
 
 #: src/pine_studio/commands.rs
 msgid "Export Script"
-msgstr "Export Script"
+msgstr "ייצא סקריפט"
 
 #: src/ui/paper/header.rs
 msgid "Export Trading Data…"
-msgstr "Export Trading Data…"
+msgstr "ייצא נתוני מסחר…"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Export Transactions…"
-msgstr "Export Transactions…"
+msgstr "ייצא עסקאות…"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Export setup…"
-msgstr "Export setup…"
+msgstr "ייצא הגדרה…"
 
 #: src/ui/paper/header.rs
 msgid "Export the account's trading data"
-msgstr "Export the account's trading data"
+msgstr "ייצא את נתוני המסחר של החשבון"
 
 #: src/host/custom/mod.rs
 msgid "Export the setup"
-msgstr "Export the setup"
+msgstr "ייצא את ההגדרה"
 
 #: src/service/editor_theme/files.rs
 msgid "Export theme"
-msgstr "Export theme"
+msgstr "ייצא ערכת נושא"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Export to File…"
-msgstr "Export to File…"
+msgstr "ייצא לקובץ…"
 
 #: src/workspace/watchlist.rs
 msgid "Export watchlist"
-msgstr "Export watchlist"
+msgstr "ייצא רשימת מעקב"
 
 #: src/ui/paper/panel/mod.rs
 msgid "Exported {summary} to “{name}”."
-msgstr "Exported {summary} to “{name}”."
+msgstr "{summary} יוצאו אל „{name}”."
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Exported “{file}”."
-msgstr "Exported “{file}”."
+msgstr "„{file}” יוצא."
 
 #: src/pine_studio/library/script_actions.rs
 #: src/ui/paper/header.rs
@@ -8530,39 +8530,39 @@ msgstr "ייצוא…"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Expression"
-msgstr "Expression"
+msgstr "ביטוי"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Extend"
-msgstr "Extend"
+msgstr "הארך"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Extend left"
-msgstr "Extend left"
+msgstr "הארך שמאלה"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Extend point of control"
-msgstr "Extend point of control"
+msgstr "הארך את קו נקודת הבקרה"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Extend right"
-msgstr "Extend right"
+msgstr "הארך ימינה"
 
 #: src/model/watchlist/mod.rs
 msgid "Extended hours"
-msgstr "Extended hours"
+msgstr "שעות מסחר מורחבות"
 
 #: src/model/drawings/tool.rs
 msgid "Extended line"
-msgstr "Extended line"
+msgstr "קו מוארך"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Extreme Fear"
-msgstr "Extreme Fear"
+msgstr "פחד קיצוני"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Extreme Greed"
-msgstr "Extreme Greed"
+msgstr "חמדנות קיצונית"
 
 #: src/mcp/state.rs
 #: src/model/mcp/activity.rs
@@ -8574,27 +8574,27 @@ msgstr "נכשל"
 #: src/ui/drawing/layer/forecast_shapes.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Failure"
-msgstr "Failure"
+msgstr "כישלון"
 
 #: src/model/app_theme/color.rs
 msgid "Faint text"
-msgstr "Faint text"
+msgstr "טקסט בהיר"
 
 #: src/ui/chart/settings/style.rs
 msgid "Falling columns."
-msgstr "Falling columns."
+msgstr "עמודות יורדות."
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Falling volume"
-msgstr "Falling volume"
+msgstr "נפח יורד"
 
 #: src/model/alert/draft/mod.rs
 msgid "Falls"
-msgstr "Falls"
+msgstr "יורד"
 
 #: src/ui/alert/center.rs
 msgid "Falls {percent}"
-msgstr "Falls {percent}"
+msgstr "יורד ב־{percent}"
 
 #: src/pine_studio/library/picker.rs
 #: src/ui/chart/indicator_host.rs
@@ -8603,15 +8603,15 @@ msgstr "משפחות"
 
 #: src/model/fib/gann.rs
 msgid "Fan lines"
-msgstr "Fan lines"
+msgstr "קווי מניפה"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Far"
-msgstr "Far"
+msgstr "רחוק"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Fast minus slow average of the bar midpoint."
-msgstr "Fast minus slow average of the bar midpoint."
+msgstr "הממוצע המהיר פחות הממוצע האיטי של נקודת האמצע של הנר."
 
 #: src/pine_studio/library/script_actions.rs
 #: src/ui/indicator_picker/footer.rs
@@ -8620,7 +8620,7 @@ msgstr "מועדף"
 
 #: src/ui/kit/star.rs
 msgid "Favorite {name}"
-msgstr "Favorite {name}"
+msgstr "הוסף את {name} למועדפים"
 
 #: src/ui/indicator_picker/sections.rs
 #: src/ui/workspace/empty_state/tabs.rs
@@ -8629,7 +8629,7 @@ msgstr "מועדפים"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Favorites can be renamed but not deleted"
-msgstr "Favorites can be renamed but not deleted"
+msgstr "ניתן לשנות את שם המועדפים, אך לא למחוק אותם"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Fear"
@@ -8637,11 +8637,11 @@ msgstr "פחד"
 
 #: src/ui/setup/words.rs
 msgid "Fear and Greed and Altcoin Season charts"
-msgstr "Fear and Greed and Altcoin Season charts"
+msgstr "גרפי פחד וחמדנות ועונת האלטקוינים"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Fed decision"
-msgstr "Fed decision"
+msgstr "החלטת הפדרל ריזרב"
 
 #: src/ui/broker/panel.rs
 #: src/ui/portfolio/transaction_editor.rs
@@ -8651,19 +8651,19 @@ msgstr "עמלה"
 
 #: src/trading/edit/mod.rs
 msgid "Fee (broker's estimate)"
-msgstr "Fee (broker's estimate)"
+msgstr "עמלה (הערכת הברוקר)"
 
 #: src/trading/confirm.rs
 msgid "Fee (estimate)"
-msgstr "Fee (estimate)"
+msgstr "עמלה (הערכה)"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Fee exchange rates"
-msgstr "Fee exchange rates"
+msgstr "שערי חליפין לחישוב עמלות"
 
 #: src/ui/settings/graphics.rs
 msgid "Feel"
-msgstr "Feel"
+msgstr "תחושה"
 
 #: src/trading/broker/backend.rs
 #: src/ui/broker/panel.rs
@@ -8673,67 +8673,67 @@ msgstr "עמלות"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "Fees Paid"
-msgstr "Fees Paid"
+msgstr "עמלות ששולמו"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Fees paid · {amount}"
-msgstr "Fees paid · {amount}"
+msgstr "עמלות ששולמו · {amount}"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Fetch previews from {service}?"
-msgstr "Fetch previews from {service}?"
+msgstr "לקבל תצוגות מקדימות מ־{service}?"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Fetch preview…"
-msgstr "Fetch preview…"
+msgstr "קבל תצוגה מקדימה…"
 
 #: src/workspace/drawing/links.rs
 msgid "Fetched the preview."
-msgstr "Fetched the preview."
+msgstr "התצוגה המקדימה התקבלה."
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Fetching historical exchange rates…"
-msgstr "Fetching historical exchange rates…"
+msgstr "מקבל שערי חליפין היסטוריים…"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Fetching other symbols for request.security(); in no time here"
-msgstr "Fetching other symbols for request.security(); in no time here"
+msgstr "טוען סמלים נוספים עבור request.security(); הזמן שלהם אינו נכלל במדידה הזו"
 
 #: src/workspace/drawing/links.rs
 msgid "Fetching the preview…"
-msgstr "Fetching the preview…"
+msgstr "מקבל את התצוגה המקדימה…"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Fewer than {limit} qualifying days: the interval is wide, and one more day would move the number."
-msgstr "Fewer than {limit} qualifying days: the interval is wide, and one more day would move the number."
+msgstr "פחות מ־{limit} ימים עומדים בתנאים: טווח אי־הוודאות רחב, והוספת יום אחד נוסף תשנה את הערך."
 
 #: src/model/drawings/tool.rs
 msgid "Fib channel"
-msgstr "Fib channel"
+msgstr "ערוץ פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib circles"
-msgstr "Fib circles"
+msgstr "מעגלי פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib retracement"
-msgstr "Fib retracement"
+msgstr "תיקון פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib speed resistance arcs"
-msgstr "Fib speed resistance arcs"
+msgstr "קשתות התנגדות מהירות של פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib speed resistance fan"
-msgstr "Fib speed resistance fan"
+msgstr "מניפת התנגדות מהירה של פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib spiral"
-msgstr "Fib spiral"
+msgstr "ספירלת פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib time zone"
-msgstr "Fib time zone"
+msgstr "אזור זמן של פיבונאצ'י"
 
 #: src/model/drawings/tool.rs
 msgid "Fib wedge"
@@ -9513,27 +9513,27 @@ msgstr "מעביר ללשונית Logs. ‏{example} מציג את הערך של
 
 #: src/ui/doji/transcript.rs
 msgid "Got it"
-msgstr "Got it"
+msgstr "הבנתי"
 
 #: src/model/chart/canvas/mod.rs
 msgid "Gradient"
-msgstr "Gradient"
+msgstr "מעבר צבע"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Gradient bottom color"
-msgstr "Gradient bottom color"
+msgstr "צבע תחתון של מעבר הצבע"
 
 #: src/model/app_theme/color.rs
 msgid "Gradient tint"
-msgstr "Gradient tint"
+msgstr "גוון מעבר הצבע"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Gradient top color"
-msgstr "Gradient top color"
+msgstr "צבע עליון של מעבר הצבע"
 
 #: src/model/pattern/elliott.rs
 msgid "Grand Supercycle"
-msgstr "Grand Supercycle"
+msgstr "מחזור־על ראשי"
 
 #: src/ui/settings/window.rs
 msgid "Graphics"
@@ -9541,7 +9541,7 @@ msgstr "גרפיקה"
 
 #: src/ui/settings/graphics.rs
 msgid "Graphics API"
-msgstr "Graphics API"
+msgstr "API גרפי"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Greed"
@@ -9550,7 +9550,7 @@ msgstr "חמדנות"
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
 msgid "Green"
-msgstr "Green"
+msgstr "ירוק"
 
 #: src/model/fib/mod.rs
 msgid "Grid"
@@ -9558,7 +9558,7 @@ msgstr "רשת"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Grid color"
-msgstr "Grid color"
+msgstr "צבע רשת"
 
 #: src/ui/paper/tables.rs
 msgid "Gross"
@@ -9566,55 +9566,55 @@ msgstr "ברוטו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Gross margin"
-msgstr "Gross margin"
+msgstr "רווח גולמי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Gross profit"
-msgstr "Gross profit"
+msgstr "רווח גולמי"
 
 #: src/ui/market_flow/book/toolbar.rs
 msgid "Group"
-msgstr "Group"
+msgstr "קבוצה"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Group transactions and track them together."
-msgstr "Group transactions and track them together."
+msgstr "קבץ עסקאות ועקוב אחריהן יחד."
 
 #: src/workspace/chart/context/mod.rs
 msgid "Group {number}"
-msgstr "Group {number}"
+msgstr "קבוצה {number}"
 
 #: src/workspace/chart/context/mod.rs
 msgid "Groups nest up to {number} deep."
-msgstr "Groups nest up to {number} deep."
+msgstr "ניתן לקנן קבוצות עד לעומק של {number} רמות."
 
 #: src/ui/fundamentals/financials/dividends.rs
 msgid "Growth, last full year"
-msgstr "Growth, last full year"
+msgstr "צמיחה, השנה המלאה האחרונה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Gutter"
-msgstr "Gutter"
+msgstr "שולי העורך"
 
 #: src/model/editor_theme/roles.rs
 msgid "Gutter background"
-msgstr "Gutter background"
+msgstr "רקע שולי העורך"
 
 #: src/model/editor_theme/roles.rs
 msgid "Gutter separator"
-msgstr "Gutter separator"
+msgstr "קו הפרדה בשולי העורך"
 
 #: src/model/labels.rs
 msgid "HLC Area"
-msgstr "HLC Area"
+msgstr "אזור HLC"
 
 #: src/ui/webhook/editor.rs
 msgid "HTTP method"
-msgstr "HTTP method"
+msgstr "שיטת HTTP"
 
 #: src/ui/webhook/editor.rs
 msgid "HTTP method, {method}"
-msgstr "HTTP method, {method}"
+msgstr "שיטת HTTP, ‏{method}"
 
 #: src/ui/doji/engine.rs
 msgid "Haiku"
@@ -9622,23 +9622,23 @@ msgstr "Haiku"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Half by"
-msgstr "Half by"
+msgstr "מחצית לפי"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Halves agree"
-msgstr "Halves agree"
+msgstr "המחציות תואמות"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Halves differ"
-msgstr "Halves differ"
+msgstr "המחציות שונות"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Head"
-msgstr "Head"
+msgstr "ראש"
 
 #: src/model/drawings/tool.rs
 msgid "Head and shoulders"
-msgstr "Head and shoulders"
+msgstr "ראש וכתפיים"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Header"
@@ -9646,23 +9646,23 @@ msgstr "כותרת"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Header name"
-msgstr "Header name"
+msgstr "שם הכותרת"
 
 #: src/model/webhook/policy.rs
 msgid "Header names are limited to {max} characters."
-msgstr "Header names are limited to {max} characters."
+msgstr "שמות הכותרות מוגבלים ל־{max} תווים."
 
 #: src/model/webhook/policy.rs
 msgid "Header values are limited to {max} characters."
-msgstr "Header values are limited to {max} characters."
+msgstr "ערכי הכותרות מוגבלים ל־{max} תווים."
 
 #: src/ui/webhook/editor.rs
 msgid "Headers"
-msgstr "Headers"
+msgstr "כותרות"
 
 #: src/ui/webhook/editor.rs
 msgid "Headers, {count} set"
-msgstr "Headers, {count} set"
+msgstr "כותרות, הוגדרו {count}"
 
 #: src/ui/settings/window.rs
 msgid "Healthy"
@@ -9672,7 +9672,7 @@ msgstr "תקין"
 #: src/ui/snapshot_studio/window/footer.rs
 #: src/ui/snapshot_studio/window/tests.rs
 msgid "Height"
-msgstr "Height"
+msgstr "גובה"
 
 #: src/model/labels.rs
 #: src/ui/chart/card/crosshair.rs
@@ -9682,35 +9682,35 @@ msgstr "Heikin Ashi"
 
 #: src/model/mcp/activity.rs
 msgid "Held"
-msgstr "Held"
+msgstr "מוחזק"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Held back: the maximum does not allow this"
-msgstr "Held back: the maximum does not allow this"
+msgstr "נחסם: המגבלה המרבית אינה מאפשרת זאת"
 
 #: src/trading/broker/backend.rs
 msgid "Held by open positions and orders"
-msgstr "Held by open positions and orders"
+msgstr "מוחזק כנגד פוזיציות והוראות פתוחות"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Held to the remote ceiling, and every change waits for your approval."
-msgstr "Held to the remote ceiling, and every change waits for your approval."
+msgstr "מוגבל לתקרת ההרשאות המרוחקת, וכל שינוי ממתין לאישור שלך."
 
 #: src/native_bridge.rs
 msgid "Help supporting this project"
-msgstr "Help supporting this project"
+msgstr "עזרה בתמיכה בפרויקט הזה"
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Hex color"
-msgstr "Hex color"
+msgstr "צבע הקסדצימלי"
 
 #: src/ui/doji/transcript.rs
 msgid "Hi, I'm Doji"
-msgstr "Hi, I'm Doji"
+msgstr "היי, אני Doji"
 
 #: src/model/chart/canvas/mod.rs
 msgid "Hidden"
-msgstr "Hidden"
+msgstr "מוסתר"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/card/overlay_card.rs
@@ -9725,15 +9725,15 @@ msgstr "הסתרה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Hide Doji"
-msgstr "Hide Doji"
+msgstr "הסתר את Doji"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Hide Doji ({shortcut})"
-msgstr "Hide Doji ({shortcut})"
+msgstr "הסתר את Doji ({shortcut})"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Hide Drawer"
-msgstr "Hide Drawer"
+msgstr "הסתר חלונית"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Hide Market Flow"
@@ -9741,7 +9741,7 @@ msgstr "הסתרת זרימת השוק"
 
 #: src/native_bridge.rs
 msgid "Hide Others"
-msgstr "Hide Others"
+msgstr "הסתר חלונות אחרים"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Hide trading panel"
@@ -9749,7 +9749,7 @@ msgstr "הסתרת חלונית המסחר"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Hide Preview Chart"
-msgstr "Hide Preview Chart"
+msgstr "הסתר גרף תצוגה מקדימה"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Hide Watchlists"
@@ -9757,7 +9757,7 @@ msgstr "הסתרת רשימות המעקב"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Hide advanced options"
-msgstr "Hide advanced options"
+msgstr "הסתר אפשרויות מתקדמות"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Hide all"
@@ -28284,7 +28284,7 @@ msgstr "Practice"
 #: src/ui/chart/object_tree/mod.rs
 msgctxt "a group of drawings in the Object tree"
 msgid "Group"
-msgstr "Group"
+msgstr "קבוצה"
 
 #: src/model/annotation/link_card.rs
 msgctxt "a post on X"
