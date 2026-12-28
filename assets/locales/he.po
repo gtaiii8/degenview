@@ -5531,374 +5531,374 @@ msgstr "לא ניתן להגדיר TLS: ‏{error}"
 
 #: src/mcp/mod.rs
 msgid "Could not configure the listener: {error}"
-msgstr "Could not configure the listener: {error}"
+msgstr "לא ניתן להגדיר את המאזין: {error}"
 
 #: src/ui/webhook/settings.rs
 msgid "Could not connect"
-msgstr "Could not connect"
+msgstr "לא ניתן להתחבר"
 
 #: src/service/update/install/app_bundle.rs
 #: src/service/update/install/portable_binary.rs
 msgid "Could not create {name}: {error}"
-msgstr "Could not create {name}: {error}"
+msgstr "לא ניתן ליצור את {name}: ‏{error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not create {path}: {error}"
-msgstr "Could not create {path}: {error}"
+msgstr "לא ניתן ליצור את {path}: ‏{error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not dismiss those notes: {error}"
-msgstr "Could not dismiss those notes: {error}"
+msgstr "לא ניתן לסגור את ההודעות האלה: {error}"
 
 #: src/service/snapshot/job.rs
 msgid "Could not draw the image."
-msgstr "Could not draw the image."
+msgstr "לא ניתן לצייר את התמונה."
 
 #: src/service/snapshot/export.rs
 msgid "Could not find a folder to save the image in."
-msgstr "Could not find a folder to save the image in."
+msgstr "לא נמצאה תיקייה שבה ניתן לשמור את התמונה."
 
 #: src/host/sync/mod.rs
 msgid "Could not finish deleting iCloud data: {error}"
-msgstr "Could not finish deleting iCloud data: {error}"
+msgstr "לא ניתן להשלים את מחיקת הנתונים מ־iCloud: ‏{error}"
 
 #: src/service/update/install/mod.rs
 msgid "Could not install the new app: {error}"
-msgstr "Could not install the new app: {error}"
+msgstr "לא ניתן להתקין את היישום החדש: {error}"
 
 #: src/service/update/install/mod.rs
 msgid "Could not install the new app: {error}. Putting the old one back failed too ({restore}). It is at {old}: move it to {current} to get it back."
-msgstr "Could not install the new app: {error}. Putting the old one back failed too ({restore}). It is at {old}: move it to {current} to get it back."
+msgstr "לא ניתן להתקין את היישום החדש: {error}. גם שחזור הגרסה הקודמת נכשל ({restore}). היא נמצאת ב־{old}; העבר אותה אל {current} כדי לשחזר אותה."
 
 #: src/host/sync/mod.rs
 msgid "Could not keep those items in iCloud: {error}"
-msgstr "Could not keep those items in iCloud: {error}"
+msgstr "לא ניתן לשמור את הפריטים האלה ב־iCloud: ‏{error}"
 
 #: src/mcp/mod.rs
 msgid "Could not listen on port {port}: {error}"
-msgstr "Could not listen on port {port}: {error}"
+msgstr "לא ניתן להאזין בפורט {port}: ‏{error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not lock {path}: {error}"
-msgstr "Could not lock {path}: {error}"
+msgstr "לא ניתן לנעול את {path}: ‏{error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not look for changes made on this Mac: {error}"
-msgstr "Could not look for changes made on this Mac: {error}"
+msgstr "לא ניתן לבדוק אם בוצעו שינויים במחשב Mac זה: ‏{error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not make a certificate: {error}"
-msgstr "Could not make a certificate: {error}"
+msgstr "לא ניתן ליצור אישור: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not make a key: {error}"
-msgstr "Could not make a key: {error}"
+msgstr "לא ניתן ליצור מפתח: {error}"
 
 #: src/service/snapshot/export.rs
 msgid "Could not make the image: {why}"
-msgstr "Could not make the image: {why}"
+msgstr "לא ניתן ליצור את התמונה: {why}"
 
 #: src/service/update/install/mod.rs
 msgid "Could not move the current app aside: {error}"
-msgstr "Could not move the current app aside: {error}"
+msgstr "לא ניתן להזיז את היישום הנוכחי הצידה: {error}"
 
 #: src/service/system/file_dialog.rs
 msgid "Could not open the file dialog: {error}"
-msgstr "Could not open the file dialog: {error}"
+msgstr "לא ניתן לפתוח את חלון בחירת הקבצים: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not open {path}: {error}"
-msgstr "Could not open {path}: {error}"
+msgstr "לא ניתן לפתוח את {path}: ‏{error}"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Could not reach DegenView's sign-in service."
-msgstr "Could not reach DegenView's sign-in service."
+msgstr "לא ניתן להתחבר לשירות ההתחברות של DegenView."
 
 #: src/host/custom/mod.rs
 msgid "Could not reach the server: {error}"
-msgstr "Could not reach the server: {error}"
+msgstr "לא ניתן להגיע לשרת: {error}"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Could not reach {label}. Check your connection."
-msgstr "Could not reach {label}. Check your connection."
+msgstr "לא ניתן להתחבר אל {label}. בדוק את החיבור שלך."
 
 #: src/mcp/mod.rs
 msgid "Could not read the listening address: {error}"
-msgstr "Could not read the listening address: {error}"
+msgstr "לא ניתן לקרוא את כתובת ההאזנה: {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not read the sync state to save iCloud's changes."
-msgstr "Could not read the sync state to save iCloud's changes."
+msgstr "לא ניתן לקרוא את מצב הסנכרון כדי לשמור את השינויים של iCloud."
 
 #: src/service/update/code_signature.rs
 msgid "Could not read this app's signature: {error}"
-msgstr "Could not read this app's signature: {error}"
+msgstr "לא ניתן לקרוא את חתימת היישום: {error}"
 
 #: src/host/custom/mod.rs
 #: src/mcp/transport/tls.rs
 #: src/service/system/file_dialog.rs
 msgid "Could not read {path}: {error}"
-msgstr "Could not read {path}: {error}"
+msgstr "לא ניתן לקרוא את {path}: ‏{error}"
 
 #: src/service/keychain/secret_service.rs
 msgid "Could not remove it from the keyring: {reason}"
-msgstr "Could not remove it from the keyring: {reason}"
+msgstr "לא ניתן להסיר אותו ממאגר המפתחות: {reason}"
 
 #: src/ui/settings/api_keys.rs
 msgid "Could not remove the credentials: {error}"
-msgstr "Could not remove the credentials: {error}"
+msgstr "לא ניתן להסיר את פרטי הגישה: {error}"
 
 #: src/ui/settings/api_keys.rs
 msgid "Could not remove the key: {error}"
-msgstr "Could not remove the key: {error}"
+msgstr "לא ניתן להסיר את המפתח: {error}"
 
 #: src/ui/settings/api_keys.rs
 msgid "Could not remove the keys: {error}"
-msgstr "Could not remove the keys: {error}"
+msgstr "לא ניתן להסיר את המפתחות: {error}"
 
 #: src/platform.rs
 msgid "Could not replace the Keychain key, so nothing was changed ({error}). Delete the “{item}” item in Keychain Access, then restart DegenView."
-msgstr "Could not replace the Keychain key, so nothing was changed ({error}). Delete the “{item}” item in Keychain Access, then restart DegenView."
+msgstr "לא ניתן להחליף את מפתח Keychain, ולכן לא בוצעו שינויים ({error}). מחק את הפריט „{item}” דרך Keychain Access ולאחר מכן הפעל מחדש את DegenView."
 
 #: src/platform.rs
 msgid "Could not replace the key in Windows Credential Manager, so nothing was changed ({error}). Delete the “{item}” item there, then restart DegenView."
-msgstr "Could not replace the key in Windows Credential Manager, so nothing was changed ({error}). Delete the “{item}” item there, then restart DegenView."
+msgstr "לא ניתן להחליף את המפתח במנהל האישורים של Windows, ולכן לא בוצעו שינויים ({error}). מחק שם את הפריט „{item}” ולאחר מכן הפעל מחדש את DegenView."
 
 #: src/platform.rs
 msgid "Could not replace the key in secure storage, so nothing was changed ({error}). Delete the “{item}” item in your keyring, then restart DegenView."
-msgstr "Could not replace the key in secure storage, so nothing was changed ({error}). Delete the “{item}” item in your keyring, then restart DegenView."
+msgstr "לא ניתן להחליף את המפתח באחסון המאובטח, ולכן לא בוצעו שינויים ({error}). מחק את הפריט „{item}” ממאגר המפתחות שלך ולאחר מכן הפעל מחדש את DegenView."
 
 #: src/app/alert/mod.rs
 msgid "Could not save alert. {error}"
-msgstr "Could not save alert. {error}"
+msgstr "לא ניתן לשמור את ההתראה. {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not save changes from iCloud: {error}"
-msgstr "Could not save changes from iCloud: {error}"
+msgstr "לא ניתן לשמור את השינויים מ־iCloud: ‏{error}"
 
 #: src/host/snapshot/mod.rs
 msgid "Could not save it: {error}"
-msgstr "Could not save it: {error}"
+msgstr "לא ניתן לשמור אותו: {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not save that choice: {error}"
-msgstr "Could not save that choice: {error}"
+msgstr "לא ניתן לשמור את הבחירה הזו: {error}"
 
 #: src/host/mcp/mod.rs
 msgid "Could not save the MCP clients"
-msgstr "Could not save the MCP clients"
+msgstr "לא ניתן לשמור את לקוחות MCP"
 
 #: src/host/mcp/mod.rs
 msgid "Could not save the MCP permissions"
-msgstr "Could not save the MCP permissions"
+msgstr "לא ניתן לשמור את הרשאות MCP"
 
 #: src/host/mcp/mod.rs
 msgid "Could not save the MCP settings"
-msgstr "Could not save the MCP settings"
+msgstr "לא ניתן לשמור את הגדרות MCP"
 
 #: src/service/update/install/app_bundle.rs
 msgid "Could not save the download: {error}"
-msgstr "Could not save the download: {error}"
+msgstr "לא ניתן לשמור את הקובץ שהורד: {error}"
 
 #: src/host/editor_theme/mod.rs
 msgid "Could not save the editor settings: {error}"
-msgstr "Could not save the editor settings: {error}"
+msgstr "לא ניתן לשמור את הגדרות העורך: {error}"
 
 #: src/service/snapshot/export.rs
 msgid "Could not save the image: {why}"
-msgstr "Could not save the image: {why}"
+msgstr "לא ניתן לשמור את התמונה: {why}"
 
 #: src/host/language/mod.rs
 msgid "Could not save the language: {error}"
-msgstr "Could not save the language: {error}"
+msgstr "לא ניתן לשמור את השפה: {error}"
 
 #: src/host/settings/forms.rs
 #: src/host/settings/mod.rs
 msgid "Could not save the settings: {error}"
-msgstr "Could not save the settings: {error}"
+msgstr "לא ניתן לשמור את ההגדרות: {error}"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Could not save the sign-in: {error}"
-msgstr "Could not save the sign-in: {error}"
+msgstr "לא ניתן לשמור את פרטי ההתחברות: {error}"
 
 #: src/host/snapshot/mod.rs
 msgid "Could not save the snapshot settings: {error}"
-msgstr "Could not save the snapshot settings: {error}"
+msgstr "לא ניתן לשמור את הגדרות תמונות המצב: {error}"
 
 #: src/host/tab/link.rs
 msgid "Could not save the tab linking settings: {error}"
-msgstr "Could not save the tab linking settings: {error}"
+msgstr "לא ניתן לשמור את הגדרות קישור הלשוניות: {error}"
 
 #: src/host/tab/title.rs
 msgid "Could not save the tab title setting: {error}"
-msgstr "Could not save the tab title setting: {error}"
+msgstr "לא ניתן לשמור את הגדרת כותרת הלשונית: {error}"
 
 #: src/service/keychain/secret_service.rs
 msgid "Could not save to the keyring: {reason}"
-msgstr "Could not save to the keyring: {reason}"
+msgstr "לא ניתן לשמור במאגר המפתחות: {reason}"
 
 #: src/host/app_theme/mod.rs
 #: src/host/editor_theme/mod.rs
 msgid "Could not save your themes: {error}"
-msgstr "Could not save your themes: {error}"
+msgstr "לא ניתן לשמור את ערכות הנושא שלך: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not save {path}: {error}"
-msgstr "Could not save {path}: {error}"
+msgstr "לא ניתן לשמור את {path}: ‏{error}"
 
 #: src/ui/settings/api_keys.rs
 msgid "Could not save: {error}"
-msgstr "Could not save: {error}"
+msgstr "לא ניתן לשמור: {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not send those deletions: {error}"
-msgstr "Could not send those deletions: {error}"
+msgstr "לא ניתן לשלוח את בקשות המחיקה האלה: {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not set up this Mac for iCloud Sync: {error}"
-msgstr "Could not set up this Mac for iCloud Sync: {error}"
+msgstr "לא ניתן להגדיר מחשב Mac זה לסנכרון iCloud: ‏{error}"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Could not sign out: {error}"
-msgstr "Could not sign out: {error}"
+msgstr "לא ניתן להתנתק: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "Could not sign the certificate: {error}"
-msgstr "Could not sign the certificate: {error}"
+msgstr "לא ניתן לחתום על האישור: {error}"
 
 #: src/pine_studio/ai/mod.rs
 msgid "Could not start the request."
-msgstr "Could not start the request."
+msgstr "לא ניתן להתחיל את הבקשה."
 
 #: src/mcp/mod.rs
 msgid "Could not start the runtime: {error}"
-msgstr "Could not start the runtime: {error}"
+msgstr "לא ניתן להפעיל את סביבת הריצה: {error}"
 
 #: src/mcp/mod.rs
 msgid "Could not start the server thread: {error}"
-msgstr "Could not start the server thread: {error}"
+msgstr "לא ניתן להפעיל את תהליך השרת: {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not switch to that Apple Account: {error}"
-msgstr "Could not switch to that Apple Account: {error}"
+msgstr "לא ניתן לעבור לחשבון Apple הזה: {error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not turn iCloud Sync off: {error}"
-msgstr "Could not turn iCloud Sync off: {error}"
+msgstr "לא ניתן לכבות את סנכרון iCloud: ‏{error}"
 
 #: src/host/sync/mod.rs
 msgid "Could not turn iCloud Sync on: {error}"
-msgstr "Could not turn iCloud Sync on: {error}"
+msgstr "לא ניתן להפעיל את סנכרון iCloud: ‏{error}"
 
 #: src/service/update/archive.rs
 msgid "Could not unpack the download: {error}"
-msgstr "Could not unpack the download: {error}"
+msgstr "לא ניתן לחלץ את הקובץ שהורד: {error}"
 
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Could not upload the snapshot"
-msgstr "Could not upload the snapshot"
+msgstr "לא ניתן להעלות את תמונת המצב"
 
 #: src/ui/fundamentals/message.rs
 msgid "Could not use the local cache: {detail}"
-msgstr "Could not use the local cache: {detail}"
+msgstr "לא ניתן להשתמש במטמון המקומי: {detail}"
 
 #: src/host/sync/mod.rs
 msgid "Could not use this Apple Account: {error}"
-msgstr "Could not use this Apple Account: {error}"
+msgstr "לא ניתן להשתמש בחשבון Apple הזה: {error}"
 
 #: src/service/update/install/portable_binary.rs
 msgid "Could not wait for the previous DegenView to exit (wait returned {code})."
-msgstr "Could not wait for the previous DegenView to exit (wait returned {code})."
+msgstr "לא ניתן להמתין לסגירת DegenView הקודם (המתנה החזירה {code})."
 
 #: src/service/system/file_dialog.rs
 msgid "Could not write {path}: {error}"
-msgstr "Could not write {path}: {error}"
+msgstr "לא ניתן לכתוב אל {path}: ‏{error}"
 
 #: src/ui/settings/about.rs
 msgid "Couldn't check for updates"
-msgstr "Couldn't check for updates"
+msgstr "לא ניתן לבדוק אם קיימים עדכונים"
 
 #: src/service/watchlist_quotes/engine.rs
 msgid "Couldn't find this pair's network"
-msgstr "Couldn't find this pair's network"
+msgstr "לא ניתן למצוא את הרשת של הצמד הזה"
 
 #: src/ui/chart/card/error_state.rs
 msgid "Couldn't load this chart"
-msgstr "Couldn't load this chart"
+msgstr "לא ניתן לטעון את הגרף הזה"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Couldn't load: {message}"
-msgstr "Couldn't load: {message}"
+msgstr "לא ניתן לטעון: {message}"
 
 #: src/ui/chart/card/mod.rs
 msgid "Couldn't refresh · showing the last result"
-msgstr "Couldn't refresh · showing the last result"
+msgstr "לא ניתן לרענן · מוצגת התוצאה האחרונה"
 
 #: src/ui/chart/card/mod.rs
 msgid "Couldn't refresh · showing the last result ({error})"
-msgstr "Couldn't refresh · showing the last result ({error})"
+msgstr "לא ניתן לרענן · מוצגת התוצאה האחרונה ({error})"
 
 #: src/ui/settings/about.rs
 msgid "Couldn't update to DegenView {version}"
-msgstr "Couldn't update to DegenView {version}"
+msgstr "לא ניתן לעדכן ל־DegenView {version}"
 
 #: src/model/watchlist/mod.rs
 #: src/workspace/watchlist.rs
 msgid "Couldn’t Save"
-msgstr "Couldn’t Save"
+msgstr "לא ניתן לשמור"
 
 #: src/app/window.rs
 msgid "Couldn’t Save Open Tabs"
-msgstr "Couldn’t Save Open Tabs"
+msgstr "לא ניתן לשמור את הלשוניות הפתוחות"
 
 #: src/workspace/layout/autosave.rs
 msgid "Couldn’t change Autosave: {error}"
-msgstr "Couldn’t change Autosave: {error}"
+msgstr "לא ניתן לשנות את השמירה האוטומטית: {error}"
 
 #: src/workspace/layout/mod.rs
 msgid "Couldn’t delete the layout: {error}"
-msgstr "Couldn’t delete the layout: {error}"
+msgstr "לא ניתן למחוק את הפריסה: {error}"
 
 #: src/workspace/tab_link/mod.rs
 msgid "Couldn’t load {symbol}. This tab kept {previous}."
-msgstr "Couldn’t load {symbol}. This tab kept {previous}."
+msgstr "לא ניתן לטעון את {symbol}. הלשונית הזו נשארה עם {previous}."
 
 #: src/ui/tradingview/words.rs
 msgid "Couldn’t reach the exchanges"
-msgstr "Couldn’t reach the exchanges"
+msgstr "לא ניתן להתחבר לבורסות"
 
 #: src/workspace/layout/mod.rs
 msgid "Couldn’t rename the layout: {error}"
-msgstr "Couldn’t rename the layout: {error}"
+msgstr "לא ניתן לשנות את שם הפריסה: {error}"
 
 #: src/workspace/drawing/shared/mod.rs
 msgid "Couldn’t save the drawing: {error}"
-msgstr "Couldn’t save the drawing: {error}"
+msgstr "לא ניתן לשמור את הציור: {error}"
 
 #: src/workspace/layout/mod.rs
 msgid "Couldn’t save the layout: {error}"
-msgstr "Couldn’t save the layout: {error}"
+msgstr "לא ניתן לשמור את הפריסה: {error}"
 
 #: src/workspace/layout/mod.rs
 msgid "Couldn’t save “{layout}”: {error}"
-msgstr "Couldn’t save “{layout}”: {error}"
+msgstr "לא ניתן לשמור את „{layout}”: ‏{error}"
 
 #: src/model/chart/price_format.rs
 msgid "Count the zeros"
-msgstr "Count the zeros"
+msgstr "ספור את האפסים"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Countdown to bar close"
-msgstr "Countdown to bar close"
+msgstr "ספירה לאחור עד לסגירת הנר"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Counterclockwise"
-msgstr "Counterclockwise"
+msgstr "נגד כיוון השעון"
 
 #: src/ui/calendar/panel.rs
 msgid "Countries"
-msgstr "Countries"
+msgstr "מדינות"
 
 #: src/pine_studio/sheets.rs
 #: src/ui/alert/pine_editor.rs
@@ -5909,53 +5909,53 @@ msgstr "יצירה"
 #: src/ui/paper/account_sheet.rs
 #: src/ui/paper/header.rs
 msgid "Create Account"
-msgstr "Create Account"
+msgstr "צור חשבון"
 
 #: src/model/chart/context/mod.rs
 #: src/pine_studio/library/script_actions.rs
 #: src/pine_studio/rail.rs
 #: src/ui/alert/editor.rs
 msgid "Create Alert"
-msgstr "Create Alert"
+msgstr "צור התראה"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Create Editor Theme"
-msgstr "Create Editor Theme"
+msgstr "צור ערכת נושא לעורך"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Create New Watchlist…"
-msgstr "Create New Watchlist…"
+msgstr "צור רשימת מעקב חדשה…"
 
 #: src/ui/portfolio/sheets.rs
 #: src/ui/portfolio/tab/mod.rs
 msgid "Create Portfolio"
-msgstr "Create Portfolio"
+msgstr "צור תיק השקעות"
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Create Portfolio…"
-msgstr "Create Portfolio…"
+msgstr "צור תיק השקעות…"
 
 #: src/ui/alert/editor.rs
 msgid "Create Price Alert"
-msgstr "Create Price Alert"
+msgstr "צור התראת מחיר"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Create Price Alert…"
-msgstr "Create Price Alert…"
+msgstr "צור התראת מחיר…"
 
 #: src/ui/alert/center.rs
 #: src/ui/alert/pine_editor.rs
 msgid "Create Script Alert"
-msgstr "Create Script Alert"
+msgstr "צור התראת סקריפט"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Create Theme"
-msgstr "Create Theme"
+msgstr "צור ערכת נושא"
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Create Your First Script"
-msgstr "Create Your First Script"
+msgstr "צור את הסקריפט הראשון שלך"
 
 #: src/ui/settings/broker_words.rs
 msgid "Create a System-generated API key (HMAC). Self-generated (RSA) keys are not supported."
@@ -6634,35 +6634,35 @@ msgstr "DegenView שולחת את המידע הזה אל sec.gov בכל בקשה
 
 #: src/model/webhook/policy.rs
 msgid "DegenView sets this header itself."
-msgstr "DegenView sets this header itself."
+msgstr "DegenView מגדירה את הכותרת הזו בעצמה."
 
 #: src/ui/settings/window.rs
 msgid "DegenView will close and reopen."
-msgstr "DegenView will close and reopen."
+msgstr "DegenView תיסגר ותיפתח מחדש."
 
 #: src/ui/settings/about.rs
 msgid "DegenView {version} is available"
-msgstr "DegenView {version} is available"
+msgstr "DegenView {version} זמינה"
 
 #: src/ui/window/update_indicator.rs
 msgid "DegenView {version} is available."
-msgstr "DegenView {version} is available."
+msgstr "DegenView {version} זמינה."
 
 #: src/ui/window/update_indicator.rs
 msgid "DegenView {version} is available. Click to see what changed."
-msgstr "DegenView {version} is available. Click to see what changed."
+msgstr "DegenView {version} זמינה. לחץ כדי לראות מה השתנה."
 
 #: src/ui/window/update_indicator.rs
 msgid "DegenView {version} is available. {note}"
-msgstr "DegenView {version} is available. {note}"
+msgstr "DegenView {version} זמינה. {note}"
 
 #: src/ui/settings/about.rs
 msgid "DegenView {version} is ready"
-msgstr "DegenView {version} is ready"
+msgstr "DegenView {version} מוכנה"
 
 #: src/app/window.rs
 msgid "DegenView {version} is ready. DegenView will close and reopen."
-msgstr "DegenView {version} is ready. DegenView will close and reopen."
+msgstr "DegenView {version} מוכנה. DegenView תיסגר ותיפתח מחדש."
 
 #: src/ui/window/update_indicator.rs
 msgid "DegenView {version} is ready. Restart to finish updating."
