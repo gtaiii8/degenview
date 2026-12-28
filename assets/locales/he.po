@@ -16805,7 +16805,7 @@ msgstr "Remote ceiling"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Remote connections"
-msgstr "Remote connections"
+msgstr "חיבורים מרחוק"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/card/overlay_card.rs
@@ -16823,55 +16823,55 @@ msgstr "הסרה"
 #: src/workspace/chart/context/mod.rs
 #: src/workspace/drawing/mod.rs
 msgid "Remove All"
-msgstr "Remove All"
+msgstr "הסר הכול"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Remove All Breakpoints"
-msgstr "Remove All Breakpoints"
+msgstr "הסר את כל נקודות העצירה"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/editor/gutter/breakpoints.rs
 msgid "Remove Breakpoint"
-msgstr "Remove Breakpoint"
+msgstr "הסר נקודת עצירה"
 
 #: src/ui/chart/card/header_buttons.rs
 #: src/ui/chart/settings/mod.rs
 msgid "Remove Chart"
-msgstr "Remove Chart"
+msgstr "הסר גרף"
 
 #: src/ui/settings/api_keys.rs
 msgid "Remove Credentials"
-msgstr "Remove Credentials"
+msgstr "הסר פרטי גישה"
 
 #: src/pine_studio/library/script_actions.rs
 msgid "Remove Favorite"
-msgstr "Remove Favorite"
+msgstr "הסר מהמועדפים"
 
 #: src/ui/settings/ai.rs
 #: src/ui/settings/api_keys.rs
 msgid "Remove Key"
-msgstr "Remove Key"
+msgstr "הסר מפתח"
 
 #: src/ui/settings/api_keys.rs
 msgid "Remove Keys"
-msgstr "Remove Keys"
+msgstr "הסר מפתחות"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Remove Watch"
-msgstr "Remove Watch"
+msgstr "הסר מעקב"
 
 #: src/model/mcp/operation.rs
 msgid "Remove a chart"
-msgstr "Remove a chart"
+msgstr "הסר גרף"
 
 #: src/model/mcp/mod.rs
 msgid "Remove a chart from a workspace, together with the drawings on it."
-msgstr "Remove a chart from a workspace, together with the drawings on it."
+msgstr "הסר גרף מסביבת עבודה, יחד עם הציורים שמופיעים עליו."
 
 #: src/model/mcp/operation.rs
 msgid "Remove a script from a chart"
-msgstr "Remove a script from a chart"
+msgstr "הסר סקריפט מגרף"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Remove all"
@@ -16879,56 +16879,56 @@ msgstr "הסרת הכול"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Remove all breakpoints"
-msgstr "Remove all breakpoints"
+msgstr "הסר את כל נקודות העצירה"
 
 #: src/workspace/drawing/mod.rs
 msgid "Remove all drawings?"
-msgstr "Remove all drawings?"
+msgstr "להסיר את כל הציורים?"
 
 #: src/ui/kit/dialog/tests.rs
 #: src/workspace/chart/context/mod.rs
 msgid "Remove all indicators?"
-msgstr "Remove all indicators?"
+msgstr "להסיר את כל האינדיקטורים?"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Remove all…"
-msgstr "Remove all…"
+msgstr "הסר הכול…"
 
 #: src/model/mcp/operation.rs
 msgid "Remove an indicator from a chart"
-msgstr "Remove an indicator from a chart"
+msgstr "הסר אינדיקטור מגרף"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Remove breakpoint"
-msgstr "Remove breakpoint"
+msgstr "הסר נקודת עצירה"
 
 #: src/model/chart/context/mod.rs
 msgid "Remove chart"
-msgstr "Remove chart"
+msgstr "הסר גרף"
 
 #: src/model/mcp/mod.rs
 msgid "Remove charts"
-msgstr "Remove charts"
+msgstr "הסר גרפים"
 
 #: src/model/chart/context/mod.rs
 msgid "Remove drawings"
-msgstr "Remove drawings"
+msgstr "הסר ציורים"
 
 #: src/ui/alert/center.rs
 msgid "Remove every logged trigger, not just the ones matching the search"
-msgstr "Remove every logged trigger, not just the ones matching the search"
+msgstr "הסר את כל ההפעלות שנרשמו, ולא רק את אלה שתואמות לחיפוש"
 
 #: src/ui/doji/composer.rs
 msgid "Remove file"
-msgstr "Remove file"
+msgstr "הסר קובץ"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Remove from Chart"
-msgstr "Remove from Chart"
+msgstr "הסר מהגרף"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "Remove from Favorites"
-msgstr "Remove from Favorites"
+msgstr "הסר מהמועדפים"
 
 #: src/ui/chart/picker_kit/widgets.rs
 #: src/ui/workspace/empty_state/tabs.rs
@@ -16937,123 +16937,123 @@ msgstr "הסרה מהרשימה האחרונה"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Remove from Watchlist"
-msgstr "Remove from Watchlist"
+msgstr "הסר מרשימת המעקב"
 
 #: src/model/mcp/operation.rs
 msgid "Remove from a watchlist"
-msgstr "Remove from a watchlist"
+msgstr "הסר מרשימת מעקב"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/indicator_host.rs
 msgid "Remove from chart"
-msgstr "Remove from chart"
+msgstr "הסר מהגרף"
 
 #: src/ui/indicator_picker/card.rs
 #: src/ui/kit/star.rs
 #: src/ui/kit/timeframe_picker/chip_menu.rs
 msgid "Remove from favorites"
-msgstr "Remove from favorites"
+msgstr "הסר מהמועדפים"
 
 #: src/ui/chart/card/header.rs
 msgid "Remove from watchlist"
-msgstr "Remove from watchlist"
+msgstr "הסר מרשימת המעקב"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 #: src/ui/webhook/editor.rs
 msgid "Remove header"
-msgstr "Remove header"
+msgstr "הסר כותרת"
 
 #: src/model/chart/context/mod.rs
 msgid "Remove indicators"
-msgstr "Remove indicators"
+msgstr "הסר אינדיקטורים"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Remove key"
-msgstr "Remove key"
+msgstr "הסר מפתח"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Remove level"
-msgstr "Remove level"
+msgstr "הסר רמה"
 
 #: src/ui/settings/network/mod.rs
 msgid "Remove password"
-msgstr "Remove password"
+msgstr "הסר סיסמה"
 
 #: src/ui/settings/brokers.rs
 msgid "Remove saved key"
-msgstr "Remove saved key"
+msgstr "הסר מפתח שמור"
 
 #: src/ui/chart/buttons.rs
 msgid "Remove script from the chart"
-msgstr "Remove script from the chart"
+msgstr "הסר סקריפט מהגרף"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Remove the # part of the address."
-msgstr "Remove the # part of the address."
+msgstr "הסר את החלק שמתחיל ב־# מהכתובת."
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Remove the bar range"
-msgstr "Remove the bar range"
+msgstr "הסר את טווח הנרות"
 
 #: src/ui/mcp/activity.rs
 msgid "Remove this limit"
-msgstr "Remove this limit"
+msgstr "הסר את המגבלה הזו"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Remove this range"
-msgstr "Remove this range"
+msgstr "הסר את הטווח הזה"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Remove token"
-msgstr "Remove token"
+msgstr "הסר אסימון"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Remove vertex"
-msgstr "Remove vertex"
+msgstr "הסר נקודת צומת"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Remove watch"
-msgstr "Remove watch"
+msgstr "הסר מעקב"
 
 #: src/workspace/chart/collection.rs
 msgid "Remove {chart}?"
-msgstr "Remove {chart}?"
+msgstr "להסיר את {chart}?"
 
 #: src/workspace/grid/preset.rs
 msgid "Remove {count} chart?"
 msgid_plural "Remove {count} charts?"
-msgstr[0] "Remove {count} chart?"
-msgstr[1] "Remove {count} charts?"
-msgstr[2] "Remove {count} charts?"
-msgstr[3] "Remove {count} charts?"
+msgstr[0] "להסיר גרף אחד ({count})?"
+msgstr[1] "להסיר שני גרפים ({count})?"
+msgstr[2] "להסיר {count} גרפים?"
+msgstr[3] "להסיר {count} גרפים?"
 
 #: src/model/chart/context/mod.rs
 msgid "Remove {count} drawing"
 msgid_plural "Remove {count} drawings"
-msgstr[0] "Remove {count} drawing"
-msgstr[1] "Remove {count} drawings"
-msgstr[2] "Remove {count} drawings"
-msgstr[3] "Remove {count} drawings"
+msgstr[0] "הסר ציור אחד ({count})"
+msgstr[1] "הסר שני ציורים ({count})"
+msgstr[2] "הסר {count} ציורים"
+msgstr[3] "הסר {count} ציורים"
 
 #: src/model/chart/context/mod.rs
 msgid "Remove {count} indicator"
 msgid_plural "Remove {count} indicators"
-msgstr[0] "Remove {count} indicator"
-msgstr[1] "Remove {count} indicators"
-msgstr[2] "Remove {count} indicators"
-msgstr[3] "Remove {count} indicators"
+msgstr[0] "הסר אינדיקטור אחד ({count})"
+msgstr[1] "הסר שני אינדיקטורים ({count})"
+msgstr[2] "הסר {count} אינדיקטורים"
+msgstr[3] "הסר {count} אינדיקטורים"
 
 #: src/ui/kit/pill.rs
 msgid "Remove {name}"
-msgstr "Remove {name}"
+msgstr "הסר את {name}"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Remove {name} from this chart"
-msgstr "Remove {name} from this chart"
+msgstr "הסר את {name} מהגרף הזה"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Remove {name}?"
-msgstr "Remove {name}?"
+msgstr "להסיר את {name}?"
 
 #: src/ui/settings/card.rs
 msgid "Removed"
@@ -17061,11 +17061,11 @@ msgstr "הוסר"
 
 #: src/ui/settings/sync.rs
 msgid "Removed from iCloud"
-msgstr "Removed from iCloud"
+msgstr "הוסר מ־iCloud"
 
 #: src/ui/settings/sync.rs
 msgid "Removes everything DegenView stored in your iCloud and turns sync off. Your data on this Mac is kept."
-msgstr "Removes everything DegenView stored in your iCloud and turns sync off. Your data on this Mac is kept."
+msgstr "מסיר את כל הנתונים ש־DegenView שמרה ב־iCloud ומכבה את הסנכרון. הנתונים במחשב Mac הזה נשארים ללא שינוי."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Remove…"
@@ -17073,7 +17073,7 @@ msgstr "הסרה…"
 
 #: src/ui/settings/brokers.rs
 msgid "Removing the key…"
-msgstr "Removing the key…"
+msgstr "מסיר את המפתח…"
 
 #: src/pine_studio/sheets.rs
 #: src/ui/chart/object_tree/mod.rs
@@ -17092,83 +17092,83 @@ msgstr "שינוי שם הפריסה"
 
 #: src/pine_studio/sheets.rs
 msgid "Rename Script"
-msgstr "Rename Script"
+msgstr "שנה שם לסקריפט"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Rename Section"
-msgstr "Rename Section"
+msgstr "שנה שם למקטע"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Rename Section…"
-msgstr "Rename Section…"
+msgstr "שנה שם למקטע…"
 
 #: src/native_bridge.rs
 #: src/pine_studio/editor/navigation.rs
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Rename Symbol…"
-msgstr "Rename Symbol…"
+msgstr "שנה שם לסמל…"
 
 #: src/ui/window/tab_bar/menu.rs
 msgid "Rename Tab…"
-msgstr "Rename Tab…"
+msgstr "שנה שם ללשונית…"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Rename Theme"
-msgstr "Rename Theme"
+msgstr "שנה שם לערכת הנושא"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Rename Watchlist"
-msgstr "Rename Watchlist"
+msgstr "שנה שם לרשימת המעקב"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Rename Watchlist…"
-msgstr "Rename Watchlist…"
+msgstr "שנה שם לרשימת המעקב…"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename enum {name}"
-msgstr "Rename enum {name}"
+msgstr "שנה שם ל־enum {name}"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename function {name}"
-msgstr "Rename function {name}"
+msgstr "שנה שם לפונקציה {name}"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename import alias {name}"
-msgstr "Rename import alias {name}"
+msgstr "שנה שם לכינוי הייבוא {name}"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename loop variable {name}"
-msgstr "Rename loop variable {name}"
+msgstr "שנה שם למשתנה הלולאה {name}"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename method {name}"
-msgstr "Rename method {name}"
+msgstr "שנה שם למתודה {name}"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename parameter {name}"
-msgstr "Rename parameter {name}"
+msgstr "שנה שם לפרמטר {name}"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Rename template"
-msgstr "Rename template"
+msgstr "שנה שם לתבנית"
 
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Rename this theme"
-msgstr "Rename this theme"
+msgstr "שנה שם לערכת הנושא הזו"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename type {name}"
-msgstr "Rename type {name}"
+msgstr "שנה שם לטיפוס {name}"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "Rename variable {name}"
-msgstr "Rename variable {name}"
+msgstr "שנה שם למשתנה {name}"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Renamed to “{name}”"
-msgstr "Renamed to “{name}”"
+msgstr "השם שונה ל„{name}”"
 
 #: src/pine_studio/library/script_actions.rs
 #: src/ui/settings/app_themes/mod.rs
@@ -17183,57 +17183,57 @@ msgstr "Renko"
 
 #: src/ui/alert/editor.rs
 msgid "Repeat"
-msgstr "Repeat"
+msgstr "חזור"
 
 #: src/ui/drawing/content/sheet.rs
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/templates.rs
 msgid "Replace"
-msgstr "Replace"
+msgstr "החלף"
 
 #: src/ui/settings/ai.rs
 #: src/ui/settings/api_keys.rs
 msgid "Replace API Key"
-msgstr "Replace API Key"
+msgstr "החלף מפתח API"
 
 #: src/ui/chart/symbol_picker/detail/action.rs
 msgid "Replace chart"
-msgstr "Replace chart"
+msgstr "החלף גרף"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/content.rs
 msgid "Replace image…"
-msgstr "Replace image…"
+msgstr "החלף תמונה…"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Replace link"
-msgstr "Replace link"
+msgstr "החלף קישור"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Replace link…"
-msgstr "Replace link…"
+msgstr "החלף קישור…"
 
 #: src/ui/settings/network/mod.rs
 msgid "Replace password"
-msgstr "Replace password"
+msgstr "החלף סיסמה"
 
 #: src/ui/chart/symbol_picker/footer.rs
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Replace {market}"
-msgstr "Replace {market}"
+msgstr "החלף ב־{market}"
 
 #: src/ui/drawing/properties/templates.rs
 #: src/ui/drawing/properties/tests.rs
 msgid "Replace “{name}”?"
-msgstr "Replace “{name}”?"
+msgstr "להחליף את „{name}”?"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Replaced “{name}”"
-msgstr "Replaced “{name}”"
+msgstr "„{name}” הוחלף"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Replaces the template's look with this chart's current look. Charts that already use it keep theirs."
-msgstr "Replaces the template's look with this chart's current look. Charts that already use it keep theirs."
+msgstr "מחליף את המראה של התבנית במראה הנוכחי של הגרף הזה. גרפים שכבר משתמשים בתבנית ישמרו על המראה שלהם."
 
 #: src/ui/chart/card/header.rs
 #: src/ui/replay/bar.rs
@@ -17242,31 +17242,31 @@ msgstr "שחזור"
 
 #: src/ui/replay/bar.rs
 msgid "Replay Again"
-msgstr "Replay Again"
+msgstr "הפעל שוב"
 
 #: src/ui/replay/bar.rs
 msgid "Replay Again (Shift–Down Arrow)"
-msgstr "Replay Again (Shift–Down Arrow)"
+msgstr "הפעל שוב (Shift–חץ למטה)"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Replay is on: only bars up to the replay position are counted."
-msgstr "Replay is on: only bars up to the replay position are counted."
+msgstr "ההפעלה החוזרת פעילה: נספרים רק נרות עד למיקום הנוכחי בהפעלה."
 
 #: src/model/chart/canvas/mod.rs
 msgid "Replay mode"
-msgstr "Replay mode"
+msgstr "מצב הפעלה חוזרת"
 
 #: src/ui/replay/bar.rs
 msgid "Replay resolution. Auto picks the finest history that fits; 1 bar steps whole chart bars."
-msgstr "Replay resolution. Auto picks the finest history that fits; 1 bar steps whole chart bars."
+msgstr "רזולוציית ההפעלה החוזרת. במצב אוטומטי נבחרת ההיסטוריה המדויקת ביותר שמתאימה; ערך של נר אחד מתקדם בנרות שלמים בגרף."
 
 #: src/workspace/replay.rs
 msgid "Replay stopped: no {timeframe} history to replay."
-msgstr "Replay stopped: no {timeframe} history to replay."
+msgstr "ההפעלה החוזרת נעצרה: אין היסטוריה בטווח הזמן {timeframe} שאפשר להפעיל."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Reply to wait for"
-msgstr "Reply to wait for"
+msgstr "התשובה שיש להמתין לה"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/ui/fundamentals/event_popover.rs
@@ -17275,31 +17275,31 @@ msgstr "דוח"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Report date"
-msgstr "Report date"
+msgstr "תאריך הדוח"
 
 #: src/ui/fundamentals/financials/earnings.rs
 msgid "Reported"
-msgstr "Reported"
+msgstr "דווח"
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Reporting currency"
-msgstr "Reporting currency"
+msgstr "מטבע הדיווח"
 
 #: src/ui/kit/error_notice.rs
 msgid "Request ID {id}"
-msgstr "Request ID {id}"
+msgstr "מזהה בקשה {id}"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Request bar {bar}"
-msgstr "Request bar {bar}"
+msgstr "בקש נר {bar}"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Request body"
-msgstr "Request body"
+msgstr "גוף הבקשה"
 
 #: src/ui/mcp/activity.rs
 msgid "Request id: {id}"
-msgstr "Request id: {id}"
+msgstr "מזהה בקשה: {id}"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Required"
@@ -17307,7 +17307,7 @@ msgstr "נדרש"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Research & development"
-msgstr "Research & development"
+msgstr "מחקר ופיתוח"
 
 #: src/ui/calendar/panel.rs
 #: src/ui/chart/settings/style.rs
@@ -17318,130 +17318,130 @@ msgstr "איפוס"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Reset Account"
-msgstr "Reset Account"
+msgstr "אפס חשבון"
 
 #: src/ui/paper/header.rs
 msgid "Reset Account…"
-msgstr "Reset Account…"
+msgstr "אפס חשבון…"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Reset Appearance"
-msgstr "Reset Appearance"
+msgstr "אפס מראה"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Reset Canvas to Defaults"
-msgstr "Reset Canvas to Defaults"
+msgstr "אפס את משטח הגרף לברירות המחדל"
 
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Reset Changes"
-msgstr "Reset Changes"
+msgstr "אפס שינויים"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Reset Colors"
-msgstr "Reset Colors"
+msgstr "אפס צבעים"
 
 #: src/ui/settings/mcp/mod.rs
 msgid "Reset MCP Access…"
-msgstr "Reset MCP Access…"
+msgstr "אפס גישת MCP…"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Reset Paper Account"
-msgstr "Reset Paper Account"
+msgstr "אפס חשבון מסחר מדומה"
 
 #: src/ui/pine/settings_popover.rs
 msgid "Reset Style"
-msgstr "Reset Style"
+msgstr "אפס סגנון"
 
 #: src/ui/window/tab_bar/menu.rs
 msgid "Reset Tab Title"
-msgstr "Reset Tab Title"
+msgstr "אפס את כותרת הלשונית"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Reset Theme"
-msgstr "Reset Theme"
+msgstr "אפס ערכת נושא"
 
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Reset Theme…"
-msgstr "Reset Theme…"
+msgstr "אפס ערכת נושא…"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Reset aspect ratio"
-msgstr "Reset aspect ratio"
+msgstr "אפס יחס גובה־רוחב"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Reset chart appearance to defaults…"
-msgstr "Reset chart appearance to defaults…"
+msgstr "אפס את מראה הגרף לברירות המחדל…"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Reset chart appearance?"
-msgstr "Reset chart appearance?"
+msgstr "לאפס את מראה הגרף?"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/buttons.rs
 msgid "Reset chart view"
-msgstr "Reset chart view"
+msgstr "אפס את תצוגת הגרף"
 
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Reset colors"
-msgstr "Reset colors"
+msgstr "אפס צבעים"
 
 #: src/model/chart/context/mod.rs
 msgid "Reset points…"
-msgstr "Reset points…"
+msgstr "אפס נקודות…"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Reset shape"
-msgstr "Reset shape"
+msgstr "אפס צורה"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Reset the chart's appearance to the defaults."
-msgstr "Reset the chart's appearance to the defaults."
+msgstr "אפס את מראה הגרף לברירות המחדל."
 
 #: src/ui/settings/theme_parts.rs
 msgid "Reset this group"
-msgstr "Reset this group"
+msgstr "אפס את הקבוצה הזו"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Reset this theme?"
-msgstr "Reset this theme?"
+msgstr "לאפס את ערכת הנושא הזו?"
 
 #: src/pine_studio/inputs.rs
 #: src/ui/alert/pine_editor.rs
 msgid "Reset to Defaults"
-msgstr "Reset to Defaults"
+msgstr "אפס לברירות מחדל"
 
 #: src/model/chart/context/mod.rs
 msgid "Reset to default"
-msgstr "Reset to default"
+msgstr "אפס לברירת המחדל"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Reset to the default style"
-msgstr "Reset to the default style"
+msgstr "אפס לסגנון ברירת המחדל"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Reset to {theme}'s {color}"
-msgstr "Reset to {theme}'s {color}"
+msgstr "אפס לצבע {color} של ערכת הנושא {theme}"
 
 #: src/ui/snapshot_studio/window/footer.rs
 msgid "Reset view"
-msgstr "Reset view"
+msgstr "אפס תצוגה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Reset {chart_type} settings"
-msgstr "Reset {chart_type} settings"
+msgstr "אפס את הגדרות {chart_type}"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Reset {count} color"
 msgid_plural "Reset {count} colors"
-msgstr[0] "Reset {count} color"
-msgstr[1] "Reset {count} colors"
-msgstr[2] "Reset {count} colors"
-msgstr[3] "Reset {count} colors"
+msgstr[0] "אפס צבע אחד ({count})"
+msgstr[1] "אפס שני צבעים ({count})"
+msgstr[2] "אפס {count} צבעים"
+msgstr[3] "אפס {count} צבעים"
 
 #: src/ui/workspace/grid/splitter.rs
 msgid "Resize charts"
@@ -17453,60 +17453,60 @@ msgstr "שינוי רוחב העמודות"
 
 #: src/ui/drawing/properties/content.rs
 msgid "Resizing keeps the picture's proportions."
-msgstr "Resizing keeps the picture's proportions."
+msgstr "שינוי הגודל שומר על הפרופורציות של התמונה."
 
 #: src/ui/settings/snapshots.rs
 msgid "Resolution"
-msgstr "Resolution"
+msgstr "רזולוציה"
 
 #: src/ui/window/update_indicator.rs
 msgid "Restart"
-msgstr "Restart"
+msgstr "הפעל מחדש"
 
 #: src/ui/settings/about.rs
 msgid "Restart DegenView to finish updating."
-msgstr "Restart DegenView to finish updating."
+msgstr "הפעל מחדש את DegenView כדי להשלים את העדכון."
 
 #: src/ui/settings/graphics.rs
 msgid "Restart DegenView to use the new graphics API."
-msgstr "Restart DegenView to use the new graphics API."
+msgstr "הפעל מחדש את DegenView כדי להשתמש ב־API הגרפי החדש."
 
 #: src/app/window.rs
 #: src/ui/settings/window.rs
 msgid "Restart Now"
-msgstr "Restart Now"
+msgstr "הפעל מחדש כעת"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Restart on the current code"
-msgstr "Restart on the current code"
+msgstr "הפעל מחדש עם הקוד הנוכחי"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Restart on the new code"
-msgstr "Restart on the new code"
+msgstr "הפעל מחדש עם הקוד החדש"
 
 #: src/ui/settings/about.rs
 msgid "Restart to Update"
-msgstr "Restart to Update"
+msgstr "הפעל מחדש כדי לעדכן"
 
 #: src/ui/settings/window.rs
 msgid "Restart to change the language?"
-msgstr "Restart to change the language?"
+msgstr "להפעיל מחדש כדי לשנות את השפה?"
 
 #: src/app/window.rs
 msgid "Restart to finish updating?"
-msgstr "Restart to finish updating?"
+msgstr "להפעיל מחדש כדי להשלים את העדכון?"
 
 #: src/ui/window/chrome.rs
 msgid "Restore"
-msgstr "Restore"
+msgstr "שחזר"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Restore Deleted Lines"
-msgstr "Restore Deleted Lines"
+msgstr "שחזר שורות שנמחקו"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Restore Lines"
-msgstr "Restore Lines"
+msgstr "שחזר שורות"
 
 #: src/ui/settings/appearance.rs
 msgid "Restore default"
@@ -17515,82 +17515,82 @@ msgstr "שחזור לברירת מחדל"
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/drawing/properties/tests.rs
 msgid "Restore defaults"
-msgstr "Restore defaults"
+msgstr "שחזר ברירות מחדל"
 
 #: src/ui/chart/buttons.rs
 msgid "Restore pane"
-msgstr "Restore pane"
+msgstr "שחזר חלונית"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Restore removed defaults"
-msgstr "Restore removed defaults"
+msgstr "שחזר ברירות מחדל שהוסרו"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Restore {count} individually skipped transaction"
 msgid_plural "Restore {count} individually skipped transactions"
-msgstr[0] "Restore {count} individually skipped transaction"
-msgstr[1] "Restore {count} individually skipped transactions"
-msgstr[2] "Restore {count} individually skipped transactions"
-msgstr[3] "Restore {count} individually skipped transactions"
+msgstr[0] "שחזר עסקה אחת שדילגו עליה בנפרד ({count})"
+msgstr[1] "שחזר שתי עסקאות שדילגו עליהן בנפרד ({count})"
+msgstr[2] "שחזר {count} עסקאות שדילגו עליהן בנפרד"
+msgstr[3] "שחזר {count} עסקאות שדילגו עליהן בנפרד"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Restoring puts these lines back where they were deleted."
-msgstr "Restoring puts these lines back where they were deleted."
+msgstr "השחזור מחזיר את השורות האלה למקומות שמהם נמחקו."
 
 #: src/ui/settings/broker_words.rs
 msgid "Restrict the key to this computer's public IP address. BingX then refuses the key from anywhere else."
-msgstr "Restrict the key to this computer's public IP address. BingX then refuses the key from anywhere else."
+msgstr "הגבל את המפתח לכתובת ה־IP הציבורית של המחשב הזה. לאחר מכן BingX תדחה שימוש במפתח מכל כתובת אחרת."
 
 #: src/trading/confirm.rs
 msgid "Rests; never takes"
-msgstr "Rests; never takes"
+msgstr "נשאר פסיבי; אינו לוקח נזילות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Result"
-msgstr "Result"
+msgstr "תוצאה"
 
 #: src/ui/mcp/activity.rs
 msgid "Result: {result}"
-msgstr "Result: {result}"
+msgstr "תוצאה: {result}"
 
 #: src/ui/mcp/activity.rs
 msgid "Result: {result} ({code})"
-msgstr "Result: {result} ({code})"
+msgstr "תוצאה: {result} ({code})"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Results"
-msgstr "Results"
+msgstr "תוצאות"
 
 #: src/ui/fundamentals/event_popover.rs
 #: src/ui/fundamentals/financials/overview.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Results filed"
-msgstr "Results filed"
+msgstr "תוצאות שדווחו"
 
 #: src/ui/alert/center.rs
 #: src/ui/alert/script_list.rs
 msgid "Resume"
-msgstr "Resume"
+msgstr "חדש פעילות"
 
 #: src/model/mcp/operation.rs
 msgid "Resume a price alert"
-msgstr "Resume a price alert"
+msgstr "חדש התראת מחיר"
 
 #: src/model/chart/context/mod.rs
 msgid "Resume alert"
-msgstr "Resume alert"
+msgstr "חדש התראה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Retained earnings"
-msgstr "Retained earnings"
+msgstr "עודפים"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Retracement A"
-msgstr "Retracement A"
+msgstr "תיקון A"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Retracement C"
-msgstr "Retracement C"
+msgstr "תיקון C"
 
 #: src/pine_studio/preview/chart.rs
 msgid "Retry"
@@ -17598,7 +17598,7 @@ msgstr "ניסיון חוזר"
 
 #: src/ui/settings/window.rs
 msgid "Retry Registration"
-msgstr "Retry Registration"
+msgstr "נסה לרשום שוב"
 
 #: src/ui/paper/tables.rs
 msgid "Return"
@@ -17606,47 +17606,47 @@ msgstr "תשואה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Return of capital"
-msgstr "Return of capital"
+msgstr "החזר הון"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Return on assets"
-msgstr "Return on assets"
+msgstr "תשואה על נכסים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Return on equity"
-msgstr "Return on equity"
+msgstr "תשואה על ההון העצמי"
 
 #: src/service/alpaca_sign_in/loopback.rs
 msgid "Return to DegenView to finish signing in. You can close this tab."
-msgstr "Return to DegenView to finish signing in. You can close this tab."
+msgstr "חזור ל־DegenView כדי להשלים את ההתחברות. ניתן לסגור את הלשונית הזו."
 
 #: src/ui/replay/bar.rs
 msgid "Return to live market"
-msgstr "Return to live market"
+msgstr "חזור לשוק בזמן אמת"
 
 #: src/ui/window/tab_bar/rename.rs
 msgid "Return to save, Esc to cancel. Empty restores the default."
-msgstr "Return to save, Esc to cancel. Empty restores the default."
+msgstr "לחץ Enter כדי לשמור, Esc לביטול. ערך ריק משחזר את ברירת המחדל."
 
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Returns and debt"
-msgstr "Returns and debt"
+msgstr "תשואות וחוב"
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Reveal portfolio values"
-msgstr "Reveal portfolio values"
+msgstr "הצג את ערכי תיק ההשקעות"
 
 #: src/ui/chart/settings/style.rs
 msgid "Reversal"
-msgstr "Reversal"
+msgstr "היפוך"
 
 #: src/ui/chart/settings/style.rs
 msgid "Reversal amount"
-msgstr "Reversal amount"
+msgstr "גודל ההיפוך"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Reverse"
-msgstr "Reverse"
+msgstr "הפוך כיוון"
 
 #: src/ui/paper/tables.rs
 msgid "Reverse Position"
