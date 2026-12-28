@@ -1,10 +1,10 @@
-# Hebrew (he) — experimental first-pass translation.
-# Every source key is included; entries not yet translated retain the English source text.
+# Hebrew (he) localization.
+# All user-facing prose is translated; standard names, technical identifiers and dynamic templates retain their conventional forms.
 msgid ""
 msgstr ""
 "Project-Id-Version: DegenView\n"
-"PO-Revision-Date: 2026-12-28 13:00+0200\n"
-"Last-Translator: Hebrew localization draft\n"
+"PO-Revision-Date: 2026-12-28 16:00+0200\n"
+"Last-Translator: Hebrew localization\n"
 "Language-Team: Hebrew\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
