@@ -10,7 +10,8 @@
       "zh": "dxFeed 期货使用真实的最小变动价位：28,247.25 这样的价格保留小数，Pine 脚本读取到正确的最小变动价位。",
       "hi": "dxFeed फ्यूचर्स अब अपना असली प्राइस स्टेप इस्तेमाल करते हैं: 28,247.25 जैसी कीमतों के दशमलव बने रहते हैं और Pine स्क्रिप्ट सही टिक साइज़ पढ़ती हैं।",
       "pl": "Kontrakty futures z dxFeed używają prawdziwego kroku ceny: ceny takie jak 28 247,25 zachowują miejsca po przecinku, a skrypty Pine odczytują właściwy rozmiar ticka.",
-      "zh-Hant": "dxFeed 期貨使用真實的最小跳動點：28,247.25 這樣的價格保留小數，Pine 腳本讀取到正確的最小跳動點。"
+      "zh-Hant": "dxFeed 期貨使用真實的最小跳動點：28,247.25 這樣的價格保留小數，Pine 腳本讀取到正確的最小跳動點。",
+      "he": "חוזי העתיד של dxFeed משתמשים בצעד המחיר האמיתי שלהם: מחירים כמו 28,247.25 שומרים על הספרות העשרוניות, וסקריפטים של Pine מקבלים את גודל הטיק הנכון."
     }
   }
 ]
