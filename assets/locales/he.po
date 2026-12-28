@@ -1929,7 +1929,7 @@ msgstr "מקטע לא חד־משמעי"
 #: src/ui/fundamentals/financials/overview.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Amount"
-msgstr "כמות"
+msgstr "סכום"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "An API key has no spaces and is at most 128 plain characters."
@@ -12124,7 +12124,7 @@ msgstr "ידני: בדוק והחל כל שינוי בנפרד. לחץ כדי ל
 #: src/ui/broker/positions.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Margin"
-msgstr "מרווח"
+msgstr "ביטחונות"
 
 #: src/trading/paper/stats.rs
 msgid "Margin buffer"
@@ -14333,12 +14333,12 @@ msgstr "פעם אחת"
 #: src/model/alert/pine.rs
 #: src/ui/alert/pine_editor.rs
 msgid "Once per bar"
-msgstr "Once per bar"
+msgstr "פעם אחת בכל נר"
 
 #: src/model/alert/pine.rs
 #: src/ui/alert/pine_editor.rs
 msgid "Once per bar close"
-msgstr "Once per bar close"
+msgstr "פעם אחת בעת סגירת הנר"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "One answer holds all"
@@ -14430,7 +14430,7 @@ msgstr "Only if the proxy asks for a user name and password."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Only once"
-msgstr "Only once"
+msgstr "פעם אחת בלבד"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Only one statement can be run: remove what follows the semicolon."
@@ -14742,7 +14742,7 @@ msgstr "Order cannot be simulated reliably because market data is stale."
 
 #: src/model/broker/ticket.rs
 msgid "Order expired"
-msgstr "Order expired"
+msgstr "תוקף ההוראה פג"
 
 #: src/model/broker/ticket.rs
 msgid "Order filled"
@@ -14778,7 +14778,7 @@ msgstr "Order rejected: insufficient available funds. Required margin: {required
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Order value"
-msgstr "Order value"
+msgstr "שווי ההוראה"
 
 #: src/ui/broker/panel.rs
 #: src/ui/paper/tables.rs
@@ -16710,7 +16710,7 @@ msgstr "ביצוע מחדש ({shortcut})"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Reduce only"
-msgstr "Reduce only"
+msgstr "צמצום בלבד"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Reflect the pattern vertically."
@@ -18596,7 +18596,7 @@ msgstr "אישור בחתימה עצמית עבור כתובת זו. לקוח ח
 
 #: src/ui/trade/fields.rs
 msgid "Sell"
-msgstr "מכור"
+msgstr "מכירה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Sell {asset}"
@@ -19976,7 +19976,7 @@ msgstr "Stocks, forex, metals and coins"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stop"
-msgstr "עצור"
+msgstr "Stop"
 
 #: src/ui/alert/center.rs
 msgid "Stop Watching on This Mac"
@@ -23873,7 +23873,7 @@ msgstr "הערכת שווי"
 #: src/ui/settings/data_sources/sheet/request.rs
 #: src/ui/webhook/editor.rs
 msgid "Value"
-msgstr "ערך"
+msgstr "שווי"
 
 #: src/ui/portfolio/statistics/range.rs
 msgid "Value Range"
@@ -29012,7 +29012,7 @@ msgstr "SELL"
 #: src/ui/trade/order_sheet/form.rs
 msgctxt "order size"
 msgid "Amount"
-msgstr "כמות"
+msgstr "סכום"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
@@ -29085,7 +29085,7 @@ msgstr "שוק"
 #: src/trading/paper/backend.rs
 msgctxt "order type"
 msgid "Stop"
-msgstr "עצור"
+msgstr "Stop"
 
 #: src/trading/model.rs
 msgctxt "order type"
@@ -29111,7 +29111,7 @@ msgstr "שוק"
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
 msgid "Stop"
-msgstr "עצור"
+msgstr "Stop"
 
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
@@ -29326,7 +29326,7 @@ msgstr "קנייה"
 #: src/ui/trade/order_sheet/open_orders.rs
 msgctxt "side"
 msgid "Sell"
-msgstr "מכור"
+msgstr "מכירה"
 
 #: src/ui/watchlist/rows.rs
 msgctxt "sparkline column"
@@ -29337,7 +29337,7 @@ msgstr "1M"
 #: src/ui/doji/composer.rs
 msgctxt "stop button"
 msgid "Stop"
-msgstr "עצור"
+msgstr "Stop"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgctxt "symbol picker tab"
