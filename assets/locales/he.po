@@ -20018,15 +20018,15 @@ msgstr "נקודת העצירה הושגה"
 
 #: src/pine_studio/debug/mod.rs
 msgid "Stop the script at a breakpoint to evaluate expressions."
-msgstr "Stop the script at a breakpoint to evaluate expressions."
+msgstr "עצור את הסקריפט בנקודת עצירה כדי להעריך ביטויים."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Stop the script, then type one: close[1], bar_index % 5 == 0, myArray.size()."
-msgstr "Stop the script, then type one: close[1], bar_index % 5 == 0, myArray.size()."
+msgstr "עצור את הסקריפט ואז הקלד ביטוי, למשל: close[1], ‏bar_index % 5 == 0 או myArray.size()."
 
 #: src/model/paper/note.rs
 msgid "Stop triggered; PAPER stop-limit activated"
-msgstr "Stop triggered; PAPER stop-limit activated"
+msgstr "העצירה הופעלה; פקודת Stop-Limit בחשבון המסחר המדומה הופעלה"
 
 #: src/model/broker/ticket.rs
 msgid "Stop-limit"
@@ -20042,7 +20042,7 @@ msgstr "נעצר"
 
 #: src/pine_studio/ai/mod.rs
 msgid "Stopped before it finished."
-msgstr "Stopped before it finished."
+msgstr "נעצר לפני שהסתיים."
 
 #: src/pine_studio/ai/mod.rs
 #: src/ui/doji/transcript.rs
@@ -20060,27 +20060,27 @@ msgstr "Stopping…"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Stops at bar {index}"
-msgstr "Stops at bar {index}"
+msgstr "עוצר בנר {index}"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Stops every time the condition holds."
-msgstr "Stops every time the condition holds."
+msgstr "עוצר בכל פעם שהתנאי מתקיים."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Stops on every hit after hit number {n}."
-msgstr "Stops on every hit after hit number {n}."
+msgstr "עוצר בכל פגיעה החל מפגיעה מספר {n}."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Stops on every hit whose number is a multiple of {n}."
-msgstr "Stops on every hit whose number is a multiple of {n}."
+msgstr "עוצר בכל פגיעה שמספרה כפולה של {n}."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Stops on hit number {n} only."
-msgstr "Stops on hit number {n} only."
+msgstr "עוצר רק בפגיעה מספר {n}."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Stops only when this Pine expression is true."
-msgstr "Stops only when this Pine expression is true."
+msgstr "עוצר רק כאשר ביטוי Pine הזה מחזיר true."
 
 #: src/ui/settings/window.rs
 msgid "Storage"
@@ -20088,15 +20088,15 @@ msgstr "אחסון"
 
 #: src/platform.rs
 msgid "Stored in Windows Credential Manager, never in a file."
-msgstr "Stored in Windows Credential Manager, never in a file."
+msgstr "נשמר ב־Windows Credential Manager, ולא בקובץ."
 
 #: src/platform.rs
 msgid "Stored in this computer's secure storage, never in a file."
-msgstr "Stored in this computer's secure storage, never in a file."
+msgstr "נשמר באחסון המאובטח של המחשב הזה, ולא בקובץ."
 
 #: src/platform.rs
 msgid "Stored in your Mac's Keychain, never in a file."
-msgstr "Stored in your Mac's Keychain, never in a file."
+msgstr "נשמר ב־Keychain של מחשב ה־Mac שלך, ולא בקובץ."
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Strategies"
@@ -20109,7 +20109,7 @@ msgstr "אסטרטגיה"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Strategy order fills are unavailable as alert conditions."
-msgstr "Strategy order fills are unavailable as alert conditions."
+msgstr "ביצועי פקודות אסטרטגיה אינם זמינים כתנאים להתראות."
 
 #: src/ui/pine/report.rs
 msgid "Strategy report"
@@ -20129,11 +20129,11 @@ msgstr "זרם"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Stretches where the price falls."
-msgstr "Stretches where the price falls."
+msgstr "מאריך את הקו לכיוון שבו המחיר יורד."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Stretches where the price rises."
-msgstr "Stretches where the price rises."
+msgstr "מאריך את הקו לכיוון שבו המחיר עולה."
 
 #: src/model/editor_theme/roles.rs
 msgid "Strings"
@@ -20141,7 +20141,7 @@ msgstr "Strings"
 
 #: src/model/drawings/tool.rs
 msgid "Strong magnet"
-msgstr "Strong magnet"
+msgstr "הצמדה חזקה"
 
 #: src/model/indicators/catalog.rs
 msgid "Structure"
@@ -20973,518 +20973,518 @@ msgstr "סמן הטקסט המהבהב, כולל סמנים נוספים."
 
 #: src/ui/market_flow/book/mod.rs
 msgid "The book is shown again as soon as it is back."
-msgstr "The book is shown again as soon as it is back."
+msgstr "ספר הפקודות יוצג שוב ברגע שיהיה זמין."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "The bridge asks for your broker's clock. If you are unsure, leave it on Detect automatically and start it while the market is open."
-msgstr "The bridge asks for your broker's clock. If you are unsure, leave it on Detect automatically and start it while the market is open."
+msgstr "רכיב הגישור מבקש את השעה של הברוקר שלך. אם אינך בטוח, השאר את האפשרות Detect automatically והפעל אותו כשהשוק פתוח."
 
 #: src/ui/broker/panel.rs
 msgid "The broker could not preview this change ({error}). It cannot be sent without that."
-msgstr "The broker could not preview this change ({error}). It cannot be sent without that."
+msgstr "הברוקר לא הצליח להציג תצוגה מקדימה של השינוי הזה ({error}). לא ניתן לשלוח אותו ללא בדיקה זו."
 
 #: src/trading/broker/backend.rs
 msgid "The broker does not know this order any more."
-msgstr "The broker does not know this order any more."
+msgstr "הברוקר כבר אינו מזהה את הפקודה הזאת."
 
 #: src/trading/broker/backend.rs
 msgid "The broker gave no answer for this order."
-msgstr "The broker gave no answer for this order."
+msgstr "הברוקר לא החזיר תשובה לגבי הפקודה הזאת."
 
 #: src/ui/broker/panel.rs
 msgid "The broker is asked to cancel. An order can still fill before the cancel reaches it, and it stays listed until the broker confirms."
-msgstr "The broker is asked to cancel. An order can still fill before the cancel reaches it, and it stays listed until the broker confirms."
+msgstr "נשלחה לברוקר בקשת ביטול. הפקודה עדיין עשויה להתבצע לפני שבקשת הביטול תגיע אליו, והיא תישאר ברשימה עד לאישור מהברוקר."
 
 #: src/trading/edit/mod.rs
 msgid "The broker is not connected, so the order was not edited."
-msgstr "The broker is not connected, so the order was not edited."
+msgstr "הברוקר אינו מחובר, ולכן הפקודה לא נערכה."
 
 #: src/model/broker/chart.rs
 #: src/trading/broker/backend.rs
 msgid "The broker is not connected."
-msgstr "The broker is not connected."
+msgstr "הברוקר אינו מחובר."
 
 #: src/model/broker/chart.rs
 msgid "The broker needs attention. Open Settings ▸ Brokers."
-msgstr "The broker needs attention. Open Settings ▸ Brokers."
+msgstr "נדרשת בדיקה של הברוקר. פתח הגדרות ▸ ברוקרים."
 
 #: src/trading/edit/mod.rs
 msgid "The broker's check of this change is out of date. Review it again."
-msgstr "The broker's check of this change is out of date. Review it again."
+msgstr "בדיקת השינוי שביצע הברוקר אינה עדכנית. בדוק אותו שוב."
 
 #: src/ui/settings/metatrader.rs
 msgid "The broker's clock could not be found yet, so candle times may be off"
-msgstr "The broker's clock could not be found yet, so candle times may be off"
+msgstr "עדיין לא ניתן לזהות את שעון הברוקר, ולכן זמני הנרות עשויים להיות לא מדויקים."
 
 #: src/ui/settings/storage.rs
 msgid "The cache was already empty."
-msgstr "The cache was already empty."
+msgstr "המטמון כבר היה ריק."
 
 #: src/trading/broker/backend.rs
 msgid "The cancel was sent but the answer was lost. The order is being checked."
-msgstr "The cancel was sent but the answer was lost. The order is being checked."
+msgstr "בקשת הביטול נשלחה, אך התשובה אבדה. מצב הפקודה נבדק כעת."
 
 #: src/ui/settings/tiingo.rs
 msgid "The candles Tiingo sent are deleted from this computer. Charts download what they show again, and so does the background download if it is on, which spends requests of your plan."
-msgstr "The candles Tiingo sent are deleted from this computer. Charts download what they show again, and so does the background download if it is on, which spends requests of your plan."
+msgstr "הנרות שהתקבלו מ־Tiingo נמחקו מהמחשב הזה. הגרפים יורידו מחדש את הנתונים שהם מציגים, וכך גם ההורדה ברקע אם היא מופעלת — פעולה שתנצל בקשות ממכסת התוכנית שלך."
 
 #: src/model/chart/snapshot/studio.rs
 msgid "The capture's own proportions"
-msgstr "The capture's own proportions"
+msgstr "הפרופורציות המקוריות של התמונה שנלכדה"
 
 #: src/ui/drawing/properties/content.rs
 msgid "The card shows what the link says, and a preview only when you fetch one."
-msgstr "The card shows what the link says, and a preview only when you fetch one."
+msgstr "הכרטיס מציג את תוכן הקישור, ותצוגה מקדימה רק לאחר שתטען אותה."
 
 #: src/ui/drawing/properties/style.rs
 msgid "The change as a percentage of the start."
-msgstr "The change as a percentage of the start."
+msgstr "השינוי באחוזים ביחס לנקודת ההתחלה."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "The change from the first bar shown, so 0% is that bar's close."
-msgstr "The change from the first bar shown, so 0% is that bar's close."
+msgstr "השינוי ביחס לנר הראשון שמוצג, כך ש־0% הוא מחיר הסגירה של אותו נר."
 
 #: src/model/chart/snapshot/studio.rs
 msgid "The chart as it is on screen"
-msgstr "The chart as it is on screen"
+msgstr "הגרף כפי שהוא מוצג על המסך"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "The chart behind this window updates as you pick."
-msgstr "The chart behind this window updates as you pick."
+msgstr "הגרף שמאחורי החלון הזה מתעדכן בזמן בחירת האפשרויות."
 
 #: src/model/chart/context/mod.rs
 msgid "The chart changed while the menu was open, so nothing was done."
-msgstr "The chart changed while the menu was open, so nothing was done."
+msgstr "הגרף השתנה בזמן שהתפריט היה פתוח, ולכן לא בוצעה פעולה."
 
 #: src/workspace/pine/logs/mod.rs
 msgid "The chart has no bars to scroll to."
-msgstr "The chart has no bars to scroll to."
+msgstr "אין בגרף נרות שאליהם ניתן לגלול."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "The chart has no bars yet. The answer appears once it has loaded some."
-msgstr "The chart has no bars yet. The answer appears once it has loaded some."
+msgstr "עדיין אין נרות בגרף. התשובה תופיע לאחר שייטענו נרות."
 
 #: src/ui/kit/dialog/tests.rs
 #: src/workspace/chart/collection.rs
 msgid "The chart leaves this tab. You can add it again from the symbol search."
-msgstr "The chart leaves this tab. You can add it again from the symbol search."
+msgstr "הגרף יוסר מהכרטיסייה הזאת. ניתן להוסיף אותו שוב באמצעות חיפוש סמלים."
 
 #: src/ui/trade/order_sheet/state.rs
 msgid "The check of this order is out of date. Nothing was sent. Check the order again."
-msgstr "The check of this order is out of date. Nothing was sent. Check the order again."
+msgstr "בדיקת הפקודה אינה עדכנית. שום דבר לא נשלח. בדוק את הפקודה שוב."
 
 #: src/ui/settings/ai.rs
 msgid "The check stopped unexpectedly."
-msgstr "The check stopped unexpectedly."
+msgstr "הבדיקה נעצרה באופן בלתי צפוי."
 
 #: src/ui/settings/brokers.rs
 msgid "The check stopped unexpectedly. Try again."
-msgstr "The check stopped unexpectedly. Try again."
+msgstr "הבדיקה נעצרה באופן בלתי צפוי. נסה שוב."
 
 #: src/workspace/drawing/links.rs
 msgid "The choice could not be saved."
-msgstr "The choice could not be saved."
+msgstr "לא ניתן היה לשמור את הבחירה."
 
 #: src/ui/chart/settings/style.rs
 msgid "The close of each bar, or its highs and lows too."
-msgstr "The close of each bar, or its highs and lows too."
+msgstr "מחיר הסגירה של כל נר, או גם המחירים הגבוהים והנמוכים שלו."
 
 #: src/ui/chart/settings/style.rs
 msgid "The close of each bar, or its highs and lows too. Candles do not record the order prices traded in."
-msgstr "The close of each bar, or its highs and lows too. Candles do not record the order prices traded in."
+msgstr "מחיר הסגירה של כל נר, או גם המחירים הגבוהים והנמוכים שלו. נרות אינם מתעדים את המחירים שבהם בוצעו הפקודות."
 
 #: src/model/editor_theme/roles.rs
 msgid "The color of text inside a selection."
-msgstr "The color of text inside a selection."
+msgstr "צבע הטקסט בתוך אזור מסומן."
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "The colors of the code, the gutter and the editor around them."
-msgstr "The colors of the code, the gutter and the editor around them."
+msgstr "הצבעים של הקוד, של שולי העורך ושל סביבת העריכה."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/mod.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "The columns and symbols come from the saved setup."
-msgstr "The columns and symbols come from the saved setup."
+msgstr "העמודות והסמלים מגיעים מההגדרה השמורה."
 
 #: src/ui/fundamentals/message.rs
 msgid "The company the SEC lists no longer claims this ticker, so no filings are shown."
-msgstr "The company the SEC lists no longer claims this ticker, so no filings are shown."
+msgstr "החברה הרשומה ב־SEC כבר אינה משויכת לסמל המסחר הזה, ולכן לא מוצגים דיווחים."
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "The company's filings hold none of this statement's figures."
-msgstr "The company's filings hold none of this statement's figures."
+msgstr "בדיווחי החברה לא מופיעים נתונים מהדוח הזה."
 
 #: src/ui/tradingview/words.rs
 msgid "The comparison with {symbol}: it has no market"
-msgstr "The comparison with {symbol}: it has no market"
+msgstr "בהשוואה ל־{symbol}: לא נמצא לו שוק"
 
 #: src/trading/broker/backend.rs
 msgid "The connection changed since the order was set up. Nothing was sent. Check the order again."
-msgstr "The connection changed since the order was set up. Nothing was sent. Check the order again."
+msgstr "החיבור השתנה מאז שהפקודה הוגדרה. שום דבר לא נשלח. בדוק את הפקודה שוב."
 
 #: src/ui/settings/brokers.rs
 msgid "The connection dropped ({reason}) The orders and balances shown may be out of date until it comes back."
-msgstr "The connection dropped ({reason}) The orders and balances shown may be out of date until it comes back."
+msgstr "החיבור נותק ({reason}). הפקודות והיתרות המוצגות עשויות להיות לא עדכניות עד שהחיבור יחודש."
 
 #: src/ui/settings/brokers.rs
 msgid "The connection dropped, trying again"
-msgstr "The connection dropped, trying again"
+msgstr "החיבור נותק, מתבצע ניסיון להתחבר שוב"
 
 #: src/ui/settings/api_keys.rs
 #: src/ui/settings/ibkr.rs
 msgid "The connection test stopped unexpectedly."
-msgstr "The connection test stopped unexpectedly."
+msgstr "בדיקת החיבור נעצרה באופן בלתי צפוי."
 
 #: src/ui/workspace/layout_prompts.rs
 msgid "The copy keeps what you see now and saves separately from the original."
-msgstr "The copy keeps what you see now and saves separately from the original."
+msgstr "העותק שומר את המצב הנוכחי כפי שהוא ומאוחסן בנפרד מהמקור."
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "The corner the arc is centred on"
-msgstr "The corner the arc is centred on"
+msgstr "הפינה שסביבה ממורכזת הקשת"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "The current token stops working at once. Programs that use it need the new one."
-msgstr "The current token stops working at once. Programs that use it need the new one."
+msgstr "האסימון הנוכחי יפסיק לפעול מיד. תוכנות שמשתמשות בו יצטרכו את האסימון החדש."
 
 #: src/model/portfolio/card.rs
 msgid "The current total as one big number"
-msgstr "The current total as one big number"
+msgstr "הסכום הכולל הנוכחי כמספר גדול אחד"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "The data is"
-msgstr "The data is"
+msgstr "הנתונים הם"
 
 #: src/host/custom/mod.rs
 msgid "The database refused the sign-in: {error}"
-msgstr "The database refused the sign-in: {error}"
+msgstr "מסד הנתונים דחה את ההתחברות: {error}"
 
 #: src/host/custom/mod.rs
 msgid "The database says: {error}"
-msgstr "The database says: {error}"
+msgstr "הודעת מסד הנתונים: {error}"
 
 #: src/model/portfolio/csv.rs
 msgid "The date header had no usable UTC offset; UTC was used."
-msgstr "The date header had no usable UTC offset; UTC was used."
+msgstr "בכותרת התאריך לא נמצא הפרש UTC תקין; נעשה שימוש ב־UTC."
 
 #: src/model/session_stats/mod.rs
 msgid "The day closes above its open. A flat day is not up."
-msgstr "The day closes above its open. A flat day is not up."
+msgstr "מחיר הסגירה היומי גבוה ממחיר הפתיחה. יום ללא שינוי אינו נחשב לעלייה."
 
 #: src/model/session_stats/mod.rs
 msgid "The day's high goes above the previous day's high."
-msgstr "The day's high goes above the previous day's high."
+msgstr "המחיר הגבוה של היום גבוה מהמחיר הגבוה של היום הקודם."
 
 #: src/model/session_stats/mod.rs
 msgid "The day's low goes below the previous day's low."
-msgstr "The day's low goes below the previous day's low."
+msgstr "המחיר הנמוך של היום נמוך מהמחיר הנמוך של היום הקודם."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The days to keep must be a whole number."
-msgstr "The days to keep must be a whole number."
+msgstr "מספר הימים שיש לשמור חייב להיות מספר שלם."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The delay must be a whole number of days."
-msgstr "The delay must be a whole number of days."
+msgstr "משך ההשהיה חייב להיות מספר שלם של ימים."
 
 #: src/model/pine/bundled/mod.rs
 msgid "The difference between a fast and a slow EMA, a signal line of that difference, and a histogram of the gap. The histogram is darker while momentum is growing. A MACD line crossing its signal is the classic trigger."
-msgstr "The difference between a fast and a slow EMA, a signal line of that difference, and a histogram of the gap. The histogram is darker while momentum is growing. A MACD line crossing its signal is the classic trigger."
+msgstr "ההפרש בין EMA מהיר ל־EMA איטי, קו איתות של ההפרש הזה והיסטוגרמה המציגה את הפער. ההיסטוגרמה כהה יותר כאשר המומנטום מתחזק. חצייה של קו MACD את קו האיתות שלו היא אות הכניסה הקלאסי."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The dotted line across the chart at the last price."
-msgstr "The dotted line across the chart at the last price."
+msgstr "קו מקווקו לרוחב הגרף בגובה המחיר האחרון."
 
 #: src/service/update/archive.rs
 msgid "The download contains an unsafe file path."
-msgstr "The download contains an unsafe file path."
+msgstr "ההורדה מכילה נתיב קובץ לא בטוח."
 
 #: src/service/update/archive.rs
 msgid "The download contains the same file twice."
-msgstr "The download contains the same file twice."
+msgstr "ההורדה מכילה את אותו קובץ פעמיים."
 
 #: src/service/update/install/mod.rs
 msgid "The download does not match its published checksum."
-msgstr "The download does not match its published checksum."
+msgstr "סכום הביקורת של הקובץ שהורד אינו תואם לסכום שפורסם."
 
 #: src/service/update/archive.rs
 msgid "The download has an unexpected number of files."
-msgstr "The download has an unexpected number of files."
+msgstr "מספר הקבצים בהורדה אינו כצפוי."
 
 #: src/service/update/archive.rs
 msgid "The download is for a different kind of processor."
-msgstr "The download is for a different kind of processor."
+msgstr "הקובץ שהורד מיועד לסוג מעבד אחר."
 
 #: src/service/update/install/mod.rs
 msgid "The download is incomplete."
-msgstr "The download is incomplete."
+msgstr "ההורדה אינה שלמה."
 
 #: src/service/update/archive.rs
 msgid "The download is not a DegenView app ({problem})."
-msgstr "The download is not a DegenView app ({problem})."
+msgstr "הקובץ שהורד אינו אפליקציית DegenView ‏({problem})."
 
 #: src/service/update/archive.rs
 msgid "The download is not a DegenView app."
-msgstr "The download is not a DegenView app."
+msgstr "הקובץ שהורד אינו אפליקציית DegenView."
 
 #: src/service/update/archive.rs
 msgid "The download is not a valid archive."
-msgstr "The download is not a valid archive."
+msgstr "הקובץ שהורד אינו ארכיון תקין."
 
 #: src/service/update/archive.rs
 msgid "The download is not a valid zip."
-msgstr "The download is not a valid zip."
+msgstr "קובץ ה־ZIP שהורד אינו תקין."
 
 #: src/service/update/code_signature.rs
 msgid "The download is not signed by the same developer as this app."
-msgstr "The download is not signed by the same developer as this app."
+msgstr "הקובץ שהורד אינו חתום על ידי אותו מפתח שחתם על האפליקציה הזאת."
 
 #: src/service/update/archive.rs
 msgid "The download unpacks to more data than an update should."
-msgstr "The download unpacks to more data than an update should."
+msgstr "לאחר חילוץ ההורדה מתקבלת כמות נתונים גדולה מהצפוי לעדכון."
 
 #: src/service/update/archive.rs
 msgid "The download uses an unsupported zip format."
-msgstr "The download uses an unsupported zip format."
+msgstr "ההורדה משתמשת בפורמט ZIP שאינו נתמך."
 
 #: src/ui/drawing/properties/visibility.rs
 msgid "The drawing is kept when you switch to a timeframe it is not shown on."
-msgstr "The drawing is kept when you switch to a timeframe it is not shown on."
+msgstr "הציור נשמר גם כאשר עוברים למסגרת זמן שבה הוא אינו מוצג."
 
 #: src/ui/calendar/panel.rs
 #: src/ui/chart/settings/events.rs
 msgid "The economic calendar could not be loaded."
-msgstr "The economic calendar could not be loaded."
+msgstr "לא ניתן לטעון את לוח השנה הכלכלי."
 
 #: src/model/editor_theme/roles.rs
 msgid "The editor's background."
-msgstr "The editor's background."
+msgstr "רקע העורך."
 
 #: src/workspace/chart/context/mod.rs
 msgid "The exchange rate for this alert is not available yet."
-msgstr "The exchange rate for this alert is not available yet."
+msgstr "שער החליפין הדרוש להתראה הזאת עדיין אינו זמין."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "The expression of a request.security() runs on its own bars, in its own state."
-msgstr "The expression of a request.security() runs on its own bars, in its own state."
+msgstr "הביטוי של request.security() מורץ על הנרות שלו ובמצב נפרד משלו."
 
 #: src/service/system/file_dialog.rs
 msgid "The file dialog failed: {message}"
-msgstr "The file dialog failed: {message}"
+msgstr "חלון בחירת הקובץ נכשל: {message}"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "The file didn't contain any transactions that can be imported."
-msgstr "The file didn't contain any transactions that can be imported."
+msgstr "הקובץ אינו מכיל עסקאות שניתן לייבא."
 
 #: src/model/editor_theme/roles.rs
 msgid "The fill behind a bracket and its partner, or behind one with no partner."
-msgstr "The fill behind a bracket and its partner, or behind one with no partner."
+msgstr "צבע המילוי מאחורי תבנית סוגריים והבן זוג שלה, או מאחורי תבנית שאין לה בן זוג."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "The first bar shown reads 100; the rest are 100 plus their change."
-msgstr "The first bar shown reads 100; the rest are 100 plus their change."
+msgstr "הנר הראשון המוצג מקבל ערך 100; ערכי שאר הנרות הם 100 בתוספת השינוי שלהם."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The first page must be a whole number."
-msgstr "The first page must be a whole number."
+msgstr "מספר העמוד הראשון חייב להיות מספר שלם."
 
 #: src/ui/settings/ibkr.rs
 msgid "The first time DegenView connects, the program may ask you to accept it."
-msgstr "The first time DegenView connects, the program may ask you to accept it."
+msgstr "בפעם הראשונה ש־DegenView מתחבר, התוכנה עשויה לבקש ממך לאשר את החיבור."
 
 #: src/model/labels.rs
 msgid "The formula is not finished."
-msgstr "The formula is not finished."
+msgstr "הנוסחה אינה שלמה."
 
 #: src/model/editor_theme/roles.rs
 msgid "The guide of the block the caret is in."
-msgstr "The guide of the block the caret is in."
+msgstr "הקו המנחה של הבלוק שבו נמצא סמן העריכה."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The header {name} cannot be sent."
-msgstr "The header {name} cannot be sent."
+msgstr "לא ניתן לשלוח את הכותרת {name}."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The heartbeat needs a message without the key, and a whole number of seconds from 1 to 3600."
-msgstr "The heartbeat needs a message without the key, and a whole number of seconds from 1 to 3600."
+msgstr "הודעת heartbeat חייבת להיות ללא המפתח, ומרווח הזמן חייב להיות מספר שלם בין 1 ל־3600 שניות."
 
 #: src/model/pine/bundled/mod.rs
 msgid "The highest high and lowest low of the last N bars."
-msgstr "The highest high and lowest low of the last N bars."
+msgstr "המחיר הגבוה ביותר והמחיר הנמוך ביותר מבין N הנרות האחרונים."
 
 #: src/model/editor_theme/roles.rs
 msgid "The highlighted row of the suggestion list."
-msgstr "The highlighted row of the suggestion list."
+msgstr "השורה המודגשת ברשימת ההצעות."
 
 #: src/host/settings/mod.rs
 msgid "The history could not be deleted: {error}"
-msgstr "The history could not be deleted: {error}"
+msgstr "לא ניתן היה למחוק את ההיסטוריה: {error}"
 
 #: src/host/custom/mod.rs
 msgid "The history names its columns differently from the messages: it has no {column}."
-msgstr "The history names its columns differently from the messages: it has no {column}."
+msgstr "שמות העמודות בהיסטוריה שונים מאלה שבהודעות: לא קיימת עמודה בשם {column}."
 
 #: src/host/settings/mod.rs
 msgid "The history was deleted, but its file could not be made smaller: {error}"
-msgstr "The history was deleted, but its file could not be made smaller: {error}"
+msgstr "ההיסטוריה נמחקה, אך לא ניתן היה להקטין את הקובץ שלה: {error}"
 
 #: src/host/custom/mod.rs
 #: src/ui/settings/data_sources/mod.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "The history: {error}"
-msgstr "The history: {error}"
+msgstr "ההיסטוריה: {error}"
 
 #: src/model/portfolio/card.rs
 msgid "The holdings that gained the most over a range"
-msgstr "The holdings that gained the most over a range"
+msgstr "האחזקות שעלו בשיעור הגבוה ביותר במהלך התקופה"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "The image is too large to upload."
-msgstr "The image is too large to upload."
+msgstr "התמונה גדולה מדי להעלאה."
 
 #: src/host/tradingview/mod.rs
 msgid "The import stopped unexpectedly. Some of it may already have been added."
-msgstr "The import stopped unexpectedly. Some of it may already have been added."
+msgstr "תהליך הייבוא נעצר באופן בלתי צפוי. ייתכן שחלק מהנתונים כבר נוספו."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The interval must be a whole number of minutes."
-msgstr "The interval must be a whole number of minutes."
+msgstr "המרווח חייב להיות מספר שלם של דקות."
 
 #: src/ui/paper/tables.rs
 msgid "The journal is empty"
-msgstr "The journal is empty"
+msgstr "היומן ריק"
 
 #: src/ui/settings/ai.rs
 msgid "The key could not be saved for later ({error}). It works until you quit DegenView."
-msgstr "The key could not be saved for later ({error}). It works until you quit DegenView."
+msgstr "לא ניתן לשמור את המפתח לשימוש מאוחר יותר ({error}). הוא ימשיך לפעול עד שתצא מ־DegenView."
 
 #: src/platform.rs
 msgid "The key in secure storage that protects the saved MCP credentials could not be read, so the server stays off. Restart DegenView to try again."
-msgstr "The key in secure storage that protects the saved MCP credentials could not be read, so the server stays off. Restart DegenView to try again."
+msgstr "לא ניתן לקרוא את המפתח שבאחסון המאובטח ומגן על פרטי הגישה השמורים של MCP, ולכן השרת נשאר כבוי. הפעל מחדש את DegenView ונסה שוב."
 
 #: src/platform.rs
 msgid "The key in secure storage that protects the saved MCP credentials is missing, so they cannot be trusted. The server stays off."
-msgstr "The key in secure storage that protects the saved MCP credentials is missing, so they cannot be trusted. The server stays off."
+msgstr "המפתח שבאחסון המאובטח ומגן על פרטי הגישה השמורים של MCP חסר, ולכן לא ניתן לסמוך עליהם. השרת נשאר כבוי."
 
 #: src/platform.rs
 msgid "The key in secure storage was replaced but the saved MCP state could not be cleared. Choose Reset MCP Access again."
-msgstr "The key in secure storage was replaced but the saved MCP state could not be cleared. Choose Reset MCP Access again."
+msgstr "המפתח באחסון המאובטח הוחלף, אך לא ניתן היה לנקות את מצב MCP השמור. בחר שוב באפשרות Reset MCP Access."
 
 #: src/platform.rs
 msgid "The key stays in Windows Credential Manager on this computer."
-msgstr "The key stays in Windows Credential Manager on this computer."
+msgstr "המפתח נשאר ב־Windows Credential Manager במחשב הזה."
 
 #: src/platform.rs
 msgid "The key stays in this Mac's Keychain."
-msgstr "The key stays in this Mac's Keychain."
+msgstr "המפתח נשאר ב־Keychain של מחשב ה־Mac הזה."
 
 #: src/platform.rs
 msgid "The key stays in this computer's secure storage."
-msgstr "The key stays in this computer's secure storage."
+msgstr "המפתח נשאר באחסון המאובטח של המחשב הזה."
 
 #: src/ui/workspace/toolbar.rs
 msgid "The last autosave could not be written. Choose Save layout."
-msgstr "The last autosave could not be written. Choose Save layout."
+msgstr "לא ניתן היה לכתוב את השמירה האוטומטית האחרונה. בחר „שמור פריסה”."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The last price's tag on the price axis."
-msgstr "The last price's tag on the price axis."
+msgstr "תווית המחיר האחרון על ציר המחירים."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The last price's tag shows the price alone."
-msgstr "The last price's tag shows the price alone."
+msgstr "תווית המחיר האחרון מציגה את המחיר בלבד."
 
 #: src/model/pine/bundled/mod.rs
 msgid "The least-squares line of recent closes with deviation bands."
-msgstr "The least-squares line of recent closes with deviation bands."
+msgstr "קו ריבועים פחותים של מחירי הסגירה האחרונים, עם רצועות סטייה."
 
 #: src/ui/chart/settings/style.rs
 msgid "The left tick is the open, the right the close."
-msgstr "The left tick is the open, the right the close."
+msgstr "הסימון השמאלי מציין את מחיר הפתיחה והימני את מחיר הסגירה."
 
 #: src/workspace/drawing/content.rs
 msgid "The library is busy."
-msgstr "The library is busy."
+msgstr "הספרייה עסוקה."
 
 #: src/pine_studio/open_script.rs
 msgid "The library “{name}” is not in the Pine Studio."
-msgstr "The library “{name}” is not in the Pine Studio."
+msgstr "הספרייה „{name}” אינה נמצאת ב־Pine Studio."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The line between the price chart and a script's pane. It appears once a script with its own pane is on the chart."
-msgstr "The line between the price chart and a script's pane. It appears once a script with its own pane is on the chart."
+msgstr "הקו שבין גרף המחירים לחלונית של סקריפט. הוא מופיע כאשר מוסיפים לגרף סקריפט בעל חלונית נפרדת."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The line between the price chart and each script pane."
-msgstr "The line between the price chart and each script pane."
+msgstr "הקו שבין גרף המחירים לכל אחת מחלוניות הסקריפטים."
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "The line joining the anchors."
-msgstr "The line joining the anchors."
+msgstr "הקו המחבר בין נקודות העיגון."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The lines that bound the price and time axes."
-msgstr "The lines that bound the price and time axes."
+msgstr "הקווים התוחמים את צירי המחיר והזמן."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The lines that follow the pointer. Color, opacity, thickness and style."
-msgstr "The lines that follow the pointer. Color, opacity, thickness and style."
+msgstr "הקווים שעוקבים אחר הסמן. צבע, אטימות, עובי וסגנון."
 
 #: src/model/editor_theme/roles.rs
 msgid "The literals true, false and na."
-msgstr "The literals true, false and na."
+msgstr "הערכים הקבועים true, false ו־na."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "The longest bar, in percent of the range's width."
-msgstr "The longest bar, in percent of the range's width."
+msgstr "הנר הארוך ביותר, כאחוז מרוחב הטווח."
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "The mark belongs to the Styled look"
-msgstr "The mark belongs to the Styled look"
+msgstr "הסימון שייך למראה המעוצב"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The market and its timeframe, behind the candles while a replay is running."
-msgstr "The market and its timeframe, behind the candles while a replay is running."
+msgstr "השוק ומסגרת הזמן שלו, מאחורי הנרות בזמן שהפעלה חוזרת פועלת."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The market and its timeframe, behind the candles."
-msgstr "The market and its timeframe, behind the candles."
+msgstr "השוק ומסגרת הזמן שלו, מאחורי הנרות."
 
 #: src/model/broker/ticket.rs
 #: src/trading/broker/backend.rs
 msgid "The market's rules have not been read yet."
-msgstr "The market's rules have not been read yet."
+msgstr "כללי השוק עדיין לא נקראו."
 
 #: src/model/editor_theme/roles.rs
 msgid "The match the find bar is on."
-msgstr "The match the find bar is on."
+msgstr "ההתאמה שבה נמצא סרגל החיפוש."
 
 #: src/host/custom/mod.rs
 msgid "The messages hold no rows that can be read: {error}"
-msgstr "The messages hold no rows that can be read: {error}"
+msgstr "ההודעות אינן מכילות שורות שניתן לקרוא: {error}"
 
 #: src/pine_studio/ai/mod.rs
 #: src/ui/settings/ai.rs
 msgid "The model list stopped unexpectedly."
-msgstr "The model list stopped unexpectedly."
+msgstr "רשימת המודלים נעצרה באופן בלתי צפוי."
 
 #: src/platform.rs
 msgid "The most a credential with remote access can do, even on this Mac."
-msgstr "The most a credential with remote access can do, even on this Mac."
+msgstr "רמת ההרשאות המרבית של פרטי גישה עם גישה מרחוק, גם במחשב Mac זה."
 
 #: src/platform.rs
 msgid "The most a credential with remote access can do, even on this computer."
-msgstr "The most a credential with remote access can do, even on this computer."
+msgstr "רמת ההרשאות המרבית של פרטי גישה עם גישה מרחוק, גם במחשב זה."
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 #: src/ui/settings/mcp/security.rs
 msgid "The most any credential can do. Each one can only narrow this."
-msgstr "The most any credential can do. Each one can only narrow this."
+msgstr "רמת ההרשאות המרבית שכל פרטי גישה יכולים לקבל. כל פריט בנפרד יכול רק לצמצם אותה."
 
 #: src/ui/chart/settings/style.rs
 msgid "The move against the line that turns it."
-msgstr "The move against the line that turns it."
+msgstr "המרחק בכיוון ההפוך מהקו, שבו הוא משנה כיוון."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The multiplier must be a number other than zero."
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
