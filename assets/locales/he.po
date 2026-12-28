@@ -21488,201 +21488,201 @@ msgstr "המרחק בכיוון ההפוך מהקו, שבו הוא משנה כי
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The multiplier must be a number other than zero."
-msgstr "The multiplier must be a number other than zero."
+msgstr "המכפיל חייב להיות מספר שאינו אפס."
 
 #: src/ui/workspace/layout_prompts.rs
 msgid "The name is also the tab title."
-msgstr "The name is also the tab title."
+msgstr "השם משמש גם ככותרת הכרטיסייה."
 
 #: src/ui/chart/session_menu.rs
 msgid "The night is Blue Ocean's, one overnight venue."
-msgstr "The night is Blue Ocean's, one overnight venue."
+msgstr "שעות הלילה שייכות ל־Blue Ocean, אחת מזירות המסחר הליליות."
 
 #: src/ui/chart/session_menu.rs
 msgid "The night is the exchanges' own trading."
-msgstr "The night is the exchanges' own trading."
+msgstr "שעות הלילה הן שעות המסחר שהבורסות עצמן מגדירות."
 
 #: src/ui/alert/center.rs
 msgid "The notification could not be delivered."
-msgstr "The notification could not be delivered."
+msgstr "לא ניתן היה למסור את ההתראה."
 
 #: src/model/editor_theme/roles.rs
 msgid "The number of the line the caret is on."
-msgstr "The number of the line the caret is on."
+msgstr "מספר השורה שבה נמצא סמן העריכה."
 
 #: src/ui/settings/metatrader.rs
 msgid "The one running"
-msgstr "The one running"
+msgstr "זה שפועל כרגע"
 
 #: src/ui/settings/broker_words.rs
 msgid "The one you chose when creating the key"
-msgstr "The one you chose when creating the key"
+msgstr "האפשרות שבחרת בעת יצירת המפתח"
 
 #: src/ui/settings/broker_words.rs
 msgid "The one you chose when you created the key"
-msgstr "The one you chose when you created the key"
+msgstr "האפשרות שבחרת בעת יצירת המפתח"
 
 #: src/ui/settings/broker_words.rs
 msgid "The order action you enabled for this key in Robinhood"
-msgstr "The order action you enabled for this key in Robinhood"
+msgstr "פעולת הפקודה שאפשרת למפתח הזה ב־Robinhood"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "The order and the separators of a date."
-msgstr "The order and the separators of a date."
+msgstr "סדר הרכיבים והמפרידים של תאריך."
 
 #: src/ui/market_flow/book/mod.rs
 msgid "The order book follows the focused chart when it is on Binance, Bybit or Bitvavo."
-msgstr "The order book follows the focused chart when it is on Binance, Bybit or Bitvavo."
+msgstr "ספר הפקודות עוקב אחר הגרף שבמוקד כאשר הוא מציג שוק של Binance, ‏Bybit או Bitvavo."
 
 #: src/model/paper/mod.rs
 msgid "The order can no longer be changed."
-msgstr "The order can no longer be changed."
+msgstr "לא ניתן לשנות עוד את הפקודה."
 
 #: src/trading/edit/mod.rs
 msgid "The order changed while you were reviewing it. Nothing was sent. Review it again."
-msgstr "The order changed while you were reviewing it. Nothing was sent. Review it again."
+msgstr "הפקודה השתנתה בזמן שבדקת אותה. שום דבר לא נשלח. בדוק אותה שוב."
 
 #: src/ui/trade/order_sheet/status.rs
 msgid "The order could not be checked."
-msgstr "The order could not be checked."
+msgstr "לא ניתן היה לבדוק את הפקודה."
 
 #: src/trading/broker/backend.rs
 msgid "The order is being changed. Try again in a moment."
-msgstr "The order is being changed. Try again in a moment."
+msgstr "הפקודה נמצאת בתהליך שינוי. נסה שוב בעוד רגע."
 
 #: src/trading/edit/mod.rs
 msgid "The order is no longer open, so it was not edited."
-msgstr "The order is no longer open, so it was not edited."
+msgstr "הפקודה כבר אינה פתוחה, ולכן היא לא נערכה."
 
 #: src/model/chart/context/mod.rs
 msgid "The order is no longer working"
-msgstr "The order is no longer working"
+msgstr "הפקודה כבר אינה פעילה"
 
 #: src/trading/paper/backend.rs
 #: src/ui/trade/order_sheet/status.rs
 msgid "The order is not complete."
-msgstr "The order is not complete."
+msgstr "הפקודה אינה שלמה."
 
 #: src/ui/broker/panel.rs
 msgid "The order was found and is placed."
-msgstr "The order was found and is placed."
+msgstr "הפקודה נמצאה ונשלחה."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The page the chart is drawn on. Colors you leave alone follow the app theme."
-msgstr "The page the chart is drawn on. Colors you leave alone follow the app theme."
+msgstr "המשטח שעליו מצויר הגרף. צבעים שלא תשנה ימשיכו להשתמש בערכת הנושא של האפליקציה."
 
 #: src/trading/paper/backend.rs
 msgid "The paper account could not be read from this computer's database."
-msgstr "The paper account could not be read from this computer's database."
+msgstr "לא ניתן לקרוא את חשבון המסחר המדומה ממסד הנתונים של המחשב הזה."
 
 #: src/host/settings/mod.rs
 msgid "The password could not be saved for later ({error}). It works until you quit DegenView."
-msgstr "The password could not be saved for later ({error}). It works until you quit DegenView."
+msgstr "לא ניתן לשמור את הסיסמה לשימוש מאוחר יותר ({error}). היא תמשיך לפעול עד שתצא מ־DegenView."
 
 #: src/workspace/drawing/content.rs
 msgid "The picture could not be read."
-msgstr "The picture could not be read."
+msgstr "לא ניתן היה לקרוא את התמונה."
 
 #: src/workspace/drawing/content.rs
 msgid "The picture could not be saved: {error}"
-msgstr "The picture could not be saved: {error}"
+msgstr "לא ניתן היה לשמור את התמונה: {error}"
 
 #: src/ui/drawing/properties/content.rs
 msgid "The picture is not available yet"
-msgstr "The picture is not available yet"
+msgstr "התמונה עדיין אינה זמינה"
 
 #: src/ui/settings/network/mod.rs
 msgid "The port is a number from 1 to 65535."
-msgstr "The port is a number from 1 to 65535."
+msgstr "היציאה חייבת להיות מספר בין 1 ל־65535."
 
 #: src/host/custom/push.rs
 msgid "The port is a number from 1024 to 65535."
-msgstr "The port is a number from 1024 to 65535."
+msgstr "היציאה חייבת להיות מספר בין 1024 ל־65535."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The port must be a number from 1 to 65535."
-msgstr "The port must be a number from 1 to 65535."
+msgstr "היציאה חייבת להיות מספר בין 1 ל־65535."
 
 #: src/model/webhook/policy.rs
 msgid "The port must be between 1 and 65535."
-msgstr "The port must be between 1 and 65535."
+msgstr "היציאה חייבת להיות בטווח 1 עד 65535."
 
 #: src/host/portfolio/card.rs
 msgid "The portfolio database is unavailable."
-msgstr "The portfolio database is unavailable."
+msgstr "מסד הנתונים של תיק ההשקעות אינו זמין."
 
 #: src/pine_studio/drawer/logs/mod.rs
 msgid "The preview chart has no bars yet."
-msgstr "The preview chart has no bars yet."
+msgstr "עדיין אין נרות בגרף התצוגה המקדימה."
 
 #: src/pine_studio/debug/host.rs
 #: src/pine_studio/profiler/host.rs
 msgid "The preview chart has no bars yet. Wait for it to load."
-msgstr "The preview chart has no bars yet. Wait for it to load."
+msgstr "עדיין אין נרות בגרף התצוגה המקדימה. המתן לטעינתם."
 
 #: src/service/annotation/link_fetch.rs
 msgid "The preview could not be fetched. Check your connection."
-msgstr "The preview could not be fetched. Check your connection."
+msgstr "לא ניתן היה לטעון את התצוגה המקדימה. בדוק את החיבור שלך."
 
 #: src/service/annotation/link_fetch.rs
 msgid "The preview is unavailable: the link may be deleted or private."
-msgstr "The preview is unavailable: the link may be deleted or private."
+msgstr "התצוגה המקדימה אינה זמינה: ייתכן שהקישור נמחק או שהוא פרטי."
 
 #: src/service/update/install/portable_binary.rs
 msgid "The previous DegenView is still running. Close it, then open DegenView again."
-msgstr "The previous DegenView is still running. Close it, then open DegenView again."
+msgstr "העותק הקודם של DegenView עדיין פועל. סגור אותו ואז פתח את DegenView שוב."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The price and time axes."
-msgstr "The price and time axes."
+msgstr "צירי המחיר והזמן."
 
 #: src/ui/drawing/properties/style.rs
 msgid "The price at each end."
-msgstr "The price at each end."
+msgstr "המחיר בכל אחד מהקצוות."
 
 #: src/ui/chart/settings/compare.rs
 msgid "The price axis can't compare these markets"
-msgstr "The price axis can't compare these markets"
+msgstr "ציר המחירים אינו יכול להשוות בין השווקים האלה"
 
 #: src/ui/drawing/properties/style.rs
 msgid "The price change between the ends."
-msgstr "The price change between the ends."
+msgstr "השינוי במחיר בין נקודות הקצה."
 
 #: src/ui/chart/settings/style.rs
 msgid "The price each X or O covers."
-msgstr "The price each X or O covers."
+msgstr "טווח המחיר שכל X או O מייצגים."
 
 #: src/service/provider_message.rs
 msgid "The price history saved on this computer could not be read or written: {error}"
-msgstr "The price history saved on this computer could not be read or written: {error}"
+msgstr "לא ניתן היה לקרוא או לכתוב את היסטוריית המחירים השמורה במחשב הזה: {error}"
 
 #: src/trading/edit/mod.rs
 msgid "The price is not a number."
-msgstr "The price is not a number."
+msgstr "המחיר אינו מספר."
 
 #: src/trading/edit/mod.rs
 msgid "The price must be a multiple of {increment}. The nearest valid price below is {nearest}."
-msgstr "The price must be a multiple of {increment}. The nearest valid price below is {nearest}."
+msgstr "המחיר חייב להיות כפולה של {increment}. המחיר התקין הקרוב ביותר שמתחתיו הוא {nearest}."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The price range fits the candles and compared markets; indicators far from the price are drawn off the scale."
-msgstr "The price range fits the candles and compared markets; indicators far from the price are drawn off the scale."
+msgstr "טווח המחירים מותאם לנרות ולשווקים המושווים; אינדיקטורים שרחוקים מהמחיר מוצגים מחוץ לסולם."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "The price range fits the candles, compared markets and every indicator on the price scale."
-msgstr "The price range fits the candles, compared markets and every indicator on the price scale."
+msgstr "טווח המחירים מותאם לנרות, לשווקים המושווים ולכל האינדיקטורים שעל סולם המחירים."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "The price that is averaged."
-msgstr "The price that is averaged."
+msgstr "המחיר שעליו מחושב הממוצע."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "The price the line is fitted to."
-msgstr "The price the line is fitted to."
+msgstr "המחיר שאליו מותאם הקו."
 
 #: src/service/watchlist_quotes/engine.rs
 msgid "The provider doesn't know this market"
-msgstr "The provider doesn't know this market"
+msgstr "הספק אינו מכיר את השוק הזה"
 
 #: src/service/watchlist_quotes/engine.rs
 msgid "The provider returned no quote"
@@ -22404,181 +22404,181 @@ msgstr "השוק הזה נסחר מסביב לשעון, ולכן כל יום נ�
 
 #: src/trading/paper/backend.rs
 msgid "This needs {short} more than the {free} free."
-msgstr "This needs {short} more than the {free} free."
+msgstr "לצורך הפעולה נדרשת כמות נוספת של {short} מעבר למכסה החינמית של {free}."
 
 #: src/ui/portfolio/sheets.rs
 msgid "This permanently deletes the portfolio and its {count} transaction. It can't be undone."
 msgid_plural "This permanently deletes the portfolio and its {count} transactions. It can't be undone."
-msgstr[0] "This permanently deletes the portfolio and its {count} transaction. It can't be undone."
-msgstr[1] "This permanently deletes the portfolio and its {count} transactions. It can't be undone."
-msgstr[2] "This permanently deletes the portfolio and its {count} transactions. It can't be undone."
-msgstr[3] "This permanently deletes the portfolio and its {count} transactions. It can't be undone."
+msgstr[0] "פעולה זו תמחק לצמיתות את תיק ההשקעות ואת העסקה {count} שבו. לא ניתן לבטל אותה."
+msgstr[1] "פעולה זו תמחק לצמיתות את תיק ההשקעות ואת {count} העסקאות שבו. לא ניתן לבטל אותה."
+msgstr[2] "פעולה זו תמחק לצמיתות את תיק ההשקעות ואת {count} העסקאות שבו. לא ניתן לבטל אותה."
+msgstr[3] "פעולה זו תמחק לצמיתות את תיק ההשקעות ואת {count} העסקאות שבו. לא ניתן לבטל אותה."
 
 #: src/ui/settings/sync.rs
 msgid "This permanently removes what DegenView synced to your private iCloud storage."
-msgstr "This permanently removes what DegenView synced to your private iCloud storage."
+msgstr "פעולה זו מסירה לצמיתות את כל מה ש־DegenView סנכרן לאחסון iCloud הפרטי שלך."
 
 #: src/ui/tradingview/words.rs
 msgid "This perpetual or future isn’t available"
-msgstr "This perpetual or future isn’t available"
+msgstr "חוזה ה־Perpetual או החוזה העתידי הזה אינו זמין"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "This profile is of earlier inputs or data. Its lines still match the editor."
-msgstr "This profile is of earlier inputs or data. Its lines still match the editor."
+msgstr "הפרופיל הזה נוצר מקלטים או נתונים קודמים. השורות שבו עדיין תואמות לעורך."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "This profile is of earlier text. Its lines no longer match the editor."
-msgstr "This profile is of earlier text. Its lines no longer match the editor."
+msgstr "הפרופיל הזה נוצר מטקסט קודם. השורות שבו כבר אינן תואמות לעורך."
 
 #: src/pine_studio/profiler/mod.rs
 msgid "This profile is of earlier text. Run it again to see where the time goes now."
-msgstr "This profile is of earlier text. Run it again to see where the time goes now."
+msgstr "הפרופיל הזה נוצר מטקסט קודם. הרץ את הניתוח שוב כדי לראות היכן מתבזבז הזמן כעת."
 
 #: src/ui/settings/network/mod.rs
 msgid "This proxy server cannot be used, so connections go directly."
-msgstr "This proxy server cannot be used, so connections go directly."
+msgstr "לא ניתן להשתמש בשרת ה־Proxy הזה, ולכן החיבורים יתבצעו ישירות."
 
 #: src/model/session_stats/mod.rs
 msgid "This question needs hourly bars; switch the timeframe to 1H."
-msgstr "This question needs hourly bars; switch the timeframe to 1H."
+msgstr "השאלה הזאת דורשת נרות של שעה; שנה את מסגרת הזמן ל־1H."
 
 #: src/host/update/mod.rs
 #: src/service/update/install/app_bundle.rs
 #: src/service/update/install/portable_binary.rs
 msgid "This release has no download for this computer."
-msgstr "This release has no download for this computer."
+msgstr "אין קובץ להורדה עבור המחשב הזה בגרסה הזאת."
 
 #: src/service/system/entitlements.rs
 msgid "This release is missing its iCloud environment."
-msgstr "This release is missing its iCloud environment."
+msgstr "בסביבת iCloud של הגרסה הזאת חסרים רכיבים נדרשים."
 
 #: src/platform.rs
 msgid "This removes the key from this Mac and stops the connection. Orders already placed stay live at the broker. It does not revoke the key: to do that, delete it in the broker's own settings."
-msgstr "This removes the key from this Mac and stops the connection. Orders already placed stay live at the broker. It does not revoke the key: to do that, delete it in the broker's own settings."
+msgstr "פעולה זו מסירה את המפתח ממחשב ה־Mac הזה ומפסיקה את החיבור. פקודות שכבר נשלחו יישארו פעילות אצל הברוקר. הפעולה אינה מבטלת את המפתח עצמו; לשם כך יש למחוק אותו בהגדרות של הברוקר."
 
 #: src/platform.rs
 msgid "This removes the key from this computer and stops the connection. Orders already placed stay live at the broker. It does not revoke the key: to do that, delete it in the broker's own settings."
-msgstr "This removes the key from this computer and stops the connection. Orders already placed stay live at the broker. It does not revoke the key: to do that, delete it in the broker's own settings."
+msgstr "פעולה זו מסירה את המפתח מהמחשב הזה ומפסיקה את החיבור. פקודות שכבר נשלחו יישארו פעילות אצל הברוקר. הפעולה אינה מבטלת את המפתח עצמו; לשם כך יש למחוק אותו בהגדרות של הברוקר."
 
 #: src/ui/alert/center.rs
 msgid "This rule type is not supported by this version."
-msgstr "This rule type is not supported by this version."
+msgstr "סוג הכלל הזה אינו נתמך בגרסה הזאת."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "This script could not be profiled"
-msgstr "This script could not be profiled"
+msgstr "לא ניתן לנתח את ביצועי הסקריפט הזה"
 
 #: src/ui/pine/settings_popover.rs
 msgid "This script has no inputs or style options."
-msgstr "This script has no inputs or style options."
+msgstr "לסקריפט הזה אין קלטים או אפשרויות סגנון."
 
 #: src/pine_studio/drawer/intro.rs
 msgid "This script has no inputs yet."
-msgstr "This script has no inputs yet."
+msgstr "עדיין אין לסקריפט הזה קלטים."
 
 #: src/pine_studio/ai/host.rs
 msgid "This script is too long to send to Doji."
-msgstr "This script is too long to send to Doji."
+msgstr "הסקריפט ארוך מדי לשליחה אל Doji."
 
 #: src/pine_studio/open_script.rs
 msgid "This script was edited after that message was written, so the line may have moved."
-msgstr "This script was edited after that message was written, so the line may have moved."
+msgstr "הסקריפט נערך לאחר כתיבת ההודעה הזאת, ולכן ייתכן שמיקום השורה השתנה."
 
 #: src/workspace/pine/logs/mod.rs
 msgid "This script was not added from a saved script, so there is no source to open."
-msgstr "This script was not added from a saved script, so there is no source to open."
+msgstr "הסקריפט הזה לא נוסף מתוך סקריפט שמור, ולכן אין קוד מקור שניתן לפתוח."
 
 #: src/ui/trade/order_sheet/review.rs
 msgid "This sends a real order to {name}. Check every line."
-msgstr "This sends a real order to {name}. Check every line."
+msgstr "פעולה זו שולחת פקודה אמיתית אל {name}. בדוק כל פרט לפני השליחה."
 
 #: src/model/alert/draft/mod.rs
 msgid "This series has no update schedule, so only a value from the last {count} minute can set off an alert. Set “New data expected every” in Settings ▸ Custom Sources."
 msgid_plural "This series has no update schedule, so only a value from the last {count} minutes can set off an alert. Set “New data expected every” in Settings ▸ Custom Sources."
-msgstr[0] "This series has no update schedule, so only a value from the last {count} minute can set off an alert. Set “New data expected every” in Settings ▸ Custom Sources."
-msgstr[1] "This series has no update schedule, so only a value from the last {count} minutes can set off an alert. Set “New data expected every” in Settings ▸ Custom Sources."
-msgstr[2] "This series has no update schedule, so only a value from the last {count} minutes can set off an alert. Set “New data expected every” in Settings ▸ Custom Sources."
-msgstr[3] "This series has no update schedule, so only a value from the last {count} minutes can set off an alert. Set “New data expected every” in Settings ▸ Custom Sources."
+msgstr[0] "לסדרה הזאת אין לוח זמנים לעדכונים, ולכן רק ערך שהתקבל במהלך הדקה האחרונה יכול להפעיל התראה. הגדר את “New data expected every” תחת הגדרות ▸ מקורות מותאמים אישית."
+msgstr[1] "לסדרה הזאת אין לוח זמנים לעדכונים, ולכן רק ערך שהתקבל במהלך {count} הדקות האחרונות יכול להפעיל התראה. הגדר את “New data expected every” תחת הגדרות ▸ מקורות מותאמים אישית."
+msgstr[2] "לסדרה הזאת אין לוח זמנים לעדכונים, ולכן רק ערך שהתקבל במהלך {count} הדקות האחרונות יכול להפעיל התראה. הגדר את “New data expected every” תחת הגדרות ▸ מקורות מותאמים אישית."
+msgstr[3] "לסדרה הזאת אין לוח זמנים לעדכונים, ולכן רק ערך שהתקבל במהלך {count} הדקות האחרונות יכול להפעיל התראה. הגדר את “New data expected every” תחת הגדרות ▸ מקורות מותאמים אישית."
 
 #: src/ui/settings/network/dns.rs
 msgid "This server answered with HTTP status {status}. Check its URL."
-msgstr "This server answered with HTTP status {status}. Check its URL."
+msgstr "השרת השיב עם קוד מצב HTTP ‏{status}. בדוק את כתובת ה־URL שלו."
 
 #: src/ui/settings/network/dns.rs
 msgid "This server cannot be reached. Until it can, DegenView cannot look up names."
-msgstr "This server cannot be reached. Until it can, DegenView cannot look up names."
+msgstr "לא ניתן להגיע לשרת הזה. עד שהחיבור יתאפשר, DegenView לא יוכל לחפש שמות."
 
 #: src/ui/settings/network/dns.rs
 msgid "This server did not answer in time. Until it does, DegenView cannot look up names."
-msgstr "This server did not answer in time. Until it does, DegenView cannot look up names."
+msgstr "השרת הזה לא השיב בזמן. עד שישיב, DegenView לא יוכל לחפש שמות."
 
 #: src/pine_studio/ai/mod.rs
 msgid "This server does not accept tools, so Doji answered without them."
-msgstr "This server does not accept tools, so Doji answered without them."
+msgstr "השרת הזה אינו תומך בכלים, ולכן Doji השיב ללא שימוש בהם."
 
 #: src/ui/settings/network/dns.rs
 msgid "This server needs HTTP/2, which DegenView does not speak. Choose another one."
-msgstr "This server needs HTTP/2, which DegenView does not speak. Choose another one."
+msgstr "השרת הזה דורש HTTP/2, שאינו נתמך על ידי DegenView. בחר שרת אחר."
 
 #: src/ui/settings/network/dns.rs
 msgid "This server's answer cannot be used. Check its URL."
-msgstr "This server's answer cannot be used. Check its URL."
+msgstr "לא ניתן להשתמש בתשובת השרת הזה. בדוק את כתובת ה־URL שלו."
 
 #: src/host/custom/mod.rs
 msgid "This setup was saved by a newer version of DegenView."
-msgstr "This setup was saved by a newer version of DegenView."
+msgstr "ההגדרה הזאת נשמרה בגרסה חדשה יותר של DegenView."
 
 #: src/host/snapshot/mod.rs
 msgid "This snapshot host is not in this version of DegenView. Choose another in Settings ▸ Snapshots."
-msgstr "This snapshot host is not in this version of DegenView. Choose another in Settings ▸ Snapshots."
+msgstr "מארח התמונות הזה אינו כלול בגרסה הזאת של DegenView. בחר מארח אחר תחת הגדרות ▸ תמונות מצב."
 
 #: src/model/labels.rs
 msgid "This source reports no volume"
-msgstr "This source reports no volume"
+msgstr "מקור הנתונים הזה אינו מספק נתוני נפח"
 
 #: src/host/custom/push.rs
 msgid "This source was removed."
-msgstr "This source was removed."
+msgstr "מקור הנתונים הזה הוסר."
 
 #: src/model/paper/mod.rs
 msgid "This symbol is not supported by Paper Trading."
-msgstr "This symbol is not supported by Paper Trading."
+msgstr "הסמל הזה אינו נתמך במסחר מדומה."
 
 #: src/model/broker/ticket.rs
 msgid "This type of order cannot be edited."
-msgstr "This type of order cannot be edited."
+msgstr "לא ניתן לערוך סוג זה של פקודה."
 
 #: src/ui/settings/snapshots.rs
 msgid "This version does not know the selected host"
-msgstr "This version does not know the selected host"
+msgstr "הגרסה הזאת אינה מכירה את המארח שנבחר"
 
 #: src/ui/webhook/editor.rs
 msgid "This webhook couldn't be saved"
-msgstr "This webhook couldn't be saved"
+msgstr "לא ניתן היה לשמור את ה־Webhook הזה"
 
 #: src/ui/webhook/settings.rs
 msgid "This webhook is currently used by {count} alert. Deleting it will stop webhook delivery for that alert."
 msgid_plural "This webhook is currently used by {count} alerts. Deleting it will stop webhook delivery for those alerts."
-msgstr[0] "This webhook is currently used by {count} alert. Deleting it will stop webhook delivery for that alert."
-msgstr[1] "This webhook is currently used by {count} alerts. Deleting it will stop webhook delivery for those alerts."
-msgstr[2] "This webhook is currently used by {count} alerts. Deleting it will stop webhook delivery for those alerts."
-msgstr[3] "This webhook is currently used by {count} alerts. Deleting it will stop webhook delivery for those alerts."
+msgstr[0] "ה־Webhook הזה נמצא כרגע בשימוש של התראה אחת. מחיקתו תפסיק את מסירת ה־Webhook עבור ההתראה הזאת."
+msgstr[1] "ה־Webhook הזה נמצא כרגע בשימוש של {count} התראות. מחיקתו תפסיק את מסירת ה־Webhook עבור ההתראות האלה."
+msgstr[2] "ה־Webhook הזה נמצא כרגע בשימוש של {count} התראות. מחיקתו תפסיק את מסירת ה־Webhook עבור ההתראות האלה."
+msgstr[3] "ה־Webhook הזה נמצא כרגע בשימוש של {count} התראות. מחיקתו תפסיק את מסירת ה־Webhook עבור ההתראות האלה."
 
 #: src/ui/webhook/settings.rs
 msgid "This webhook isn’t used by any alert."
-msgstr "This webhook isn’t used by any alert."
+msgstr "ה־Webhook הזה אינו משמש אף התראה."
 
 #: src/ui/doji/composer.rs
 msgid "Those files are too large together. The limit is {limit} KB."
-msgstr "Those files are too large together. The limit is {limit} KB."
+msgstr "הקבצים האלה גדולים מדי יחד. המגבלה היא {limit} KB."
 
 #: src/model/drawings/tool.rs
 msgid "Three drives pattern"
-msgstr "Three drives pattern"
+msgstr "תבנית שלושה דוחפים"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Three quarters by"
-msgstr "Three quarters by"
+msgstr "שלושה רבעים לפי"
 
 #: src/model/alert/mod.rs
 msgid "Tick"
@@ -22586,39 +22586,39 @@ msgstr "Tick"
 
 #: src/ui/settings/broker_words.rs
 msgid "Tick Enable Reading, and Enable Spot & Margin Trading only if you want to place orders from DegenView."
-msgstr "Tick Enable Reading, and Enable Spot & Margin Trading only if you want to place orders from DegenView."
+msgstr "סמן Enable Reading, וסמן Enable Spot & Margin Trading רק אם ברצונך לשלוח פקודות מתוך DegenView."
 
 #: src/ui/settings/broker_words.rs
 msgid "Tick Read. Tick Trade only if you want to place orders from DegenView."
-msgstr "Tick Read. Tick Trade only if you want to place orders from DegenView."
+msgstr "סמן Read. סמן Trade רק אם ברצונך לשלוח פקודות מתוך DegenView."
 
 #: src/ui/settings/broker_words.rs
 msgid "Tick View, and Trade only if you want to place orders from DegenView."
-msgstr "Tick View, and Trade only if you want to place orders from DegenView."
+msgstr "סמן View, וסמן Trade רק אם ברצונך לשלוח פקודות מתוך DegenView."
 
 #: src/model/watchlist/mod.rs
 msgid "Ticker Symbol"
-msgstr "Ticker Symbol"
+msgstr "סמל מסחר"
 
 #: src/ui/portfolio/asset_picker.rs
 msgid "Ticker symbol (e.g. BTC or PEPE)"
-msgstr "Ticker symbol (e.g. BTC or PEPE)"
+msgstr "סמל מסחר (למשל BTC או PEPE)"
 
 #: src/model/forecast/style.rs
 msgid "Ticks per row"
-msgstr "Ticks per row"
+msgstr "מספר תקתוקים בשורה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Tidy up the names and add comments"
-msgstr "Tidy up the names and add comments"
+msgstr "סדר את השמות והוסף הערות"
 
 #: src/model/watchlist/text.rs
 msgid "Tiingo instruments are written like EURUSD or XAUUSD"
-msgstr "Tiingo instruments are written like EURUSD or XAUUSD"
+msgstr "המכשירים של Tiingo נכתבים בפורמט כגון EURUSD או XAUUSD"
 
 #: src/ui/setup/words.rs
 msgid "Tiingo's free plan covers forex pairs, metals and index CFDs. DegenView keeps the history it downloads on this computer, so it stays within the plan's limits."
-msgstr "Tiingo's free plan covers forex pairs, metals and index CFDs. DegenView keeps the history it downloads on this computer, so it stays within the plan's limits."
+msgstr "התוכנית החינמית של Tiingo כוללת צמדי מטבעות, מתכות ו־CFD על מדדים. DegenView שומר במחשב הזה את ההיסטוריה שהוא מוריד, וכך נשאר במסגרת המגבלות של התוכנית."
 
 #: src/model/chart/table.rs
 #: src/pine_studio/debug/panel/bar_break.rs
@@ -22640,7 +22640,7 @@ msgstr "זמן"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Time (UTC)"
-msgstr "Time (UTC)"
+msgstr "שעה (UTC)"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Time axis"
@@ -22648,11 +22648,11 @@ msgstr "ציר הזמן"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Time column"
-msgstr "Time column"
+msgstr "עמודת זמן"
 
 #: src/model/drawings/tool.rs
 msgid "Time cycles"
-msgstr "Time cycles"
+msgstr "מחזורי זמן"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Time format"
@@ -22669,15 +22669,15 @@ msgstr "תווית זמן"
 #: src/model/fib/gann.rs
 #: src/model/fib/mod.rs
 msgid "Time levels"
-msgstr "Time levels"
+msgstr "רמות זמן"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Time not linked: {charts}. Price-based chart types have no shared time."
-msgstr "Time not linked: {charts}. Price-based chart types have no shared time."
+msgstr "הזמן אינו מקושר: {charts}. לסוגי גרפים המבוססים על מחיר אין ציר זמן משותף."
 
 #: src/ui/replay/bar.rs
 msgid "Time of the replay cursor, in your time zone"
-msgstr "Time of the replay cursor, in your time zone"
+msgstr "שעת סמן ההפעלה החוזרת, לפי אזור הזמן שלך"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Time range"
@@ -22685,11 +22685,11 @@ msgstr "טווח זמן"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Time windows"
-msgstr "Time windows"
+msgstr "חלונות זמן"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Time windows need a start date."
-msgstr "Time windows need a start date."
+msgstr "חלונות זמן דורשים תאריך התחלה."
 
 #: src/ui/settings/appearance.rs
 msgid "Time zone"
@@ -22697,19 +22697,19 @@ msgstr "אזור זמן"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Time zone of the data"
-msgstr "Time zone of the data"
+msgstr "אזור הזמן של הנתונים"
 
 #: src/ui/settings/appearance.rs
 msgid "Time zone shown on chart scales and tooltips."
-msgstr "Time zone shown on chart scales and tooltips."
+msgstr "אזור הזמן המוצג בסולמות הגרף ובהסברים הקופצים."
 
 #: src/ui/chart/table_view.rs
 msgid "Time, {order}"
-msgstr "Time, {order}"
+msgstr "זמן, {order}"
 
 #: src/ui/webhook/settings.rs
 msgid "Timed out"
-msgstr "Timed out"
+msgstr "תם הזמן המוקצב"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/kit/timeframe_picker/buttons.rs
@@ -22718,7 +22718,7 @@ msgstr "טווח זמן"
 
 #: src/ui/kit/timeframe_picker/buttons.rs
 msgid "Timeframe: {timeframe}. Choose another"
-msgstr "Timeframe: {timeframe}. Choose another"
+msgstr "מסגרת זמן: {timeframe}. בחר אחרת"
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "Timeframes"
@@ -22726,23 +22726,23 @@ msgstr "טווחי זמן"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Times are when candles closed"
-msgstr "Times are when candles closed"
+msgstr "השעות מציינות את מועד סגירת הנרות"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Times in UTC, longest first."
-msgstr "Times in UTC, longest first."
+msgstr "השעות ב־UTC, מהארוכה לקצרה."
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Times in UTC, newest first."
-msgstr "Times in UTC, newest first."
+msgstr "השעות ב־UTC, מהחדשה לישנה."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Times shorter than this are estimates"
-msgstr "Times shorter than this are estimates"
+msgstr "זמנים קצרים מזה הם הערכות"
 
 #: src/model/app_theme/color.rs
 msgid "Tints and hairlines"
-msgstr "Tints and hairlines"
+msgstr "גוונים וקווים דקים"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Tiny"
@@ -22754,23 +22754,23 @@ msgstr "אל"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "To add a symbol and send it a value:"
-msgstr "To add a symbol and send it a value:"
+msgstr "כדי להוסיף סמל ולשלוח אליו ערך:"
 
 #: src/ui/settings/broker_words.rs
 msgid "To place orders from DegenView also tick Create & modify orders and Cancel & close orders, and under WebSocket interface choose On. Without WebSocket interface DegenView cannot follow an order live, so it does not trade with the key."
-msgstr "To place orders from DegenView also tick Create & modify orders and Cancel & close orders, and under WebSocket interface choose On. Without WebSocket interface DegenView cannot follow an order live, so it does not trade with the key."
+msgstr "כדי לשלוח פקודות מתוך DegenView, סמן גם Create & modify orders וגם Cancel & close orders, ובסעיף WebSocket interface בחר On. ללא ממשק WebSocket, ‏DegenView אינו יכול לעקוב אחר פקודה בזמן אמת ולכן לא יבצע מסחר באמצעות המפתח."
 
 #: src/ui/settings/broker_words.rs
 msgid "To place orders from DegenView, also enable spot trading for the key. Leave futures trading off: DegenView trades spot only."
-msgstr "To place orders from DegenView, also enable spot trading for the key. Leave futures trading off: DegenView trades spot only."
+msgstr "כדי לשלוח פקודות מתוך DegenView, הפעל גם הרשאת מסחר ספוט עבור המפתח. השאר את מסחר החוזים העתידיים כבוי: DegenView סוחר בספוט בלבד."
 
 #: src/workspace/chart/snapshot/mod.rs
 msgid "To share this chart, DegenView uploads its image to {destination}."
-msgstr "To share this chart, DegenView uploads its image to {destination}."
+msgstr "כדי לשתף את הגרף הזה, DegenView מעלה את התמונה שלו אל {destination}."
 
 #: src/ui/drawing/content/sheet.rs
 msgid "To show its text and the author's picture, DegenView sends this post's link to {host}, asks X's embed service for the author's picture and downloads it from X's image server. The few lines and the picture it gets back are kept on the card. Nothing else is sent: no account, no cookies, nothing about your charts."
-msgstr "To show its text and the author's picture, DegenView sends this post's link to {host}, asks X's embed service for the author's picture and downloads it from X's image server. The few lines and the picture it gets back are kept on the card. Nothing else is sent: no account, no cookies, nothing about your charts."
+msgstr "כדי להציג את הטקסט ואת תמונת הכותב, DegenView שולח את הקישור לפוסט אל {host}, מבקש משירות ההטמעה של X את תמונת הכותב ומוריד אותה משרת התמונות של X. הכרטיס שומר רק את השורות הבודדות ואת התמונה שהתקבלו. שום מידע אחר לא נשלח: לא פרטי חשבון, לא עוגיות ולא מידע על הגרפים שלך."
 
 #: src/model/alert/feed.rs
 #: src/model/mcp/activity.rs
@@ -22781,7 +22781,7 @@ msgstr "היום"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Toggle Comment"
-msgstr "Toggle Comment"
+msgstr "הפעל/כבה הערה"
 
 #: src/ui/settings/dxfeed.rs
 msgid "Token"
@@ -22793,11 +22793,11 @@ msgstr "מחר"
 
 #: src/model/watchlist/mod.rs
 msgid "Too Many Watchlists"
-msgstr "Too Many Watchlists"
+msgstr "יותר מדי רשימות מעקב"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Too many closed trades to reshuffle here"
-msgstr "Too many closed trades to reshuffle here"
+msgstr "יש יותר מדי עסקאות סגורות מכדי לסדר אותן מחדש כאן"
 
 #: src/ui/chart/card/error_state.rs
 msgid "Too many requests"
@@ -22805,19 +22805,19 @@ msgstr "יותר מדי בקשות"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Too many uploads. Try again in a moment."
-msgstr "Too many uploads. Try again in a moment."
+msgstr "בוצעו יותר מדי העלאות. נסה שוב בעוד רגע."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Too many uploads. Try again in {seconds} s."
-msgstr "Too many uploads. Try again in {seconds} s."
+msgstr "בוצעו יותר מדי העלאות. נסה שוב בעוד {seconds} שניות."
 
 #: src/ui/mcp/activity.rs
 msgid "Took {ms} ms"
-msgstr "Took {ms} ms"
+msgstr "נמשך {ms} אלפיות השנייה"
 
 #: src/ui/mcp/activity.rs
 msgid "Tool: {tool}"
-msgstr "Tool: {tool}"
+msgstr "כלי: {tool}"
 
 #: src/model/drawings/style.rs
 #: src/ui/chart/settings/canvas.rs
@@ -22826,15 +22826,15 @@ msgstr "עליון"
 
 #: src/ui/calendar/panel.rs
 msgid "Top 20 economies"
-msgstr "Top 20 economies"
+msgstr "20 הכלכלות הגדולות"
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "Top Holdings"
-msgstr "Top Holdings"
+msgstr "האחזקות המובילות"
 
 #: src/model/portfolio/card.rs
 msgid "Top Performers"
-msgstr "Top Performers"
+msgstr "הנכסים בעלי הביצועים הטובים ביותר"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Top labels"
@@ -22842,11 +22842,11 @@ msgstr "תוויות למעלה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Top-left corner"
-msgstr "Top-left corner"
+msgstr "הפינה השמאלית העליונה"
 
 #: src/model/session_stats/mod.rs
 msgid "Toronto regular hours"
-msgstr "Toronto regular hours"
+msgstr "שעות המסחר הרגילות בטורונטו"
 
 #: src/model/forecast/style.rs
 #: src/ui/broker/panel.rs
@@ -22859,20 +22859,20 @@ msgstr "סה״כ"
 
 #: src/trading/edit/mod.rs
 msgid "Total (broker's estimate)"
-msgstr "Total (broker's estimate)"
+msgstr "סך הכול (הערכת הברוקר)"
 
 #: src/trading/confirm.rs
 msgid "Total (estimate)"
-msgstr "Total (estimate)"
+msgstr "סך הכול (הערכה)"
 
 #: src/trading/confirm.rs
 msgid "Total (venue's estimate)"
-msgstr "Total (venue's estimate)"
+msgstr "סך הכול (הערכת זירת המסחר)"
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/transactions.rs
 msgid "Total ({currency})"
-msgstr "Total ({currency})"
+msgstr "סך הכול ({currency})"
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/statistics/hero.rs
@@ -22905,7 +22905,7 @@ msgstr "סך ההכנסות"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Total time"
-msgstr "Total time"
+msgstr "זמן כולל"
 
 #: src/ui/portfolio/empty.rs
 msgid "Total value"
@@ -22913,19 +22913,19 @@ msgstr "שווי כולל"
 
 #: src/ui/portfolio/statistics/pnl.rs
 msgid "Total, in {currency}"
-msgstr "Total, in {currency}"
+msgstr "סך הכול, ב־{currency}"
 
 #: src/ui/portfolio/empty.rs
 msgid "Track everything you hold"
-msgstr "Track everything you hold"
+msgstr "עקוב אחר כל הנכסים שבאחזקתך"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "Tracking Since"
-msgstr "Tracking Since"
+msgstr "מעקב מאז"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Trade id column"
-msgstr "Trade id column"
+msgstr "עמודת מזהה עסקה"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Traded"
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
