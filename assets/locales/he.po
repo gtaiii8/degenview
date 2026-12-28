@@ -20183,11 +20183,11 @@ msgstr "Success"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Suggest how to simplify this script"
-msgstr "Suggest how to simplify this script"
+msgstr "הצע כיצד לפשט את הסקריפט הזה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Suggestion list"
-msgstr "Suggestion list"
+msgstr "רשימת הצעות"
 
 #: src/model/editor_theme/roles.rs
 #: src/ui/portfolio/asset_picker.rs
@@ -20197,68 +20197,68 @@ msgstr "הצעות"
 
 #: src/ui/setup/progress.rs
 msgid "Summary"
-msgstr "Summary"
+msgstr "סיכום"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Super Bowl"
-msgstr "Super Bowl"
+msgstr "סופרבול"
 
 #: src/model/pattern/elliott.rs
 msgid "Supercycle"
-msgstr "Supercycle"
+msgstr "מחזור־על"
 
 #: src/ui/chart/card/table.rs
 msgid "Supertrend flip"
-msgstr "Supertrend flip"
+msgstr "היפוך כיוון של Supertrend"
 
 #: src/ui/settings/about.rs
 msgid "Support DegenView"
-msgstr "Support DegenView"
+msgstr "תמיכה ב־DegenView"
 
 #: src/ui/window/tab_bar/mod.rs
 msgid "Support this project by buying me a coffee"
-msgstr "Support this project by buying me a coffee"
+msgstr "תמוך בפרויקט הזה בקניית קפה עבורי"
 
 #: src/model/app_theme/color.rs
 msgid "Surfaces"
-msgstr "Surfaces"
+msgstr "משטחים"
 
 #: src/model/alert/mod.rs
 #: src/model/portfolio/mod.rs
 msgid "Swiss Franc"
-msgstr "Swiss Franc"
+msgstr "פרנק שווייצרי"
 
 #: src/model/mcp/mod.rs
 msgid "Switch a chart to another market or chart type, and a workspace to another timeframe."
-msgstr "Switch a chart to another market or chart type, and a workspace to another timeframe."
+msgstr "החלף בגרף שוק או סוג גרף, ובסביבת עבודה טווח זמן אחר."
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Switch a script on to run it on this chart."
-msgstr "Switch a script on to run it on this chart."
+msgstr "הפעל את הסקריפט כדי להריץ אותו בגרף הזה."
 
 #: src/ui/paper/header.rs
 msgid "Switch paper account"
-msgstr "Switch paper account"
+msgstr "החלף חשבון מסחר מדומה"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Switch tab"
-msgstr "Switch tab"
+msgstr "החלף לשונית"
 
 #: src/ui/settings/broker_words.rs
 msgid "Switch to the Fusion tab. A key made for the Bitpanda Public API does not work here."
-msgstr "Switch to the Fusion tab. A key made for the Bitpanda Public API does not work here."
+msgstr "עבור ללשונית Fusion. מפתח שנוצר עבור Bitpanda Public API אינו מתאים כאן."
 
 #: src/ui/chart/session_menu.rs
 msgid "Switches this chart to Alpaca, which needs a free account."
-msgstr "Switches this chart to Alpaca, which needs a free account."
+msgstr "מעביר את הגרף הזה ל־Alpaca, שדורשת חשבון חינמי."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Switches to Edit mode and asks for these changes."
-msgstr "Switches to Edit mode and asks for these changes."
+msgstr "עובר למצב עריכה ומבקש לבצע את השינויים האלה."
 
 #: src/model/drawings/style.rs
 msgid "Swords"
-msgstr "Swords"
+msgstr "חרבות"
 
 #: src/model/chart/canvas/mod.rs
 #: src/model/chart/object_tree/mod.rs
@@ -20276,47 +20276,47 @@ msgstr "סימול"
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Symbol Display"
-msgstr "Symbol Display"
+msgstr "תצוגת סמל"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Symbol in a Pane"
-msgstr "Symbol in a Pane"
+msgstr "סמל בחלונית"
 
 #: src/model/tab/title.rs
 msgid "Symbol only"
-msgstr "Symbol only"
+msgstr "סמל בלבד"
 
 #: src/model/tab/title.rs
 msgid "Symbol, price and layout"
-msgstr "Symbol, price and layout"
+msgstr "סמל, מחיר ופריסה"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Symbol: {symbol}. Search for another"
-msgstr "Symbol: {symbol}. Search for another"
+msgstr "סמל: {symbol}. חפש סמל אחר"
 
 #: src/ui/settings/sync.rs
 msgid "Sync DegenView data with iCloud"
-msgstr "Sync DegenView data with iCloud"
+msgstr "סנכרן את נתוני DegenView עם iCloud"
 
 #: src/ui/settings/sync.rs
 msgid "Sync Now"
-msgstr "Sync Now"
+msgstr "סנכרן כעת"
 
 #: src/ui/drawing/sync.rs
 msgid "Sync globally"
-msgstr "Sync globally"
+msgstr "סנכרן באופן גלובלי"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Sync horizontal position"
-msgstr "Sync horizontal position"
+msgstr "סנכרן מיקום אופקי"
 
 #: src/ui/drawing/sync.rs
 msgid "Sync in layout"
-msgstr "Sync in layout"
+msgstr "סנכרן בפריסה"
 
 #: src/ui/settings/sync.rs
 msgid "Sync is off. Everything on this Mac is still here, and your other Macs will ask what to do with their copies."
-msgstr "Sync is off. Everything on this Mac is still here, and your other Macs will ask what to do with their copies."
+msgstr "הסנכרון כבוי. כל הנתונים במחשב Mac זה נשארו כאן, ומחשבי Mac האחרים שלך ישאלו מה לעשות עם העותקים שלהם."
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Sync new drawings"
@@ -20328,7 +20328,7 @@ msgstr "סנכרון סימול"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Sync this tab’s charts with other tabs."
-msgstr "Sync this tab’s charts with other tabs."
+msgstr "סנכרן את הגרפים בלשונית הזו עם לשוניות אחרות."
 
 #: src/ui/workspace/link_charts.rs
 msgid "Sync timeframe"
@@ -20336,7 +20336,7 @@ msgstr "סנכרון מסגרת הזמן"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Sync what"
-msgstr "Sync what"
+msgstr "מה לסנכרן"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Sync zoom level"
@@ -20344,7 +20344,7 @@ msgstr "סנכרון רמת ההגדלה"
 
 #: src/ui/settings/sync.rs
 msgid "Syncing…"
-msgstr "Syncing…"
+msgstr "מסנכרן…"
 
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Syntax"
@@ -20353,7 +20353,7 @@ msgstr "תחביר"
 #: src/ui/chart/symbol_picker/mod.rs
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Synthetic indices"
-msgstr "Synthetic indices"
+msgstr "מדדים סינתטיים"
 
 #: src/model/app_theme/mode.rs
 #: src/ui/settings/network/mod.rs
@@ -20362,60 +20362,60 @@ msgstr "מערכת"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "System Mono"
-msgstr "System Mono"
+msgstr "גופן Mono של המערכת"
 
 #: src/platform.rs
 msgid "System follows your Mac's light or dark setting."
-msgstr "System follows your Mac's light or dark setting."
+msgstr "המערכת משתמשת בהגדרת המראה הבהיר או הכהה של מחשב Mac שלך."
 
 #: src/platform.rs
 msgid "System follows your computer's light or dark setting."
-msgstr "System follows your computer's light or dark setting."
+msgstr "המערכת משתמשת בהגדרת המראה הבהיר או הכהה של המחשב שלך."
 
 #: src/ui/trade/venue_pill.rs
 msgid "TEST"
-msgstr "TEST"
+msgstr "בדיקה"
 
 #: src/ui/trade/venue_pill.rs
 msgid "TEST · {name}"
-msgstr "TEST · {name}"
+msgstr "בדיקה · {name}"
 
 #: src/ui/fundamentals/labels.rs
 msgid "TTM"
-msgstr "TTM"
+msgstr "12 החודשים האחרונים (TTM)"
 
 #: src/ui/window/tab_bar/menu.rs
 msgid "Tab Title"
-msgstr "Tab Title"
+msgstr "כותרת לשונית"
 
 #: src/model/app_theme/color.rs
 msgid "Tab bar"
-msgstr "Tab bar"
+msgstr "סרגל לשוניות"
 
 #: src/ui/window/tab_bar/rename.rs
 msgid "Tab title"
-msgstr "Tab title"
+msgstr "כותרת לשונית"
 
 #: src/model/tab/title.rs
 msgid "Tab title: {title}"
-msgstr "Tab title: {title}"
+msgstr "כותרת לשונית: {title}"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Tab-separated text"
-msgstr "Tab-separated text"
+msgstr "טקסט שמופרד באמצעות טאבים"
 
 #: src/model/drawings/tool.rs
 msgid "Table"
-msgstr "Table"
+msgstr "טבלה"
 
 #: src/model/app_theme/color.rs
 msgid "Table grid lines"
-msgstr "Table grid lines"
+msgstr "קווי רשת בטבלה"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/table_view.rs
 msgid "Table view"
-msgstr "Table view"
+msgstr "תצוגת טבלה"
 
 #: src/ui/settings/appearance.rs
 msgid "Tabs"
@@ -20423,7 +20423,7 @@ msgstr "לשוניות"
 
 #: src/model/mcp/mod.rs
 msgid "Take a picture (PNG) of a chart as it is drawn: candles, indicators, scripts and drawings, and orders and positions only if Settings includes them in snapshots. Nothing is saved or shared."
-msgstr "Take a picture (PNG) of a chart as it is drawn: candles, indicators, scripts and drawings, and orders and positions only if Settings includes them in snapshots. Nothing is saved or shared."
+msgstr "צלם תמונה (PNG) של הגרף כפי שהוא מוצג: נרות, אינדיקטורים, סקריפטים וציורים, וכן הוראות ופוזיציות רק אם ההגדרות כוללות אותם בתמונות מצב. שום דבר אינו נשמר או משותף."
 
 #: src/ui/workspace/toolbar.rs
 msgid "Take a snapshot"
@@ -20431,7 +20431,7 @@ msgstr "צילום תמונת מצב"
 
 #: src/model/mcp/mod.rs
 msgid "Take chart pictures"
-msgstr "Take chart pictures"
+msgstr "צלם תמונות של גרפים"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Take profit"
@@ -20439,126 +20439,126 @@ msgstr "טייק פרופיט"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Take profit / stop loss"
-msgstr "Take profit / stop loss"
+msgstr "Take Profit / Stop Loss"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Take the user and password out of the address and set them below."
-msgstr "Take the user and password out of the address and set them below."
+msgstr "הסר את שם המשתמש והסיסמה מהכתובת והגדר אותם למטה."
 
 #: src/model/broker/ticket.rs
 msgid "Take-profit"
-msgstr "Take-profit"
+msgstr "Take Profit"
 
 #: src/model/broker/ticket.rs
 msgid "Take-profit market"
-msgstr "Take-profit market"
+msgstr "Take Profit במחיר השוק"
 
 #: src/ui/settings/provider_card.rs
 msgid "Taken from {variable}. Type one to use it instead."
-msgstr "Taken from {variable}. Type one to use it instead."
+msgstr "נלקח מתוך {variable}. הקלד ערך כדי להשתמש בו במקום."
 
 #: src/ui/market_flow/mod.rs
 #: src/ui/market_flow/tests.rs
 msgid "Taker flow"
-msgstr "Taker flow"
+msgstr "זרימת עסקאות של לוקחי נזילות"
 
 #: src/ui/market_flow/flow.rs
 msgid "Taker flow follows the focused chart when it shows a crypto market."
-msgstr "Taker flow follows the focused chart when it shows a crypto market."
+msgstr "זרימת העסקאות של לוקחי הנזילות עוקבת אחר הגרף הפעיל כאשר הוא מציג שוק קריפטו."
 
 #: src/ui/market_flow/flow.rs
 msgid "Takers bought {bought} and sold {sold}"
-msgstr "Takers bought {bought} and sold {sold}"
+msgstr "לוקחי נזילות קנו {bought} ומכרו {sold}"
 
 #: src/model/chart/template/mod.rs
 msgid "Takes the chart type and its settings too. Another type redraws the chart."
-msgstr "Takes the chart type and its settings too. Another type redraws the chart."
+msgstr "מעתיק גם את סוג הגרף ואת ההגדרות שלו. בחירה בסוג אחר תצייר מחדש את הגרף."
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Tall portrait"
-msgstr "Tall portrait"
+msgstr "פורטרט אנכי גבוה"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Target"
-msgstr "Target"
+msgstr "יעד"
 
 #: src/ui/alert/editor.rs
 msgid "Target price"
-msgstr "Target price"
+msgstr "מחיר יעד"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Target reached"
-msgstr "Target reached"
+msgstr "היעד הושג"
 
 #: src/ui/alert/center.rs
 msgid "Target {price}"
-msgstr "Target {price}"
+msgstr "יעד {price}"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Tell Doji what to change in the plan"
-msgstr "Tell Doji what to change in the plan"
+msgstr "אמור ל־Doji מה לשנות בתוכנית"
 
 #: src/ui/settings/brokers.rs
 msgid "Tell me when orders are placed, fill, cancel or are rejected"
-msgstr "Tell me when orders are placed, fill, cancel or are rejected"
+msgstr "הודע לי כאשר הוראות נשלחות, מתבצעות, מבוטלות או נדחות"
 
 #: src/ui/drawing/properties/templates.rs
 #: src/ui/drawing/properties/tests.rs
 msgid "Template"
-msgstr "Template"
+msgstr "תבנית"
 
 #: src/ui/chart/settings/templates/mod.rs
 #: src/ui/drawing/properties/templates.rs
 msgid "Template name"
-msgstr "Template name"
+msgstr "שם התבנית"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Templates"
-msgstr "Templates"
+msgstr "תבניות"
 
 #: src/ui/settings/metatrader.rs
 msgid "Terminal"
-msgstr "Terminal"
+msgstr "מסוף"
 
 #: src/ui/settings/provider_card.rs
 #: src/ui/webhook/settings.rs
 msgid "Test"
-msgstr "Test"
+msgstr "בדיקה"
 
 #: src/ui/settings/api_keys.rs
 #: src/ui/settings/ibkr.rs
 msgid "Test Connection"
-msgstr "Test Connection"
+msgstr "בדוק חיבור"
 
 #: src/ui/settings/network/dns.rs
 msgid "Test again"
-msgstr "Test again"
+msgstr "בדוק שוב"
 
 #: src/ui/settings/brokers.rs
 msgid "Test environment, no real money"
-msgstr "Test environment, no real money"
+msgstr "סביבת בדיקה, ללא כסף אמיתי"
 
 #: src/ui/webhook/settings.rs
 msgid "Test message"
-msgstr "Test message"
+msgstr "הודעת בדיקה"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Test query"
-msgstr "Test query"
+msgstr "שאילתת בדיקה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Test request"
-msgstr "Test request"
+msgstr "בקשת בדיקה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Test stream"
-msgstr "Test stream"
+msgstr "זרם בדיקה"
 
 #: src/ui/webhook/settings.rs
 msgid "Testing…"
-msgstr "Testing…"
+msgstr "בודק…"
 
 #: src/model/app_theme/color.rs
 #: src/model/drawings/tool.rs
@@ -20571,405 +20571,405 @@ msgstr "טקסט"
 
 #: src/model/drawings/tool.rs
 msgid "Text and notes"
-msgstr "Text and notes"
+msgstr "טקסט והערות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Text between quotes."
-msgstr "Text between quotes."
+msgstr "טקסט בין מרכאות."
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/tests.rs
 #: src/ui/drawing/properties/text.rs
 msgid "Text color"
-msgstr "Text color"
+msgstr "צבע הטקסט"
 
 #: src/model/app_theme/color.rs
 msgid "Text fields"
-msgstr "Text fields"
+msgstr "שדות טקסט"
 
 #: src/ui/tradingview/words.rs
 msgid "Text of {count} drawing is shortened"
 msgid_plural "Text of {count} drawings is shortened"
-msgstr[0] "Text of {count} drawing is shortened"
-msgstr[1] "Text of {count} drawings is shortened"
-msgstr[2] "Text of {count} drawings is shortened"
-msgstr[3] "Text of {count} drawings is shortened"
+msgstr[0] "הטקסט של ציור אחד קוצר ({count})"
+msgstr[1] "הטקסט של שני ציורים קוצר ({count})"
+msgstr[2] "הטקסט של {count} ציורים קוצר"
+msgstr[3] "הטקסט של {count} ציורים קוצר"
 
 #: src/model/editor_theme/roles.rs
 msgid "Text that has no color of its own, and the editor's foreground."
-msgstr "Text that has no color of its own, and the editor's foreground."
+msgstr "טקסט שאין לו צבע משלו, וצבע הטקסט הקדמי של העורך."
 
 #: src/pine_studio/drawer/logs/mod.rs
 msgid "That bar is older than the candles the preview chart has loaded."
-msgstr "That bar is older than the candles the preview chart has loaded."
+msgstr "הנר הזה ישן יותר מהנרות שנטענו בגרף התצוגה המקדימה."
 
 #: src/workspace/pine/logs/mod.rs
 msgid "That bar is older than the candles this chart holds, so it went to the oldest bar."
-msgstr "That bar is older than the candles this chart holds, so it went to the oldest bar."
+msgstr "הנר הזה ישן יותר מהנרות שבגרף, ולכן הועבר לנר הישן ביותר."
 
 #: src/host/broker/mod.rs
 msgid "That broker is not available."
-msgstr "That broker is not available."
+msgstr "הברוקר הזה אינו זמין."
 
 #: src/model/chart/context/mod.rs
 msgid "That chart was closed, so nothing was changed."
-msgstr "That chart was closed, so nothing was changed."
+msgstr "הגרף הזה נסגר, ולכן לא בוצעו שינויים."
 
 #: src/service/annotation/ingest.rs
 msgid "That file is empty."
-msgstr "That file is empty."
+msgstr "הקובץ הזה ריק."
 
 #: src/model/app_theme/codec.rs
 #: src/model/editor_theme/codec/mod.rs
 msgid "That file is larger than {kilobytes} KB, which no theme is."
-msgstr "That file is larger than {kilobytes} KB, which no theme is."
+msgstr "הקובץ הזה גדול מ־{kilobytes} KB, גודל שאינו מתאים לאף ערכת נושא."
 
 #: src/model/app_theme/codec.rs
 msgid "That file is not a DegenView app theme."
-msgstr "That file is not a DegenView app theme."
+msgstr "הקובץ הזה אינו ערכת נושא של יישום DegenView."
 
 #: src/model/editor_theme/codec/mod.rs
 msgid "That file is not a DegenView editor theme."
-msgstr "That file is not a DegenView editor theme."
+msgstr "הקובץ הזה אינו ערכת נושא של עורך DegenView."
 
 #: src/model/app_theme/codec.rs
 #: src/model/editor_theme/codec/mod.rs
 msgid "That file is not valid JSON."
-msgstr "That file is not valid JSON."
+msgstr "הקובץ הזה אינו JSON תקין."
 
 #: src/workspace/drawing/content.rs
 msgid "That image is not available to copy yet."
-msgstr "That image is not available to copy yet."
+msgstr "התמונה הזו עדיין אינה זמינה להעתקה."
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "That is below the smallest order this market takes."
-msgstr "That is below the smallest order this market takes."
+msgstr "הכמות הזו נמוכה מההוראה הקטנה ביותר שהשוק הזה מקבל."
 
 #: src/model/broker/ticket.rs
 msgid "That is not a number."
-msgstr "That is not a number."
+msgstr "זה אינו מספר."
 
 #: src/trading/paper/backend.rs
 msgid "That is not a paper order."
-msgstr "That is not a paper order."
+msgstr "זו אינה הוראת מסחר מדומה."
 
 #: src/model/annotation/link_card.rs
 msgid "That is not a valid link."
-msgstr "That is not a valid link."
+msgstr "זה אינו קישור תקין."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "That is not a web address."
-msgstr "That is not a web address."
+msgstr "זו אינה כתובת אינטרנט תקינה."
 
 #: src/platform.rs
 msgid "That is this Mac's own address. Turn the switch off to listen here only"
-msgstr "That is this Mac's own address. Turn the switch off to listen here only"
+msgstr "זו הכתובת של מחשב Mac הזה עצמו. כבה את המתג כדי להאזין רק בכתובת המקומית."
 
 #: src/platform.rs
 msgid "That is this computer's own address. Turn the switch off to listen here only"
-msgstr "That is this computer's own address. Turn the switch off to listen here only"
+msgstr "זו הכתובת של המחשב הזה עצמו. כבה את המתג כדי להאזין רק בכתובת המקומית."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "That is too many decimal places."
-msgstr "That is too many decimal places."
+msgstr "יש יותר מדי ספרות אחרי הנקודה העשרונית."
 
 #: src/model/chart/context/mod.rs
 msgid "That item is gone, so nothing was changed."
-msgstr "That item is gone, so nothing was changed."
+msgstr "הפריט הזה כבר אינו קיים, ולכן לא בוצעו שינויים."
 
 #: src/model/annotation/link_card.rs
 msgid "That link does not point to a single post."
-msgstr "That link does not point to a single post."
+msgstr "הקישור הזה אינו מפנה לפוסט יחיד."
 
 #: src/model/annotation/link_card.rs
 msgid "That link is not from X."
-msgstr "That link is not from X."
+msgstr "הקישור הזה אינו מ־X."
 
 #: src/model/annotation/link_card.rs
 msgid "That link is too long."
-msgstr "That link is too long."
+msgstr "הקישור הזה ארוך מדי."
 
 #: src/pine_studio/editor/symbols.rs
 msgid "That name is a Pine constant."
-msgstr "That name is a Pine constant."
+msgstr "השם הזה שמור כקבוע של Pine."
 
 #: src/pine_studio/editor/symbols.rs
 msgid "That name would clash with another name in scope."
-msgstr "That name would clash with another name in scope."
+msgstr "השם הזה מתנגש עם שם אחר בתחום הנוכחי."
 
 #: src/workspace/trade/broker.rs
 msgid "That order is no longer working."
-msgstr "That order is no longer working."
+msgstr "ההוראה הזו כבר אינה פעילה."
 
 #: src/service/annotation/ingest.rs
 msgid "That picture could not be made small enough to keep."
-msgstr "That picture could not be made small enough to keep."
+msgstr "לא ניתן היה להקטין את התמונה מספיק כדי לשמור אותה."
 
 #: src/service/annotation/ingest.rs
 msgid "That picture could not be read."
-msgstr "That picture could not be read."
+msgstr "לא ניתן לקרוא את התמונה הזו."
 
 #: src/service/annotation/ingest.rs
 msgid "That picture is over 10 MB. Choose a smaller one."
-msgstr "That picture is over 10 MB. Choose a smaller one."
+msgstr "התמונה הזו גדולה מ־10 MB. בחר תמונה קטנה יותר."
 
 #: src/service/annotation/ingest.rs
 msgid "That picture is too large (over 8192 pixels a side)."
-msgstr "That picture is too large (over 8192 pixels a side)."
+msgstr "התמונה הזו גדולה מדי (יותר מ־8192 פיקסלים בכל צד)."
 
 #: src/pine_studio/open_script.rs
 msgid "That script is no longer in the Pine Studio."
-msgstr "That script is no longer in the Pine Studio."
+msgstr "הסקריפט הזה כבר אינו נמצא ב־Pine Studio."
 
 #: src/host/snapshot/mod.rs
 msgid "That snapshot host is not available."
-msgstr "That snapshot host is not available."
+msgstr "שרת תמונות המצב הזה אינו זמין."
 
 #: src/model/chart/template/mod.rs
 #: src/ui/chart/settings/templates/mod.rs
 msgid "That template no longer exists."
-msgstr "That template no longer exists."
+msgstr "התבנית הזו כבר אינה קיימת."
 
 #: src/model/app_theme/codec.rs
 #: src/model/editor_theme/codec/mod.rs
 msgid "That theme has no name."
-msgstr "That theme has no name."
+msgstr "לערכת הנושא הזו אין שם."
 
 #: src/model/app_theme/codec.rs
 #: src/model/editor_theme/codec/mod.rs
 msgid "That theme is version {version}; this version of DegenView reads version {current}. Update DegenView to import it."
-msgstr "That theme is version {version}; this version of DegenView reads version {current}. Update DegenView to import it."
+msgstr "ערכת הנושא הזו היא בגרסה {version}; גרסה זו של DegenView תומכת בגרסה {current}. עדכן את DegenView כדי לייבא אותה."
 
 #: src/model/editor_theme/theme/mod.rs
 msgid "That theme no longer exists."
-msgstr "That theme no longer exists."
+msgstr "ערכת הנושא הזו כבר אינה קיימת."
 
 #: src/model/app_theme/codec.rs
 #: src/model/editor_theme/codec/mod.rs
 msgid "That theme starts from \"{base}\", which this version does not have."
-msgstr "That theme starts from \"{base}\", which this version does not have."
+msgstr "ערכת הנושא הזו מבוססת על \"{base}\", שאינו קיים בגרסה זו."
 
 #: src/model/app_theme/codec.rs
 #: src/model/editor_theme/codec/mod.rs
 msgid "That theme's name cannot be used: {why}"
-msgstr "That theme's name cannot be used: {why}"
+msgstr "לא ניתן להשתמש בשם של ערכת הנושא הזו: {why}"
 
 #: src/pine_studio/editor/symbols.rs
 msgid "That word is reserved."
-msgstr "That word is reserved."
+msgstr "המילה הזו שמורה לשימוש המערכת."
 
 #: src/ui/settings/tiingo.rs
 msgid "The 30 main pairs back to January 2020, a part at a time while the app runs: about 170 MB on disk, and more to download. Charts download what they show either way."
-msgstr "The 30 main pairs back to January 2020, a part at a time while the app runs: about 170 MB on disk, and more to download. Charts download what they show either way."
+msgstr "30 צמדי המטבעות המרכזיים החל מינואר 2020 יורדים בהדרגה בזמן שהיישום פועל: כ־170 MB בדיסק, ונדרשת הורדה נוספת. בכל מקרה, הגרפים מורידים את הנתונים שהם מציגים."
 
 #: src/model/portfolio/csv.rs
 msgid "The CSV is empty."
-msgstr "The CSV is empty."
+msgstr "קובץ ה־CSV ריק."
 
 #: src/model/portfolio/csv.rs
 msgid "The CoinMarketCap CSV is empty."
-msgstr "The CoinMarketCap CSV is empty."
+msgstr "קובץ ה־CSV של CoinMarketCap ריק."
 
 #: src/ui/settings/network/dns.rs
 msgid "The DNS server URL must use HTTPS and have no credentials or query string."
-msgstr "The DNS server URL must use HTTPS and have no credentials or query string."
+msgstr "כתובת שרת ה־DNS חייבת להשתמש ב־HTTPS ואסור שיכללו בה פרטי גישה או מחרוזת שאילתה."
 
 #: src/platform.rs
 msgid "The Keychain key that protects the saved MCP credentials could not be read, so the server stays off. Restart DegenView to try again."
-msgstr "The Keychain key that protects the saved MCP credentials could not be read, so the server stays off. Restart DegenView to try again."
+msgstr "לא ניתן לקרוא את מפתח ה־Keychain שמגן על פרטי הגישה השמורים של MCP, ולכן השרת נשאר כבוי. הפעל מחדש את DegenView ונסה שוב."
 
 #: src/platform.rs
 msgid "The Keychain key that protects the saved MCP credentials is missing, so they cannot be trusted. The server stays off."
-msgstr "The Keychain key that protects the saved MCP credentials is missing, so they cannot be trusted. The server stays off."
+msgstr "מפתח ה־Keychain שמגן על פרטי הגישה השמורים של MCP חסר, ולכן לא ניתן לתת בהם אמון. השרת נשאר כבוי."
 
 #: src/platform.rs
 msgid "The Keychain key was replaced but the saved MCP state could not be cleared. Choose Reset MCP Access again."
-msgstr "The Keychain key was replaced but the saved MCP state could not be cleared. Choose Reset MCP Access again."
+msgstr "מפתח ה־Keychain הוחלף, אך לא ניתן היה לנקות את מצב MCP השמור. בחר שוב באפשרות איפוס גישת MCP."
 
 #: src/host/mcp/mod.rs
 msgid "The MCP credentials could not be sealed, so the server stays off ({error})"
-msgstr "The MCP credentials could not be sealed, so the server stays off ({error})"
+msgstr "לא ניתן היה לאטום את פרטי הגישה של MCP, ולכן השרת נשאר כבוי ({error})"
 
 #: src/mcp/mod.rs
 msgid "The MCP server did not start"
-msgstr "The MCP server did not start"
+msgstr "שרת MCP לא הופעל"
 
 #: src/mcp/mod.rs
 msgid "The MCP server stopped unexpectedly"
-msgstr "The MCP server stopped unexpectedly"
+msgstr "שרת MCP נעצר באופן בלתי צפוי"
 
 #: src/ui/setup/words.rs
 msgid "The Pine scripts you wrote, saved to your script library."
-msgstr "The Pine scripts you wrote, saved to your script library."
+msgstr "סקריפטים של Pine שכתבת ושמרת בספריית הסקריפטים שלך."
 
 #: src/ui/setup/words.rs
 msgid "The SEC asks automated requests to say who to write to. It doesn't check the address, so a made-up one such as name@example.com works too."
-msgstr "The SEC asks automated requests to say who to write to. It doesn't check the address, so a made-up one such as name@example.com works too."
+msgstr "ה־SEC דורשת שבקשות אוטומטיות יציינו כתובת דוא״ל ליצירת קשר. הכתובת אינה נבדקת, ולכן גם כתובת מומצאת כגון name@example.com תעבוד."
 
 #: src/ui/fundamentals/message.rs
 msgid "The SEC lists no company under this ticker."
-msgstr "The SEC lists no company under this ticker."
+msgstr "ה־SEC אינה מציגה חברה תחת סמל המסחר הזה."
 
 #: src/ui/fundamentals/message.rs
 msgid "The SEC lists this ticker under another company's name, so no filings are shown."
-msgstr "The SEC lists this ticker under another company's name, so no filings are shown."
+msgstr "ה־SEC משייכת את סמל המסחר הזה לחברה אחרת, ולכן לא מוצגים מסמכים."
 
 #: src/ui/fundamentals/message.rs
 msgid "The SEC's figures do not include the {form} filed {date} yet."
-msgstr "The SEC's figures do not include the {form} filed {date} yet."
+msgstr "הנתונים של ה־SEC עדיין אינם כוללים את טופס {form} שהוגש בתאריך {date}."
 
 #: src/ui/fundamentals/message.rs
 msgid "The SEC's figures reach {reached}. The {form} filed {date} is not in them yet."
-msgstr "The SEC's figures reach {reached}. The {form} filed {date} is not in them yet."
+msgstr "נתוני ה־SEC מגיעים עד {reached}. טופס {form} שהוגש בתאריך {date} עדיין אינו נכלל בהם."
 
 #: src/model/pine/bundled/mod.rs
 msgid "The Stochastic formula applied to RSI."
-msgstr "The Stochastic formula applied to RSI."
+msgstr "נוסחת Stochastic שמוחלת על RSI."
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS certificate does not fit its key: {error}"
-msgstr "The TLS certificate does not fit its key: {error}"
+msgstr "אישור ה־TLS אינו תואם למפתח שלו: {error}"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS certificate does not name {address}"
-msgstr "The TLS certificate does not name {address}"
+msgstr "אישור ה־TLS אינו מציין את הכתובת {address}"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS certificate is not usable: {error}"
-msgstr "The TLS certificate is not usable: {error}"
+msgstr "לא ניתן להשתמש באישור ה־TLS: ‏{error}"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS certificate is unreadable: {error}"
-msgstr "The TLS certificate is unreadable: {error}"
+msgstr "לא ניתן לקרוא את אישור ה־TLS: ‏{error}"
 
 #: src/mcp/mod.rs
 msgid "The TLS certificate was made for {made_for}, not {ip}"
-msgstr "The TLS certificate was made for {made_for}, not {ip}"
+msgstr "אישור ה־TLS נוצר עבור {made_for}, ולא עבור {ip}"
 
 #: src/mcp/transport/tls_protect.rs
 msgid "The TLS file cannot be decrypted by this Windows user (error {code}); it was made by another account or machine, or is damaged"
-msgstr "The TLS file cannot be decrypted by this Windows user (error {code}); it was made by another account or machine, or is damaged"
+msgstr "לא ניתן לפענח את קובץ ה־TLS באמצעות משתמש Windows זה (שגיאה {code}); הוא נוצר על ידי חשבון או מחשב אחר, או שהוא פגום."
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS file has no address line"
-msgstr "The TLS file has no address line"
+msgstr "קובץ ה־TLS אינו מכיל שורת כתובת"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS file has no certificate"
-msgstr "The TLS file has no certificate"
+msgstr "קובץ ה־TLS אינו מכיל אישור"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS file has no directory"
-msgstr "The TLS file has no directory"
+msgstr "קובץ ה־TLS אינו מכיל תיקייה"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS file has no key"
-msgstr "The TLS file has no key"
+msgstr "קובץ ה־TLS אינו מכיל מפתח"
 
 #: src/mcp/transport/tls_protect.rs
 msgid "The TLS file is not protected for this Windows user, so it was not used"
-msgstr "The TLS file is not protected for this Windows user, so it was not used"
+msgstr "קובץ ה־TLS אינו מוגן עבור משתמש Windows זה, ולכן לא נעשה בו שימוש."
 
 #: src/mcp/transport/tls_protect.rs
 msgid "The TLS file is not text"
-msgstr "The TLS file is not text"
+msgstr "קובץ ה־TLS אינו קובץ טקסט"
 
 #: src/mcp/transport/tls_protect.rs
 msgid "The TLS file is too large"
-msgstr "The TLS file is too large"
+msgstr "קובץ ה־TLS גדול מדי"
 
 #: src/mcp/transport/tls.rs
 msgid "The TLS key is unreadable: {error}"
-msgstr "The TLS key is unreadable: {error}"
+msgstr "לא ניתן לקרוא את מפתח ה־TLS: ‏{error}"
 
 #: src/service/tradingview/mod.rs
 msgid "The TradingView app’s data wasn’t found on this computer."
-msgstr "The TradingView app’s data wasn’t found on this computer."
+msgstr "נתוני אפליקציית TradingView לא נמצאו במחשב הזה."
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "The account cannot afford the smallest order here."
-msgstr "The account cannot afford the smallest order here."
+msgstr "יתרת החשבון אינה מספיקה אפילו להוראה הקטנה ביותר בשוק הזה."
 
 #: src/trading/paper/backend.rs
 msgid "The account changed since the order was set up. Nothing was sent. Check the order again."
-msgstr "The account changed since the order was set up. Nothing was sent. Check the order again."
+msgstr "החשבון השתנה מאז שההוראה הוגדרה. דבר לא נשלח. בדוק את ההוראה שוב."
 
 #: src/ui/trade/order_sheet/state.rs
 msgid "The account changed since you set this order up. Nothing was sent. Check the order again."
-msgstr "The account changed since you set this order up. Nothing was sent. Check the order again."
+msgstr "החשבון השתנה מאז שהגדרת את ההוראה הזו. דבר לא נשלח. בדוק את ההוראה שוב."
 
 #: src/ui/broker/panel.rs
 msgid "The account orders go to"
-msgstr "The account orders go to"
+msgstr "החשבון שאליו נשלחות ההוראות"
 
 #: src/host/custom/mod.rs
 msgid "The answer holds no CSV, JSON or JSON Lines rows: {error}"
-msgstr "The answer holds no CSV, JSON or JSON Lines rows: {error}"
+msgstr "התשובה אינה מכילה שורות CSV,‏ JSON או JSON Lines: ‏{error}"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "The answer is not JSON, which this kind of paging needs."
-msgstr "The answer is not JSON, which this kind of paging needs."
+msgstr "התשובה אינה בפורמט JSON, שנדרש עבור סוג זה של חלוקה לעמודים."
 
 #: src/ui/doji/transcript.rs
 msgid "The answer was cut off at the model's limit."
-msgstr "The answer was cut off at the model's limit."
+msgstr "התשובה נקטעה עקב הגעה למגבלת המודל."
 
 #: src/service/update/install/portable_binary.rs
 msgid "The app has no file name."
-msgstr "The app has no file name."
+msgstr "ליישום אין שם קובץ."
 
 #: src/service/update/install/app_bundle.rs
 #: src/service/update/install/portable_binary.rs
 msgid "The app has no parent folder."
-msgstr "The app has no parent folder."
+msgstr "ליישום אין תיקיית אב."
 
 #: src/ui/drawing/properties/style.rs
 msgid "The arrow's angle as drawn on screen."
-msgstr "The arrow's angle as drawn on screen."
+msgstr "זווית החץ כפי שהוא מוצג על המסך."
 
 #: src/model/pine/bundled/mod.rs
 msgid "The average price weighted by volume since the start of the day, with bands a multiple of the volume-weighted standard deviation away. Traders use it as the fair price of the session. It needs volume."
-msgstr "The average price weighted by volume since the start of the day, with bands a multiple of the volume-weighted standard deviation away. Traders use it as the fair price of the session. It needs volume."
+msgstr "המחיר הממוצע המשוקלל לפי נפח המסחר מתחילת היום, עם רצועות במרחק של מכפלה מסטיית התקן המשוקללת לפי נפח. סוחרים משתמשים בו כמחיר ההוגן של הסשן. נדרשים נתוני נפח."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "The axis reads prices; equal price differences are equally tall."
-msgstr "The axis reads prices; equal price differences are equally tall."
+msgstr "הציר מציג מחירים; הפרשי מחיר שווים מוצגים באותו גובה."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "The axis reads prices; equal price ratios are equally tall."
-msgstr "The axis reads prices; equal price ratios are equally tall."
+msgstr "הציר מציג מחירים; יחסי מחיר שווים מוצגים באותו גובה."
 
 #: src/model/editor_theme/roles.rs
 msgid "The background of the suggestion list."
-msgstr "The background of the suggestion list."
+msgstr "הרקע של רשימת ההצעות."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "The balance the risk and the size are worked from."
-msgstr "The balance the risk and the size are worked from."
+msgstr "היתרה שלפיה מחושבים הסיכון והכמות."
 
 #: src/model/editor_theme/roles.rs
 msgid "The band behind the line the caret is on."
-msgstr "The band behind the line the caret is on."
+msgstr "הרצועה שמאחורי השורה שבה נמצא סמן הטקסט."
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "The bar's index, 0 to {last}"
-msgstr "The bar's index, 0 to {last}"
+msgstr "אינדקס הנר, מ־0 עד {last}"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "The bar's index: 0"
-msgstr "The bar's index: 0"
+msgstr "אינדקס הנר: 0"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "The bars are numbered 0 to {last}."
-msgstr "The bars are numbered 0 to {last}."
+msgstr "הנרות ממוספרים מ־0 עד {last}."
 
 #: src/ui/settings/broker_words.rs
 msgid "The base64 private key of the pair you generated"
-msgstr "The base64 private key of the pair you generated"
+msgstr "המפתח הפרטי בקידוד base64 של צמד המפתחות שיצרת"
 
 #: src/model/editor_theme/roles.rs
 msgid "The blinking text cursor, including extra carets."
-msgstr "The blinking text cursor, including extra carets."
+msgstr "סמן הטקסט המהבהב, כולל סמנים נוספים."
 
 #: src/ui/market_flow/book/mod.rs
 msgid "The book is shown again as soon as it is back."
@@ -29348,7 +29348,7 @@ msgstr "אפשרויות"
 #: src/ui/trade/connect_list.rs
 msgctxt "test environment badge"
 msgid "Test"
-msgstr "Test"
+msgstr "בדיקה"
 
 #: src/ui/drawing/properties/content.rs
 #: src/ui/drawing/properties/text.rs
@@ -29400,7 +29400,7 @@ msgstr "Simulated"
 #: src/trading/model.rs
 msgctxt "venue kind"
 msgid "Test"
-msgstr "Test"
+msgstr "בדיקה"
 
 #: src/trading/confirm.rs
 msgctxt "warning row"
