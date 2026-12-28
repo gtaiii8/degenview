@@ -6336,7 +6336,7 @@ msgstr "התאם אישית"
 #: src/pine_studio/menu_bar/edit.rs
 #: src/ui/kit/text_edit/menu.rs
 msgid "Cut"
-msgstr "גזירה"
+msgstr "גזור"
 
 #: src/model/tab/link/mod.rs
 msgid "Cyan"
@@ -7721,7 +7721,7 @@ msgstr "אירועים כלכליים"
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/transactions.rs
 msgid "Edit"
-msgstr "ערוך"
+msgstr "עריכה"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/editor/gutter/breakpoints.rs
@@ -7998,7 +7998,7 @@ msgstr "מסתיים"
 
 #: src/native_bridge.rs
 msgid "Enter Full Screen"
-msgstr "היכנס למסך מלא"
+msgstr "עבור למסך מלא"
 
 #: src/ui/settings/network/dns.rs
 msgid "Enter a DNS server URL."
@@ -8922,7 +8922,7 @@ msgstr "נתונים כספיים…"
 
 #: src/pine_studio/editor/find.rs
 msgid "Find"
-msgstr "מצא"
+msgstr "חפש"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find Next"
@@ -8951,7 +8951,7 @@ msgstr "מחפש שווקים במטבע {currency} — תחילה ב־Binance, 
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find…"
-msgstr "חיפוש…"
+msgstr "חפש…"
 
 #: src/ui/settings/graphics.rs
 msgid "Fine-tune how frames are queued. Most people can leave these alone."
@@ -9741,7 +9741,7 @@ msgstr "הסתרת זרימת השוק"
 
 #: src/native_bridge.rs
 msgid "Hide Others"
-msgstr "הסתר חלונות אחרים"
+msgstr "הסתר אחרים"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Hide trading panel"
@@ -14686,7 +14686,7 @@ msgstr "OpenRouter, Ollama, LM Studio and similar. Use https://, or http:// for 
 
 #: src/ui/settings/about.rs
 msgid "Open…"
-msgstr "פתיחה…"
+msgstr "פתח…"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Operating expenses"
@@ -16702,7 +16702,7 @@ msgstr "Red"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Redo"
-msgstr "ביצוע חוזר"
+msgstr "בצע מחדש"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Redo ({shortcut})"
@@ -20394,7 +20394,7 @@ msgstr "סרגל לשוניות"
 
 #: src/ui/window/tab_bar/rename.rs
 msgid "Tab title"
-msgstr "כותרת לשונית"
+msgstr "כותרת הלשונית"
 
 #: src/model/tab/title.rs
 msgid "Tab title: {title}"
@@ -23386,7 +23386,7 @@ msgstr "בהגבלות IP, קשר את המפתח לכתובת ה־IP הציבו
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Undo"
-msgstr "ביטול פעולה"
+msgstr "בטל"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Undo ({shortcut})"
@@ -28850,7 +28850,7 @@ msgstr "אופציה"
 #: src/pine_studio/menu_bar/mod.rs
 msgctxt "menu bar"
 msgid "Edit"
-msgstr "ערוך"
+msgstr "עריכה"
 
 #: src/native_bridge.rs
 msgctxt "menu bar"
