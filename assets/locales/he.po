@@ -2312,7 +2312,7 @@ msgstr "רקע הקשתות"
 
 #: src/model/labels.rs
 msgid "Area"
-msgstr "שטח"
+msgstr "אזור"
 
 #: src/model/editor_theme/roles.rs
 msgid "Arithmetic, comparison, assignment and ?: operators."
@@ -9558,7 +9558,7 @@ msgstr "רשת"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Grid color"
-msgstr "צבע רשת"
+msgstr "צבע הרשת"
 
 #: src/ui/paper/tables.rs
 msgid "Gross"
@@ -10486,7 +10486,7 @@ msgstr "לגרפים של מדדים אין ציטוט מחיר מהשוק"
 #: src/model/chart/price_scale.rs
 #: src/ui/chart/settings/compare.rs
 msgid "Indexed to 100"
-msgstr "מנורמל לבסיס 100"
+msgstr "מנורמל ל־100"
 
 #: src/model/pine/script.rs
 #: src/pine_studio/drawer/mod.rs
@@ -18189,7 +18189,7 @@ msgstr "Scale of {name}"
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Scale price chart only"
-msgstr "Scale price chart only"
+msgstr "שנה קנה מידה לגרף המחיר בלבד"
 
 #: src/model/app_theme/color.rs
 #: src/ui/chart/settings/canvas.rs
@@ -19897,7 +19897,7 @@ msgstr "Step Forward (Shift–Right Arrow)"
 
 #: src/model/labels.rs
 msgid "Step Line"
-msgstr "Step Line"
+msgstr "קו מדורג"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Step bar: run to the first statement of the next bar"
@@ -20324,7 +20324,7 @@ msgstr "סנכרון ציורים חדשים"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Sync symbol"
-msgstr "סנכרון סימול"
+msgstr "סנכרן סמל"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Sync this tab’s charts with other tabs."
@@ -20332,7 +20332,7 @@ msgstr "סנכרן את הגרפים בלשונית הזו עם לשוניות �
 
 #: src/ui/workspace/link_charts.rs
 msgid "Sync timeframe"
-msgstr "סנכרון מסגרת הזמן"
+msgstr "סנכרן טווח זמן"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Sync what"
@@ -22664,7 +22664,7 @@ msgstr "תוקף ההוראה"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Time label"
-msgstr "Time label"
+msgstr "תווית זמן"
 
 #: src/model/fib/gann.rs
 #: src/model/fib/mod.rs
@@ -24072,7 +24072,7 @@ msgstr "Vol"
 
 #: src/model/indicators/catalog.rs
 msgid "Volatility"
-msgstr "Volatility"
+msgstr "תנודתיות"
 
 #: src/model/chart/table.rs
 #: src/model/indicators/mod.rs
@@ -29446,7 +29446,7 @@ msgstr "זמן"
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgctxt "what the image shows"
 msgid "Area"
-msgstr "שטח"
+msgstr "אזור"
 
 #: src/ui/window/chrome.rs
 msgctxt "window button"
