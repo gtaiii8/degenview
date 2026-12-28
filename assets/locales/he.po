@@ -15120,35 +15120,35 @@ msgstr "Paste symbols or open a text file."
 
 #: src/ui/settings/broker_words.rs
 msgid "Paste the API key and your private key into the fields below. The private key never leaves this computer."
-msgstr "Paste the API key and your private key into the fields below. The private key never leaves this computer."
+msgstr "הדבק את מפתח ה־API ואת המפתח הפרטי שלך בשדות שלמטה. המפתח הפרטי לעולם אינו יוצא מהמחשב הזה."
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Paste the link of a post on X. It is placed at the time it was posted."
-msgstr "Paste the link of a post on X. It is placed at the time it was posted."
+msgstr "הדבק קישור לפוסט ב־X. הוא ימוקם בזמן שבו הפוסט פורסם."
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Paste the link of another post on X."
-msgstr "Paste the link of another post on X."
+msgstr "הדבק קישור לפוסט נוסף ב־X."
 
 #: src/ui/settings/broker_words.rs
 msgid "Paste the public key, and enable the actions to read accounts, holdings, orders, products and quotes. Enable placing and cancelling orders only if you want to trade from DegenView, and tell DegenView below which placing action you enabled: with fee tiers or without."
-msgstr "Paste the public key, and enable the actions to read accounts, holdings, orders, products and quotes. Enable placing and cancelling orders only if you want to trade from DegenView, and tell DegenView below which placing action you enabled: with fee tiers or without."
+msgstr "הדבק את המפתח הציבורי והפעל את ההרשאות לקריאת חשבונות, החזקות, הוראות, מוצרים וציטוטי מחירים. הפעל הרשאות לשליחה ולביטול של הוראות רק אם ברצונך לסחור דרך DegenView, וציין למטה באיזו פעולת שליחת הוראות השתמשת: עם מדרגות עמלות או בלעדיהן."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Paste this token into the bridge and press Start"
-msgstr "Paste this token into the bridge and press Start"
+msgstr "הדבק את האסימון הזה בגשר החיבור ולחץ על Start"
 
 #: src/workspace/chart/context/mod.rs
 msgid "Pasted {count} drawing."
 msgid_plural "Pasted {count} drawings."
-msgstr[0] "Pasted {count} drawing."
-msgstr[1] "Pasted {count} drawings."
-msgstr[2] "Pasted {count} drawings."
-msgstr[3] "Pasted {count} drawings."
+msgstr[0] "הודבק ציור אחד ({count})."
+msgstr[1] "הודבקו שני ציורים ({count})."
+msgstr[2] "הודבקו {count} ציורים."
+msgstr[3] "הודבקו {count} ציורים."
 
 #: src/model/drawings/tool.rs
 msgid "Path"
-msgstr "Path"
+msgstr "נתיב"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Pattern"
@@ -15162,23 +15162,23 @@ msgstr "השהיה"
 
 #: src/ui/replay/bar.rs
 msgid "Pause (Shift–Down Arrow)"
-msgstr "Pause (Shift–Down Arrow)"
+msgstr "השהה (Shift–חץ למטה)"
 
 #: src/model/mcp/operation.rs
 msgid "Pause a price alert"
-msgstr "Pause a price alert"
+msgstr "השהה התראת מחיר"
 
 #: src/model/chart/context/mod.rs
 msgid "Pause alert"
-msgstr "Pause alert"
+msgstr "השהה התראה"
 
 #: src/model/mcp/mod.rs
 msgid "Pause and resume price alerts"
-msgstr "Pause and resume price alerts"
+msgstr "השהה וחדש התראות מחיר"
 
 #: src/model/mcp/mod.rs
 msgid "Pause and resume price alerts."
-msgstr "Pause and resume price alerts."
+msgstr "השהה וחדש התראות מחיר."
 
 #: src/ui/workspace/empty_state/mod.rs
 msgid "Pause animation"
@@ -15186,7 +15186,7 @@ msgstr "השהיית ההנפשה"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Pause at the next statement"
-msgstr "Pause at the next statement"
+msgstr "השהה בהוראה הבאה"
 
 #: src/pine_studio/debug/panel/mod.rs
 #: src/ui/alert/center.rs
@@ -15197,59 +15197,59 @@ msgstr "מושהה"
 
 #: src/ui/alert/center.rs
 msgid "Paused alerts wait here until you resume them."
-msgstr "Paused alerts wait here until you resume them."
+msgstr "התראות מושהות ימתינו כאן עד שתחדש אותן."
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Paused at line {line}"
-msgstr "Paused at line {line}"
+msgstr "הושהה בשורה {line}"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Paused at the start of bar {bar}"
-msgstr "Paused at the start of bar {bar}"
+msgstr "הושהה בתחילת נר {bar}"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Paused by request"
-msgstr "Paused by request"
+msgstr "הושהה לפי בקשה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Paused by request at line {line}"
-msgstr "Paused by request at line {line}"
+msgstr "הושהה לפי בקשה בשורה {line}"
 
 #: src/ui/webhook/picker.rs
 msgid "Paused in Settings"
-msgstr "Paused in Settings"
+msgstr "מושהה דרך ההגדרות"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Paused on a breakpoint"
-msgstr "Paused on a breakpoint"
+msgstr "הושהה בנקודת עצירה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Paused on a breakpoint at line {line}"
-msgstr "Paused on a breakpoint at line {line}"
+msgstr "הושהה בנקודת עצירה בשורה {line}"
 
 #: src/ui/alert/center.rs
 msgid "Paused. It will not fire until resumed."
-msgstr "Paused. It will not fire until resumed."
+msgstr "מושהה. ההתראה לא תופעל עד לחידוש הפעילות."
 
 #: src/ui/settings/sync.rs
 msgid "Paused: a different Apple Account"
-msgstr "Paused: a different Apple Account"
+msgstr "מושהה: חשבון Apple אחר"
 
 #: src/ui/webhook/editor.rs
 msgid "Paused: alerts skip this webhook."
-msgstr "Paused: alerts skip this webhook."
+msgstr "מושהה: ההתראות מדלגות על Webhook זה."
 
 #: src/ui/settings/sync.rs
 msgid "Paused: iCloud data was removed"
-msgstr "Paused: iCloud data was removed"
+msgstr "מושהה: נתוני iCloud הוסרו"
 
 #: src/host/paper/mod.rs
 msgid "Paused: two Macs changed this account. Placing an order here takes it over."
-msgstr "Paused: two Macs changed this account. Placing an order here takes it over."
+msgstr "מושהה: חשבון זה שונה בשני מחשבי Mac. שליחת הוראה מכאן תעביר את השליטה לחשבון הזה."
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Pauses at the start of a bar, wherever the script is in it."
-msgstr "Pauses at the start of a bar, wherever the script is in it."
+msgstr "מושהה בתחילת הנר, בכל מקום שבו הסקריפט נמצא בתוכו."
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Pausing…"
@@ -15258,23 +15258,23 @@ msgstr "השהיה…"
 #: src/ui/fundamentals/event_popover.rs
 #: src/ui/fundamentals/financials/dividends.rs
 msgid "Payment date"
-msgstr "Payment date"
+msgstr "תאריך תשלום"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Payout ratio (TTM)"
-msgstr "Payout ratio (TTM)"
+msgstr "יחס חלוקת רווחים (12 החודשים האחרונים)"
 
 #: src/model/drawings/style.rs
 msgid "Peace"
-msgstr "Peace"
+msgstr "סמל שלום"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Pearson's R"
-msgstr "Pearson's R"
+msgstr "מקדם המתאם של פירסון (R)"
 
 #: src/ui/drawing/layer/line_shapes.rs
 msgid "Pearson's R: {value}"
-msgstr "Pearson's R: {value}"
+msgstr "מקדם המתאם של פירסון (R): {value}"
 
 #: src/model/broker/ticket.rs
 msgid "Pending"
@@ -15282,11 +15282,11 @@ msgstr "ממתין"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Per contract"
-msgstr "Per contract"
+msgstr "לכל חוזה"
 
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Per share"
-msgstr "Per share"
+msgstr "למניה"
 
 #: src/model/chart/price_scale.rs
 #: src/ui/chart/settings/compare.rs
@@ -15297,124 +15297,124 @@ msgstr "אחוז"
 #: src/ui/drawing/properties/forecast_pages.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Percent change"
-msgstr "Percent change"
+msgstr "שינוי באחוזים"
 
 #: src/model/labels.rs
 #: src/ui/chart/settings/style.rs
 msgid "Percent of price"
-msgstr "Percent of price"
+msgstr "אחוז מהמחיר"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Percent of the chart's height kept free above the highest price."
-msgstr "Percent of the chart's height kept free above the highest price."
+msgstr "אחוז מגובה הגרף שנשאר פנוי מעל המחיר הגבוה ביותר."
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Percent of the chart's height kept free below the lowest price."
-msgstr "Percent of the chart's height kept free below the lowest price."
+msgstr "אחוז מגובה הגרף שנשאר פנוי מתחת למחיר הנמוך ביותר."
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Percent of the chart's width or height, from its top-left corner."
-msgstr "Percent of the chart's width or height, from its top-left corner."
+msgstr "אחוז מרוחב הגרף או מגובהו, החל מהפינה השמאלית העליונה שלו."
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Percents"
-msgstr "Percents"
+msgstr "אחוזים"
 
 #: src/ui/fundamentals/event_popover.rs
 #: src/ui/fundamentals/financials/earnings.rs
 #: src/ui/fundamentals/financials/filings.rs
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Period ending"
-msgstr "Period ending"
+msgstr "סוף התקופה"
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "Period {start} to {end}"
-msgstr "Period {start} to {end}"
+msgstr "תקופה {start} עד {end}"
 
 #: src/model/mcp/mod.rs
 msgid "Permanently remove drawings that are not locked."
-msgstr "Permanently remove drawings that are not locked."
+msgstr "הסר לצמיתות ציורים שאינם נעולים."
 
 #: src/model/mcp/mod.rs
 msgid "Permanently remove price alerts."
-msgstr "Permanently remove price alerts."
+msgstr "הסר לצמיתות התראות מחיר."
 
 #: src/model/mcp/mod.rs
 msgid "Permanently remove watchlists (Favorites cannot be removed)."
-msgstr "Permanently remove watchlists (Favorites cannot be removed)."
+msgstr "הסר לצמיתות רשימות מעקב (לא ניתן להסיר את המועדפים)."
 
 #: src/ui/settings/ai.rs
 msgid "Permissions"
-msgstr "Permissions"
+msgstr "הרשאות"
 
 #: src/ui/chart/symbol_picker/columns.rs
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Perpetual"
-msgstr "Perpetual"
+msgstr "חוזה תמידי"
 
 #: src/ui/replay/bar.rs
 msgid "Pick a date and time to start from"
-msgstr "Pick a date and time to start from"
+msgstr "בחר תאריך ושעה שמהם להתחיל"
 
 #: src/ui/replay/bar.rs
 msgid "Pick a start"
-msgstr "Pick a start"
+msgstr "בחר נקודת התחלה"
 
 #: src/model/mcp/mod.rs
 msgid "Pick one interface address, not 0.0.0.0 or ::"
-msgstr "Pick one interface address, not 0.0.0.0 or ::"
+msgstr "בחר כתובת ממשק אחת, ולא 0.0.0.0 או ::"
 
 #: src/ui/portfolio/tab/import.rs
 msgid "Pick the market that matches this CoinMarketCap ticker."
-msgstr "Pick the market that matches this CoinMarketCap ticker."
+msgstr "בחר את השוק שתואם לסמל הזה של CoinMarketCap."
 
 #: src/host/tradingview/mod.rs
 msgid "Pick the market that stands in for this TradingView symbol."
-msgstr "Pick the market that stands in for this TradingView symbol."
+msgstr "בחר את השוק שייצג את הסמל הזה של TradingView."
 
 #: src/ui/replay/date_sheet.rs
 msgid "Pick the moment the chart rewinds to."
-msgstr "Pick the moment the chart rewinds to."
+msgstr "בחר את הרגע שאליו הגרף יחזור."
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Pick where the data comes from."
-msgstr "Pick where the data comes from."
+msgstr "בחר מהו מקור הנתונים."
 
 #: src/model/drawings/style.rs
 msgid "Pickaxe"
-msgstr "Pickaxe"
+msgstr "מכוש"
 
 #: src/ui/replay/bar.rs
 msgid "Picking"
-msgstr "Picking"
+msgstr "בוחר"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Picks the precision from the price: 67,432, 12.35, 0.5864, 0.05864."
-msgstr "Picks the precision from the price: 67,432, 12.35, 0.5864, 0.05864."
+msgstr "קובע את רמת הדיוק לפי המחיר: 67,432, 12.35, 0.5864, 0.05864."
 
 #: src/ui/drawing/properties/content.rs
 msgid "Picture"
-msgstr "Picture"
+msgstr "תמונה"
 
 #: src/model/drawings/tool.rs
 msgid "Pin"
-msgstr "Pin"
+msgstr "סיכה"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Pin to chart"
-msgstr "Pin to chart"
+msgstr "הצמד לגרף"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Pin to screen"
-msgstr "Pin to screen"
+msgstr "הצמד למסך"
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Pine Script documentation"
-msgstr "Pine Script documentation"
+msgstr "תיעוד Pine Script"
 
 #: src/model/mcp/mod.rs
 msgid "Pine Scripts"
-msgstr "Pine Scripts"
+msgstr "סקריפטים של Pine"
 
 #: src/native_bridge.rs
 #: src/ui/settings/window.rs
@@ -15424,82 +15424,82 @@ msgstr "Pine Studio"
 #: src/model/chart/context/mod.rs
 #: src/ui/pine/logs_view/mod.rs
 msgid "Pine logs"
-msgstr "Pine logs"
+msgstr "יומני Pine"
 
 #: src/ui/tradingview/choose/cards.rs
 #: src/ui/tradingview/done.rs
 #: src/ui/tradingview/preview/mod.rs
 msgid "Pine scripts"
-msgstr "Pine scripts"
+msgstr "סקריפטים של Pine"
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Pine scripts running on this chart."
-msgstr "Pine scripts running on this chart."
+msgstr "סקריפטים של Pine שפועלים בגרף הזה."
 
 #: src/model/tab/link/mod.rs
 msgid "Pink"
-msgstr "Pink"
+msgstr "ורוד"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Pinned to screen"
-msgstr "Pinned to screen"
+msgstr "מוצמד למסך"
 
 #: src/model/drawings/tool.rs
 msgid "Pitchfan"
-msgstr "Pitchfan"
+msgstr "מניפת מזלג"
 
 #: src/model/drawings/tool.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Pitchfork"
-msgstr "Pitchfork"
+msgstr "מזלג אנדרוז"
 
 #: src/model/drawings/tool.rs
 msgid "Pitchforks"
-msgstr "Pitchforks"
+msgstr "מזלגות אנדרוז"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Pivot names"
-msgstr "Pivot names"
+msgstr "שמות נקודות ציר"
 
 #: src/model/mcp/operation.rs
 msgid "Place a paper order"
-msgstr "Place a paper order"
+msgstr "שלח הוראת מסחר מדומה"
 
 #: src/ui/settings/brokers.rs
 msgid "Place and cancel orders"
-msgstr "Place and cancel orders"
+msgstr "שלח ובטל הוראות"
 
 #: src/model/mcp/mod.rs
 msgid "Place and change paper orders"
-msgstr "Place and change paper orders"
+msgstr "שלח ושנה הוראות מסחר מדומות"
 
 #: src/ui/trade/order_sheet/review.rs
 msgid "Place live order?"
-msgstr "Place live order?"
+msgstr "לשלוח הוראת מסחר אמיתית?"
 
 #: src/ui/trade/order_sheet/review.rs
 msgid "Place order"
-msgstr "Place order"
+msgstr "שלח הוראה"
 
 #: src/model/mcp/mod.rs
 msgid "Place simulated orders (market, limit, stop, stop-limit, with take-profit and stop-loss) and change a working order's price or size. Simulated money only; nothing reaches a broker."
-msgstr "Place simulated orders (market, limit, stop, stop-limit, with take-profit and stop-loss) and change a working order's price or size. Simulated money only; nothing reaches a broker."
+msgstr "שלח הוראות מסחר מדומות (Market,‏ Limit,‏ Stop,‏ Stop-Limit, עם Take Profit ו־Stop Loss), ושנה מחיר או כמות של הוראה פעילה. נעשה שימוש בכסף מדומה בלבד; שום הוראה אינה מגיעה לברוקר."
 
 #: src/model/paper/format.rs
 msgid "Placed"
-msgstr "Placed"
+msgstr "נשלחה"
 
 #: src/ui/paper/tables.rs
 msgid "Placed, filled and canceled orders are logged here."
-msgstr "Placed, filled and canceled orders are logged here."
+msgstr "הוראות שנשלחו, בוצעו או בוטלו נרשמות כאן."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Placement"
-msgstr "Placement"
+msgstr "מיקום"
 
 #: src/model/drawings/style.rs
 msgid "Plain"
-msgstr "Plain"
+msgstr "רגיל"
 
 #: src/pine_studio/ai/prompt.rs
 msgid "Plan"
@@ -15507,40 +15507,40 @@ msgstr "תוכנית"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Plan how to add a stop loss"
-msgstr "Plan how to add a stop loss"
+msgstr "תכנן כיצד להוסיף Stop Loss"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Plan ready"
-msgstr "Plan ready"
+msgstr "התוכנית מוכנה"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Plate"
-msgstr "Plate"
+msgstr "לוחית"
 
 #: src/ui/alert/editor.rs
 #: src/ui/replay/bar.rs
 msgid "Play"
-msgstr "Play"
+msgstr "הפעל"
 
 #: src/ui/replay/bar.rs
 msgid "Play (Shift–Down Arrow)"
-msgstr "Play (Shift–Down Arrow)"
+msgstr "הפעל (Shift–חץ למטה)"
 
 #: src/ui/settings/brokers.rs
 msgid "Play a sound when a paper order is filled"
-msgstr "Play a sound when a paper order is filled"
+msgstr "השמע צליל כאשר הוראת מסחר מדומה מתבצעת"
 
 #: src/ui/settings/window.rs
 msgid "Play a sound when a paper order is filled."
-msgstr "Play a sound when a paper order is filled."
+msgstr "השמע צליל כאשר הוראת מסחר מדומה מתבצעת."
 
 #: src/ui/alert/editor.rs
 msgid "Play a sound when this alert triggers."
-msgstr "Play a sound when this alert triggers."
+msgstr "השמע צליל כאשר ההתראה הזו מופעלת."
 
 #: src/ui/settings/window.rs
 msgid "Play an alert sound when a notification is delivered."
-msgstr "Play an alert sound when a notification is delivered."
+msgstr "השמע צליל התראה כאשר מתקבלת הודעה."
 
 #: src/ui/workspace/empty_state/mod.rs
 msgid "Play animation"
@@ -15548,15 +15548,15 @@ msgstr "הפעלת הנפשה"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Play sound"
-msgstr "Play sound"
+msgstr "השמע צליל"
 
 #: src/ui/replay/bar.rs
 msgid "Playback speed"
-msgstr "Playback speed"
+msgstr "מהירות הפעלה"
 
 #: src/ui/replay/bar.rs
 msgid "Playing"
-msgstr "Playing"
+msgstr "מנגן"
 
 #: src/ui/chart/card/values_tooltip.rs
 msgid "Plot"
@@ -15564,53 +15564,53 @@ msgstr "שרטוט"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Plot a marker when the signal crosses"
-msgstr "Plot a marker when the signal crosses"
+msgstr "הצג סמן כאשר האות חוצה את הרמה"
 
 #: src/model/labels.rs
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/pine/report.rs
 msgid "Point & Figure"
-msgstr "Point & Figure"
+msgstr "נקודה ונתון (Point & Figure)"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point 1"
-msgstr "Point 1"
+msgstr "נקודה 1"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point 2"
-msgstr "Point 2"
+msgstr "נקודה 2"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point 3"
-msgstr "Point 3"
+msgstr "נקודה 3"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Point of control"
-msgstr "Point of control"
+msgstr "נקודת הבקרה"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Point of control line style"
-msgstr "Point of control line style"
+msgstr "סגנון קו נקודת הבקרה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point on the 1x1 angle"
-msgstr "Point on the 1x1 angle"
+msgstr "נקודה בזווית 1x1"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point on the spiral"
-msgstr "Point on the spiral"
+msgstr "נקודה על הספירלה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point {number}"
-msgstr "Point {number}"
+msgstr "נקודה {number}"
 
 #: src/model/alert/unit/mod.rs
 msgid "Points"
-msgstr "Points"
+msgstr "נקודות"
 
 #: src/model/drawings/tool.rs
 msgid "Polyline"
-msgstr "Polyline"
+msgstr "קו מרובה מקטעים"
 
 #: src/ui/chart/symbol_picker/mod.rs
 #: src/ui/indicator_picker/sections.rs
@@ -15619,12 +15619,12 @@ msgstr "פופולריים"
 
 #: src/ui/portfolio/asset_picker.rs
 msgid "Popular US stocks and ETFs · free IEX feed"
-msgstr "Popular US stocks and ETFs · free IEX feed"
+msgstr "מניות וקרנות סל אמריקאיות פופולריות · נתוני IEX בחינם"
 
 #: src/ui/chart/symbol_picker/results.rs
 #: src/ui/portfolio/asset_picker.rs
 msgid "Popular topics"
-msgstr "Popular topics"
+msgstr "נושאים פופולריים"
 
 #: src/ui/settings/data_sources/push.rs
 #: src/ui/settings/data_sources/sheet/database.rs
@@ -15636,11 +15636,11 @@ msgstr "פורט"
 
 #: src/host/custom/push.rs
 msgid "Port {port} could not be opened: {error}"
-msgstr "Port {port} could not be opened: {error}"
+msgstr "לא ניתן לפתוח את הפורט {port}: ‏{error}"
 
 #: src/mcp/mod.rs
 msgid "Port {port} is already in use"
-msgstr "Port {port} is already in use"
+msgstr "פורט {port} כבר נמצא בשימוש"
 
 #: src/model/mcp/mod.rs
 #: src/native_bridge.rs
@@ -15652,11 +15652,11 @@ msgstr "תיק השקעות"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "Portfolio High"
-msgstr "Portfolio High"
+msgstr "שיא תיק ההשקעות"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "Portfolio Low"
-msgstr "Portfolio Low"
+msgstr "שפל תיק ההשקעות"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Portfolio Tracker"
@@ -15664,40 +15664,40 @@ msgstr "מעקב אחר תיק ההשקעות"
 
 #: src/ui/portfolio/cards/mod.rs
 msgid "Portfolio Unavailable"
-msgstr "Portfolio Unavailable"
+msgstr "תיק ההשקעות אינו זמין"
 
 #: src/model/portfolio/card.rs
 #: src/ui/portfolio/overview/history.rs
 msgid "Portfolio Value"
-msgstr "Portfolio Value"
+msgstr "שווי תיק ההשקעות"
 
 #: src/model/portfolio/card.rs
 msgid "Portfolio Value Chart"
-msgstr "Portfolio Value Chart"
+msgstr "גרף שווי תיק ההשקעות"
 
 #: src/service/watchlist_quotes/engine.rs
 msgid "Portfolio cards have no market quote"
-msgstr "Portfolio cards have no market quote"
+msgstr "לכרטיסי תיק ההשקעות אין ציטוטי מחיר מהשוק"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Portfolio name"
-msgstr "Portfolio name"
+msgstr "שם תיק ההשקעות"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Portfolio views appear here once you create a portfolio in the Portfolio tab."
-msgstr "Portfolio views appear here once you create a portfolio in the Portfolio tab."
+msgstr "תצוגות תיקי ההשקעות יופיעו כאן לאחר שתיצור תיק השקעות בלשונית תיק השקעות."
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Portfolio · {scope}"
-msgstr "Portfolio · {scope}"
+msgstr "תיק השקעות · {scope}"
 
 #: src/ui/setup/words.rs
 msgid "Portfolios and paper-trading accounts too"
-msgstr "Portfolios and paper-trading accounts too"
+msgstr "גם תיקי השקעות וחשבונות מסחר מדומה"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Portion"
-msgstr "Portion"
+msgstr "חלק"
 
 #: src/ui/drawing/properties/style.rs
 #: src/ui/drawing/properties/text.rs
@@ -15706,11 +15706,11 @@ msgstr "פוזיציה"
 
 #: src/model/drawings/tool.rs
 msgid "Position forecast"
-msgstr "Position forecast"
+msgstr "תחזית פוזיציה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Position on screen"
-msgstr "Position on screen"
+msgstr "מיקום על המסך"
 
 #: src/trading/broker/backend.rs
 #: src/ui/broker/panel.rs
@@ -15720,109 +15720,109 @@ msgstr "פוזיציות"
 
 #: src/ui/portfolio/holdings.rs
 msgid "Positions appear once a transaction leaves you holding an asset."
-msgstr "Positions appear once a transaction leaves you holding an asset."
+msgstr "פוזיציות יופיעו כאן לאחר שעסקה תשאיר בידיך נכס."
 
 #: src/ui/broker/positions.rs
 msgid "Positions not read yet"
-msgstr "Positions not read yet"
+msgstr "הפוזיציות עדיין לא נקראו"
 
 #: src/ui/broker/positions.rs
 msgid "Positions opened at the broker show up here."
-msgstr "Positions opened at the broker show up here."
+msgstr "פוזיציות שנפתחו אצל הברוקר יופיעו כאן."
 
 #: src/trading/broker/backend.rs
 msgid "Positions were last read {count} second ago."
 msgid_plural "Positions were last read {count} seconds ago."
-msgstr[0] "Positions were last read {count} second ago."
-msgstr[1] "Positions were last read {count} seconds ago."
-msgstr[2] "Positions were last read {count} seconds ago."
-msgstr[3] "Positions were last read {count} seconds ago."
+msgstr[0] "הפוזיציות נקראו לפני שנייה אחת ({count})."
+msgstr[1] "הפוזיציות נקראו לפני שתי שניות ({count})."
+msgstr[2] "הפוזיציות נקראו לפני {count} שניות."
+msgstr[3] "הפוזיציות נקראו לפני {count} שניות."
 
 #: src/trading/paper/stats.rs
 msgid "Positions {positions} · Orders {orders}"
-msgstr "Positions {positions} · Orders {orders}"
+msgstr "פוזיציות {positions} · הוראות {orders}"
 
 #: src/model/drawings/tool.rs
 msgid "Post"
-msgstr "Post"
+msgstr "פרסם"
 
 #: src/trading/confirm.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Post only"
-msgstr "Post only"
+msgstr "Post Only"
 
 #: src/ui/drawing/content/card.rs
 msgid "Post {id}"
-msgstr "Post {id}"
+msgstr "פוסט {id}"
 
 #: src/model/labels.rs
 msgid "Post-market"
-msgstr "Post-market"
+msgstr "לאחר סגירת המסחר"
 
 #: src/ui/watchlist/rows.rs
 msgid "Post-market {price} ({percent})"
-msgstr "Post-market {price} ({percent})"
+msgstr "לאחר סגירת המסחר {price} ({percent})"
 
 #: src/ui/alert/center.rs
 msgid "Posts to {count} webhook"
 msgid_plural "Posts to {count} webhooks"
-msgstr[0] "Posts to {count} webhook"
-msgstr[1] "Posts to {count} webhooks"
-msgstr[2] "Posts to {count} webhooks"
-msgstr[3] "Posts to {count} webhooks"
+msgstr[0] "נשלח ל־Webhook אחד ({count})"
+msgstr[1] "נשלח לשני Webhooks ({count})"
+msgstr[2] "נשלח ל־{count} Webhooks"
+msgstr[3] "נשלח ל־{count} Webhooks"
 
 #: src/model/drawings/style.rs
 msgid "Pound"
-msgstr "Pound"
+msgstr "ליש״ט"
 
 #: src/trading/broker/backend.rs
 msgid "Practice orders on {broker}'s test environment. No real money."
-msgstr "Practice orders on {broker}'s test environment. No real money."
+msgstr "תרגל שליחת הוראות בסביבת הבדיקה של {broker}. לא נעשה שימוש בכסף אמיתי."
 
 #: src/trading/paper/backend.rs
 msgid "Practice with pretend money. Nothing leaves this computer."
-msgstr "Practice with pretend money. Nothing leaves this computer."
+msgstr "התאמן בכסף מדומה. שום דבר אינו יוצא מהמחשב הזה."
 
 #: src/ui/paper/account_sheet.rs
 msgid "Practice with simulated money."
-msgstr "Practice with simulated money."
+msgstr "התאמן בכסף מדומה."
 
 #: src/model/labels.rs
 msgid "Pre-market"
-msgstr "Pre-market"
+msgstr "לפני פתיחת המסחר"
 
 #: src/ui/watchlist/rows.rs
 msgid "Pre-market {price} ({percent})"
-msgstr "Pre-market {price} ({percent})"
+msgstr "לפני פתיחת המסחר {price} ({percent})"
 
 #: src/ui/settings/about.rs
 msgid "Pre-release channel"
-msgstr "Pre-release channel"
+msgstr "ערוץ טרום־השקה"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Precision"
-msgstr "Precision"
+msgstr "דיוק"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Prediction"
-msgstr "Prediction"
+msgstr "תחזית"
 
 #: src/ui/chart/picker_kit/widgets.rs
 msgid "Prediction market provider"
-msgstr "Prediction market provider"
+msgstr "ספק שוק תחזיות"
 
 #: src/ui/chart/symbol_picker/search.rs
 #: src/ui/portfolio/asset_picker.rs
 msgid "Predictions"
-msgstr "Predictions"
+msgstr "תחזיות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Premiums earned"
-msgstr "Premiums earned"
+msgstr "פרמיות שהתקבלו"
 
 #: src/ui/tradingview/result.rs
 msgid "Preparing the preview…"
-msgstr "Preparing the preview…"
+msgstr "מכין את התצוגה המקדימה…"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Preset"
@@ -15835,60 +15835,60 @@ msgstr "הגדרות מוכנות"
 
 #: src/model/app_theme/color.rs
 msgid "Pressed controls"
-msgstr "Pressed controls"
+msgstr "פקדים לחוצים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Pretax income"
-msgstr "Pretax income"
+msgstr "הכנסה לפני מס"
 
 #: src/ui/chart/settings/appearance.rs
 #: src/ui/chart/settings/style_preview.rs
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/content.rs
 msgid "Preview"
-msgstr "Preview"
+msgstr "תצוגה מקדימה"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Preview Chart"
-msgstr "Preview Chart"
+msgstr "תצוגה מקדימה של הגרף"
 
 #: src/ui/setup/step_page.rs
 #: src/ui/setup/words.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "Preview first"
-msgstr "Preview first"
+msgstr "הצג תצוגה מקדימה תחילה"
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Preview it, then add it to any chart."
-msgstr "Preview it, then add it to any chart."
+msgstr "הצג אותו בתצוגה מקדימה ולאחר מכן הוסף אותו לכל גרף."
 
 #: src/ui/drawing/content/card.rs
 msgid "Preview not fetched"
-msgstr "Preview not fetched"
+msgstr "התצוגה המקדימה לא נטענה"
 
 #: src/ui/snapshot_studio/window/preview.rs
 msgid "Preview. Drag to move the picture; arrow keys move it, Home resets."
-msgstr "Preview. Drag to move the picture; arrow keys move it, Home resets."
+msgstr "תצוגה מקדימה. גרור כדי להזיז את התמונה; מקשי החצים מזיזים אותה ו־Home מאפס."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Preview: {message}"
-msgstr "Preview: {message}"
+msgstr "תצוגה מקדימה: {message}"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Previous Change"
-msgstr "Previous Change"
+msgstr "השינוי הקודם"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Previous change (↑ or K)"
-msgstr "Previous change (↑ or K)"
+msgstr "השינוי הקודם (↑ או K)"
 
 #: src/pine_studio/editor/find.rs
 msgid "Previous match"
-msgstr "Previous match"
+msgstr "התוצאה הקודמת"
 
 #: src/ui/mcp/activity.rs
 msgid "Previous page (Page Up)"
-msgstr "Previous page (Page Up)"
+msgstr "העמוד הקודם (Page Up)"
 
 #: src/trading/confirm.rs
 #: src/trading/edit/mod.rs
@@ -15908,61 +15908,61 @@ msgstr "מחיר"
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/transactions.rs
 msgid "Price ({currency})"
-msgstr "Price ({currency})"
+msgstr "מחיר ({currency})"
 
 #: src/ui/settings/window.rs
 msgid "Price Alert Delivery"
-msgstr "Price Alert Delivery"
+msgstr "שליחת התראות מחיר"
 
 #: src/model/mcp/mod.rs
 msgid "Price Alerts"
-msgstr "Price Alerts"
+msgstr "התראות מחיר"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Price axis"
-msgstr "Price axis"
+msgstr "ציר המחיר"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Price change"
-msgstr "Price change"
+msgstr "שינוי במחיר"
 
 #: src/ui/settings/tiingo.rs
 msgid "Price history"
-msgstr "Price history"
+msgstr "היסטוריית מחירים"
 
 #: src/model/chart/context/mod.rs
 msgid "Price is at the market"
-msgstr "Price is at the market"
+msgstr "המחיר נמצא במחיר השוק"
 
 #: src/model/drawings/tool.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Price label"
-msgstr "Price label"
+msgstr "תווית מחיר"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Price labels"
-msgstr "Price labels"
+msgstr "תוויות מחיר"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Price level"
-msgstr "Price level"
+msgstr "רמת מחיר"
 
 #: src/model/fib/gann.rs
 #: src/model/fib/mod.rs
 msgid "Price levels"
-msgstr "Price levels"
+msgstr "רמות מחיר"
 
 #: src/model/drawings/tool.rs
 msgid "Price note"
-msgstr "Price note"
+msgstr "הערת מחיר"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Price per bar"
-msgstr "Price per bar"
+msgstr "מחיר לכל נר"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Price per {ticker}"
-msgstr "Price per {ticker}"
+msgstr "מחיר ל־{ticker}"
 
 #: src/model/drawings/tool.rs
 #: src/ui/drawing/properties/style.rs
@@ -28289,7 +28289,7 @@ msgstr "Group"
 #: src/model/annotation/link_card.rs
 msgctxt "a post on X"
 msgid "Post"
-msgstr "Post"
+msgstr "פרסם"
 
 #: src/ui/mcp/activity.rs
 msgctxt "audit log row"
@@ -28804,7 +28804,7 @@ msgstr "סיום"
 #: src/ui/tradingview/mod.rs
 msgctxt "import step"
 msgid "Preview"
-msgstr "Preview"
+msgstr "תצוגה מקדימה"
 
 #: src/model/indicators/mod.rs
 msgctxt "indicator chip"
@@ -29136,7 +29136,7 @@ msgstr "SHORT"
 #: src/model/labels.rs
 msgctxt "post-market price tag"
 msgid "Post"
-msgstr "Post"
+msgstr "פרסם"
 
 #: src/model/labels.rs
 msgctxt "pre-market price tag"
