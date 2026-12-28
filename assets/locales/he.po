@@ -4610,7 +4610,7 @@ msgstr "Close Other Tabs"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Close Pine logs"
-msgstr "Close Pine logs"
+msgstr "סגור את יומן Pine"
 
 #: src/ui/replay/bar.rs
 #: src/ui/workspace/toolbar.rs
@@ -4620,96 +4620,96 @@ msgstr "סגירת השחזור"
 #: src/native_bridge.rs
 #: src/ui/window/tab_bar/menu.rs
 msgid "Close Tab"
-msgstr "Close Tab"
+msgstr "סגור לשונית"
 
 #: src/ui/window/tab_bar/menu.rs
 msgid "Close Tabs to the Right"
-msgstr "Close Tabs to the Right"
+msgstr "סגור את הלשוניות שמימין"
 
 #: src/ui/paper/header.rs
 msgid "Close all positions?"
-msgstr "Close all positions?"
+msgstr "לסגור את כל הפוזיציות?"
 
 #: src/ui/paper/tables.rs
 msgid "Close at market"
-msgstr "Close at market"
+msgstr "סגור במחיר השוק"
 
 #: src/ui/calendar/panel.rs
 msgid "Close economic calendar"
-msgstr "Close economic calendar"
+msgstr "סגור את לוח השנה הכלכלי"
 
 #: src/ui/paper/header.rs
 msgid "Close every open position at market"
-msgstr "Close every open position at market"
+msgstr "סגור במחיר השוק את כל הפוזיציות הפתוחות"
 
 #: src/ui/chart/settings/style.rs
 msgid "Close line"
-msgstr "Close line"
+msgstr "קו סגירה"
 
 #: src/ui/market_flow/mod.rs
 msgid "Close market flow"
-msgstr "Close market flow"
+msgstr "סגור את זרימת נתוני השוק"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Close object tree"
-msgstr "Close object tree"
+msgstr "סגור את עץ האובייקטים"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Close paper long position, {size}"
-msgstr "Close paper long position, {size}"
+msgstr "סגור פוזיציית לונג מדומה, {size}"
 
 #: src/model/mcp/mod.rs
 #: src/model/mcp/operation.rs
 msgid "Close paper positions"
-msgstr "Close paper positions"
+msgstr "סגור פוזיציות מסחר מדומות"
 
 #: src/model/mcp/mod.rs
 msgid "Close paper positions at the market, one or all of an account's."
-msgstr "Close paper positions at the market, one or all of an account's."
+msgstr "סגור במחיר השוק פוזיציית מסחר מדומה אחת או את כל הפוזיציות בחשבון."
 
 #: src/ui/paper/chart_trading.rs
 msgid "Close paper short position, {size}"
-msgstr "Close paper short position, {size}"
+msgstr "סגור פוזיציית שורט מדומה, {size}"
 
 #: src/model/chart/context/mod.rs
 msgid "Close position"
-msgstr "Close position"
+msgstr "סגור פוזיציה"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Close session statistics"
-msgstr "Close session statistics"
+msgstr "סגור את נתוני הסטטיסטיקה של הסשן"
 
 #: src/ui/chart/table_view.rs
 msgid "Close table view"
-msgstr "Close table view"
+msgstr "סגור את תצוגת הטבלה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Close the debugger panel"
-msgstr "Close the debugger panel"
+msgstr "סגור את חלונית ניפוי השגיאות"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Close the order sheet"
-msgstr "Close the order sheet"
+msgstr "סגור את חלונית ההוראה"
 
 #: src/ui/trade/panel_header.rs
 msgid "Close the trading panel"
-msgstr "Close the trading panel"
+msgstr "סגור את חלונית המסחר"
 
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Close to the color behind them: {names}."
-msgstr "Close to the color behind them: {names}."
+msgstr "צבע קרוב לצבע הרקע שמאחוריהם: {names}."
 
 #: src/ui/paper/header.rs
 msgid "Close {count} Position"
 msgid_plural "Close {count} Positions"
-msgstr[0] "Close {count} Position"
-msgstr[1] "Close {count} Positions"
-msgstr[2] "Close {count} Positions"
-msgstr[3] "Close {count} Positions"
+msgstr[0] "סגור פוזיציה אחת ({count})"
+msgstr[1] "סגור שתי פוזיציות ({count})"
+msgstr[2] "סגור {count} פוזיציות"
+msgstr[3] "סגור {count} פוזיציות"
 
 #: src/ui/window/tab_bar/mod.rs
 msgid "Close {title}"
-msgstr "Close {title}"
+msgstr "סגור את {title}"
 
 #: src/ui/paper/tables.rs
 msgid "Closed"
@@ -4717,76 +4717,76 @@ msgstr "נסגר"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "Closed P&L: {amount}"
-msgstr "Closed P&L: {amount}"
+msgstr "רווח והפסד ממומשים: {amount}"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Closed trades"
-msgstr "Closed trades"
+msgstr "עסקאות סגורות"
 
 #: src/ui/paper/panel/mod.rs
 msgid "Closed {done} of {total} positions. {error}"
-msgstr "Closed {done} of {total} positions. {error}"
+msgstr "נסגרו {done} מתוך {total} הפוזיציות. {error}"
 
 #: src/ui/paper/panel/mod.rs
 msgid "Closed {done} of {total} positions. {error} (and {count} more)"
 msgid_plural "Closed {done} of {total} positions. {error} (and {count} more)"
-msgstr[0] "Closed {done} of {total} positions. {error} (and {count} more)"
-msgstr[1] "Closed {done} of {total} positions. {error} (and {count} more)"
-msgstr[2] "Closed {done} of {total} positions. {error} (and {count} more)"
-msgstr[3] "Closed {done} of {total} positions. {error} (and {count} more)"
+msgstr[0] "נסגרו {done} מתוך {total} הפוזיציות. {error} (ופוזיציה אחת נוספת)"
+msgstr[1] "נסגרו {done} מתוך {total} הפוזיציות. {error} (ועוד שתי פוזיציות)"
+msgstr[2] "נסגרו {done} מתוך {total} הפוזיציות. {error} (ועוד {count} פוזיציות)"
+msgstr[3] "נסגרו {done} מתוך {total} הפוזיציות. {error} (ועוד {count} פוזיציות)"
 
 #: src/ui/paper/tables.rs
 msgid "Closes the long and opens an equal short at market."
-msgstr "Closes the long and opens an equal short at market."
+msgstr "סוגר את פוזיציית הלונג ופותח פוזיציית שורט באותו גודל במחיר השוק."
 
 #: src/ui/paper/tables.rs
 msgid "Closes the short and opens an equal long at market."
-msgstr "Closes the short and opens an equal long at market."
+msgstr "סוגר את פוזיציית השורט ופותח פוזיציית לונג באותו גודל במחיר השוק."
 
 #: src/model/drawings/style.rs
 msgid "Clover"
-msgstr "Clover"
+msgstr "תלתן"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Code block: lines {first}–{last}"
-msgstr "Code block: lines {first}–{last}"
+msgstr "בלוק קוד: שורות {first}–{last}"
 
 #: src/trading/paper/backend.rs
 msgid "CoinMarketCap charts have no tradable price, so paper trading skips them."
-msgstr "CoinMarketCap charts have no tradable price, so paper trading skips them."
+msgstr "בגרפים של CoinMarketCap אין מחיר שניתן לסחור לפיו, ולכן המסחר המדומה מדלג עליהם."
 
 #: src/model/labels.rs
 msgid "CoinMarketCap website data (unofficial)"
-msgstr "CoinMarketCap website data (unofficial)"
+msgstr "נתונים מאתר CoinMarketCap (לא רשמיים)"
 
 #: src/ui/settings/api_keys.rs
 msgid "CoinMarketCap works without an API key. Adding one gives DegenView higher API rate limits."
-msgstr "CoinMarketCap works without an API key. Adding one gives DegenView higher API rate limits."
+msgstr "CoinMarketCap פועל גם ללא מפתח API. הוספת מפתח תעניק ל־DegenView מכסת בקשות API גבוהה יותר."
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Collapse Section"
-msgstr "Collapse Section"
+msgstr "כווץ מקטע"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "Collapse all"
-msgstr "Collapse all"
+msgstr "כווץ הכול"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Collapse group"
-msgstr "Collapse group"
+msgstr "כווץ קבוצה"
 
 #: src/ui/chart/buttons.rs
 msgid "Collapse pane"
-msgstr "Collapse pane"
+msgstr "כווץ חלונית"
 
 #: src/ui/watchlist/rows.rs
 msgid "Collapse section"
-msgstr "Collapse section"
+msgstr "כווץ מקטע"
 
 #: src/model/session_stats/mod.rs
 msgid "Colombian exchange days"
-msgstr "Colombian exchange days"
+msgstr "ימי מסחר בבורסה הקולומביאנית"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Color"
@@ -4795,15 +4795,15 @@ msgstr "צבע"
 #: src/ui/chart/settings/indicators.rs
 #: src/ui/chart/settings/style.rs
 msgid "Color based on previous close"
-msgstr "Color based on previous close"
+msgstr "צבע לפי שער הנעילה הקודם"
 
 #: src/model/editor_theme/roles.rs
 msgid "Color literals"
-msgstr "Color literals"
+msgstr "ערכי צבע מפורשים"
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Color {hex}"
-msgstr "Color {hex}"
+msgstr "צבע {hex}"
 
 #: src/ui/chart/settings/appearance.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -4813,15 +4813,15 @@ msgstr "צבעים"
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Colors a bar's volume by its close against the previous close, not against its own open."
-msgstr "Colors a bar's volume by its close against the previous close, not against its own open."
+msgstr "צובע את נפח המסחר של הנר לפי מחיר הסגירה שלו ביחס לסגירה הקודמת, ולא ביחס למחיר הפתיחה שלו."
 
 #: src/model/editor_theme/roles.rs
 msgid "Colors written as #RRGGBB."
-msgstr "Colors written as #RRGGBB."
+msgstr "צבעים נכתבים בפורמט ‎#RRGGBB."
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Colors you pick appear here"
-msgstr "Colors you pick appear here"
+msgstr "הצבעים שתבחר יופיעו כאן"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Colour"
@@ -4829,81 +4829,81 @@ msgstr "צבע"
 
 #: src/ui/chart/settings/style.rs
 msgid "Colour by the close against the previous close instead of the open."
-msgstr "Colour by the close against the previous close instead of the open."
+msgstr "קבע את הצבע לפי מחיר הסגירה ביחס לסגירה הקודמת, במקום ביחס למחיר הפתיחה."
 
 #: src/ui/chart/settings/style.rs
 msgid "Colour by the value against the previous bar's instead of the open and close."
-msgstr "Colour by the value against the previous bar's instead of the open and close."
+msgstr "קבע את הצבע לפי הערך ביחס לערך של הנר הקודם, במקום לפי מחירי הפתיחה והסגירה."
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Colour {hex}"
-msgstr "Colour {hex}"
+msgstr "צבע {hex}"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Column naming the series"
-msgstr "Column naming the series"
+msgstr "עמודה המציינת את שם הסדרה"
 
 #: src/model/labels.rs
 msgid "Columns"
-msgstr "Columns"
+msgstr "עמודות"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Columns to import. The first is what a chart shows."
-msgstr "Columns to import. The first is what a chart shows."
+msgstr "העמודות לייבוא. הראשונה היא העמודה שתוצג בגרף."
 
 #: src/model/drawings/style.rs
 msgid "Comet"
-msgstr "Comet"
+msgstr "כוכב שביט"
 
 #: src/model/drawings/tool.rs
 msgid "Comment"
-msgstr "Comment"
+msgstr "הערה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Comments"
-msgstr "Comments"
+msgstr "הערות"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Commission"
-msgstr "Commission"
+msgstr "עמלה"
 
 #: src/trading/broker/backend.rs
 msgid "Committed to open orders"
-msgstr "Committed to open orders"
+msgstr "מוקצה להוראות פתוחות"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Commodity Channel Index: distance from the average price."
-msgstr "Commodity Channel Index: distance from the average price."
+msgstr "Commodity Channel Index ‏(CCI): המרחק של המחיר מהמחיר הממוצע."
 
 #: src/pine_studio/library/empty_library.rs
 #: src/pine_studio/library/picker.rs
 msgid "Community scripts"
-msgstr "Community scripts"
+msgstr "סקריפטים של הקהילה"
 
 #: src/model/editor_theme/typography.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Compact"
-msgstr "Compact"
+msgstr "קומפקטי"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Compact stats"
-msgstr "Compact stats"
+msgstr "סטטיסטיקה תמציתית"
 
 #: src/model/watchlist/mod.rs
 msgid "Company Name"
-msgstr "Company Name"
+msgstr "שם החברה"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Company filings come from the SEC, which asks for your email address first."
-msgstr "Company filings come from the SEC, which asks for your email address first."
+msgstr "מסמכי החברות מתקבלים מה־SEC, שמבקש תחילה את כתובת הדוא״ל שלך."
 
 #: src/ui/setup/words.rs
 msgid "Company filings in the Financials window"
-msgstr "Company filings in the Financials window"
+msgstr "מסמכי חברה בחלון הדוחות הכספיים"
 
 #: src/ui/setup/words.rs
 msgid "Company search by name, dividends and splits"
-msgstr "Company search by name, dividends and splits"
+msgstr "חיפוש חברות לפי שם, דיבידנדים ופיצולי מניות"
 
 #: src/ui/chart/settings/compare.rs
 #: src/ui/chart/settings/mod.rs
@@ -4915,68 +4915,68 @@ msgstr "השוואה"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Compare Changes"
-msgstr "Compare Changes"
+msgstr "השווה שינויים"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Compare markets"
-msgstr "Compare markets"
+msgstr "השווה בין שווקים"
 
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Compare on this chart"
-msgstr "Compare on this chart"
+msgstr "השווה בגרף הזה"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Compare or add symbol"
-msgstr "Compare or add symbol"
+msgstr "השווה או הוסף סמל"
 
 #: src/ui/doji/transcript.rs
 msgid "Compare the trend on all my open charts"
-msgstr "Compare the trend on all my open charts"
+msgstr "השווה את המגמה בכל הגרפים הפתוחים שלי"
 
 #: src/ui/chart/symbol_picker/footer.rs
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Compare with {market}"
-msgstr "Compare with {market}"
+msgstr "השווה מול {market}"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Compared symbol"
-msgstr "Compared symbol"
+msgstr "סמל להשוואה"
 
 #: src/model/chart/object_tree/mod.rs
 msgid "Compared symbols"
-msgstr "Compared symbols"
+msgstr "סמלים להשוואה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Compares the close with the high-low range of the last N bars, smoothed into %K and %D. Above the upper level is overbought and below the lower level is oversold."
-msgstr "Compares the close with the high-low range of the last N bars, smoothed into %K and %D. Above the upper level is overbought and below the lower level is oversold."
+msgstr "משווה את מחיר הסגירה לטווח שבין השיא לשפל ב־N הנרות האחרונים, ומחליק את התוצאה לקווי %K ו־%D. מעל הרמה העליונה השוק נחשב לקניית יתר, ומתחת לרמה התחתונה למכירת יתר."
 
 #: src/pine_studio/preview/state.rs
 msgid "Compile failed"
-msgstr "Compile failed"
+msgstr "הקומפילציה נכשלה"
 
 #: src/pine_studio/preview/state.rs
 msgid "Compile failed — last valid output remains active"
-msgstr "Compile failed — last valid output remains active"
+msgstr "הקומפילציה נכשלה — הפלט התקין האחרון נשאר פעיל"
 
 #: src/model/mcp/mod.rs
 msgid "Compile scripts and read diagnostics"
-msgstr "Compile scripts and read diagnostics"
+msgstr "קמפל סקריפטים וקרא את פרטי האבחון"
 
 #: src/model/mcp/mod.rs
 msgid "Compile scripts and read errors and warnings."
-msgstr "Compile scripts and read errors and warnings."
+msgstr "קמפל סקריפטים וקרא את הודעות השגיאה והאזהרות."
 
 #: src/pine_studio/editor/status.rs
 msgid "Compile status of the code in the editor"
-msgstr "Compile status of the code in the editor"
+msgstr "מצב הקומפילציה של הקוד בעורך"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Compiled in"
-msgstr "Compiled in"
+msgstr "זמן קומפילציה"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Compiled · {summary}"
-msgstr "Compiled · {summary}"
+msgstr "הקומפילציה הושלמה · {summary}"
 
 #: src/pine_studio/ai/panel.rs
 #: src/pine_studio/ai/review_view.rs
@@ -4987,22 +4987,22 @@ msgstr "קומפילציות"
 #: src/pine_studio/ai/review_view.rs
 msgid "Compiles · {count} warning"
 msgid_plural "Compiles · {count} warnings"
-msgstr[0] "Compiles · {count} warning"
-msgstr[1] "Compiles · {count} warnings"
-msgstr[2] "Compiles · {count} warnings"
-msgstr[3] "Compiles · {count} warnings"
+msgstr[0] "הקומפילציה הושלמה · אזהרה אחת ({count})"
+msgstr[1] "הקומפילציה הושלמה · שתי אזהרות ({count})"
+msgstr[2] "הקומפילציה הושלמה · {count} אזהרות"
+msgstr[3] "הקומפילציה הושלמה · {count} אזהרות"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Compiling the draft"
-msgstr "Compiling the draft"
+msgstr "מקומפל את הטיוטה"
 
 #: src/ui/settings/ibkr.rs
 msgid "Computer"
-msgstr "Computer"
+msgstr "מחשב"
 
 #: src/model/indicators/catalog.rs
 msgid "Computes a Supertrend with an ATR length of 10 and a multiplier of 3 and marks each bar where its direction flips, up or down."
-msgstr "Computes a Supertrend with an ATR length of 10 and a multiplier of 3 and marks each bar where its direction flips, up or down."
+msgstr "מחשב Supertrend עם אורך ATR של 10 ומכפיל של 3, ומסמן כל נר שבו כיוון המגמה מתהפך — כלפי מעלה או מטה."
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/ui/alert/pine_editor.rs
@@ -5012,28 +5012,28 @@ msgstr "תנאי"
 
 #: src/ui/workspace/snapshot_menu.rs
 msgid "Configure Snapshots…"
-msgstr "Configure Snapshots…"
+msgstr "הגדר תמונות מצב…"
 
 #: src/pine_studio/menu_bar/themes.rs
 msgid "Configure Themes…"
-msgstr "Configure Themes…"
+msgstr "הגדר ערכות נושא…"
 
 #: src/ui/settings/network/tests.rs
 #: src/ui/settings/window.rs
 msgid "Configure the proxy and DNS resolver DegenView uses for network connections."
-msgstr "Configure the proxy and DNS resolver DegenView uses for network connections."
+msgstr "הגדר את שרת ה־Proxy ואת פותר ה־DNS שבהם DegenView משתמשת לצורך חיבורי רשת."
 
 #: src/ui/pine/setup/dialog.rs
 msgid "Confirm Inputs"
-msgstr "Confirm Inputs"
+msgstr "אשר קלטים"
 
 #: src/workspace/drawing/mod.rs
 msgid "Confirm to remove locked drawings"
-msgstr "Confirm to remove locked drawings"
+msgstr "אשר כדי להסיר ציורים נעולים"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Confirmed"
-msgstr "Confirmed"
+msgstr "אושר"
 
 #: src/ui/settings/brokers.rs
 #: src/ui/trade/connect_list.rs
@@ -5042,75 +5042,75 @@ msgstr "התחברות"
 
 #: src/service/provider_message.rs
 msgid "Connect Alpaca in Settings to see stock quotes"
-msgstr "Connect Alpaca in Settings to see stock quotes"
+msgstr "חבר את Alpaca דרך ההגדרות כדי לראות ציטוטי מחירים של מניות."
 
 #: src/service/provider_message.rs
 msgid "Connect Alpaca in Settings to use stock charts."
-msgstr "Connect Alpaca in Settings to use stock charts."
+msgstr "חבר את Alpaca דרך ההגדרות כדי להשתמש בגרפים של מניות."
 
 #: src/ui/settings/market_data.rs
 msgid "Connect Alpaca to chart US stocks and ETFs in DegenView."
-msgstr "Connect Alpaca to chart US stocks and ETFs in DegenView."
+msgstr "חבר את Alpaca כדי להציג ב־DegenView גרפים של מניות וקרנות סל אמריקאיות."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Connect MetaTrader 5"
-msgstr "Connect MetaTrader 5"
+msgstr "חבר את MetaTrader 5"
 
 #: src/ui/settings/market_data.rs
 msgid "Connect Oanda to chart forex, metals and index CFDs in DegenView."
-msgstr "Connect Oanda to chart forex, metals and index CFDs in DegenView."
+msgstr "חבר את Oanda כדי להציג ב־DegenView גרפים של צמדי מטבעות, מתכות וחוזי הפרשים על מדדים."
 
 #: src/ui/settings/market_data.rs
 msgid "Connect Tiingo's free plan to chart forex pairs, metals and index CFDs, with their history kept on this computer."
-msgstr "Connect Tiingo's free plan to chart forex pairs, metals and index CFDs, with their history kept on this computer."
+msgstr "חבר את התוכנית החינמית של Tiingo כדי להציג גרפים של צמדי מטבעות, מתכות וחוזי הפרשים על מדדים, תוך שמירת ההיסטוריה במחשב הזה."
 
 #: src/ui/settings/market_data.rs
 msgid "Connect a Bitpanda Fusion API key to search and chart the crypto markets Bitpanda trades."
-msgstr "Connect a Bitpanda Fusion API key to search and chart the crypto markets Bitpanda trades."
+msgstr "חבר מפתח API של Bitpanda Fusion כדי לחפש ולהציג גרפים של שווקי הקריפטו שבהם Bitpanda סוחרת."
 
 #: src/ui/settings/market_data.rs
 msgid "Connect a Twelve Data API key to search and chart US stocks and ETFs, forex pairs, metals and coins. The free plan is enough."
-msgstr "Connect a Twelve Data API key to search and chart US stocks and ETFs, forex pairs, metals and coins. The free plan is enough."
+msgstr "חבר מפתח API של Twelve Data כדי לחפש ולהציג גרפים של מניות וקרנות סל אמריקאיות, צמדי מטבעות, מתכות ומטבעות דיגיטליים. התוכנית החינמית מספיקה."
 
 #: src/ui/settings/window.rs
 msgid "Connect a broker to trade for real from your charts. Paper trading is separate."
-msgstr "Connect a broker to trade for real from your charts. Paper trading is separate."
+msgstr "חבר ברוקר כדי לבצע מסחר אמיתי מתוך הגרפים שלך. המסחר המדומה נפרד מכך."
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Connect it in Settings to see your account here."
-msgstr "Connect it in Settings to see your account here."
+msgstr "חבר אותו דרך ההגדרות כדי לראות כאן את החשבון שלך."
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Connect it in Settings to trade here."
-msgstr "Connect it in Settings to trade here."
+msgstr "חבר אותו דרך ההגדרות כדי לסחור מכאן."
 
 #: src/ui/settings/window.rs
 msgid "Connect the services DegenView reads market data and company filings from."
-msgstr "Connect the services DegenView reads market data and company filings from."
+msgstr "חבר את השירותים שמהם DegenView מקבלת נתוני שוק ומסמכי חברות."
 
 #: src/ui/broker/panel.rs
 msgid "Connect this broker in Settings ▸ Brokers to see your account here."
-msgstr "Connect this broker in Settings ▸ Brokers to see your account here."
+msgstr "חבר את הברוקר הזה דרך הגדרות ▸ ברוקרים כדי לראות כאן את החשבון שלך."
 
 #: src/ui/broker/panel.rs
 msgid "Connect this broker in Settings ▸ Brokers to trade here."
-msgstr "Connect this broker in Settings ▸ Brokers to trade here."
+msgstr "חבר את הברוקר הזה דרך הגדרות ▸ ברוקרים כדי לסחור מכאן."
 
 #: src/ui/settings/sync.rs
 msgid "Connect to the internet to delete."
-msgstr "Connect to the internet to delete."
+msgstr "התחבר לאינטרנט כדי למחוק."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Connect with Alpaca"
-msgstr "Connect with Alpaca"
+msgstr "התחבר באמצעות Alpaca"
 
 #: src/ui/fundamentals/message.rs
 msgid "Connect {provider} in Settings to load corporate events."
-msgstr "Connect {provider} in Settings to load corporate events."
+msgstr "חבר את {provider} דרך ההגדרות כדי לטעון אירועים תאגידיים."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "Connect {venue} in Settings to price {assets}."
-msgstr "Connect {venue} in Settings to price {assets}."
+msgstr "חבר את {venue} דרך ההגדרות כדי לקבל מחירים עבור {assets}."
 
 #: src/ui/settings/brokers.rs
 #: src/ui/settings/data_sources/words.rs
@@ -5120,62 +5120,62 @@ msgstr "מחובר"
 
 #: src/ui/settings/ibkr.rs
 msgid "Connected to Trader Workstation or IB Gateway."
-msgstr "Connected to Trader Workstation or IB Gateway."
+msgstr "מחובר ל־Trader Workstation או ל־IB Gateway."
 
 #: src/ui/settings/brokers.rs
 msgid "Connected, but the key could not be saved, so it will be forgotten when you quit. A key saved earlier may still be stored and connect again at the next start: {error}"
-msgstr "Connected, but the key could not be saved, so it will be forgotten when you quit. A key saved earlier may still be stored and connect again at the next start: {error}"
+msgstr "החיבור הצליח, אך לא ניתן לשמור את המפתח ולכן הוא יישכח עם סגירת התוכנה. ייתכן שמפתח שנשמר בעבר עדיין קיים ויאפשר חיבור מחדש בהפעלה הבאה: {error}"
 
 #: src/ui/settings/metatrader.rs
 msgid "Connected, but the terminal is not signed in to its broker"
-msgstr "Connected, but the terminal is not signed in to its broker"
+msgstr "החיבור הצליח, אך המסוף אינו מחובר לחשבון הברוקר שלו."
 
 #: src/ui/settings/brokers.rs
 msgid "Connected. Nothing is saved: connect again after restarting DegenView."
-msgstr "Connected. Nothing is saved: connect again after restarting DegenView."
+msgstr "החיבור הצליח, אך דבר לא נשמר. יש להתחבר מחדש לאחר הפעלה מחדש של DegenView."
 
 #: src/ui/settings/metatrader.rs
 msgid "Connected: {count} symbol"
 msgid_plural "Connected: {count} symbols"
-msgstr[0] "Connected: {count} symbol"
-msgstr[1] "Connected: {count} symbols"
-msgstr[2] "Connected: {count} symbols"
-msgstr[3] "Connected: {count} symbols"
+msgstr[0] "חובר סמל אחד ({count})"
+msgstr[1] "חוברו שני סמלים ({count})"
+msgstr[2] "חוברו {count} סמלים"
+msgstr[3] "חוברו {count} סמלים"
 
 #: src/ui/settings/data_sources/words.rs
 #: src/ui/settings/metatrader.rs
 msgid "Connecting"
-msgstr "Connecting"
+msgstr "מתחבר"
 
 #: src/ui/settings/network/mod.rs
 msgid "Connecting directly"
-msgstr "Connecting directly"
+msgstr "מתחבר ישירות"
 
 #: src/ui/market_flow/book/mod.rs
 msgid "Connecting to {exchange}"
-msgstr "Connecting to {exchange}"
+msgstr "מתחבר אל {exchange}"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Connecting to {name}…"
-msgstr "Connecting to {name}…"
+msgstr "מתחבר אל {name}…"
 
 #: src/ui/settings/brokers.rs
 msgid "Connecting with the saved key…"
-msgstr "Connecting with the saved key…"
+msgstr "מתחבר באמצעות המפתח השמור…"
 
 #: src/ui/broker/panel.rs
 #: src/ui/settings/brokers.rs
 #: src/ui/trade/venue_pill.rs
 msgid "Connecting…"
-msgstr "Connecting…"
+msgstr "מתחבר…"
 
 #: src/ui/settings/api_keys.rs
 msgid "Connection successful."
-msgstr "Connection successful."
+msgstr "החיבור הצליח."
 
 #: src/ui/settings/network/mod.rs
 msgid "Connects directly, whatever the system or the environment says."
-msgstr "Connects directly, whatever the system or the environment says."
+msgstr "מתחבר ישירות, ללא תלות בהגדרות המערכת או משתני הסביבה."
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Console"
@@ -5183,7 +5183,7 @@ msgstr "מסוף"
 
 #: src/model/drawings/tool.rs
 msgid "Content"
-msgstr "Content"
+msgstr "תוכן"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 #: src/ui/portfolio/tab/mod.rs
@@ -5194,60 +5194,60 @@ msgstr "המשך"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Continue to Alpaca"
-msgstr "Continue to Alpaca"
+msgstr "המשך אל Alpaca"
 
 #: src/ui/portfolio/cmc_import.rs
 #: src/ui/tradingview/choose/mod.rs
 msgid "Continue to Preview"
-msgstr "Continue to Preview"
+msgstr "המשך לתצוגה מקדימה"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Continue to the left edge of the chart."
-msgstr "Continue to the left edge of the chart."
+msgstr "המשך עד לקצה השמאלי של הגרף."
 
 #: src/ui/drawing/properties/style.rs
 msgid "Continue to the right edge of the chart."
-msgstr "Continue to the right edge of the chart."
+msgstr "המשך עד לקצה הימני של הגרף."
 
 #: src/model/mcp/mod.rs
 msgid "Control chart replay"
-msgstr "Control chart replay"
+msgstr "שלוט בהפעלה החוזרת של הגרף"
 
 #: src/model/editor_theme/roles.rs
 msgid "Control flow"
-msgstr "Control flow"
+msgstr "זרימת בקרה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Control point"
-msgstr "Control point"
+msgstr "נקודת בקרה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Control point 1"
-msgstr "Control point 1"
+msgstr "נקודת בקרה 1"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Control point 2"
-msgstr "Control point 2"
+msgstr "נקודת בקרה 2"
 
 #: src/model/mcp/operation.rs
 msgid "Control the replay"
-msgstr "Control the replay"
+msgstr "שלוט בהפעלה החוזרת"
 
 #: src/model/app_theme/color.rs
 msgid "Controls"
-msgstr "Controls"
+msgstr "פקדים"
 
 #: src/model/app_theme/color.rs
 msgid "Controls under the pointer"
-msgstr "Controls under the pointer"
+msgstr "פקדים שמתחת לסמן העכבר"
 
 #: src/ui/settings/ai.rs
 msgid "Conversations"
-msgstr "Conversations"
+msgstr "שיחות"
 
 #: src/ui/drawing/properties/mod.rs
 msgid "Coordinates"
-msgstr "Coordinates"
+msgstr "קואורדינטות"
 
 #: src/pine_studio/ai/panel.rs
 #: src/pine_studio/drawer/mod.rs
@@ -5261,27 +5261,27 @@ msgstr "הועתק"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Copied from"
-msgstr "Copied from"
+msgstr "הועתק מתוך"
 
 #: src/workspace/drawing/content.rs
 msgid "Copied the image."
-msgstr "Copied the image."
+msgstr "התמונה הועתקה."
 
 #: src/workspace/drawing/links.rs
 msgid "Copied the link."
-msgstr "Copied the link."
+msgstr "הקישור הועתק."
 
 #: src/workspace/chart/context/mod.rs
 msgid "Copied {count} drawing."
 msgid_plural "Copied {count} drawings."
-msgstr[0] "Copied {count} drawing."
-msgstr[1] "Copied {count} drawings."
-msgstr[2] "Copied {count} drawings."
-msgstr[3] "Copied {count} drawings."
+msgstr[0] "הועתק ציור אחד ({count})"
+msgstr[1] "הועתקו שני ציורים ({count})"
+msgstr[2] "הועתקו {count} ציורים"
+msgstr[3] "הועתקו {count} ציורים"
 
 #: src/workspace/chart/context/mod.rs
 msgid "Copied {text}"
-msgstr "Copied {text}"
+msgstr "הועתק: {text}"
 
 #: src/native_bridge.rs
 #: src/pine_studio/editor/navigation.rs
@@ -5297,35 +5297,35 @@ msgstr "העתקה"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Copy Connection Details"
-msgstr "Copy Connection Details"
+msgstr "העתק פרטי חיבור"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Copy Credential"
-msgstr "Copy Credential"
+msgstr "העתק פרטי גישה"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Copy Current"
-msgstr "Copy Current"
+msgstr "העתק את הנוכחי"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Copy Current Lines"
-msgstr "Copy Current Lines"
+msgstr "העתק את השורות הנוכחיות"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Copy Expression"
-msgstr "Copy Expression"
+msgstr "העתק ביטוי"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Copy Fingerprint"
-msgstr "Copy Fingerprint"
+msgstr "העתק טביעת אצבע"
 
 #: src/pine_studio/debug/panel/tree.rs
 msgid "Copy Name"
-msgstr "Copy Name"
+msgstr "העתק שם"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Copy Original"
-msgstr "Copy Original"
+msgstr "העתק מקור"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Copy Original Lines"
@@ -29263,7 +29263,7 @@ msgstr "Auto apply"
 #: src/ui/pine/settings_popover.rs
 msgctxt "script inputs"
 msgid "Compact"
-msgstr "Compact"
+msgstr "קומפקטי"
 
 #: src/pine_studio/ai/review_view.rs
 msgctxt "select changes"
@@ -29416,7 +29416,7 @@ msgstr "Ext"
 #: src/ui/watchlist/sidebar/menus.rs
 msgctxt "watchlist columns"
 msgid "Columns"
-msgstr "Columns"
+msgstr "עמודות"
 
 #: src/model/watchlist/quote.rs
 msgctxt "watchlist status"
