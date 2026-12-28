@@ -4865,7 +4865,7 @@ msgstr "הערות"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Commission"
-msgstr "עמלה"
+msgstr "עמלת מסחר"
 
 #: src/trading/broker/backend.rs
 msgid "Committed to open orders"
@@ -24610,7 +24610,7 @@ msgstr "אחוז הצלחה"
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Win rate"
-msgstr "אחוז הצלחה"
+msgstr "שיעור הצלחה"
 
 #: src/platform.rs
 msgid "Windows Notifications"
