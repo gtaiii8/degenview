@@ -8774,7 +8774,7 @@ msgstr "מסמכים בלבד"
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Filings"
-msgstr "מסמכים שהוגשו"
+msgstr "דיווחים"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Fill"
@@ -13076,7 +13076,7 @@ msgstr "חדשים יותר"
 
 #: src/ui/chart/table_view.rs
 msgid "Newest first"
-msgstr "החדשים ביותר תחילה"
+msgstr "החדשות ביותר תחילה"
 
 #: src/ui/chart/table_view.rs
 msgid "Newest first: click for oldest first"
@@ -14262,7 +14262,7 @@ msgstr "גרסאות ישנות יותר אינן מוצגות כאן."
 
 #: src/ui/chart/table_view.rs
 msgid "Oldest first"
-msgstr "הישנים ביותר תחילה"
+msgstr "הישנות ביותר תחילה"
 
 #: src/ui/chart/table_view.rs
 msgid "Oldest first: click for newest first"
@@ -15615,7 +15615,7 @@ msgstr "קו מרובה מקטעים"
 #: src/ui/chart/symbol_picker/mod.rs
 #: src/ui/indicator_picker/sections.rs
 msgid "Popular"
-msgstr "פופולריים"
+msgstr "פופולרי"
 
 #: src/ui/portfolio/asset_picker.rs
 msgid "Popular US stocks and ETFs · free IEX feed"
@@ -16358,7 +16358,7 @@ msgstr "Ratio"
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/levels.rs
 msgid "Ratios"
-msgstr "Ratios"
+msgstr "יחסים פיננסיים"
 
 #: src/model/drawings/tool.rs
 msgid "Ray"
@@ -18935,7 +18935,7 @@ msgstr "הון בעלי המניות"
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Shares outstanding"
-msgstr "מספר המניות שבמחזור"
+msgstr "מניות מונפקות"
 
 #: src/ui/settings/snapshots.rs
 msgid "Sharing is off"
