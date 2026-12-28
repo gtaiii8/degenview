@@ -247,6 +247,7 @@ const FORWARDED_ENV: &[&str] = &[
     "PROCESSOR_ARCHITECTURE",
     "NUMBER_OF_PROCESSORS",
     // Non-secret switches of ours.
+    "DEGENVIEW_DATA_DIR",
     "DEGENVIEW_CACHE_DIR",
     "DEGENVIEW_NO_KEYCHAIN",
     "DEGENVIEW_NO_NOTIFICATIONS",
@@ -619,10 +620,11 @@ mod tests {
                 "AppData",
                 "LOCALAPPDATA",
                 "SystemRoot",
+                "DEGENVIEW_DATA_DIR",
                 "DEGENVIEW_CACHE_DIR",
             ]
         } else {
-            vec!["LOCALAPPDATA", "SystemRoot", "DEGENVIEW_CACHE_DIR"]
+            vec!["LOCALAPPDATA", "SystemRoot", "DEGENVIEW_DATA_DIR", "DEGENVIEW_CACHE_DIR"]
         };
         assert_eq!(names, expected);
     }
