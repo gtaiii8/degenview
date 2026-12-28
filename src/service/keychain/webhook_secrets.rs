@@ -17,7 +17,7 @@ use crate::service::webhook::delivery::{
     InMemoryWebhookSecretStore, SecretStoreError, WebhookSecretStore,
 };
 
-const SERVICE: &str = "es.nico.degenview.webhook";
+const SERVICE: &str = "es.nico.degenview.hebrew.webhook";
 
 /// Which Keychain items a call addresses: a service name, and whether the item lives in the
 /// shared access group (when this process is entitled to it) or in the process's own default.
