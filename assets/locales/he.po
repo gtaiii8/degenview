@@ -14983,7 +14983,7 @@ msgstr "Panning one chart moves the others to the same point in time."
 
 #: src/model/mcp/mod.rs
 msgid "Paper Trading"
-msgstr "Paper Trading"
+msgstr "מסחר מדומה"
 
 #: src/model/paper/mod.rs
 msgid "Paper account not found."
@@ -15005,7 +15005,7 @@ msgstr "Paper orders are not available during replay."
 #: src/ui/settings/brokers.rs
 #: src/ui/settings/window.rs
 msgid "Paper trading"
-msgstr "Paper trading"
+msgstr "מסחר מדומה"
 
 #: src/trading/paper/backend.rs
 msgid "Paper trading has no price for this chart."
@@ -15018,7 +15018,7 @@ msgstr "Paper trading is not available for this chart."
 #: src/ui/paper/panel/mod.rs
 #: src/ui/paper/panel_gallery.rs
 msgid "Paper trading settings"
-msgstr "Paper trading settings"
+msgstr "הגדרות מסחר מדומה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Parabolic SAR"
@@ -15038,7 +15038,7 @@ msgstr "Parameters of the script's own functions, and name= labels in calls to t
 
 #: src/model/paper/format.rs
 msgid "Partial fill"
-msgstr "Partial fill"
+msgstr "ביצוע חלקי"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Partial profile"
@@ -15066,13 +15066,13 @@ msgstr "Partial: the script ran out of time during bar {bars}."
 
 #: src/ui/settings/broker_words.rs
 msgid "Passphrase"
-msgstr "Passphrase"
+msgstr "משפט סיסמה"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 #: src/ui/settings/network/mod.rs
 msgid "Password"
-msgstr "Password"
+msgstr "סיסמה"
 
 #: src/ui/portfolio/cards/value.rs
 msgid "Past month"
@@ -15084,7 +15084,7 @@ msgstr "Past month"
 #: src/pine_studio/menu_bar/edit.rs
 #: src/ui/kit/text_edit/menu.rs
 msgid "Paste"
-msgstr "הדבקה"
+msgstr "הדבק"
 
 #: src/model/annotation/link_card.rs
 msgid "Paste a link."
@@ -15100,7 +15100,7 @@ msgstr "Paste both into the fields below. Orders placed here use simulated money
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Paste from clipboard"
-msgstr "Paste from clipboard"
+msgstr "הדבק מלוח ההעתקה"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Paste it below and turn ImgBB on."
@@ -15158,7 +15158,7 @@ msgstr "תבנית"
 #: src/ui/alert/script_list.rs
 #: src/ui/replay/bar.rs
 msgid "Pause"
-msgstr "השהיה"
+msgstr "השהה"
 
 #: src/ui/replay/bar.rs
 msgid "Pause (Shift–Down Arrow)"
@@ -15789,7 +15789,7 @@ msgstr "התאמן בכסף מדומה."
 
 #: src/model/labels.rs
 msgid "Pre-market"
-msgstr "לפני פתיחת המסחר"
+msgstr "טרום־מסחר"
 
 #: src/ui/watchlist/rows.rs
 msgid "Pre-market {price} ({percent})"
@@ -15967,7 +15967,7 @@ msgstr "מחיר ל־{ticker}"
 #: src/model/drawings/tool.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Price range"
-msgstr "Price range"
+msgstr "טווח מחירים"
 
 #: src/ui/chart/scale_menu.rs
 msgid "Price scale: Logarithmic, shown linear while a price is at or below zero"
@@ -16040,7 +16040,7 @@ msgstr "Prices stream in for every asset you hold."
 
 #: src/model/pattern/elliott.rs
 msgid "Primary"
-msgstr "Primary"
+msgstr "ראשי"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Print each level's price."
@@ -16154,7 +16154,7 @@ msgstr "Profiling… {done} of {total} bars"
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Profit factor"
-msgstr "Profit factor"
+msgstr "מקדם רווח"
 
 #: src/trading/broker/backend.rs
 msgid "Profit or loss of the open positions at the mark price"
@@ -16220,7 +16220,7 @@ msgstr "Punctuation"
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
 msgid "Purple"
-msgstr "Purple"
+msgstr "סגול"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Push source"
@@ -16420,7 +16420,7 @@ msgstr "Read now"
 #: src/ui/settings/mcp/mod.rs
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Read only"
-msgstr "Read only"
+msgstr "קריאה בלבד"
 
 #: src/model/mcp/mod.rs
 msgid "Read paper trading"
@@ -16602,7 +16602,7 @@ msgstr "ממומש"
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/overview/summary.rs
 msgid "Realized P&L"
-msgstr "Realized P&L"
+msgstr "רווח והפסד ממומשים"
 
 #: src/model/paper/note.rs
 msgid "Realized gross P&L {amount} before commission"
@@ -16637,7 +16637,7 @@ msgstr "אחרונים"
 
 #: src/ui/mcp/activity.rs
 msgid "Recent activity"
-msgstr "Recent activity"
+msgstr "פעילות אחרונה"
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Recent color {hex}"
@@ -16718,7 +16718,7 @@ msgstr "Reflect the pattern vertically."
 
 #: src/ui/settings/ai.rs
 msgid "Refresh"
-msgstr "רענון"
+msgstr "רענן"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Refused requests"
@@ -16817,7 +16817,7 @@ msgstr "חיבורים מרחוק"
 #: src/workspace/chart/collection.rs
 #: src/workspace/grid/preset.rs
 msgid "Remove"
-msgstr "הסרה"
+msgstr "הסר"
 
 #: src/ui/kit/dialog/tests.rs
 #: src/workspace/chart/context/mod.rs
@@ -16875,7 +16875,7 @@ msgstr "הסר סקריפט מגרף"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Remove all"
-msgstr "הסרת הכול"
+msgstr "הסר הכול"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Remove all breakpoints"
@@ -17084,7 +17084,7 @@ msgstr "מסיר את המפתח…"
 #: src/ui/workspace/layout_prompts.rs
 #: src/ui/workspace/toolbar.rs
 msgid "Rename"
-msgstr "שינוי שם"
+msgstr "שנה שם"
 
 #: src/ui/workspace/layout_prompts.rs
 msgid "Rename Layout"
@@ -17314,7 +17314,7 @@ msgstr "מחקר ופיתוח"
 #: src/ui/kit/matching.rs
 #: src/ui/settings/mcp/mod.rs
 msgid "Reset"
-msgstr "איפוס"
+msgstr "אפס"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Reset Account"
@@ -17594,7 +17594,7 @@ msgstr "תיקון C"
 
 #: src/pine_studio/preview/chart.rs
 msgid "Retry"
-msgstr "ניסיון חוזר"
+msgstr "נסה שוב"
 
 #: src/ui/settings/window.rs
 msgid "Retry Registration"
@@ -17763,11 +17763,11 @@ msgstr "ימין"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Right edge"
-msgstr "Right edge"
+msgstr "הקצה הימני"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Right labels"
-msgstr "Right labels"
+msgstr "תוויות מימין"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Right neckline"
@@ -17779,7 +17779,7 @@ msgstr "Right shoulder"
 
 #: src/ui/alert/lines.rs
 msgid "Right-click for options"
-msgstr "Right-click for options"
+msgstr "לחץ לחיצה ימנית להצגת אפשרויות"
 
 #: src/model/alert/draft/mod.rs
 msgid "Rises"
@@ -17837,7 +17837,7 @@ msgstr "Row {number}: {error}"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Rows"
-msgstr "Rows"
+msgstr "שורות"
 
 #: src/ui/chart/table_view.rs
 msgid "Rows appear as soon as the chart has data."
@@ -17858,7 +17858,7 @@ msgstr "סרגל"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Run"
-msgstr "Run"
+msgstr "הרץ"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Run DegenView Snapshots on a server you control, or any host that implements the same protocol."
