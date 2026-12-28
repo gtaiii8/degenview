@@ -24822,156 +24822,156 @@ msgstr "You have unsaved changes too. Saving is on hold until you choose."
 
 #: src/model/broker/ticket.rs
 msgid "You have {available} {asset} available; this needs about {needed}."
-msgstr "You have {available} {asset} available; this needs about {needed}."
+msgstr "יש לך {available} {asset} זמינים; נדרשים כ־{needed}."
 
 #: src/model/broker/ticket.rs
 msgid "You have {available} {asset} available; this needs {needed}."
-msgstr "You have {available} {asset} available; this needs {needed}."
+msgstr "יש לך {available} {asset} זמינים; נדרשים {needed}."
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "You have {installed}."
-msgstr "You have {installed}."
+msgstr "מותקן אצלך: {installed}."
 
 #: src/ui/settings/about.rs
 msgid "You're on the latest version, {version}."
-msgstr "You're on the latest version, {version}."
+msgstr "מותקנת אצלך הגרסה העדכנית ביותר, {version}."
 
 #: src/ui/settings/about.rs
 msgid "You're on version {version}."
-msgstr "You're on version {version}."
+msgstr "מותקנת אצלך גרסה {version}."
 
 #: src/service/provider_message.rs
 msgid "Your Alpaca plan does not include this data"
-msgstr "Your Alpaca plan does not include this data"
+msgstr "תוכנית Alpaca שלך אינה כוללת את הנתונים האלה"
 
 #: src/ui/settings/broker_words.rs
 msgid "Your Bitget account must be a Unified Trading Account. A Classic account can be upgraded on bitget.com."
-msgstr "Your Bitget account must be a Unified Trading Account. A Classic account can be upgraded on bitget.com."
+msgstr "חשבון Bitget שלך חייב להיות מסוג Unified Trading Account. ניתן לשדרג חשבון Classic באתר bitget.com."
 
 #: src/service/provider_message.rs
 msgid "Your Interactive Brokers market data subscriptions do not include this data"
-msgstr "Your Interactive Brokers market data subscriptions do not include this data"
+msgstr "מינויי נתוני השוק שלך ב־Interactive Brokers אינם כוללים את הנתונים האלה"
 
 #: src/ui/setup/words.rs
 msgid "Your broker's markets"
-msgstr "Your broker's markets"
+msgstr "השווקים של הברוקר שלך"
 
 #: src/ui/setup/words.rs
 msgid "Your broker's prices and history, under its own symbol names"
-msgstr "Your broker's prices and history, under its own symbol names"
+msgstr "המחירים וההיסטוריה של הברוקר שלך, תחת שמות הסמלים שלו"
 
 #: src/pine_studio/library/unsaved.rs
 msgid "Your changes will be lost if you close this tab without saving."
-msgstr "Your changes will be lost if you close this tab without saving."
+msgstr "השינויים שלך יאבדו אם תסגור את הלשונית הזו בלי לשמור."
 
 #: src/pine_studio/library/unsaved.rs
 msgid "Your changes will be lost if you quit DegenView without saving."
-msgstr "Your changes will be lost if you quit DegenView without saving."
+msgstr "השינויים שלך יאבדו אם תצא מ־DegenView בלי לשמור."
 
 #: src/ui/workspace/layout_prompts.rs
 msgid "Your changes will be lost if you switch layouts without saving."
-msgstr "Your changes will be lost if you switch layouts without saving."
+msgstr "השינויים שלך יאבדו אם תחליף פריסה בלי לשמור."
 
 #: src/ui/setup/words.rs
 msgid "Your chart grids, with the markets, timeframes and drawings on them."
-msgstr "Your chart grids, with the markets, timeframes and drawings on them."
+msgstr "רשתות הגרפים שלך, כולל השווקים, טווחי הזמן והציורים שמופיעים בהם."
 
 #: src/ui/settings/sec_edgar.rs
 msgid "Your contact address"
-msgstr "Your contact address"
+msgstr "כתובת הדוא״ל שלך ליצירת קשר"
 
 #: src/ui/chart/symbol_picker/mod.rs
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Your data"
-msgstr "Your data"
+msgstr "הנתונים שלך"
 
 #: src/ui/settings/sync.rs
 msgid "Your data is stored in your private iCloud storage for DegenView, tied to your Apple Account. Pine scripts are synced as written, so remove any secrets you pasted into them."
-msgstr "Your data is stored in your private iCloud storage for DegenView, tied to your Apple Account. Pine scripts are synced as written, so remove any secrets you pasted into them."
+msgstr "הנתונים שלך נשמרים באחסון iCloud הפרטי שלך עבור DegenView, המקושר לחשבון Apple שלך. סקריפטים של Pine מסונכרנים כפי שנכתבו, לכן הסר מהם כל ערך סודי שהדבקת לתוכם."
 
 #: src/ui/indicator_picker/card.rs
 msgid "Your library"
-msgstr "Your library"
+msgstr "הספרייה שלך"
 
 #: src/ui/setup/words.rs
 msgid "Your lists and their sections, matched to markets here."
-msgstr "Your lists and their sections, matched to markets here."
+msgstr "הרשימות שלך והמקטעים שבהן, כשהם משויכים לשווקים כאן."
 
 #: src/ui/doji/transcript.rs
 msgid "Your messages, and what Doji reads to answer them (prices, drawings, scripts and chart pictures), are sent to Anthropic by the Claude Code on this computer, under your own Claude sign-in, which Doji never sees or keeps. Anthropic decides what a subscription may be used for: if in doubt, use an API key instead."
-msgstr "Your messages, and what Doji reads to answer them (prices, drawings, scripts and chart pictures), are sent to Anthropic by the Claude Code on this computer, under your own Claude sign-in, which Doji never sees or keeps. Anthropic decides what a subscription may be used for: if in doubt, use an API key instead."
+msgstr "ההודעות שלך והמידע ש־Doji קורא כדי לענות עליהן (מחירים, ציורים, סקריפטים ותמונות גרפים) נשלחים ל־Anthropic באמצעות Claude Code במחשב הזה, תחת פרטי ההתחברות האישיים שלך ל־Claude. ל־Doji אין גישה לפרטים האלה והוא אינו שומר אותם. Anthropic קובעת לאילו שימושים ניתן להשתמש במינוי; במקרה של ספק, השתמש במפתח API במקום זאת."
 
 #: src/ui/doji/transcript.rs
 msgid "Your messages, and what Doji reads to answer them (prices, drawings, scripts and chart pictures), are sent to the AI provider you chose in Settings ▸ AI. {stored}"
-msgstr "Your messages, and what Doji reads to answer them (prices, drawings, scripts and chart pictures), are sent to the AI provider you chose in Settings ▸ AI. {stored}"
+msgstr "ההודעות שלך והמידע ש־Doji קורא כדי לענות עליהן (מחירים, ציורים, סקריפטים ותמונות גרפים) נשלחים לספק הבינה המלאכותית שבחרת בהגדרות ▸ בינה מלאכותית. {stored}"
 
 #: src/ui/settings/ai.rs
 msgid "Your messages, your scripts and what Doji reads go to Anthropic through Claude Code, under your own subscription."
-msgstr "Your messages, your scripts and what Doji reads go to Anthropic through Claude Code, under your own subscription."
+msgstr "ההודעות שלך, הסקריפטים שלך והמידע ש־Doji קורא נשלחים ל־Anthropic דרך Claude Code, במסגרת המינוי האישי שלך."
 
 #: src/ui/settings/sync.rs
 msgid "Your other Macs"
-msgstr "Your other Macs"
+msgstr "מחשבי Mac האחרים שלך"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Your own data appears here as CUSTOM:NAME once you add a data source."
-msgstr "Your own data appears here as CUSTOM:NAME once you add a data source."
+msgstr "הנתונים שלך יופיעו כאן בפורמט CUSTOM:NAME לאחר שתוסיף מקור נתונים."
 
 #: src/trading/paper/backend.rs
 msgid "Your own data series cannot be traded, so paper trading skips them."
-msgstr "Your own data series cannot be traded, so paper trading skips them."
+msgstr "לא ניתן לסחור בסדרות הנתונים האישיות שלך, ולכן המסחר המדומה מדלג עליהן."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Your own programs send data to DegenView while it is open. Only programs on this computer can reach it, and only with the source's token."
-msgstr "Your own programs send data to DegenView while it is open. Only programs on this computer can reach it, and only with the source's token."
+msgstr "התוכנות שלך שולחות נתונים אל DegenView כאשר היא פתוחה. רק תוכנות במחשב הזה יכולות להתחבר אליה, ורק באמצעות האסימון של מקור הנתונים."
 
 #: src/ui/portfolio/empty.rs
 msgid "Your portfolio at a glance"
-msgstr "Your portfolio at a glance"
+msgstr "תמונת מצב של תיק ההשקעות שלך"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Your saved API keys stay, and are used again if you sign out."
-msgstr "Your saved API keys stay, and are used again if you sign out."
+msgstr "מפתחות ה־API השמורים שלך יישארו וישמשו שוב אם תתנתק."
 
 #: src/model/indicators/catalog.rs
 msgid "Your saved Pine indicator."
-msgstr "Your saved Pine indicator."
+msgstr "אינדיקטור Pine ששמרת."
 
 #: src/model/indicators/catalog.rs
 msgid "Your saved Pine library."
-msgstr "Your saved Pine library."
+msgstr "ספריית Pine ששמרת."
 
 #: src/model/indicators/catalog.rs
 msgid "Your saved Pine strategy."
-msgstr "Your saved Pine strategy."
+msgstr "אסטרטגיית Pine ששמרת."
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Your saved access token is sent with it."
-msgstr "Your saved access token is sent with it."
+msgstr "אסימון הגישה השמור שלך נשלח יחד איתו."
 
 #: src/ui/indicator_picker/card.rs
 msgid "Your script"
-msgstr "Your script"
+msgstr "הסקריפט שלך"
 
 #: src/ui/settings/ai.rs
 msgid "Your script is sent to the provider"
-msgstr "Your script is sent to the provider"
+msgstr "הסקריפט שלך נשלח לספק"
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Your scripts"
-msgstr "Your scripts"
+msgstr "הסקריפטים שלך"
 
 #: src/ui/indicator_picker/card.rs
 msgid "Your strategy"
-msgstr "Your strategy"
+msgstr "האסטרטגיה שלך"
 
 #: src/service/provider_message.rs
 msgid "Your {provider} plan does not include this data"
-msgstr "Your {provider} plan does not include this data"
+msgstr "תוכנית {provider} שלך אינה כוללת את הנתונים האלה"
 
 #: src/ui/fundamentals/message.rs
 msgid "Your {provider} plan does not include this data."
-msgstr "Your {provider} plan does not include this data."
+msgstr "תוכנית {provider} שלך אינה כוללת את הנתונים האלה."
 
 #: src/pine_studio/library/picker.rs
 #: src/ui/chart/indicator_host.rs
@@ -24980,11 +24980,11 @@ msgstr "שלך"
 
 #: src/ui/setup/finish_page.rs
 msgid "You’re All Set"
-msgstr "You’re All Set"
+msgstr "הכול מוכן"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Zero takes it from the two anchors."
-msgstr "Zero takes it from the two anchors."
+msgstr "ערך אפס מחשב אותו לפי שתי נקודות העיגון."
 
 #: src/ui/chart/buttons.rs
 #: src/ui/workspace/tool_sidebar.rs
@@ -24998,86 +24998,86 @@ msgstr "התרחקות"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Zoom, scroll and reset, at the foot of the chart."
-msgstr "Zoom, scroll and reset, at the foot of the chart."
+msgstr "שנה את רמת ההגדלה, גלול ואפס באמצעות הפקדים שבתחתית הגרף."
 
 #: src/ui/workspace/link_charts.rs
 msgid "Zooming one chart adjusts the others."
-msgstr "Zooming one chart adjusts the others."
+msgstr "שינוי רמת ההגדלה בגרף אחד מתאים גם את הגרפים האחרים."
 
 #: src/ui/settings/mcp/security.rs
 msgid "`{text}` is not an IP address"
-msgstr "`{text}` is not an IP address"
+msgstr "`{text}` אינה כתובת IP"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "after {n}"
-msgstr "after {n}"
+msgstr "אחרי {n}"
 
 #: src/mcp/alert/mod.rs
 msgid "alert {id}"
-msgstr "alert {id}"
+msgstr "התראה {id}"
 
 #: src/model/portfolio/statistics.rs
 msgid "all time"
-msgstr "all time"
+msgstr "כל התקופה"
 
 #: src/host/mcp/confirmation.rs
 msgid "all {count} open position on “{account}”"
 msgid_plural "all {count} open positions on “{account}”"
-msgstr[0] "all {count} open position on “{account}”"
-msgstr[1] "all {count} open positions on “{account}”"
-msgstr[2] "all {count} open positions on “{account}”"
-msgstr[3] "all {count} open positions on “{account}”"
+msgstr[0] "כל הפוזיציה הפתוחה בחשבון „{account}” ({count})"
+msgstr[1] "שתי הפוזיציות הפתוחות בחשבון „{account}” ({count})"
+msgstr[2] "כל {count} הפוזיציות הפתוחות בחשבון „{account}”"
+msgstr[3] "כל {count} הפוזיציות הפתוחות בחשבון „{account}”"
 
 #: src/host/mcp/confirmation.rs
 msgid "all {count} working order on “{account}”"
 msgid_plural "all {count} working orders on “{account}”"
-msgstr[0] "all {count} working order on “{account}”"
-msgstr[1] "all {count} working orders on “{account}”"
-msgstr[2] "all {count} working orders on “{account}”"
-msgstr[3] "all {count} working orders on “{account}”"
+msgstr[0] "כל ההוראה הפעילה בחשבון „{account}” ({count})"
+msgstr[1] "שתי ההוראות הפעילות בחשבון „{account}” ({count})"
+msgstr[2] "כל {count} ההוראות הפעילות בחשבון „{account}”"
+msgstr[3] "כל {count} ההוראות הפעילות בחשבון „{account}”"
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/broker/panel.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "and {count} more"
-msgstr "and {count} more"
+msgstr "ועוד {count}"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "and {count} more call site."
 msgid_plural "and {count} more call sites."
-msgstr[0] "and {count} more call site."
-msgstr[1] "and {count} more call sites."
-msgstr[2] "and {count} more call sites."
-msgstr[3] "and {count} more call sites."
+msgstr[0] "ועוד מקום קריאה אחד ({count})."
+msgstr[1] "ועוד שני מקומות קריאה ({count})."
+msgstr[2] "ועוד {count} מקומות קריאה."
+msgstr[3] "ועוד {count} מקומות קריאה."
 
 #: src/pine_studio/library/unsaved.rs
 msgid "and {rest} more"
-msgstr "and {rest} more"
+msgstr "ועוד {rest}"
 
 #: src/host/mcp/confirmation.rs
 msgid "at market"
-msgstr "at market"
+msgstr "במחיר השוק"
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "bar {index} ({from}–{to} h in)"
-msgstr "bar {index} ({from}–{to} h in)"
+msgstr "נר {index} (בין {from} ל־{to} שעות)"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "bearish"
-msgstr "bearish"
+msgstr "דובי"
 
 #: src/model/watchlist/text.rs
 msgid "biquote markets are written like EURUSD, US500 or AAPL"
-msgstr "biquote markets are written like EURUSD, US500 or AAPL"
+msgstr "שווקי biquote נכתבים בסמלים כגון EURUSD,‏ US500 או AAPL"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "bullish"
-msgstr "bullish"
+msgstr "שורי"
 
 #: src/trading/broker/backend.rs
 #: src/ui/broker/chart_trading.rs
 msgid "cancel requested"
-msgstr "cancel requested"
+msgstr "בקשת הביטול נשלחה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "chance"
@@ -25085,119 +25085,119 @@ msgstr "סיכוי"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "chance of {symbol}"
-msgstr "chance of {symbol}"
+msgstr "הסתברות של {symbol}"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "chance of {symbol} · {count} choice"
 msgid_plural "chance of {symbol} · {count} choices"
-msgstr[0] "chance of {symbol} · {count} choice"
-msgstr[1] "chance of {symbol} · {count} choices"
-msgstr[2] "chance of {symbol} · {count} choices"
-msgstr[3] "chance of {symbol} · {count} choices"
+msgstr[0] "הסתברות של {symbol} · אפשרות אחת ({count})"
+msgstr[1] "הסתברות של {symbol} · שתי אפשרויות ({count})"
+msgstr[2] "הסתברות של {symbol} · {count} אפשרויות"
+msgstr[3] "הסתברות של {symbol} · {count} אפשרויות"
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "chart and add"
-msgstr "chart and add"
+msgstr "הצג בגרף והוסף"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "chart bar {bar}"
-msgstr "chart bar {bar}"
+msgstr "נר {bar} בגרף"
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "chart it"
-msgstr "chart it"
+msgstr "הצג אותו בגרף"
 
 #: src/service/update/code_signature.rs
 msgid "checking the signature took too long"
-msgstr "checking the signature took too long"
+msgstr "בדיקת החתימה נמשכה זמן רב מדי"
 
 #: src/model/editor_theme/roles.rs
 msgid "close, volume, bar_index and the other variables Pine provides."
-msgstr "close, volume, bar_index and the other variables Pine provides."
+msgstr "close,‏ volume,‏ bar_index ושאר המשתנים ש־Pine מספקת."
 
 #: src/ui/kit/markdown_view.rs
 msgid "code"
-msgstr "code"
+msgstr "קוד"
 
 #: src/ui/settings/provider_card.rs
 msgid "collapsed"
-msgstr "collapsed"
+msgstr "מכווץ"
 
 #: src/model/editor_theme/roles.rs
 msgid "color.red, math.pi and the other fixed values."
-msgstr "color.red, math.pi and the other fixed values."
+msgstr "color.red,‏ math.pi ושאר הערכים הקבועים."
 
 #: src/service/update/archive.rs
 msgid "could not measure it ({error})"
-msgstr "could not measure it ({error})"
+msgstr "לא ניתן היה למדוד אותו ({error})"
 
 #: src/service/provider_message.rs
 msgid "dxFeed could not be reached"
-msgstr "dxFeed could not be reached"
+msgstr "לא ניתן להתחבר אל dxFeed"
 
 #: src/service/provider_message.rs
 msgid "dxFeed refused your token. Check it in Settings"
-msgstr "dxFeed refused your token. Check it in Settings"
+msgstr "dxFeed דחתה את האסימון שלך. בדוק אותו בהגדרות."
 
 #: src/model/watchlist/text.rs
 msgid "dxFeed symbols are written like AAPL, SPX or BTC/USD:CXDXF"
-msgstr "dxFeed symbols are written like AAPL, SPX or BTC/USD:CXDXF"
+msgstr "סמלי dxFeed נכתבים בפורמט כגון AAPL,‏ SPX או BTC/USD:CXDXF"
 
 #: src/ui/setup/words.rs
 msgid "dxFeed's public demo charts a few US stocks, ETFs and indices without an account. With a dxFeed account of your own you get the markets it includes."
-msgstr "dxFeed's public demo charts a few US stocks, ETFs and indices without an account. With a dxFeed account of your own you get the markets it includes."
+msgstr "חשבון ההדגמה הציבורי של dxFeed מציג גרפים של כמה מניות, קרנות סל ומדדים אמריקאיים ללא צורך בחשבון. עם חשבון dxFeed משלך תקבל גישה לשווקים הכלולים בו."
 
 #: src/ui/portfolio/sheets.rs
 msgid "e.g. Long-term holds"
-msgstr "e.g. Long-term holds"
+msgstr "לדוגמה: השקעות לטווח ארוך"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "e.g. bar_index > 100 and close > open"
-msgstr "e.g. bar_index > 100 and close > open"
+msgstr "לדוגמה: bar_index > 100 and close > open"
 
 #: src/trading/broker/backend.rs
 msgid "edit requested"
-msgstr "edit requested"
+msgstr "בקשת העריכה נשלחה"
 
 #: src/model/session_stats/mod.rs
 msgid "every day"
-msgstr "every day"
+msgstr "בכל יום"
 
 #: src/model/alert/draft/mod.rs
 msgid "every time"
-msgstr "every time"
+msgstr "בכל פעם"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "every {n}"
-msgstr "every {n}"
+msgstr "כל {n}"
 
 #: src/ui/settings/provider_card.rs
 msgid "expanded"
-msgstr "expanded"
+msgstr "מורחב"
 
 #: src/model/editor_theme/roles.rs
 msgid "float, series, array and the types the script declares."
-msgstr "float, series, array and the types the script declares."
+msgstr "float,‏ series,‏ array והטיפוסים שהסקריפט מגדיר."
 
 #: src/ui/mcp/activity.rs
 msgid "from {peer}"
-msgstr "from {peer}"
+msgstr "מאת {peer}"
 
 #: src/model/session_stats/mod.rs
 msgid "gap"
-msgstr "gap"
+msgstr "פער"
 
 #: src/model/session_stats/mod.rs
 msgid "gap down"
-msgstr "gap down"
+msgstr "פער כלפי מטה"
 
 #: src/model/session_stats/mod.rs
 msgid "gap up"
-msgstr "gap up"
+msgstr "פער כלפי מעלה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "hit #{n}"
-msgstr "hit #{n}"
+msgstr "פגיעה מס' {n}"
 
 #: src/ui/settings/sync.rs
 #: src/ui/settings/window.rs
@@ -25206,143 +25206,143 @@ msgstr "סנכרון iCloud"
 
 #: src/host/sync/mod.rs
 msgid "iCloud Sync did not start: could not set up this Mac ({error})."
-msgstr "iCloud Sync did not start: could not set up this Mac ({error})."
+msgstr "סנכרון iCloud לא התחיל: לא ניתן היה להגדיר את מחשב Mac זה ({error})."
 
 #: src/host/sync/mod.rs
 msgid "iCloud Sync is not included in this build of DegenView."
-msgstr "iCloud Sync is not included in this build of DegenView."
+msgstr "סנכרון iCloud אינו כלול בגרסה זו של DegenView."
 
 #: src/ui/settings/sync.rs
 msgid "iCloud Sync isn't available"
-msgstr "iCloud Sync isn't available"
+msgstr "סנכרון iCloud אינו זמין"
 
 #: src/ui/setup/words.rs
 msgid "iCloud Sync uses your Apple Account and your own iCloud storage, so there is nothing else to sign up for."
-msgstr "iCloud Sync uses your Apple Account and your own iCloud storage, so there is nothing else to sign up for."
+msgstr "סנכרון iCloud משתמש בחשבון Apple שלך ובשטח האחסון האישי שלך ב־iCloud, ולכן אין צורך להירשם לשירות נוסף."
 
 #: src/ui/settings/sync.rs
 msgid "iCloud already has DegenView data"
-msgstr "iCloud already has DegenView data"
+msgstr "ב־iCloud כבר קיימים נתוני DegenView"
 
 #: src/ui/settings/sync.rs
 msgid "iCloud environment"
-msgstr "iCloud environment"
+msgstr "סביבת iCloud"
 
 #: src/ui/settings/sync.rs
 msgid "iCloud has no DegenView data yet"
-msgstr "iCloud has no DegenView data yet"
+msgstr "עדיין אין ב־iCloud נתוני DegenView"
 
 #: src/ui/settings/sync.rs
 msgid "iCloud has {cloud} from {count} Mac. This Mac has {local}."
 msgid_plural "iCloud has {cloud} from {count} Macs. This Mac has {local}."
-msgstr[0] "iCloud has {cloud} from {count} Mac. This Mac has {local}."
-msgstr[1] "iCloud has {cloud} from {count} Macs. This Mac has {local}."
-msgstr[2] "iCloud has {cloud} from {count} Macs. This Mac has {local}."
-msgstr[3] "iCloud has {cloud} from {count} Macs. This Mac has {local}."
+msgstr[0] "ב־iCloud יש {cloud} ממחשב Mac אחד ({count}). במחשב הזה יש {local}."
+msgstr[1] "ב־iCloud יש {cloud} משני מחשבי Mac ({count}). במחשב הזה יש {local}."
+msgstr[2] "ב־iCloud יש {cloud} מ־{count} מחשבי Mac. במחשב הזה יש {local}."
+msgstr[3] "ב־iCloud יש {cloud} מ־{count} מחשבי Mac. במחשב הזה יש {local}."
 
 #: src/ui/settings/sync.rs
 msgid "iCloud has {cloud}. This Mac has {local}."
-msgstr "iCloud has {cloud}. This Mac has {local}."
+msgstr "ב־iCloud יש {cloud}. במחשב הזה יש {local}."
 
 #: src/ui/settings/sync.rs
 msgid "iCloud is unavailable"
-msgstr "iCloud is unavailable"
+msgstr "iCloud אינו זמין"
 
 #: src/ui/settings/sync.rs
 msgid "iCloud isn't set up for this release yet"
-msgstr "iCloud isn't set up for this release yet"
+msgstr "iCloud עדיין לא הוגדר עבור גרסה זו"
 
 #: src/ui/settings/sync.rs
 msgid "iCloud refused the upload because this release's iCloud database has not been deployed to production yet. Nothing is lost: your changes keep waiting here and upload on their own once it is."
-msgstr "iCloud refused the upload because this release's iCloud database has not been deployed to production yet. Nothing is lost: your changes keep waiting here and upload on their own once it is."
+msgstr "iCloud דחה את ההעלאה מכיוון שמסד הנתונים של iCloud עבור גרסה זו עדיין לא נפרס לסביבת הייצור. שום דבר לא אבד: השינויים שלך יישארו בהמתנה כאן ויועלו אוטומטית לאחר הפריסה."
 
 #: src/ui/settings/sync.rs
 msgid "iCloud storage is full"
-msgstr "iCloud storage is full"
+msgstr "שטח האחסון ב־iCloud מלא"
 
 #: src/model/editor_theme/roles.rs
 msgid "if, else, for, while, switch, break, continue, in, to, once."
-msgstr "if, else, for, while, switch, break, continue, in, to, once."
+msgstr "if,‏ else,‏ for,‏ while,‏ switch,‏ break,‏ continue,‏ in,‏ to,‏ once."
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "in the first bar"
-msgstr "in the first bar"
+msgstr "בנר הראשון"
 
 #: src/ui/kit/time_text.rs
 msgid "in the future"
-msgstr "in the future"
+msgstr "בעתיד"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "in {context}"
-msgstr "in {context}"
+msgstr "ב־{context}"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "in {count} day"
 msgid_plural "in {count} days"
-msgstr[0] "in {count} day"
-msgstr[1] "in {count} days"
-msgstr[2] "in {count} days"
-msgstr[3] "in {count} days"
+msgstr[0] "בעוד יום אחד"
+msgstr[1] "בעוד יומיים"
+msgstr[2] "בעוד {count} ימים"
+msgstr[3] "בעוד {count} ימים"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "in {frame}"
-msgstr "in {frame}"
+msgstr "ב־{frame}"
 
 #: src/pine_studio/ai/mod.rs
 msgid "it did not finish."
-msgstr "it did not finish."
+msgstr "הפעולה לא הסתיימה."
 
 #: src/pine_studio/ai/mod.rs
 msgid "it has {count} compile error."
 msgid_plural "it has {count} compile errors."
-msgstr[0] "it has {count} compile error."
-msgstr[1] "it has {count} compile errors."
-msgstr[2] "it has {count} compile errors."
-msgstr[3] "it has {count} compile errors."
+msgstr[0] "יש בו שגיאת קומפילציה אחת ({count})."
+msgstr[1] "יש בו שתי שגיאות קומפילציה ({count})."
+msgstr[2] "יש בו {count} שגיאות קומפילציה."
+msgstr[3] "יש בו {count} שגיאות קומפילציה."
 
 #: src/service/update/archive.rs
 msgid "it unpacks to more data than an update should"
-msgstr "it unpacks to more data than an update should"
+msgstr "לאחר חילוץ הוא מכיל יותר נתונים מכפי שעדכון אמור להכיל"
 
 #: src/ui/settings/about.rs
 msgid "just now"
-msgstr "just now"
+msgstr "הרגע"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "known {when}"
-msgstr "known {when}"
+msgstr "ידוע {when}"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "last stop"
-msgstr "last stop"
+msgstr "עצירת Stop האחרונה"
 
 #: src/host/mcp/confirmation.rs
 msgid "limit"
-msgstr "limit"
+msgstr "לימיט"
 
 #: src/host/mcp/confirmation.rs
 msgid "limit {price}"
-msgstr "limit {price}"
+msgstr "לימיט {price}"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "line {line}"
-msgstr "line {line}"
+msgstr "שורה {line}"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "line {line}: {calls} calls, {time}"
-msgstr "line {line}: {calls} calls, {time}"
+msgstr "שורה {line}: ‏{calls} קריאות, {time}"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "loading older bars…"
-msgstr "loading older bars…"
+msgstr "טוען נרות ישנים יותר…"
 
 #: src/platform.rs
 msgid "macOS Notifications"
-msgstr "macOS Notifications"
+msgstr "התראות macOS"
 
 #: src/ui/trade/order_sheet/open_orders.rs
 msgid "market"
-msgstr "market"
+msgstr "שוק"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "max"
@@ -25354,23 +25354,23 @@ msgstr "מינימום"
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "move"
-msgstr "move"
+msgstr "הזז"
 
 #: src/pine_studio/ai/panel.rs
 msgid "needs a key"
-msgstr "needs a key"
+msgstr "נדרש מפתח"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "no data in view"
-msgstr "no data in view"
+msgstr "אין נתונים בתצוגה"
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "no days"
-msgstr "no days"
+msgstr "אין ימים"
 
 #: src/mcp/transport/auth.rs
 msgid "no secure random source: {error}"
-msgstr "no secure random source: {error}"
+msgstr "אין מקור מאובטח ליצירת ערכים אקראיים: {error}"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "no time"
@@ -25378,27 +25378,27 @@ msgstr "ללא זמן"
 
 #: src/ui/mcp/activity.rs
 msgid "nobody answered in time"
-msgstr "nobody answered in time"
+msgstr "אף אחד לא השיב בזמן"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "not available on price-based chart types"
-msgstr "not available on price-based chart types"
+msgstr "לא זמין בסוגי גרפים המבוססים על מחיר"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "nothing synced"
-msgstr "nothing synced"
+msgstr "לא סונכרן דבר"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "nothing to start from yet"
-msgstr "nothing to start from yet"
+msgstr "עדיין אין נקודת התחלה"
 
 #: src/ui/settings/sync.rs
 msgid "nothing yet"
-msgstr "nothing yet"
+msgstr "עדיין אין דבר"
 
 #: src/ui/kit/time_text.rs
 msgid "now"
-msgstr "now"
+msgstr "עכשיו"
 
 #: src/ui/settings/provider_card.rs
 msgid "off"
@@ -25410,27 +25410,27 @@ msgstr "מופעל"
 
 #: src/ui/portfolio/statistics/hero.rs
 msgid "on cost basis"
-msgstr "on cost basis"
+msgstr "לפי עלות הרכישה"
 
 #: src/host/mcp/confirmation.rs
 msgid "on {chart}"
-msgstr "on {chart}"
+msgstr "בגרף {chart}"
 
 #: src/ui/settings/provider_card.rs
 msgid "on, checking"
-msgstr "on, checking"
+msgstr "פעיל, בודק"
 
 #: src/ui/settings/provider_card.rs
 msgid "on, setup needed"
-msgstr "on, setup needed"
+msgstr "פעיל, נדרשת הגדרה"
 
 #: src/model/alert/draft/mod.rs
 msgid "once"
-msgstr "once"
+msgstr "פעם אחת"
 
 #: src/trading/paper/stats.rs
 msgid "open"
-msgstr "open"
+msgstr "פתוח"
 
 #: src/ui/replay/bar.rs
 #: src/ui/settings/api_keys.rs
@@ -25439,100 +25439,100 @@ msgstr "או"
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "over {period}"
-msgstr "over {period}"
+msgstr "לאורך {period}"
 
 #: src/ui/market_flow/flow.rs
 msgid "partial"
-msgstr "partial"
+msgstr "חלקי"
 
 #: src/model/session_stats/mod.rs
 msgid "prior day down"
-msgstr "prior day down"
+msgstr "היום הקודם הסתיים בירידה"
 
 #: src/model/session_stats/mod.rs
 msgid "prior day up"
-msgstr "prior day up"
+msgstr "היום הקודם הסתיים בעלייה"
 
 #: src/host/mcp/confirmation.rs
 msgid "quantity {value}"
-msgstr "quantity {value}"
+msgstr "כמות {value}"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "read {when}"
-msgstr "read {when}"
+msgstr "נקרא {when}"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "received {when}"
-msgstr "received {when}"
+msgstr "התקבל {when}"
 
 #: src/service/net/http.rs
 #: src/service/provider_message.rs
 msgid "response exceeds {limit} bytes"
-msgstr "response exceeds {limit} bytes"
+msgstr "גודל התשובה חורג מ־{limit} בתים"
 
 #: src/ui/settings/broker_words.rs
 msgid "rh-api-…, shown by Robinhood after you add a key"
-msgstr "rh-api-…, shown by Robinhood after you add a key"
+msgstr "rh-api-…‎, מוצג על ידי Robinhood לאחר הוספת מפתח"
 
 #: src/model/tab/title.rs
 msgid "stale"
-msgstr "stale"
+msgstr "לא עדכני"
 
 #: src/host/mcp/confirmation.rs
 msgid "stop"
-msgstr "stop"
+msgstr "Stop"
 
 #: src/host/mcp/confirmation.rs
 msgid "stop {price}"
-msgstr "stop {price}"
+msgstr "Stop במחיר {price}"
 
 #: src/host/mcp/confirmation.rs
 msgid "stop-limit {stop} / {limit}"
-msgstr "stop-limit {stop} / {limit}"
+msgstr "Stop-Limit ‏{stop} / {limit}"
 
 #: src/model/watchlist/text.rs
 msgid "stopped early: too much to import"
-msgstr "stopped early: too much to import"
+msgstr "הפעולה נעצרה מוקדם: יש יותר מדי נתונים לייבוא"
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "symbol matched"
 msgid_plural "symbols matched"
-msgstr[0] "symbol matched"
-msgstr[1] "symbols matched"
-msgstr[2] "symbols matched"
-msgstr[3] "symbols matched"
+msgstr[0] "נמצא סמל תואם אחד"
+msgstr[1] "נמצאו שני סמלים תואמים"
+msgstr[2] "נמצאו {count} סמלים תואמים"
+msgstr[3] "נמצאו {count} סמלים תואמים"
 
 #: src/model/editor_theme/roles.rs
 msgid "ta.sma, plot, input.int and the other functions Pine provides."
-msgstr "ta.sma, plot, input.int and the other functions Pine provides."
+msgstr "ta.sma,‏ plot,‏ input.int ושאר הפונקציות ש־Pine מספקת."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "the clock change makes this time unclear"
-msgstr "the clock change makes this time unclear"
+msgstr "שינוי השעון הופך את השעה הזו לבלתי ברורה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "the line could not be read"
-msgstr "the line could not be read"
+msgstr "לא ניתן היה לקרוא את השורה"
 
 #: src/host/tradingview/mod.rs
 msgid "the read stopped unexpectedly"
-msgstr "the read stopped unexpectedly"
+msgstr "הקריאה נעצרה באופן בלתי צפוי"
 
 #: src/pine_studio/ai/mod.rs
 msgid "the script changed while Doji worked."
-msgstr "the script changed while Doji worked."
+msgstr "הסקריפט השתנה בזמן ש־Doji עבד."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "the time is not in the chosen format"
-msgstr "the time is not in the chosen format"
+msgstr "השעה אינה בפורמט שנבחר"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "the time is out of range"
-msgstr "the time is out of range"
+msgstr "השעה מחוץ לטווח המותר"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "the values contradict each other ({error})"
-msgstr "the values contradict each other ({error})"
+msgstr "הערכים סותרים זה את זה ({error})"
 
 #: src/ui/chart/card/crosshair.rs
 msgid "thick"
@@ -25545,14 +25545,14 @@ msgstr "דק"
 #: src/ui/portfolio/cmc_import.rs
 msgid "ticker matched"
 msgid_plural "tickers matched"
-msgstr[0] "ticker matched"
-msgstr[1] "tickers matched"
-msgstr[2] "tickers matched"
-msgstr[3] "tickers matched"
+msgstr[0] "נמצא סמל מסחר תואם אחד"
+msgstr[1] "נמצאו שני סמלי מסחר תואמים"
+msgstr[2] "נמצאו {count} סמלי מסחר תואמים"
+msgstr[3] "נמצאו {count} סמלי מסחר תואמים"
 
 #: src/ui/replay/bar.rs
 msgid "to cancel"
-msgstr "to cancel"
+msgstr "לביטול"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "today"
@@ -25560,47 +25560,47 @@ msgstr "היום"
 
 #: src/model/editor_theme/roles.rs
 msgid "true, false and na"
-msgstr "true, false and na"
+msgstr "true,‏ false ו־na"
 
 #: src/service/update/archive.rs
 msgid "unexpected executable {relative}"
-msgstr "unexpected executable {relative}"
+msgstr "קובץ הרצה לא צפוי: {relative}"
 
 #: src/ui/mcp/activity.rs
 msgid "unnamed"
-msgstr "unnamed"
+msgstr "ללא שם"
 
 #: src/service/update/archive.rs
 msgid "unpacking failed ({status})"
-msgstr "unpacking failed ({status})"
+msgstr "החילוץ נכשל ({status})"
 
 #: src/service/update/archive.rs
 msgid "unpacking took too long"
-msgstr "unpacking took too long"
+msgstr "החילוץ נמשך זמן רב מדי"
 
 #: src/service/update/tag_signature.rs
 msgid "unreadable reply from GitHub"
-msgstr "unreadable reply from GitHub"
+msgstr "התקבלה תשובה שלא ניתן לקרוא מ־GitHub"
 
 #: src/model/editor_theme/roles.rs
 msgid "var, import, export, method, type, enum, and, or, not."
-msgstr "var, import, export, method, type, enum, and, or, not."
+msgstr "var,‏ import,‏ export,‏ method,‏ type,‏ enum,‏ and,‏ or,‏ not."
 
 #: src/ui/mcp/activity.rs
 msgid "waiting for you"
-msgstr "waiting for you"
+msgstr "ממתין לך"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "waiting to load"
-msgstr "waiting to load"
+msgstr "ממתין לטעינה"
 
 #: src/mcp/market/mod.rs
 msgid "watchlist {id}"
-msgstr "watchlist {id}"
+msgstr "רשימת מעקב {id}"
 
 #: src/pine_studio/library/unsaved.rs
 msgid "whitespace only"
-msgstr "whitespace only"
+msgstr "רווחים בלבד"
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "win rate"
@@ -25608,11 +25608,11 @@ msgstr "אחוז הצלחה"
 
 #: src/ui/mcp/activity.rs
 msgid "you approved it"
-msgstr "you approved it"
+msgstr "אישרת זאת"
 
 #: src/ui/mcp/activity.rs
 msgid "you declined it"
-msgstr "you declined it"
+msgstr "דחית זאת"
 
 #: src/mcp/confirm.rs
 msgid "{action}: {target}"
@@ -25620,11 +25620,11 @@ msgstr "{action}: {target}"
 
 #: src/ui/market_flow/flow.rs
 msgid "{ago} to {next} minutes ago: net {net} (bought {bought}, sold {sold})"
-msgstr "{ago} to {next} minutes ago: net {net} (bought {bought}, sold {sold})"
+msgstr "לפני {ago} עד {next} דקות: נטו {net} (נקנו {bought}, נמכרו {sold})"
 
 #: src/ui/market_flow/flow.rs
 msgid "{ago} to {next} minutes ago: not observed, the sockets were not connected"
-msgstr "{ago} to {next} minutes ago: not observed, the sockets were not connected"
+msgstr "לפני {ago} עד {next} דקות: לא נצפתה פעילות, חיבורי Socket לא היו מחוברים"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "{allowed} of {total}"
