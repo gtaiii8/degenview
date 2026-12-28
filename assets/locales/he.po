@@ -20427,7 +20427,7 @@ msgstr "צלם תמונה (PNG) של הגרף כפי שהוא מוצג: נרות
 
 #: src/ui/workspace/toolbar.rs
 msgid "Take a snapshot"
-msgstr "צילום תמונת מצב"
+msgstr "צלם תמונת מצב"
 
 #: src/model/mcp/mod.rs
 msgid "Take chart pictures"
