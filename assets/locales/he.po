@@ -3398,7 +3398,7 @@ msgstr "שווי שוק שמור במטמון"
 
 #: src/ui/settings/storage.rs
 msgid "Calculating…"
-msgstr "Calculating…"
+msgstr "מחשב…"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Call Stack"
@@ -3406,15 +3406,15 @@ msgstr "מחסנית קריאות"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Called from"
-msgstr "Called from"
+msgstr "נקרא מתוך"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Calling {tool}"
-msgstr "Calling {tool}"
+msgstr "מפעיל את {tool}"
 
 #: src/model/drawings/tool.rs
 msgid "Callout"
-msgstr "Callout"
+msgstr "הערת צד"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Calls"
@@ -3422,7 +3422,7 @@ msgstr "אופציות רכש"
 
 #: src/ui/settings/mcp/clients.rs
 msgid "Can be used from other machines"
-msgstr "Can be used from other machines"
+msgstr "ניתן להשתמש גם ממחשבים אחרים"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Can change DegenView"
@@ -3430,7 +3430,7 @@ msgstr "יכול לשנות את DegenView"
 
 #: src/ui/settings/graphics.rs
 msgid "Can look smoother when the GPU is busy, but the mouse may feel heavier."
-msgstr "Can look smoother when the GPU is busy, but the mouse may feel heavier."
+msgstr "עשוי להציג תנועה חלקה יותר כשהמעבד הגרפי עמוס, אך תגובת העכבר עלולה להיות איטית יותר."
 
 #: src/ui/settings/brokers.rs
 msgid "Can place orders"
@@ -3439,19 +3439,19 @@ msgstr "יכול לשלוח הוראות"
 #: src/model/portfolio/editor.rs
 #: src/ui/paper/account_sheet.rs
 msgid "Can't be negative."
-msgstr "Can't be negative."
+msgstr "הערך לא יכול להיות שלילי."
 
 #: src/ui/chart/card/error_state.rs
 msgid "Can't reach {provider}"
-msgstr "Can't reach {provider}"
+msgstr "לא ניתן להתחבר אל {provider}"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Can't trade this market here"
-msgstr "Can't trade this market here"
+msgstr "לא ניתן לסחור בשוק הזה מכאן"
 
 #: src/model/portfolio/mod.rs
 msgid "Canadian Dollar"
-msgstr "Canadian Dollar"
+msgstr "דולר קנדי"
 
 #: src/pine_studio/profiler/ui.rs
 #: src/pine_studio/sheets.rs
@@ -3496,125 +3496,125 @@ msgstr "ביטול"
 
 #: src/ui/replay/bar.rs
 msgid "Cancel (Esc)"
-msgstr "Cancel (Esc)"
+msgstr "ביטול (Esc)"
 
 #: src/ui/paper/header.rs
 msgid "Cancel All"
-msgstr "Cancel All"
+msgstr "בטל הכול"
 
 #: src/ui/trade/tables.rs
 msgid "Cancel all ({open})"
-msgstr "Cancel all ({open})"
+msgstr "בטל הכול ({open})"
 
 #: src/ui/paper/header.rs
 msgid "Cancel all working orders?"
-msgstr "Cancel all working orders?"
+msgstr "לבטל את כל ההוראות הפעילות?"
 
 #: src/ui/paper/header.rs
 msgid "Cancel every working order"
-msgstr "Cancel every working order"
+msgstr "בטל את כל ההוראות הפעילות"
 
 #: src/ui/broker/chart_trading.rs
 msgid "Cancel live buy order at {price}"
-msgstr "Cancel live buy order at {price}"
+msgstr "בטל הוראת קנייה חיה במחיר {price}"
 
 #: src/ui/broker/chart_trading.rs
 msgid "Cancel live sell order at {price}"
-msgstr "Cancel live sell order at {price}"
+msgstr "בטל הוראת מכירה חיה במחיר {price}"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/trade/tables.rs
 msgid "Cancel order"
-msgstr "Cancel order"
+msgstr "בטל הוראה"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper buy limit order at {price}"
-msgstr "Cancel paper buy limit order at {price}"
+msgstr "בטל הוראת קניית לימיט מדומה במחיר {price}"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper buy market order at {price}"
-msgstr "Cancel paper buy market order at {price}"
+msgstr "בטל הוראת קניית מרקט מדומה במחיר {price}"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper buy stop limit order at {price}"
-msgstr "Cancel paper buy stop limit order at {price}"
+msgstr "בטל הוראת קניית סטופ־לימיט מדומה במחיר {price}"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper buy stop order at {price}"
-msgstr "Cancel paper buy stop order at {price}"
+msgstr "בטל הוראת קניית סטופ מדומה במחיר {price}"
 
 #: src/model/mcp/mod.rs
 #: src/model/mcp/operation.rs
 msgid "Cancel paper orders"
-msgstr "Cancel paper orders"
+msgstr "בטל הוראות מסחר מדומות"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper sell limit order at {price}"
-msgstr "Cancel paper sell limit order at {price}"
+msgstr "בטל הוראת מכירת לימיט מדומה במחיר {price}"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper sell market order at {price}"
-msgstr "Cancel paper sell market order at {price}"
+msgstr "בטל הוראת מכירת מרקט מדומה במחיר {price}"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper sell stop limit order at {price}"
-msgstr "Cancel paper sell stop limit order at {price}"
+msgstr "בטל הוראת מכירת סטופ־לימיט מדומה במחיר {price}"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper sell stop order at {price}"
-msgstr "Cancel paper sell stop order at {price}"
+msgstr "בטל הוראת מכירת סטופ מדומה במחיר {price}"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Cancel profiling; what was measured so far is kept"
-msgstr "Cancel profiling; what was measured so far is kept"
+msgstr "בטל את מדידת הביצועים; המדידות שבוצעו עד כה יישמרו"
 
 #: src/trading/broker/backend.rs
 msgid "Cancel requested"
-msgstr "Cancel requested"
+msgstr "בקשת הביטול נשלחה"
 
 #: src/trading/broker/commands.rs
 msgid "Cancel requested. The order stays until the broker confirms."
 msgid_plural "{count} cancels requested. The orders stay until the broker confirms."
-msgstr[0] "Cancel requested. The order stays until the broker confirms."
-msgstr[1] "{count} cancels requested. The orders stay until the broker confirms."
-msgstr[2] "{count} cancels requested. The orders stay until the broker confirms."
-msgstr[3] "{count} cancels requested. The orders stay until the broker confirms."
+msgstr[0] "נשלחה בקשת ביטול אחת. ההוראה תישאר עד שהברוקר יאשר את הביטול."
+msgstr[1] "נשלחו שתי בקשות ביטול. ההוראות יישארו עד שהברוקר יאשר את הביטולים."
+msgstr[2] "נשלחו {count} בקשות ביטול. ההוראות יישארו עד שהברוקר יאשר את הביטולים."
+msgstr[3] "נשלחו {count} בקשות ביטול. ההוראות יישארו עד שהברוקר יאשר את הביטולים."
 
 #: src/ui/trade/tables.rs
 msgid "Cancel selected ({selected})"
-msgstr "Cancel selected ({selected})"
+msgstr "בטל את הפריטים שנבחרו ({selected})"
 
 #: src/ui/trade/order_sheet/open_orders.rs
 msgid "Cancel this order"
-msgstr "Cancel this order"
+msgstr "בטל את ההוראה הזו"
 
 #: src/ui/broker/panel.rs
 msgid "Cancel this order?"
 msgid_plural "Cancel {count} orders?"
-msgstr[0] "Cancel this order?"
-msgstr[1] "Cancel {count} orders?"
-msgstr[2] "Cancel {count} orders?"
-msgstr[3] "Cancel {count} orders?"
+msgstr[0] "לבטל את ההוראה הזו?"
+msgstr[1] "לבטל את שתי ההוראות האלה?"
+msgstr[2] "לבטל {count} הוראות?"
+msgstr[3] "לבטל {count} הוראות?"
 
 #: src/model/mcp/mod.rs
 msgid "Cancel working paper orders."
-msgstr "Cancel working paper orders."
+msgstr "בטל הוראות מסחר מדומות פעילות."
 
 #: src/ui/paper/header.rs
 msgid "Cancel {count} Order"
 msgid_plural "Cancel {count} Orders"
-msgstr[0] "Cancel {count} Order"
-msgstr[1] "Cancel {count} Orders"
-msgstr[2] "Cancel {count} Orders"
-msgstr[3] "Cancel {count} Orders"
+msgstr[0] "בטל הוראה אחת ({count})"
+msgstr[1] "בטל שתי הוראות ({count})"
+msgstr[2] "בטל {count} הוראות"
+msgstr[3] "בטל {count} הוראות"
 
 #: src/ui/broker/panel.rs
 msgid "Cancel {count} order"
 msgid_plural "Cancel {count} orders"
-msgstr[0] "Cancel {count} order"
-msgstr[1] "Cancel {count} orders"
-msgstr[2] "Cancel {count} orders"
-msgstr[3] "Cancel {count} orders"
+msgstr[0] "בטל הוראה אחת ({count})"
+msgstr[1] "בטל שתי הוראות ({count})"
+msgstr[2] "בטל {count} הוראות"
+msgstr[3] "בטל {count} הוראות"
 
 #: src/model/paper/format.rs
 msgid "Canceled"
@@ -3622,15 +3622,15 @@ msgstr "בוטל"
 
 #: src/ui/paper/panel/mod.rs
 msgid "Canceled {done} of {total} orders. {error}"
-msgstr "Canceled {done} of {total} orders. {error}"
+msgstr "בוטלו {done} מתוך {total} ההוראות. {error}"
 
 #: src/ui/paper/panel/mod.rs
 msgid "Canceled {done} of {total} orders. {error} (and {count} more)"
 msgid_plural "Canceled {done} of {total} orders. {error} (and {count} more)"
-msgstr[0] "Canceled {done} of {total} orders. {error} (and {count} more)"
-msgstr[1] "Canceled {done} of {total} orders. {error} (and {count} more)"
-msgstr[2] "Canceled {done} of {total} orders. {error} (and {count} more)"
-msgstr[3] "Canceled {done} of {total} orders. {error} (and {count} more)"
+msgstr[0] "בוטלו {done} מתוך {total} ההוראות. {error} (והוראה נוספת אחת)"
+msgstr[1] "בוטלו {done} מתוך {total} ההוראות. {error} (ועוד שתי הוראות)"
+msgstr[2] "בוטלו {done} מתוך {total} ההוראות. {error} (ועוד {count} הוראות)"
+msgstr[3] "בוטלו {done} מתוך {total} ההוראות. {error} (ועוד {count} הוראות)"
 
 #: src/model/broker/ticket.rs
 #: src/ui/broker/panel.rs
@@ -3639,19 +3639,19 @@ msgstr "בוטל"
 
 #: src/model/broker/ticket.rs
 msgid "Cancelling"
-msgstr "Cancelling"
+msgstr "מבטל"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Cancelling…"
-msgstr "Cancelling…"
+msgstr "מבטל…"
 
 #: src/model/app_theme/color.rs
 msgid "Candle down"
-msgstr "Candle down"
+msgstr "נר יורד"
 
 #: src/model/app_theme/color.rs
 msgid "Candle up"
-msgstr "Candle up"
+msgstr "נר עולה"
 
 #: src/model/labels.rs
 #: src/model/pattern/bars.rs
@@ -3664,7 +3664,7 @@ msgstr "נרות"
 
 #: src/ui/setup/words.rs
 msgid "Candles load as you open and scroll a chart"
-msgstr "Candles load as you open and scroll a chart"
+msgstr "הנרות נטענים כשפותחים גרף וגוללים בו"
 
 #: src/ui/chart/settings/mod.rs
 msgid "Canvas"
@@ -3672,47 +3672,47 @@ msgstr "משטח הגרף"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Capital expenditures"
-msgstr "Capital expenditures"
+msgstr "הוצאות הוניות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Caps the size at the account times this over the entry price."
-msgstr "Caps the size at the account times this over the entry price."
+msgstr "מגביל את הכמות לפי גודל החשבון כפול הערך הזה, ביחס למחיר הכניסה."
 
 #: src/model/editor_theme/roles.rs
 msgid "Caret"
-msgstr "Caret"
+msgstr "סמן טקסט"
 
 #: src/trading/broker/backend.rs
 msgid "Cash"
-msgstr "Cash"
+msgstr "מזומן"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cash & equivalents"
-msgstr "Cash & equivalents"
+msgstr "מזומנים ושווי מזומנים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cash dividend"
-msgstr "Cash dividend"
+msgstr "דיבידנד במזומן"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cash flow"
-msgstr "Cash flow"
+msgstr "תזרים מזומנים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cash from financing activities"
-msgstr "Cash from financing activities"
+msgstr "תזרים מזומנים מפעילות מימון"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cash from investing activities"
-msgstr "Cash from investing activities"
+msgstr "תזרים מזומנים מפעילות השקעה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Cash from operating activities"
-msgstr "Cash from operating activities"
+msgstr "תזרים מזומנים מפעילות שוטפת"
 
 #: src/ui/calendar/panel.rs
 msgid "Categories"
-msgstr "Categories"
+msgstr "קטגוריות"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 #: src/ui/settings/data_sources/sheet/mod.rs
@@ -3722,15 +3722,15 @@ msgstr "קטגוריה"
 #: src/model/drawings/style.rs
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Center"
-msgstr "Center"
+msgstr "מרכז"
 
 #: src/ui/market_flow/book/toolbar.rs
 msgid "Centre on the market"
-msgstr "Centre on the market"
+msgstr "מרכז את התצוגה סביב השוק"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Certificate"
-msgstr "Certificate"
+msgstr "אישור דיגיטלי"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Chaikin Money Flow"
@@ -3738,7 +3738,7 @@ msgstr "Chaikin Money Flow"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Chance of a loss"
-msgstr "Chance of a loss"
+msgstr "הסתברות להפסד"
 
 #: src/model/watchlist/mod.rs
 msgid "Change %"
@@ -3746,43 +3746,43 @@ msgstr "שינוי באחוזים"
 
 #: src/model/mcp/operation.rs
 msgid "Change a drawing"
-msgstr "Change a drawing"
+msgstr "שנה ציור"
 
 #: src/model/mcp/operation.rs
 msgid "Change a paper order"
-msgstr "Change a paper order"
+msgstr "שנה הוראת מסחר מדומה"
 
 #: src/model/mcp/operation.rs
 msgid "Change a price alert"
-msgstr "Change a price alert"
+msgstr "שנה התראת מחיר"
 
 #: src/model/mcp/operation.rs
 msgid "Change a script on a chart"
-msgstr "Change a script on a chart"
+msgstr "שנה סקריפט בגרף"
 
 #: src/model/mcp/mod.rs
 msgid "Change a script's unsaved draft."
-msgstr "Change a script's unsaved draft."
+msgstr "שנה טיוטה שלא נשמרה של סקריפט."
 
 #: src/model/mcp/operation.rs
 msgid "Change a watchlist"
-msgstr "Change a watchlist"
+msgstr "שנה רשימת מעקב"
 
 #: src/model/mcp/mod.rs
 msgid "Change an alert's price, direction, currency, frequency or note."
-msgstr "Change an alert's price, direction, currency, frequency or note."
+msgstr "שנה את המחיר, הכיוון, המטבע, התדירות או ההערה של התראה."
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Change any color it paints, with the editor beside you."
-msgstr "Change any color it paints, with the editor beside you."
+msgstr "שנה כל צבע שהסקריפט מצייר, בעזרת העורך שמופיע לצדך."
 
 #: src/ui/setup/welcome_page.rs
 msgid "Change anything later in Settings"
-msgstr "Change anything later in Settings"
+msgstr "אפשר לשנות כל דבר בהמשך דרך ההגדרות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Change in ticks"
-msgstr "Change in ticks"
+msgstr "שינוי ביחידות Tick"
 
 #: src/ui/workspace/interval_jump.rs
 msgid "Change interval"
@@ -3790,87 +3790,87 @@ msgstr "שינוי מרווח הזמן"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Change it and the preview chart updates."
-msgstr "Change it and the preview chart updates."
+msgstr "שנה את הערך וגרף התצוגה המקדימה יתעדכן."
 
 #: src/ui/broker/panel.rs
 msgid "Change live order?"
-msgstr "Change live order?"
+msgstr "לשנות הוראת מסחר אמיתית?"
 
 #: src/ui/doji/engine.rs
 msgid "Change model in Settings…"
-msgstr "Change model in Settings…"
+msgstr "שנה מודל דרך ההגדרות…"
 
 #: src/ui/broker/panel.rs
 msgid "Change order"
-msgstr "Change order"
+msgstr "שנה הוראה"
 
 #: src/model/watchlist/quote.rs
 msgid "Change over the last 24 hours"
-msgstr "Change over the last 24 hours"
+msgstr "השינוי ב־24 השעות האחרונות"
 
 #: src/model/watchlist/quote.rs
 msgid "Change over the market's comparison window"
-msgstr "Change over the market's comparison window"
+msgstr "השינוי לאורך תקופת ההשוואה של השוק"
 
 #: src/model/watchlist/mod.rs
 msgid "Change percent"
-msgstr "Change percent"
+msgstr "אחוז השינוי"
 
 #: src/model/watchlist/quote.rs
 msgid "Change since the previous close"
-msgstr "Change since the previous close"
+msgstr "השינוי מאז שער הנעילה הקודם"
 
 #: src/model/mcp/mod.rs
 msgid "Change symbol, timeframe and chart type"
-msgstr "Change symbol, timeframe and chart type"
+msgstr "שנה סמל, טווח זמן וסוג גרף"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Change syntax colors, editor backgrounds, selection colors and the other colors the editor paints."
-msgstr "Change syntax colors, editor backgrounds, selection colors and the other colors the editor paints."
+msgstr "שנה את צבעי התחביר, רקעי העורך, צבעי הבחירה ושאר הצבעים שבהם העורך משתמש."
 
 #: src/model/mcp/operation.rs
 msgid "Change the chart symbol"
-msgstr "Change the chart symbol"
+msgstr "שנה את סמל הגרף"
 
 #: src/model/mcp/operation.rs
 msgid "Change the chart type"
-msgstr "Change the chart type"
+msgstr "שנה את סוג הגרף"
 
 #: src/ui/chart/table_view.rs
 msgid "Change the order of the rows"
-msgstr "Change the order of the rows"
+msgstr "שנה את סדר השורות"
 
 #: src/model/mcp/operation.rs
 msgid "Change the timeframe"
-msgstr "Change the timeframe"
+msgstr "שנה את טווח הזמן"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Change what was recorded for this transaction."
-msgstr "Change what was recorded for this transaction."
+msgstr "שנה את הפרטים שנרשמו עבור העסקה הזו."
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Change {number} of {total}  ·  {title}"
-msgstr "Change {number} of {total}  ·  {title}"
+msgstr "שינוי {number} מתוך {total}  ·  {title}"
 
 #: src/ui/settings/sync.rs
 msgid "Changed on two Macs"
-msgstr "Changed on two Macs"
+msgstr "בוצעו שינויים בשני מחשבי Mac"
 
 #: src/ui/settings/sync.rs
 msgid "Changed on two Macs at once. Both versions were kept."
-msgstr "Changed on two Macs at once. Both versions were kept."
+msgstr "בוצעו שינויים בו־זמנית בשני מחשבי Mac. שתי הגרסאות נשמרו."
 
 #: src/ui/settings/sync.rs
 msgid "Changed on two Macs at once. The other version is kept as a layout with “conflict from” in its name. Delete the one you don't need."
-msgstr "Changed on two Macs at once. The other version is kept as a layout with “conflict from” in its name. Delete the one you don't need."
+msgstr "בוצעו שינויים בו־זמנית בשני מחשבי Mac. הגרסה השנייה נשמרה כפריסה ששמה כולל „התנגשות מ־”. מחק את הגרסה שאינך צריך."
 
 #: src/ui/settings/sync.rs
 msgid "Changed on two Macs at once. The other version is kept as a paused copy with “conflict from” in its name. Use the … menu ▸ Delete Account on the copy you don't need."
-msgstr "Changed on two Macs at once. The other version is kept as a paused copy with “conflict from” in its name. Use the … menu ▸ Delete Account on the copy you don't need."
+msgstr "בוצעו שינויים בו־זמנית בשני מחשבי Mac. הגרסה השנייה נשמרה כעותק מושהה ששמו כולל „התנגשות מ־”. בעותק שאינך צריך, פתח את התפריט … ▸ מחק חשבון."
 
 #: src/ui/settings/sync.rs
 msgid "Changed on two Macs at once. The other version is kept as a script with “conflict from” in its name. Delete the one you don't need in the Pine Studio."
-msgstr "Changed on two Macs at once. The other version is kept as a script with “conflict from” in its name. Delete the one you don't need in the Pine Studio."
+msgstr "בוצעו שינויים בו־זמנית בשני מחשבי Mac. הגרסה השנייה נשמרה כסקריפט ששמו כולל „התנגשות מ־”. מחק את הגרסה שאינך צריך דרך Pine Studio."
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Changes"
@@ -3878,51 +3878,51 @@ msgstr "שינויים"
 
 #: src/model/watchlist/mod.rs
 msgid "Changes Turned Off"
-msgstr "Changes Turned Off"
+msgstr "השינויים כבויים"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Changes apply immediately."
-msgstr "Changes apply immediately."
+msgstr "השינויים מוחלים מיד."
 
 #: src/ui/webhook/settings.rs
 msgid "Changes are turned off so nothing is overwritten. Restart DegenView to try again."
-msgstr "Changes are turned off so nothing is overwritten. Restart DegenView to try again."
+msgstr "השינויים כבויים כדי למנוע דריסה של נתונים. הפעל מחדש את DegenView כדי לנסות שוב."
 
 #: src/ui/drawing/properties/mod.rs
 msgid "Changes show on the chart; OK keeps them"
-msgstr "Changes show on the chart; OK keeps them"
+msgstr "השינויים מוצגים בגרף; לחיצה על אישור תשמור אותם"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Changes you make (e.g. symbol) will be synced to other linked tabs with the same link color."
-msgstr "Changes you make (e.g. symbol) will be synced to other linked tabs with the same link color."
+msgstr "שינויים שתבצע (למשל, החלפת סמל) יסונכרנו ללשוניות מקושרות אחרות בעלות אותו צבע קישור."
 
 #: src/ui/settings/mcp/mod.rs
 msgid "Changes {areas}"
-msgstr "Changes {areas}"
+msgstr "שינויים: {areas}"
 
 #: src/ui/settings/mcp/mod.rs
 msgid "Changes {areas} · reads {count} more area"
 msgid_plural "Changes {areas} · reads {count} more areas"
-msgstr[0] "Changes {areas} · reads {count} more area"
-msgstr[1] "Changes {areas} · reads {count} more areas"
-msgstr[2] "Changes {areas} · reads {count} more areas"
-msgstr[3] "Changes {areas} · reads {count} more areas"
+msgstr[0] "שינויים: {areas} · קורא אזור נוסף אחד ({count})"
+msgstr[1] "שינויים: {areas} · קורא שני אזורים נוספים ({count})"
+msgstr[2] "שינויים: {areas} · קורא עוד {count} אזורים"
+msgstr[3] "שינויים: {areas} · קורא עוד {count} אזורים"
 
 #: src/ui/kit/matching.rs
 msgid "Change…"
-msgstr "Change…"
+msgstr "שנה…"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Changing the market of one chart changes the others."
-msgstr "Changing the market of one chart changes the others."
+msgstr "שינוי השוק בגרף אחד ישנה גם את הגרפים האחרים."
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Channel width"
-msgstr "Channel width"
+msgstr "רוחב הערוץ"
 
 #: src/model/drawings/tool.rs
 msgid "Channels"
-msgstr "Channels"
+msgstr "ערוצים"
 
 #: src/model/app_theme/color.rs
 #: src/model/chart/snapshot/studio.rs
@@ -3931,19 +3931,19 @@ msgstr "גרף"
 
 #: src/ui/settings/market_data.rs
 msgid "Chart US shares and funds from Trader Workstation or IB Gateway, with the prices your Interactive Brokers account has."
-msgstr "Chart US shares and funds from Trader Workstation or IB Gateway, with the prices your Interactive Brokers account has."
+msgstr "הצג בגרף מניות וקרנות אמריקאיות דרך Trader Workstation או IB Gateway, עם המחירים הזמינים בחשבון Interactive Brokers שלך."
 
 #: src/model/app_theme/color.rs
 msgid "Chart background"
-msgstr "Chart background"
+msgstr "רקע הגרף"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Chart basic styles"
-msgstr "Chart basic styles"
+msgstr "סגנונות גרף בסיסיים"
 
 #: src/ui/chart/symbol_picker/predictions/rows.rs
 msgid "Chart every choice together"
-msgstr "Chart every choice together"
+msgstr "הצג את כל האפשרויות יחד בגרף"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Chart grid"
@@ -3951,15 +3951,15 @@ msgstr "רשת גרפים"
 
 #: src/model/app_theme/color.rs
 msgid "Chart grid lines"
-msgstr "Chart grid lines"
+msgstr "קווי רשת בגרף"
 
 #: src/ui/settings/market_data.rs
 msgid "Chart markets from dxFeed: its public demo, or the data your own dxFeed account has."
-msgstr "Chart markets from dxFeed: its public demo, or the data your own dxFeed account has."
+msgstr "הצג בגרף שווקים מ־dxFeed: דרך חשבון ההדגמה הציבורי או באמצעות הנתונים של חשבון dxFeed שלך."
 
 #: src/model/drawings/tool.rs
 msgid "Chart patterns"
-msgstr "Chart patterns"
+msgstr "תבניות גרפיות"
 
 #: src/ui/chart/card/header.rs
 #: src/ui/workspace/toolbar.rs
@@ -3972,7 +3972,7 @@ msgstr "תמונת מצב של הגרף"
 
 #: src/model/chart/context/mod.rs
 msgid "Chart template"
-msgstr "Chart template"
+msgstr "תבנית גרף"
 
 #: src/ui/settings/appearance.rs
 msgid "Chart time zone"
@@ -3985,33 +3985,33 @@ msgstr "סוג גרף"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Chart type: {chart_type}"
-msgstr "Chart type: {chart_type}"
+msgstr "סוג גרף: {chart_type}"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Chart values"
-msgstr "Chart values"
+msgstr "ערכי הגרף"
 
 #: src/ui/settings/window.rs
 msgid "Chart your own data. Each series is a symbol like CUSTOM:NAME."
-msgstr "Chart your own data. Each series is a symbol like CUSTOM:NAME."
+msgstr "הצג בגרף את הנתונים שלך. כל סדרת נתונים מיוצגת באמצעות סמל כגון CUSTOM:NAME."
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Chart {count} choice"
 msgid_plural "Chart {count} choices"
-msgstr[0] "Chart {count} choice"
-msgstr[1] "Chart {count} choices"
-msgstr[2] "Chart {count} choices"
-msgstr[3] "Chart {count} choices"
+msgstr[0] "הצג אפשרות אחת בגרף ({count})"
+msgstr[1] "הצג שתי אפשרויות בגרף ({count})"
+msgstr[2] "הצג {count} אפשרויות בגרף"
+msgstr[3] "הצג {count} אפשרויות בגרף"
 
 #: src/ui/kit/timeframe_picker/mod.rs
 msgid "Chart {timeframe}"
-msgstr "Chart {timeframe}"
+msgstr "גרף בטווח זמן {timeframe}"
 
 #: src/ui/chart/card/overlay_card.rs
 #: src/ui/chart/settings/overlay.rs
 msgid "Chart's scale"
-msgstr "Chart's scale"
+msgstr "קנה המידה של הגרף"
 
 #: src/model/mcp/mod.rs
 #: src/ui/tradingview/preview/mod.rs
@@ -4020,44 +4020,44 @@ msgstr "גרפים"
 
 #: src/ui/settings/ibkr.rs
 msgid "Charts and prices come from the program's market data: real-time where your Interactive Brokers account has the subscription, delayed otherwise. US shares and funds, regular session. DegenView holds no key or password for Interactive Brokers."
-msgstr "Charts and prices come from the program's market data: real-time where your Interactive Brokers account has the subscription, delayed otherwise. US shares and funds, regular session. DegenView holds no key or password for Interactive Brokers."
+msgstr "הגרפים והמחירים מגיעים מנתוני השוק של התוכנה: בזמן אמת כאשר לחשבון Interactive Brokers שלך יש מינוי מתאים, ובאיחור במקרים אחרים. הנתונים כוללים מניות וקרנות אמריקאיות במהלך שעות המסחר הרגילות. DegenView אינה שומרת מפתח או סיסמה של Interactive Brokers."
 
 #: src/ui/settings/metatrader.rs
 msgid "Charts and prices of your broker's symbols, from the terminal running on this computer. DegenView only reads: it never signs in, starts the terminal or places orders."
-msgstr "Charts and prices of your broker's symbols, from the terminal running on this computer. DegenView only reads: it never signs in, starts the terminal or places orders."
+msgstr "גרפים ומחירים של סמלי הברוקר שלך, מתוך המסוף שפועל במחשב הזה. DegenView קוראת נתונים בלבד: היא לעולם אינה מתחברת לחשבון, מפעילה את המסוף או שולחת הוראות מסחר."
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Charts that already use it keep their look."
-msgstr "Charts that already use it keep their look."
+msgstr "גרפים שכבר משתמשים בתבנית הזו ישמרו על המראה שלהם."
 
 #: src/ui/tradingview/preview/cards.rs
 msgid "Charts whose interval can’t be kept open on:"
-msgstr "Charts whose interval can’t be kept open on:"
+msgstr "גרפים שלא ניתן להשאיר פתוחים בטווחי הזמן הבאים:"
 
 #: src/ui/doji/body.rs
 msgid "Chats"
-msgstr "Chats"
+msgstr "שיחות"
 
 #: src/ui/trade/tables.rs
 msgid "Check"
-msgstr "Check"
+msgstr "בדוק"
 
 #: src/ui/settings/about.rs
 msgid "Check Again"
-msgstr "Check Again"
+msgstr "בדוק שוב"
 
 #: src/ui/settings/ai.rs
 msgid "Check Claude Code"
-msgstr "Check Claude Code"
+msgstr "בדוק את Claude Code"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Check at most every 5 seconds: type a whole number."
-msgstr "Check at most every 5 seconds: type a whole number."
+msgstr "ניתן לבדוק לכל היותר פעם בכל 5 שניות. יש להזין מספר שלם."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Check every (seconds)"
-msgstr "Check every (seconds)"
+msgstr "בדוק כל (שניות)"
 
 #: src/native_bridge.rs
 msgid "Check for Updates…"
@@ -29022,7 +29022,7 @@ msgstr "בוטל"
 #: src/trading/paper/backend.rs
 msgctxt "order status"
 msgid "Cancelling"
-msgstr "Cancelling"
+msgstr "מבטל"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
