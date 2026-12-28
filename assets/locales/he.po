@@ -3414,7 +3414,7 @@ msgstr "מפעיל את {tool}"
 
 #: src/model/drawings/tool.rs
 msgid "Callout"
-msgstr "הערת צד"
+msgstr "בועת הסבר"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Calls"
@@ -6456,7 +6456,7 @@ msgstr "תאריך (UTC)"
 
 #: src/model/drawings/tool.rs
 msgid "Date and price range"
-msgstr "טווח תאריכים ומחירים"
+msgstr "טווח תאריך ומחיר"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Date and time"
@@ -15026,7 +15026,7 @@ msgstr "Parabolic SAR"
 
 #: src/model/drawings/tool.rs
 msgid "Parallel channel"
-msgstr "Parallel channel"
+msgstr "ערוץ מקביל"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Parameter name"
@@ -15148,7 +15148,7 @@ msgstr[3] "הודבקו {count} ציורים."
 
 #: src/model/drawings/tool.rs
 msgid "Path"
-msgstr "נתיב"
+msgstr "מסלול"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Pattern"
@@ -16362,7 +16362,7 @@ msgstr "Ratios"
 
 #: src/model/drawings/tool.rs
 msgid "Ray"
-msgstr "Ray"
+msgstr "קרן"
 
 #: src/ui/alert/center.rs
 msgid "Re-arming"
@@ -23076,7 +23076,7 @@ msgstr "Trending on {provider}"
 
 #: src/model/drawings/tool.rs
 msgid "Triangle"
-msgstr "Triangle"
+msgstr "משולש"
 
 #: src/model/drawings/tool.rs
 msgid "Triangle pattern"
@@ -24273,7 +24273,7 @@ msgstr "Watermark"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Wave"
-msgstr "Wave"
+msgstr "גל"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave 1"
