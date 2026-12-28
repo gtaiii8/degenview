@@ -7679,7 +7679,7 @@ msgstr "שיחות קודמות"
 #: src/ui/fundamentals/event_popover.rs
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Earnings"
-msgstr "דוחות רווחים"
+msgstr "רווחים"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Earnings and financials"
@@ -9566,7 +9566,7 @@ msgstr "ברוטו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Gross margin"
-msgstr "רווח גולמי"
+msgstr "שיעור רווח גולמי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Gross profit"
@@ -14694,11 +14694,11 @@ msgstr "Operating expenses"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Operating income"
-msgstr "Operating income"
+msgstr "רווח תפעולי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Operating margin"
-msgstr "Operating margin"
+msgstr "שיעור רווח תפעולי"
 
 #: src/model/editor_theme/roles.rs
 msgid "Operators"
@@ -22893,15 +22893,15 @@ msgstr "עלות כוללת"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Total debt"
-msgstr "Total debt"
+msgstr "סך החוב"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Total liabilities"
-msgstr "Total liabilities"
+msgstr "סך ההתחייבויות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Total revenue"
-msgstr "Total revenue"
+msgstr "סך ההכנסות"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Total time"
