@@ -10317,63 +10317,63 @@ msgstr "Import failed"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Import from CoinMarketCap"
-msgstr "Import from CoinMarketCap"
+msgstr "ייבא מ־CoinMarketCap"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Import from CoinMarketCap…"
-msgstr "Import from CoinMarketCap…"
+msgstr "ייבא מ־CoinMarketCap…"
 
 #: src/ui/setup/words.rs
 #: src/ui/tradingview/mod.rs
 msgid "Import from TradingView"
-msgstr "Import from TradingView"
+msgstr "ייבא מ־TradingView"
 
 #: src/native_bridge.rs
 #: src/ui/workspace/empty_state/mod.rs
 #: src/ui/workspace/toolbar.rs
 msgid "Import from TradingView…"
-msgstr "Import from TradingView…"
+msgstr "ייבא מ־TradingView…"
 
 #: src/ui/watchlist/sidebar/modals.rs
 msgid "Import into {name}"
-msgstr "Import into {name}"
+msgstr "ייבא אל {name}"
 
 #: src/ui/portfolio/tab/bar.rs
 #: src/ui/portfolio/tab/import.rs
 msgid "Import or Export"
-msgstr "Import or Export"
+msgstr "ייבוא או ייצוא"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Import {count} Transaction"
 msgid_plural "Import {count} Transactions"
-msgstr[0] "Import {count} Transaction"
-msgstr[1] "Import {count} Transactions"
-msgstr[2] "Import {count} Transactions"
-msgstr[3] "Import {count} Transactions"
+msgstr[0] "ייבא עסקה אחת ({count})"
+msgstr[1] "ייבא שתי עסקאות ({count})"
+msgstr[2] "ייבא {count} עסקאות"
+msgstr[3] "ייבא {count} עסקאות"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Imported"
-msgstr "Imported"
+msgstr "יובא"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Imported “{name}”."
-msgstr "Imported “{name}”."
+msgstr "„{name}” יובא."
 
 #: src/ui/settings/theme_parts.rs
 msgid "Imported “{name}”. One value in the file was not usable and was skipped: {value}"
-msgstr "Imported “{name}”. One value in the file was not usable and was skipped: {value}"
+msgstr "„{name}” יובא. ערך אחד בקובץ לא היה תקין ולכן דולג: {value}"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Imported “{name}”. {count} value in the file was not usable and was skipped, such as: {value}"
 msgid_plural "Imported “{name}”. {count} values in the file were not usable and were skipped, such as: {value}"
-msgstr[0] "Imported “{name}”. {count} value in the file was not usable and was skipped, such as: {value}"
-msgstr[1] "Imported “{name}”. {count} values in the file were not usable and were skipped, such as: {value}"
-msgstr[2] "Imported “{name}”. {count} values in the file were not usable and were skipped, such as: {value}"
-msgstr[3] "Imported “{name}”. {count} values in the file were not usable and were skipped, such as: {value}"
+msgstr[0] "„{name}” יובא. ערך אחד בקובץ לא היה תקין ולכן דולג, למשל: {value}"
+msgstr[1] "„{name}” יובא. שני ערכים בקובץ לא היו תקינים ולכן דולגו, למשל: {value}"
+msgstr[2] "„{name}” יובא. {count} ערכים בקובץ לא היו תקינים ולכן דולגו, למשל: {value}"
+msgstr[3] "„{name}” יובא. {count} ערכים בקובץ לא היו תקינים ולכן דולגו, למשל: {value}"
 
 #: src/ui/tradingview/result.rs
 msgid "Importing…"
-msgstr "Importing…"
+msgstr "מייבא…"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
@@ -10382,39 +10382,39 @@ msgstr "ייבוא…"
 
 #: src/ui/settings/api_keys.rs
 msgid "In Account Management, open Personal Access Tokens and generate a token."
-msgstr "In Account Management, open Personal Access Tokens and generate a token."
+msgstr "ב־Account Management, פתח את Personal Access Tokens וצור אסימון גישה."
 
 #: src/ui/tradingview/done.rs
 msgid "In Pine Studio"
-msgstr "In Pine Studio"
+msgstr "ב־Pine Studio"
 
 #: src/pine_studio/library/picker.rs
 msgid "In editor"
-msgstr "In editor"
+msgstr "בעורך"
 
 #: src/ui/settings/ibkr.rs
 msgid "In its settings, open API ▸ Settings and turn on Enable ActiveX and Socket Clients."
-msgstr "In its settings, open API ▸ Settings and turn on Enable ActiveX and Socket Clients."
+msgstr "בהגדרות שלו, פתח API ▸ Settings והפעל את Enable ActiveX ואת Socket Clients."
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "In profit"
-msgstr "In profit"
+msgstr "ברווח"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "In the bridge, set the DegenView address to http://127.0.0.1:{port}."
-msgstr "In the bridge, set the DegenView address to http://127.0.0.1:{port}."
+msgstr "בגשר החיבור, הגדר את כתובת DegenView ל־http://127.0.0.1:{port}."
 
 #: src/ui/chart/settings/compare.rs
 msgid "In the symbol search (⌘K), ⌥↵ adds the highlighted market to this chart."
-msgstr "In the symbol search (⌘K), ⌥↵ adds the highlighted market to this chart."
+msgstr "בחיפוש הסמלים (⌘K), לחיצה על ⌥↵ מוסיפה את השוק המסומן לגרף הזה."
 
 #: src/ui/tradingview/done.rs
 msgid "In the toolbar’s layout menu"
-msgstr "In the toolbar’s layout menu"
+msgstr "בתפריט הפריסה של סרגל הכלים"
 
 #: src/ui/tradingview/done.rs
 msgid "In the watchlist sidebar"
-msgstr "In the watchlist sidebar"
+msgstr "בסרגל הצד של רשימת המעקב"
 
 #: src/ui/settings/graphics.rs
 msgid "In use"
@@ -10423,23 +10423,23 @@ msgstr "בשימוש"
 #: src/ui/alert/pine_editor.rs
 msgid "In {count} day"
 msgid_plural "In {count} days"
-msgstr[0] "In {count} day"
-msgstr[1] "In {count} days"
-msgstr[2] "In {count} days"
-msgstr[3] "In {count} days"
+msgstr[0] "בעוד יום אחד"
+msgstr[1] "בעוד יומיים"
+msgstr[2] "בעוד {count} ימים"
+msgstr[3] "בעוד {count} ימים"
 
 #: src/ui/settings/window.rs
 msgid "In-App Banners"
-msgstr "In-App Banners"
+msgstr "כרזות בתוך היישום"
 
 #: src/ui/snapshot_studio/window/tests.rs
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "Include"
-msgstr "Include"
+msgstr "כלול"
 
 #: src/ui/settings/snapshots.rs
 msgid "Include orders, executions and positions in snapshots"
-msgstr "Include orders, executions and positions in snapshots"
+msgstr "כלול תמונות מצב של הוראות, ביצועים ופוזיציות"
 
 #: src/ui/fundamentals/financials/overview.rs
 #: src/ui/portfolio/transaction_editor.rs
@@ -10448,45 +10448,45 @@ msgstr "הכנסה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Income statement"
-msgstr "Income statement"
+msgstr "דוח רווח והפסד"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Income taxes"
-msgstr "Income taxes"
+msgstr "מסים על הכנסה"
 
 #: src/ui/portfolio/history_notice.rs
 msgid "Incomplete"
-msgstr "Incomplete"
+msgstr "לא הושלם"
 
 #: src/pine_studio/ai/mod.rs
 msgid "Incomplete. {reason}"
-msgstr "Incomplete. {reason}"
+msgstr "לא הושלם. {reason}"
 
 #: src/pine_studio/ai/mod.rs
 msgid "Incomplete: the request failed before it finished."
-msgstr "Incomplete: the request failed before it finished."
+msgstr "לא הושלם: הבקשה נכשלה לפני שהסתיימה."
 
 #: src/ui/trade/fields.rs
 msgid "Increase"
-msgstr "Increase"
+msgstr "הגדל"
 
 #: src/model/editor_theme/roles.rs
 msgid "Indent guides"
-msgstr "Indent guides"
+msgstr "קווי עזר להזחה"
 
 #: src/ui/chart/symbol_picker/search.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Index"
-msgstr "Index"
+msgstr "מדד"
 
 #: src/service/watchlist_quotes/engine.rs
 msgid "Index charts have no market quote"
-msgstr "Index charts have no market quote"
+msgstr "לגרפים של מדדים אין ציטוט מחיר מהשוק"
 
 #: src/model/chart/price_scale.rs
 #: src/ui/chart/settings/compare.rs
 msgid "Indexed to 100"
-msgstr "Indexed to 100"
+msgstr "מנורמל לבסיס 100"
 
 #: src/model/pine/script.rs
 #: src/pine_studio/drawer/mod.rs
@@ -10498,17 +10498,17 @@ msgstr "אינדיקטור"
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Indicator inputs"
-msgstr "Indicator inputs"
+msgstr "קלטי אינדיקטור"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Indicator titles"
-msgstr "Indicator titles"
+msgstr "כותרות אינדיקטורים"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Indicator values"
-msgstr "Indicator values"
+msgstr "ערכי אינדיקטורים"
 
 #: src/model/chart/object_tree/mod.rs
 #: src/ui/chart/indicator_host.rs
@@ -10522,15 +10522,15 @@ msgstr "אינדיקטורים"
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Indicators and strategies in Pine Script."
-msgstr "Indicators and strategies in Pine Script."
+msgstr "אינדיקטורים ואסטרטגיות ב־Pine Script."
 
 #: src/ui/workspace/toolbar.rs
 msgid "Indicators: add one to the focused chart"
-msgstr "Indicators: add one to the focused chart"
+msgstr "אינדיקטורים: הוסף אחד לגרף הפעיל"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Indicators: this chart takes none"
-msgstr "Indicators: this chart takes none"
+msgstr "אינדיקטורים: הגרף הזה אינו תומך בהם"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Indices"
@@ -10538,23 +10538,23 @@ msgstr "מדדים"
 
 #: src/model/drawings/style.rs
 msgid "Infinity"
-msgstr "Infinity"
+msgstr "אינסוף"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Inflation"
-msgstr "Inflation"
+msgstr "אינפלציה"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Info"
-msgstr "Info"
+msgstr "מידע"
 
 #: src/model/drawings/tool.rs
 msgid "Info line"
-msgstr "Info line"
+msgstr "קו מידע"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Initial capital"
-msgstr "Initial capital"
+msgstr "הון התחלתי"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -10566,23 +10566,23 @@ msgstr "קלטים"
 
 #: src/ui/webhook/editor.rs
 msgid "Insert the secret"
-msgstr "Insert the secret"
+msgstr "הוסף את הערך הסודי"
 
 #: src/model/drawings/mod.rs
 msgid "Inside"
-msgstr "Inside"
+msgstr "פנימי"
 
 #: src/model/drawings/tool.rs
 msgid "Inside pitchfork"
-msgstr "Inside pitchfork"
+msgstr "בתוך מזלג אנדרוז"
 
 #: src/service/tradingview/mod.rs
 msgid "Install the TradingView desktop app, sign in, and open the layouts and watchlists you want to bring over."
-msgstr "Install the TradingView desktop app, sign in, and open the layouts and watchlists you want to bring over."
+msgstr "התקן את אפליקציית TradingView למחשב, התחבר ופתח את הפריסות ואת רשימות המעקב שברצונך להעביר."
 
 #: src/model/editor_theme/roles.rs
 msgid "Integer and decimal literals."
-msgstr "Integer and decimal literals."
+msgstr "קבועים מספריים שלמים ועשרוניים."
 
 #: src/ui/fundamentals/labels.rs
 #: src/ui/portfolio/transactions.rs
@@ -10591,7 +10591,7 @@ msgstr "ריבית"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Interface"
-msgstr "Interface"
+msgstr "ממשק"
 
 #: src/ui/settings/appearance.rs
 msgid "Interface language"
@@ -10599,15 +10599,15 @@ msgstr "שפת הממשק"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Interim report"
-msgstr "Interim report"
+msgstr "דוח ביניים"
 
 #: src/model/pattern/elliott.rs
 msgid "Intermediate"
-msgstr "Intermediate"
+msgstr "בינוני"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Interruptions"
-msgstr "Interruptions"
+msgstr "הפסקות"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Interval"
@@ -10615,127 +10615,127 @@ msgstr "מרווח זמן"
 
 #: src/model/watchlist/mod.rs
 msgid "Invalid Name"
-msgstr "Invalid Name"
+msgstr "שם לא תקין"
 
 #: src/ui/webhook/settings.rs
 msgid "Invalid address"
-msgstr "Invalid address"
+msgstr "כתובת לא תקינה"
 
 #: src/ui/webhook/settings.rs
 msgid "Invalid header"
-msgstr "Invalid header"
+msgstr "כותרת לא תקינה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Inventory"
-msgstr "Inventory"
+msgstr "מלאי"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/scale_menu.rs
 #: src/ui/chart/settings/appearance.rs
 msgid "Invert scale"
-msgstr "Invert scale"
+msgstr "הפוך את קנה המידה"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "It appears here as a control, grouped as you set."
-msgstr "It appears here as a control, grouped as you set."
+msgstr "הוא יופיע כאן כפקד, בקבוצות כפי שהגדרת."
 
 #: src/trading/broker/backend.rs
 msgid "It filled before the cancel arrived."
-msgstr "It filled before the cancel arrived."
+msgstr "ההוראה בוצעה לפני שבקשת הביטול התקבלה."
 
 #: src/ui/chart/card/error_state.rs
 msgid "It is not available in every country, and it refuses a client that asks too often."
-msgstr "It is not available in every country, and it refuses a client that asks too often."
+msgstr "השירות אינו זמין בכל המדינות, והוא דוחה לקוחות ששולחים בקשות בתדירות גבוהה מדי."
 
 #: src/ui/settings/app_themes/editor.rs
 msgid "It is too close to what it is written on, so another color is used until you change it."
-msgstr "It is too close to what it is written on, so another color is used until you change it."
+msgstr "הצבע דומה מדי לצבע הרקע שעליו הוא מופיע, ולכן נעשה שימוש בצבע אחר עד שתשנה אותו."
 
 #: src/pine_studio/ai/agent.rs
 msgid "It kept repeating the same step."
-msgstr "It kept repeating the same step."
+msgstr "הוא המשיך לחזור על אותו שלב."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "It runs the script on the preview chart's bars."
-msgstr "It runs the script on the preview chart's bars."
+msgstr "הוא מריץ את הסקריפט על הנרות של גרף התצוגה המקדימה."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "It shows who called whom when the script is stopped."
-msgstr "It shows who called whom when the script is stopped."
+msgstr "הוא מציג מי קרא למי כאשר הסקריפט נעצר."
 
 #: src/ui/settings/sync.rs
 msgid "It stays on this Mac. Shortening a very long Pine script or a long trading history usually fixes it."
-msgstr "It stays on this Mac. Shortening a very long Pine script or a long trading history usually fixes it."
+msgstr "המידע נשאר במחשב Mac הזה. קיצור של סקריפט Pine ארוך במיוחד או של היסטוריית מסחר ארוכה בדרך כלל פותר את הבעיה."
 
 #: src/pine_studio/ai/agent.rs
 msgid "It used all {steps} steps without finishing."
-msgstr "It used all {steps} steps without finishing."
+msgstr "הוא ניצל את כל {steps} השלבים מבלי לסיים."
 
 #: src/ui/drawing/properties/text.rs
 msgid "Italic"
-msgstr "Italic"
+msgstr "נטוי"
 
 #: src/model/watchlist/mod.rs
 msgid "Item Not Found"
-msgstr "Item Not Found"
+msgstr "הפריט לא נמצא"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Iterations"
-msgstr "Iterations"
+msgstr "איטרציות"
 
 #: src/ui/settings/broker_words.rs
 msgid "Its answers are fixed examples. The balances, orders and fills do not change when you place, edit or cancel an order, and it has no live prices."
-msgstr "Its answers are fixed examples. The balances, orders and fills do not change when you place, edit or cancel an order, and it has no live prices."
+msgstr "התשובות שלו מבוססות על דוגמאות קבועות. היתרות, ההוראות והביצועים אינם משתנים כששולחים, עורכים או מבטלים הוראה, ואין בו מחירים בזמן אמת."
 
 #: src/host/mcp/confirmation.rs
 msgid "Its drawings go with it, except synced ones."
-msgstr "Its drawings go with it, except synced ones."
+msgstr "הציורים שלו עוברים יחד איתו, למעט ציורים שמסונכרנים."
 
 #: src/host/mcp/confirmation.rs
 msgid "Its drawings go with it."
-msgstr "Its drawings go with it."
+msgstr "הציורים שלו עוברים יחד איתו."
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Its figures, equity curve and every trade appear here."
-msgstr "Its figures, equity curve and every trade appear here."
+msgstr "הנתונים, עקומת ההון וכל העסקאות שלו יופיעו כאן."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Its line was deleted. Remove it, or set it again."
-msgstr "Its line was deleted. Remove it, or set it again."
+msgstr "השורה שלו נמחקה. הסר אותה או הגדר אותה מחדש."
 
 #: src/ui/chart/settings/style.rs
 msgid "Its opacity sets how strong the fill is."
-msgstr "Its opacity sets how strong the fill is."
+msgstr "רמת האטימות שלו קובעת את עוצמת המילוי."
 
 #: src/ui/chart/card/overlay_card.rs
 #: src/ui/chart/settings/overlay.rs
 msgid "Its own scale"
-msgstr "Its own scale"
+msgstr "קנה מידה משלו"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Its symbols and everything imported are removed. Charts, scripts and alerts that use them stop getting data. The file itself is not touched."
-msgstr "Its symbols and everything imported are removed. Charts, scripts and alerts that use them stop getting data. The file itself is not touched."
+msgstr "הסמלים וכל הנתונים שיובאו יוסרו. גרפים, סקריפטים והתראות שמשתמשים בהם יפסיקו לקבל נתונים. הקובץ עצמו לא ייפגע."
 
 #: src/ui/watchlist/sidebar/modals.rs
 msgid "Its symbols stay in your other watchlists. Charts, drawings and alerts are not affected."
-msgstr "Its symbols stay in your other watchlists. Charts, drawings and alerts are not affected."
+msgstr "הסמלים שלה יישארו ברשימות המעקב האחרות שלך. הגרפים, הציורים וההתראות לא יושפעו."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Its symbols, everything received and its token are removed. Charts, scripts and alerts that use them stop getting data."
-msgstr "Its symbols, everything received and its token are removed. Charts, scripts and alerts that use them stop getting data."
+msgstr "הסמלים שלה, כל הנתונים שהתקבלו והאסימון שלה יוסרו. גרפים, סקריפטים והתראות שמשתמשים בהם יפסיקו לקבל נתונים."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Its symbols, everything received and the stored key are removed. Charts, scripts and alerts that use them stop getting data."
-msgstr "Its symbols, everything received and the stored key are removed. Charts, scripts and alerts that use them stop getting data."
+msgstr "הסמלים שלה, כל הנתונים שהתקבלו והמפתח השמור יוסרו. גרפים, סקריפטים והתראות שמשתמשים בהם יפסיקו לקבל נתונים."
 
 #: src/host/mcp/confirmation.rs
 msgid "Its trigger history is kept."
-msgstr "Its trigger history is kept."
+msgstr "היסטוריית ההפעלות שלה נשמרת."
 
 #: src/model/alert/mod.rs
 #: src/model/portfolio/mod.rs
 msgid "Japanese Yen"
-msgstr "Japanese Yen"
+msgstr "ין יפני"
 
 #: src/ui/paper/tables.rs
 msgid "Journal"
@@ -10749,23 +10749,23 @@ msgstr "קאגי"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Kalshi cannot list its busiest markets. Search for one, or pick a topic."
-msgstr "Kalshi cannot list its busiest markets. Search for one, or pick a topic."
+msgstr "Kalshi אינה יכולה להציג את השווקים הפעילים ביותר שלה. חפש שוק מסוים או בחר נושא."
 
 #: src/ui/broker/panel.rs
 msgid "Keep"
-msgstr "Keep"
+msgstr "שמור"
 
 #: src/ui/settings/sync.rs
 msgid "Keep Local Only"
-msgstr "Keep Local Only"
+msgstr "השאר מקומי בלבד"
 
 #: src/ui/settings/metatrader.rs
 msgid "Keep candles on this computer"
-msgstr "Keep candles on this computer"
+msgstr "שמור את הנרות במחשב הזה"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Keep data for (days)"
-msgstr "Keep data for (days)"
+msgstr "שמור נתונים למשך (ימים)"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Keep drawing"
@@ -10773,224 +10773,224 @@ msgstr "השארת הציור"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Keep drawing: off (back to the crosshair)"
-msgstr "Keep drawing: off (back to the crosshair)"
+msgstr "המשך לצייר: כבוי (חזרה לכוונת)"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Keep drawing: on (stay on the tool)"
-msgstr "Keep drawing: on (stay on the tool)"
+msgstr "המשך לצייר: פעיל (הישאר בכלי)"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Keep images for"
-msgstr "Keep images for"
+msgstr "שמור תמונות למשך"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Keep linked charts aligned to the same point in time."
-msgstr "Keep linked charts aligned to the same point in time."
+msgstr "שמור על יישור הגרפים המקושרים לאותה נקודת זמן."
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Keep linked charts displaying the same date range."
-msgstr "Keep linked charts displaying the same date range."
+msgstr "שמור על הצגת אותו טווח תאריכים בגרפים המקושרים."
 
 #: src/pine_studio/library/disk_banner.rs
 msgid "Keep my version"
-msgstr "Keep my version"
+msgstr "שמור את הגרסה שלי"
 
 #: src/ui/settings/sync.rs
 msgid "Keep on Other Macs"
-msgstr "Keep on Other Macs"
+msgstr "שמור גם במחשבי Mac אחרים"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/content.rs
 msgid "Keep shape"
-msgstr "Keep shape"
+msgstr "שמור על הצורה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Keep the bars one pixel wide at every zoom."
-msgstr "Keep the bars one pixel wide at every zoom."
+msgstr "שמור על רוחב של פיקסל אחד לכל נר בכל רמת הגדלה."
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Keep the same chart interval across linked tabs."
-msgstr "Keep the same chart interval across linked tabs."
+msgstr "שמור על אותו טווח זמן בגרפים שבלשוניות המקושרות."
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Keep the same symbol across linked tabs."
-msgstr "Keep the same symbol across linked tabs."
+msgstr "שמור על אותו סמל בלשוניות המקושרות."
 
 #: src/ui/settings/window.rs
 msgid "Keep your watchlists, layouts, drawings, templates, scripts, portfolios and paper trading the same on every Mac."
-msgstr "Keep your watchlists, layouts, drawings, templates, scripts, portfolios and paper trading the same on every Mac."
+msgstr "שמור על אותן רשימות מעקב, פריסות, ציורים, תבניות, סקריפטים, תיקי השקעות וחשבונות מסחר מדומה בכל מחשבי Mac."
 
 #: src/ui/settings/window.rs
 msgid "Keeps alerts evaluating while DegenView is closed."
-msgstr "Keeps alerts evaluating while DegenView is closed."
+msgstr "ממשיך לבדוק התראות גם כאשר DegenView סגורה."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Keeps images for ever"
-msgstr "Keeps images for ever"
+msgstr "שומר תמונות ללא הגבלת זמן"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Keeps images for {duration}"
-msgstr "Keeps images for {duration}"
+msgstr "שומר תמונות למשך {duration}"
 
 #: src/ui/settings/graphics.rs
 msgid "Keeps the mouse feeling immediate."
-msgstr "Keeps the mouse feeling immediate."
+msgstr "שומר על תגובת עכבר מיידית."
 
 #: src/model/chart/template/mod.rs
 msgid "Keeps this chart's type and how its bars are built."
-msgstr "Keeps this chart's type and how its bars are built."
+msgstr "שומר על סוג הגרף הזה ועל אופן בניית הנרות שלו."
 
 #: src/pine_studio/library/disk_banner.rs
 msgid "Keeps what you typed. Saving will overwrite the file."
-msgstr "Keeps what you typed. Saving will overwrite the file."
+msgstr "שומר את הטקסט שהקלדת. השמירה תחליף את הקובץ הקיים."
 
 #: src/ui/settings/sync.rs
 msgid "Keeps your watchlists, layouts, drawings, templates, scripts, portfolios and paper-trading accounts the same on every Mac signed in to your Apple Account. Everything also stays on this Mac."
-msgstr "Keeps your watchlists, layouts, drawings, templates, scripts, portfolios and paper-trading accounts the same on every Mac signed in to your Apple Account. Everything also stays on this Mac."
+msgstr "שומר על אותן רשימות מעקב, פריסות, ציורים, תבניות, סקריפטים, תיקי השקעות וחשבונות מסחר מדומה בכל מחשבי Mac שמחוברים לחשבון Apple שלך. כל הנתונים נשארים גם במחשב Mac הזה."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Keltner Channels"
-msgstr "Keltner Channels"
+msgstr "רצועות Keltner"
 
 #: src/platform.rs
 msgid "Kept in Windows Credential Manager and inserted wherever you place it, in the URL or a header."
-msgstr "Kept in Windows Credential Manager and inserted wherever you place it, in the URL or a header."
+msgstr "נשמר במנהל האישורים של Windows ומוכנס במקום שבו ציינת אותו, בכתובת ה־URL או בכותרת."
 
 #: src/platform.rs
 msgid "Kept in secure storage and inserted wherever you place it, in the URL or a header."
-msgstr "Kept in secure storage and inserted wherever you place it, in the URL or a header."
+msgstr "נשמר באחסון מאובטח ומוכנס במקום שבו ציינת אותו, בכתובת ה־URL או בכותרת."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Kept in the system's password storage and sent only to {server}."
-msgstr "Kept in the system's password storage and sent only to {server}."
+msgstr "נשמר באחסון הסיסמאות של המערכת ונשלח רק אל {server}."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Kept in the system's password storage."
-msgstr "Kept in the system's password storage."
+msgstr "נשמר באחסון הסיסמאות של המערכת."
 
 #: src/ui/settings/dxfeed.rs
 msgid "Kept in the system's password storage. Leave empty to keep the saved one."
-msgstr "Kept in the system's password storage. Leave empty to keep the saved one."
+msgstr "נשמר באחסון הסיסמאות של המערכת. השאר ריק כדי להמשיך להשתמש בערך השמור."
 
 #: src/platform.rs
 msgid "Kept in your Keychain and inserted wherever you place it, in the URL or a header."
-msgstr "Kept in your Keychain and inserted wherever you place it, in the URL or a header."
+msgstr "נשמר ב־Keychain שלך ומוכנס במקום שבו ציינת אותו, בכתובת ה־URL או בכותרת."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Kept in your system's secure storage, never in the settings or synced."
-msgstr "Kept in your system's secure storage, never in the settings or synced."
+msgstr "נשמר באחסון המאובטח של המערכת, ולעולם לא בהגדרות או בסנכרון."
 
 #: src/ui/settings/sync.rs
 msgid "Kept on this Mac"
-msgstr "Kept on this Mac"
+msgstr "נשמר במחשב Mac הזה"
 
 #: src/ui/settings/ai.rs
 msgid "Key from environment"
-msgstr "Key from environment"
+msgstr "מפתח מתוך משתנה סביבה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Key in a header"
-msgstr "Key in a header"
+msgstr "מפתח בכותרת"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Key in a message"
-msgstr "Key in a message"
+msgstr "מפתח בהודעה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Key in the address"
-msgstr "Key in the address"
+msgstr "מפתח בכתובת"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Key or token"
-msgstr "Key or token"
+msgstr "מפתח או אסימון"
 
 #: src/ui/settings/ai.rs
 #: src/ui/settings/api_keys.rs
 msgid "Key removed."
-msgstr "Key removed."
+msgstr "המפתח הוסר."
 
 #: src/ui/settings/api_keys.rs
 msgid "Key removed. Public API mode is active."
-msgstr "Key removed. Public API mode is active."
+msgstr "המפתח הוסר. מצב API ציבורי פעיל."
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Key stats"
-msgstr "Key stats"
+msgstr "נתוני מפתח"
 
 #: src/ui/settings/api_keys.rs
 msgid "Keys removed. Stock charts need keys to load."
-msgstr "Keys removed. Stock charts need keys to load."
+msgstr "המפתחות הוסרו. מפתחות דרושים לטעינת גרפים של מניות."
 
 #: src/ui/settings/api_keys.rs
 msgid "Keys saved"
-msgstr "Keys saved"
+msgstr "המפתחות נשמרו"
 
 #: src/platform.rs
 msgid "Keys stay in Windows Credential Manager"
-msgstr "Keys stay in Windows Credential Manager"
+msgstr "המפתחות נשמרים במנהל האישורים של Windows"
 
 #: src/platform.rs
 msgid "Keys stay in secure storage"
-msgstr "Keys stay in secure storage"
+msgstr "המפתחות נשמרים באחסון מאובטח"
 
 #: src/platform.rs
 msgid "Keys stay in your Keychain"
-msgstr "Keys stay in your Keychain"
+msgstr "המפתחות נשמרים ב־Keychain שלך"
 
 #: src/model/editor_theme/roles.rs
 msgid "Keywords"
-msgstr "Keywords"
+msgstr "מילות מפתח"
 
 #: src/model/watchlist/text.rs
 msgid "KuCoin markets are written BASE-QUOTE, like BTC-USDT"
-msgstr "KuCoin markets are written BASE-QUOTE, like BTC-USDT"
+msgstr "שווקי KuCoin נכתבים בפורמט BASE-QUOTE, לדוגמה BTC-USDT"
 
 #: src/ui/broker/chart_trading.rs
 msgid "LIQUIDATION"
-msgstr "LIQUIDATION"
+msgstr "חיסול פוזיציה"
 
 #: src/ui/trade/venue_pill.rs
 msgid "LIVE"
-msgstr "LIVE"
+msgstr "מסחר אמיתי"
 
 #: src/ui/broker/chart_trading.rs
 msgid "LIVE LONG"
-msgstr "LIVE LONG"
+msgstr "לונג אמיתי"
 
 #: src/ui/broker/chart_trading.rs
 msgid "LIVE SHORT"
-msgstr "LIVE SHORT"
+msgstr "שורט אמיתי"
 
 #: src/ui/broker/chart_trading.rs
 msgid "LIVE {tag}"
-msgstr "LIVE {tag}"
+msgstr "מסחר אמיתי {tag}"
 
 #: src/ui/trade/venue_pill.rs
 msgid "LIVE · {name}"
-msgstr "LIVE · {name}"
+msgstr "מסחר אמיתי · {name}"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Label"
-msgstr "Label"
+msgstr "תווית"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Label background"
-msgstr "Label background"
+msgstr "רקע התווית"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Label height"
-msgstr "Label height"
+msgstr "גובה התווית"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Label placement"
-msgstr "Label placement"
+msgstr "מיקום התווית"
 
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Label position"
-msgstr "Label position"
+msgstr "מיקום התווית"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/style.rs
@@ -11002,7 +11002,7 @@ msgstr "תוויות"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Landscape"
-msgstr "Landscape"
+msgstr "לרוחב"
 
 #: src/model/editor_theme/roles.rs
 #: src/ui/settings/appearance.rs
@@ -11015,112 +11015,112 @@ msgstr "גדול"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Larger labels, a title block and the DegenView mark"
-msgstr "Larger labels, a title block and the DegenView mark"
+msgstr "תוויות גדולות יותר, אזור כותרת והסמל של DegenView"
 
 #: src/ui/portfolio/holdings.rs
 msgid "Largest · {name} {share}"
-msgstr "Largest · {name} {share}"
+msgstr "הגדול ביותר · {name} {share}"
 
 #: src/model/watchlist/mod.rs
 msgid "Last"
-msgstr "Last"
+msgstr "אחרון"
 
 #: src/ui/fundamentals/financials/dividends.rs
 msgid "Last 12 months, per share"
-msgstr "Last 12 months, per share"
+msgstr "12 החודשים האחרונים, למניה"
 
 #: src/model/mcp/activity.rs
 #: src/model/watchlist/daily_change.rs
 msgid "Last 24 hours"
-msgstr "Last 24 hours"
+msgstr "24 השעות האחרונות"
 
 #: src/model/mcp/activity.rs
 msgid "Last 7 days"
-msgstr "Last 7 days"
+msgstr "7 הימים האחרונים"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Last Month"
-msgstr "Last Month"
+msgstr "החודש האחרון"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Last Week"
-msgstr "Last Week"
+msgstr "השבוע האחרון"
 
 #: src/ui/fundamentals/summary/model.rs
 msgid "Last dividend amount"
-msgstr "Last dividend amount"
+msgstr "סכום הדיבידנד האחרון"
 
 #: src/ui/fundamentals/summary/model.rs
 msgid "Last earnings report"
-msgstr "Last earnings report"
+msgstr "דוח הרווחים האחרון"
 
 #: src/ui/fundamentals/summary/model.rs
 msgid "Last ex-dividend date"
-msgstr "Last ex-dividend date"
+msgstr "תאריך האקס־דיבידנד האחרון"
 
 #: src/ui/settings/window.rs
 msgid "Last heartbeat"
-msgstr "Last heartbeat"
+msgstr "אות החיים האחרון"
 
 #: src/model/mcp/activity.rs
 msgid "Last hour"
-msgstr "Last hour"
+msgstr "השעה האחרונה"
 
 #: src/ui/market_flow/flow.rs
 #: src/ui/market_flow/mod.rs
 msgid "Last minute"
-msgstr "Last minute"
+msgstr "הדקה האחרונה"
 
 #: src/ui/market_flow/flow.rs
 msgid "Last minute: net {net} (bought {bought}, sold {sold})"
-msgstr "Last minute: net {net} (bought {bought}, sold {sold})"
+msgstr "בדקה האחרונה: נטו {net} (נקנו {bought}, נמכרו {sold})"
 
 #: src/ui/market_flow/flow.rs
 msgid "Last minute: not observed, the sockets were not connected"
-msgstr "Last minute: not observed, the sockets were not connected"
+msgstr "הדקה האחרונה: לא נמדדה, חיבורי Socket לא היו מחוברים"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Last new data"
-msgstr "Last new data"
+msgstr "הנתונים החדשים האחרונים"
 
 #: src/ui/fundamentals/summary/model.rs
 msgid "Last payment date"
-msgstr "Last payment date"
+msgstr "תאריך התשלום האחרון"
 
 #: src/model/watchlist/mod.rs
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Last price"
-msgstr "Last price"
+msgstr "מחיר אחרון"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Last price label"
-msgstr "Last price label"
+msgstr "תווית המחיר האחרון"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Last price line"
-msgstr "Last price line"
+msgstr "קו המחיר האחרון"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Last reading"
-msgstr "Last reading"
+msgstr "הקריאה האחרונה"
 
 #: src/ui/settings/sync.rs
 msgid "Last synced"
-msgstr "Last synced"
+msgstr "סנכרון אחרון"
 
 #: src/ui/watchlist/sidebar/detail.rs
 msgid "Last update at {time}"
-msgstr "Last update at {time}"
+msgstr "עדכון אחרון ב־{time}"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Last value tag"
-msgstr "Last value tag"
+msgstr "תווית הערך האחרון"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Last {price}"
-msgstr "Last {price}"
+msgstr "אחרון {price}"
 
 #: src/app/window.rs
 #: src/ui/settings/window.rs
@@ -11135,19 +11135,19 @@ msgstr "האחרון"
 
 #: src/ui/doji/transcript.rs
 msgid "Latest message"
-msgstr "Latest message"
+msgstr "ההודעה העדכנית ביותר"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Latest observations"
-msgstr "Latest observations"
+msgstr "התצפיות העדכניות ביותר"
 
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Latest results"
-msgstr "Latest results"
+msgstr "התוצאות העדכניות ביותר"
 
 #: src/ui/settings/sync.rs
 msgid "Latest {when}"
-msgstr "Latest {when}"
+msgstr "העדכני ביותר: {when}"
 
 #: src/ui/workspace/layout_prompts.rs
 msgid "Layout"
@@ -28374,7 +28374,7 @@ msgstr "ארה״ב בלבד"
 #: src/pine_studio/debug/panel/bar_break.rs
 msgctxt "bar index"
 msgid "Index"
-msgstr "Index"
+msgstr "מדד"
 
 #: src/ui/drawing/layer/menu.rs
 msgctxt "bold button"
@@ -28936,7 +28936,7 @@ msgstr "IV"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Last"
-msgstr "Last"
+msgstr "אחרון"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
