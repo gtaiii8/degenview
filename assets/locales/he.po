@@ -6666,23 +6666,23 @@ msgstr "DegenView {version} מוכנה. DegenView תיסגר ותיפתח מחד
 
 #: src/ui/window/update_indicator.rs
 msgid "DegenView {version} is ready. Restart to finish updating."
-msgstr "DegenView {version} is ready. Restart to finish updating."
+msgstr "DegenView {version} מוכנה. הפעל מחדש כדי להשלים את העדכון."
 
 #: src/ui/settings/sync.rs
 msgid "DegenView's data in iCloud was deleted"
-msgstr "DegenView's data in iCloud was deleted"
+msgstr "נתוני DegenView ב־iCloud נמחקו"
 
 #: src/ui/settings/sync.rs
 msgid "DegenView's data was deleted from iCloud"
-msgstr "DegenView's data was deleted from iCloud"
+msgstr "נתוני DegenView נמחקו מ־iCloud"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "DegenView's sign-in service answered with an error ({status})."
-msgstr "DegenView's sign-in service answered with an error ({status})."
+msgstr "שירות ההתחברות של DegenView השיב בשגיאה ({status})."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Degree"
-msgstr "Degree"
+msgstr "מעלה"
 
 #: src/ui/alert/center.rs
 msgid "Delayed"
@@ -6690,7 +6690,7 @@ msgstr "מושהה"
 
 #: src/model/alert/notification.rs
 msgid "Delayed {symbol} price alert"
-msgstr "Delayed {symbol} price alert"
+msgstr "התראת מחיר מושהית עבור {symbol}"
 
 #: src/ui/alert/center.rs
 #: src/ui/chart/object_tree/mod.rs
@@ -6705,125 +6705,125 @@ msgstr "מחיקה"
 
 #: src/pine_studio/sheets.rs
 msgid "Delete \"{name}\"?"
-msgstr "Delete \"{name}\"?"
+msgstr "למחוק את „{name}”?"
 
 #: src/ui/paper/header.rs
 msgid "Delete Account"
-msgstr "Delete Account"
+msgstr "מחק חשבון"
 
 #: src/ui/paper/header.rs
 msgid "Delete Account…"
-msgstr "Delete Account…"
+msgstr "מחק חשבון…"
 
 #: src/ui/settings/sync.rs
 msgid "Delete Everywhere"
-msgstr "Delete Everywhere"
+msgstr "מחק בכל המכשירים"
 
 #: src/ui/settings/tiingo.rs
 msgid "Delete History"
-msgstr "Delete History"
+msgstr "מחק היסטוריה"
 
 #: src/ui/settings/tiingo.rs
 msgid "Delete History…"
-msgstr "Delete History…"
+msgstr "מחק היסטוריה…"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Delete Portfolio"
-msgstr "Delete Portfolio"
+msgstr "מחק תיק השקעות"
 
 #: src/pine_studio/sheets.rs
 msgid "Delete Script"
-msgstr "Delete Script"
+msgstr "מחק סקריפט"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Delete Section"
-msgstr "Delete Section"
+msgstr "מחק מקטע"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Delete Template"
-msgstr "Delete Template"
+msgstr "מחק תבנית"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Delete Theme"
-msgstr "Delete Theme"
+msgstr "מחק ערכת נושא"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Delete Watchlist…"
-msgstr "Delete Watchlist…"
+msgstr "מחק רשימת מעקב…"
 
 #: src/model/mcp/operation.rs
 msgid "Delete a price alert"
-msgstr "Delete a price alert"
+msgstr "מחק התראת מחיר"
 
 #: src/model/mcp/operation.rs
 msgid "Delete a watchlist"
-msgstr "Delete a watchlist"
+msgstr "מחק רשימת מעקב"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/alert/lines.rs
 msgid "Delete alert"
-msgstr "Delete alert"
+msgstr "מחק התראה"
 
 #: src/ui/alert/lines.rs
 msgid "Delete alert at {price}"
-msgstr "Delete alert at {price}"
+msgstr "מחק התראה במחיר {price}"
 
 #: src/ui/settings/sync.rs
 msgid "Delete all DegenView data from iCloud?"
-msgstr "Delete all DegenView data from iCloud?"
+msgstr "למחוק את כל נתוני DegenView מ־iCloud?"
 
 #: src/ui/doji/body.rs
 msgid "Delete all chats"
-msgstr "Delete all chats"
+msgstr "מחק את כל השיחות"
 
 #: src/model/mcp/mod.rs
 msgid "Delete chart drawings"
-msgstr "Delete chart drawings"
+msgstr "מחק את ציורי הגרף"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Delete column"
-msgstr "Delete column"
+msgstr "מחק עמודה"
 
 #: src/ui/settings/sync.rs
 msgid "Delete iCloud Data"
-msgstr "Delete iCloud Data"
+msgstr "מחק נתוני iCloud"
 
 #: src/ui/settings/sync.rs
 msgid "Delete iCloud data"
-msgstr "Delete iCloud data"
+msgstr "מחק נתוני iCloud"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Delete portfolio"
-msgstr "Delete portfolio"
+msgstr "מחק תיק השקעות"
 
 #: src/model/mcp/mod.rs
 msgid "Delete price alerts"
-msgstr "Delete price alerts"
+msgstr "מחק התראות מחיר"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Delete row"
-msgstr "Delete row"
+msgstr "מחק שורה"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Delete template"
-msgstr "Delete template"
+msgstr "מחק תבנית"
 
 #: src/ui/settings/tiingo.rs
 msgid "Delete the price history?"
-msgstr "Delete the price history?"
+msgstr "למחוק את היסטוריית המחירים?"
 
 #: src/ui/settings/sync.rs
 msgid "Delete them from iCloud and your other Macs too?"
-msgstr "Delete them from iCloud and your other Macs too?"
+msgstr "למחוק אותם גם מ־iCloud וממחשבי Mac האחרים שלך?"
 
 #: src/ui/alert/center.rs
 msgid "Delete this alert?"
-msgstr "Delete this alert?"
+msgstr "למחוק את ההתראה הזו?"
 
 #: src/ui/doji/body.rs
 msgid "Delete this chat"
-msgstr "Delete this chat"
+msgstr "מחק את השיחה הזו"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Delete this layout"
@@ -6832,54 +6832,54 @@ msgstr "מחיקת הפריסה"
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Delete this theme?"
-msgstr "Delete this theme?"
+msgstr "למחוק את ערכת הנושא הזו?"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Delete transaction?"
-msgstr "Delete transaction?"
+msgstr "למחוק את העסקה?"
 
 #: src/model/mcp/mod.rs
 msgid "Delete watchlists"
-msgstr "Delete watchlists"
+msgstr "מחק רשימות מעקב"
 
 #: src/model/mcp/operation.rs
 msgid "Delete {count} drawing"
 msgid_plural "Delete {count} drawings"
-msgstr[0] "Delete {count} drawing"
-msgstr[1] "Delete {count} drawings"
-msgstr[2] "Delete {count} drawings"
-msgstr[3] "Delete {count} drawings"
+msgstr[0] "מחק ציור אחד ({count})"
+msgstr[1] "מחק שני ציורים ({count})"
+msgstr[2] "מחק {count} ציורים"
+msgstr[3] "מחק {count} ציורים"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Delete {name}?"
-msgstr "Delete {name}?"
+msgstr "למחוק את {name}?"
 
 #: src/ui/chart/settings/templates/mod.rs
 #: src/ui/paper/header.rs
 #: src/ui/watchlist/sidebar/modals.rs
 #: src/ui/webhook/settings.rs
 msgid "Delete “{name}”?"
-msgstr "Delete “{name}”?"
+msgstr "למחוק את „{name}”?"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Deleted after line {line}"
-msgstr "Deleted after line {line}"
+msgstr "נמחק אחרי שורה {line}"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Deleted at the start"
-msgstr "Deleted at the start"
+msgstr "נמחק בתחילת הקובץ"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Deleted “{name}”"
-msgstr "Deleted “{name}”"
+msgstr "„{name}” נמחק"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Deleted “{name}”."
-msgstr "Deleted “{name}”."
+msgstr "„{name}” נמחק."
 
 #: src/ui/settings/storage.rs
 msgid "Deletes downloaded logos, saved lookups and kept candles. Your charts, watchlists, portfolios, alerts and scripts are not affected. They download again as needed."
-msgstr "Deletes downloaded logos, saved lookups and kept candles. Your charts, watchlists, portfolios, alerts and scripts are not affected. They download again as needed."
+msgstr "מוחק סמלי חברות שהורדו, חיפושים שמורים ונרות שנשמרו במטמון. הגרפים, רשימות המעקב, תיקי ההשקעות, ההתראות והסקריפטים שלך אינם מושפעים. הנתונים יורדו שוב לפי הצורך."
 
 #: src/pine_studio/library/script_actions.rs
 #: src/ui/alert/center.rs
@@ -6893,19 +6893,19 @@ msgstr "מחיקה…"
 
 #: src/ui/settings/mcp/server.rs
 msgid "Deleting alerts, charts, drawings or watchlists, saving over a script, and every paper order wait for your approval in DegenView. On unless you turn it off. A credential with remote access is asked about every change, whatever this says."
-msgstr "Deleting alerts, charts, drawings or watchlists, saving over a script, and every paper order wait for your approval in DegenView. On unless you turn it off. A credential with remote access is asked about every change, whatever this says."
+msgstr "מחיקת התראות, גרפים, ציורים או רשימות מעקב, שמירה על סקריפט קיים ושליחת כל הוראת מסחר מדומה דורשות את אישורך בתוך DegenView. האפשרות מופעלת כברירת מחדל, אלא אם תכבה אותה. עבור פרטי גישה שמאפשרים חיבור מרחוק תידרש הסכמה לכל שינוי, ללא קשר להגדרה הזו."
 
 #: src/ui/settings/sync.rs
 msgid "Deleting…"
-msgstr "Deleting…"
+msgstr "מוחק…"
 
 #: src/ui/webhook/settings.rs
 msgid "Delivered"
-msgstr "Delivered"
+msgstr "נמסר"
 
 #: src/ui/settings/window.rs
 msgid "Delivery"
-msgstr "Delivery"
+msgstr "שליחה"
 
 #: src/model/forecast/style.rs
 msgid "Delta"
@@ -6913,11 +6913,11 @@ msgstr "Delta"
 
 #: src/ui/settings/broker_words.rs
 msgid "Demo keys read and trade the demo account only. No real money is involved."
-msgstr "Demo keys read and trade the demo account only. No real money is involved."
+msgstr "מפתחות הדגמה קוראים נתונים ומבצעים מסחר בחשבון ההדגמה בלבד. לא נעשה שימוש בכסף אמיתי."
 
 #: src/model/cursor/mod.rs
 msgid "Demonstration"
-msgstr "Demonstration"
+msgstr "הדגמה"
 
 #: src/model/mcp/activity.rs
 #: src/ui/settings/window.rs
@@ -6927,36 +6927,36 @@ msgstr "נדחה"
 #: src/ui/doji/transcript.rs
 #: src/ui/mcp/confirmation.rs
 msgid "Deny"
-msgstr "Deny"
+msgstr "דחה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Deposits"
-msgstr "Deposits"
+msgstr "הפקדות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Depreciation & amortization"
-msgstr "Depreciation & amortization"
+msgstr "פחת והפחתות"
 
 #: src/model/watchlist/text.rs
 msgid "Deriv indices are written by their code, like R_75 or BOOM1000"
-msgstr "Deriv indices are written by their code, like R_75 or BOOM1000"
+msgstr "מדדי Deriv נכתבים לפי קוד הסמל שלהם, כגון R_75 או BOOM1000"
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "Derived from year-to-date figures"
-msgstr "Derived from year-to-date figures"
+msgstr "מחושב מנתונים מתחילת השנה ועד היום"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Descending"
-msgstr "Descending"
+msgstr "סדר יורד"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Describe a change"
-msgstr "Describe a change"
+msgstr "תאר שינוי"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Describe a change to {script}."
-msgstr "Describe a change to {script}."
+msgstr "תאר שינוי עבור {script}."
 
 #: src/ui/chart/symbol_picker/results.rs
 #: src/ui/fundamentals/financials/filings.rs
@@ -6967,27 +6967,27 @@ msgstr "תיאור"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Description (optional)"
-msgstr "Description (optional)"
+msgstr "תיאור (אופציונלי)"
 
 #: src/model/chart/template/mod.rs
 msgid "Descriptions are at most {max} characters."
-msgstr "Descriptions are at most {max} characters."
+msgstr "התיאורים מוגבלים ל־{max} תווים לכל היותר."
 
 #: src/ui/alert/center.rs
 msgid "Desktop notification delivered"
-msgstr "Desktop notification delivered"
+msgstr "התראת שולחן העבודה נמסרה"
 
 #: src/ui/alert/center.rs
 msgid "Desktop notification not sent"
-msgstr "Desktop notification not sent"
+msgstr "התראת שולחן העבודה לא נשלחה"
 
 #: src/ui/alert/center.rs
 msgid "Desktop notification pending"
-msgstr "Desktop notification pending"
+msgstr "התראת שולחן העבודה ממתינה"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Desktop notifications"
-msgstr "Desktop notifications"
+msgstr "התראות שולחן העבודה"
 
 #: src/ui/drawing/properties/style.rs
 #: src/ui/paper/tables.rs
@@ -7001,44 +7001,44 @@ msgstr "זיהוי"
 
 #: src/ui/settings/sync.rs
 msgid "Development (test data)"
-msgstr "Development (test data)"
+msgstr "פיתוח (נתוני בדיקה)"
 
 #: src/model/editor_theme/roles.rs
 msgid "Diagnostics"
-msgstr "Diagnostics"
+msgstr "אבחון"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Diluted EPS"
-msgstr "Diluted EPS"
+msgstr "רווח מדולל למניה (EPS)"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Diluted shares"
-msgstr "Diluted shares"
+msgstr "מספר המניות בדילול מלא"
 
 #: src/model/editor_theme/roles.rs
 msgid "Directives"
-msgstr "Directives"
+msgstr "הנחיות"
 
 #: src/ui/webhook/settings.rs
 msgid "Disable"
-msgstr "Disable"
+msgstr "השבת"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/editor/gutter/breakpoints.rs
 msgid "Disable Breakpoint"
-msgstr "Disable Breakpoint"
+msgstr "השבת נקודת עצירה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Disable all breakpoints"
-msgstr "Disable all breakpoints"
+msgstr "השבת את כל נקודות העצירה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Disable breakpoint"
-msgstr "Disable breakpoint"
+msgstr "השבת נקודת עצירה"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Disable logging"
-msgstr "Disable logging"
+msgstr "השבת רישום"
 
 #: src/mcp/state.rs
 msgid "Disabled"
@@ -7046,7 +7046,7 @@ msgstr "מושבת"
 
 #: src/ui/webhook/settings.rs
 msgid "Disabled: alerts skip this webhook"
-msgstr "Disabled: alerts skip this webhook"
+msgstr "מושבת: ההתראות מדלגות על Webhook זה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Discard"
@@ -7054,7 +7054,7 @@ msgstr "השלכה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Discard all"
-msgstr "Discard all"
+msgstr "בטל את כל השינויים"
 
 #: src/ui/settings/brokers.rs
 msgid "Disconnect"
@@ -7062,7 +7062,7 @@ msgstr "ניתוק"
 
 #: src/ui/settings/brokers.rs
 msgid "Disconnect {name}?"
-msgstr "Disconnect {name}?"
+msgstr "לנתק את {name}?"
 
 #: src/ui/settings/brokers.rs
 msgid "Disconnected"
@@ -7070,35 +7070,35 @@ msgstr "מנותק"
 
 #: src/platform.rs
 msgid "Disconnected, but the key could NOT be removed from this Mac and will connect again when DegenView starts. Remove it in your keychain, or try again: {error}"
-msgstr "Disconnected, but the key could NOT be removed from this Mac and will connect again when DegenView starts. Remove it in your keychain, or try again: {error}"
+msgstr "החיבור נותק, אך לא ניתן היה להסיר את המפתח ממחשב Mac זה והוא יתחבר שוב בעת הפעלת DegenView. הסר אותו מ־Keychain או נסה שוב: {error}"
 
 #: src/platform.rs
 msgid "Disconnected, but the key could NOT be removed from this computer and will connect again when DegenView starts. Remove it in Windows Credential Manager, or try again: {error}"
-msgstr "Disconnected, but the key could NOT be removed from this computer and will connect again when DegenView starts. Remove it in Windows Credential Manager, or try again: {error}"
+msgstr "החיבור נותק, אך לא ניתן היה להסיר את המפתח מהמחשב הזה והוא יתחבר שוב בעת הפעלת DegenView. הסר אותו ממנהל האישורים של Windows או נסה שוב: {error}"
 
 #: src/platform.rs
 msgid "Disconnected, but the key could NOT be removed from this computer and will connect again when DegenView starts. Remove it in your keyring, or try again: {error}"
-msgstr "Disconnected, but the key could NOT be removed from this computer and will connect again when DegenView starts. Remove it in your keyring, or try again: {error}"
+msgstr "החיבור נותק, אך לא ניתן היה להסיר את המפתח מהמחשב הזה והוא יתחבר שוב בעת הפעלת DegenView. הסר אותו ממאגר המפתחות שלך או נסה שוב: {error}"
 
 #: src/ui/settings/brokers.rs
 msgid "Disconnected."
-msgstr "Disconnected."
+msgstr "החיבור נותק."
 
 #: src/platform.rs
 msgid "Disconnected. The key was removed from this Mac."
-msgstr "Disconnected. The key was removed from this Mac."
+msgstr "החיבור נותק. המפתח הוסר ממחשב Mac זה."
 
 #: src/platform.rs
 msgid "Disconnected. The key was removed from this computer."
-msgstr "Disconnected. The key was removed from this computer."
+msgstr "החיבור נותק. המפתח הוסר מהמחשב הזה."
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Discover"
-msgstr "Discover"
+msgstr "גלה"
 
 #: src/model/drawings/tool.rs
 msgid "Disjoint channel"
-msgstr "Disjoint channel"
+msgstr "ערוץ נפרד"
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/alert/banner.rs
@@ -7112,7 +7112,7 @@ msgstr "סגירה"
 
 #: src/ui/settings/sync.rs
 msgid "Dismiss All"
-msgstr "Dismiss All"
+msgstr "סגור הכול"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Distance"
@@ -7120,80 +7120,80 @@ msgstr "מרחק"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Distance of the close below the recent high, 0 to -100."
-msgstr "Distance of the close below the recent high, 0 to -100."
+msgstr "המרחק של מחיר הסגירה מתחת לשיא האחרון, בטווח 0 עד ‎-100."
 
 #: src/ui/chart/card/events.rs
 #: src/ui/fundamentals/event_popover.rs
 msgid "Dividend"
-msgstr "Dividend"
+msgstr "דיבידנד"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Dividend payout ratio"
-msgstr "Dividend payout ratio"
+msgstr "יחס חלוקת דיבידנד"
 
 #: src/ui/fundamentals/financials/dividends.rs
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Dividend yield"
-msgstr "Dividend yield"
+msgstr "תשואת דיבידנד"
 
 #: src/ui/chart/settings/events.rs
 #: src/ui/fundamentals/financials/mod.rs
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Dividends"
-msgstr "Dividends"
+msgstr "דיבידנדים"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Dividends not loaded"
-msgstr "Dividends not loaded"
+msgstr "הדיבידנדים לא נטענו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Dividends paid"
-msgstr "Dividends paid"
+msgstr "דיבידנדים ששולמו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Dividends per share"
-msgstr "Dividends per share"
+msgstr "דיבידנדים למניה"
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not enable withdrawals or transfers. DegenView never moves funds and does not need them."
-msgstr "Do not enable withdrawals or transfers. DegenView never moves funds and does not need them."
+msgstr "אל תפעיל הרשאות משיכה או העברת כספים. DegenView לעולם אינה מעבירה כספים ואינה זקוקה להרשאות האלה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not enable withdrawals, universal (account-to-account) transfers or internal transfers. DegenView never moves funds and does not need them."
-msgstr "Do not enable withdrawals, universal (account-to-account) transfers or internal transfers. DegenView never moves funds and does not need them."
+msgstr "אל תפעיל הרשאות משיכה, העברות כלליות בין חשבונות או העברות פנימיות. DegenView לעולם אינה מעבירה כספים ואינה זקוקה להרשאות האלה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not tick Deposit funds, Withdraw funds or Earn funds, or any permission to add or change withdrawal addresses. DegenView never moves funds and does not need them."
-msgstr "Do not tick Deposit funds, Withdraw funds or Earn funds, or any permission to add or change withdrawal addresses. DegenView never moves funds and does not need them."
+msgstr "אל תסמן Deposit funds,‏ Withdraw funds או Earn funds, ואל תפעיל הרשאה להוספה או לשינוי של כתובות משיכה. DegenView לעולם אינה מעבירה כספים ואינה זקוקה להרשאות האלה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not tick Enable Withdrawals or any transfer permission. DegenView never moves funds and does not need them."
-msgstr "Do not tick Enable Withdrawals or any transfer permission. DegenView never moves funds and does not need them."
+msgstr "אל תסמן Enable Withdrawals או הרשאה כלשהי להעברת כספים. DegenView לעולם אינה מעבירה כספים ואינה זקוקה להרשאות האלה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not tick Transfer. DegenView never moves funds and does not need it."
-msgstr "Do not tick Transfer. DegenView never moves funds and does not need it."
+msgstr "אל תסמן Transfer. ‏DegenView לעולם אינה מעבירה כספים ואינה זקוקה להרשאה הזו."
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not tick Withdraw. DegenView never moves funds and does not need it."
-msgstr "Do not tick Withdraw. DegenView never moves funds and does not need it."
+msgstr "אל תסמן Withdraw. ‏DegenView לעולם אינה מושכת כספים ואינה זקוקה להרשאה הזו."
 
 #: src/ui/settings/broker_words.rs
 msgid "Do not tick Withdrawal, Account Transfer or Subaccount Transfer. DegenView never moves funds and does not need them."
-msgstr "Do not tick Withdrawal, Account Transfer or Subaccount Transfer. DegenView never moves funds and does not need them."
+msgstr "אל תסמן Withdrawal,‏ Account Transfer או Subaccount Transfer. ‏DegenView לעולם אינה מעבירה כספים ואינה זקוקה להרשאות האלה."
 
 #: src/ui/pine/settings_popover.rs
 msgid "Dock beside the charts"
-msgstr "Dock beside the charts"
+msgstr "עגן לצד הגרפים"
 
 #: src/ui/fundamentals/financials/filings.rs
 msgid "Document"
-msgstr "Document"
+msgstr "מסמך"
 
 #: src/ui/settings/about.rs
 msgid "Documentation"
-msgstr "Documentation"
+msgstr "תיעוד"
 
 #: src/app/window.rs
 #: src/mcp/state.rs
@@ -7206,27 +7206,27 @@ msgstr "Doji"
 
 #: src/ui/settings/ai.rs
 msgid "Doji asks first before it deletes charts, drawings, alerts or watchlists, or saves over a script. Turn this off to always allow them."
-msgstr "Doji asks first before it deletes charts, drawings, alerts or watchlists, or saves over a script. Turn this off to always allow them."
+msgstr "Doji מבקש אישור לפני מחיקת גרפים, ציורים, התראות או רשימות מעקב, ולפני שמירה על סקריפט קיים. כבה אפשרות זו כדי לאפשר את הפעולות האלה תמיד."
 
 #: src/ui/doji/transcript.rs
 msgid "Doji kept repeating the same call and was stopped."
-msgstr "Doji kept repeating the same call and was stopped."
+msgstr "Doji חזר שוב ושוב על אותה קריאה ולכן נעצר."
 
 #: src/ui/settings/ai.rs
 msgid "Doji needs Claude Code to answer straight through a personal Claude Pro or Max plan. Team and Enterprise accounts, cloud providers, gateways and API keys are not used. Sign in with `claude auth login`, remove any such setup, then check again."
-msgstr "Doji needs Claude Code to answer straight through a personal Claude Pro or Max plan. Team and Enterprise accounts, cloud providers, gateways and API keys are not used. Sign in with `claude auth login`, remove any such setup, then check again."
+msgstr "Doji זקוק ל־Claude Code כדי להשיב ישירות דרך מינוי אישי מסוג Claude Pro או Max. חשבונות Team ו־Enterprise, ספקי ענן, שערי גישה ומפתחות API אינם נתמכים. התחבר באמצעות `claude auth login`, הסר הגדרות מסוג זה ולאחר מכן בדוק שוב."
 
 #: src/ui/settings/ai.rs
 msgid "Doji now acts without asking"
-msgstr "Doji now acts without asking"
+msgstr "Doji מבצע כעת פעולות ללא בקשת אישור"
 
 #: src/pine_studio/ai/mod.rs
 msgid "Doji stopped unexpectedly."
-msgstr "Doji stopped unexpectedly."
+msgstr "Doji נעצר באופן בלתי צפוי."
 
 #: src/ui/doji/transcript.rs
 msgid "Doji took 40 steps and paused. Send a message to let it go on."
-msgstr "Doji took 40 steps and paused. Send a message to let it go on."
+msgstr "Doji ביצע 40 צעדים והושהה. שלח הודעה כדי להמשיך."
 
 #: src/model/drawings/style.rs
 msgid "Dollar"
