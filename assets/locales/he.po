@@ -4865,7 +4865,7 @@ msgstr "הערות"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Commission"
-msgstr "עמלת מסחר"
+msgstr "עמלה"
 
 #: src/trading/broker/backend.rs
 msgid "Committed to open orders"
@@ -12282,7 +12282,7 @@ msgstr "מקסימום"
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Max drawdown"
-msgstr "ירידה מרבית"
+msgstr "ירידה מרבית מהשיא"
 
 #: src/ui/window/chrome.rs
 msgid "Maximize"
@@ -19833,7 +19833,7 @@ msgstr "מתחיל"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Starting balance"
-msgstr "Starting balance"
+msgstr "יתרת התחלה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Starting…"
