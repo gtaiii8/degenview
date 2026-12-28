@@ -2065,49 +2065,49 @@ msgstr "Another series already has this symbol."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Answer or discard the proposed change first."
-msgstr "Answer or discard the proposed change first."
+msgstr "תחילה יש לאשר או לבטל את השינוי המוצע."
 
 #: src/ui/settings/ai.rs
 msgid "Answer through Claude Code on this computer, signed in to your Claude Pro or Max plan. No API key needed."
-msgstr "Answer through Claude Code on this computer, signed in to your Claude Pro or Max plan. No API key needed."
+msgstr "קבל תשובות דרך Claude Code במחשב הזה, לאחר התחברות לחשבון Claude Pro או Max שלך. אין צורך במפתח API."
 
 #: src/ui/doji/transcript.rs
 msgid "Answered"
-msgstr "Answered"
+msgstr "נענה"
 
 #: src/ui/doji/engine.rs
 msgid "Answers from"
-msgstr "Answers from"
+msgstr "תשובות מאת"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Any"
-msgstr "Any"
+msgstr "כלשהו"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Any address that has the token."
-msgstr "Any address that has the token."
+msgstr "כל כתובת שמכילה את האסימון."
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/alert/script_list.rs
 msgid "Any alert() function call"
-msgstr "Any alert() function call"
+msgstr "כל קריאה לפונקציה alert()"
 
 #: src/model/labels.rs
 msgid "Any size"
-msgstr "Any size"
+msgstr "כל גודל"
 
 #: src/model/mcp/activity.rs
 msgid "Any time"
-msgstr "Any time"
+msgstr "בכל זמן"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Anyone between this computer and the server can read what is sent, keys included."
-msgstr "Anyone between this computer and the server can read what is sent, keys included."
+msgstr "כל מי שנמצא בין המחשב הזה לשרת יכול לקרוא את המידע שנשלח, כולל מפתחות."
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Apex"
-msgstr "Apex"
+msgstr "קודקוד"
 
 #: src/ui/chart/settings/mod.rs
 #: src/ui/drawing/properties/content.rs
@@ -2117,83 +2117,83 @@ msgstr "מראה"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Appears as CUSTOM:{code}. It cannot be changed later."
-msgstr "Appears as CUSTOM:{code}. It cannot be changed later."
+msgstr "יופיע בתור CUSTOM:{code}. לא ניתן לשנות זאת בהמשך."
 
 #: src/pine_studio/ai/host.rs
 msgid "Applied all changes. Undo brings the old script back."
-msgstr "Applied all changes. Undo brings the old script back."
+msgstr "כל השינויים הוחלו. פעולת הביטול תחזיר את הסקריפט הקודם."
 
 #: src/pine_studio/ai/host.rs
 msgid "Applied automatically · {count} change (+{added} −{removed}). Undo brings the old script back."
 msgid_plural "Applied automatically · {count} changes (+{added} −{removed}). Undo brings the old script back."
-msgstr[0] "Applied automatically · {count} change (+{added} −{removed}). Undo brings the old script back."
-msgstr[1] "Applied automatically · {count} changes (+{added} −{removed}). Undo brings the old script back."
-msgstr[2] "Applied automatically · {count} changes (+{added} −{removed}). Undo brings the old script back."
-msgstr[3] "Applied automatically · {count} changes (+{added} −{removed}). Undo brings the old script back."
+msgstr[0] "הוחל אוטומטית · שינוי אחד ({count}) (+{added} −{removed}). פעולת הביטול תחזיר את הסקריפט הקודם."
+msgstr[1] "הוחלו אוטומטית · שני שינויים ({count}) (+{added} −{removed}). פעולת הביטול תחזיר את הסקריפט הקודם."
+msgstr[2] "הוחלו אוטומטית · {count} שינויים (+{added} −{removed}). פעולת הביטול תחזיר את הסקריפט הקודם."
+msgstr[3] "הוחלו אוטומטית · {count} שינויים (+{added} −{removed}). פעולת הביטול תחזיר את הסקריפט הקודם."
 
 #: src/model/chart/template/mod.rs
 msgid "Applied the appearance to {count} chart."
 msgid_plural "Applied the appearance to {count} charts."
-msgstr[0] "Applied the appearance to {count} chart."
-msgstr[1] "Applied the appearance to {count} charts."
-msgstr[2] "Applied the appearance to {count} charts."
-msgstr[3] "Applied the appearance to {count} charts."
+msgstr[0] "המראה הוחל על גרף אחד ({count})."
+msgstr[1] "המראה הוחל על שני גרפים ({count})."
+msgstr[2] "המראה הוחל על {count} גרפים."
+msgstr[3] "המראה הוחל על {count} גרפים."
 
 #: src/workspace/chart/context/mod.rs
 msgid "Applied the template “{name}”."
-msgstr "Applied the template “{name}”."
+msgstr "התבנית „{name}” הוחלה."
 
 #: src/pine_studio/ai/host.rs
 msgid "Applied {selected} of {count} change. Undo brings the old script back."
 msgid_plural "Applied {selected} of {count} changes. Undo brings the old script back."
-msgstr[0] "Applied {selected} of {count} change. Undo brings the old script back."
-msgstr[1] "Applied {selected} of {count} changes. Undo brings the old script back."
-msgstr[2] "Applied {selected} of {count} changes. Undo brings the old script back."
-msgstr[3] "Applied {selected} of {count} changes. Undo brings the old script back."
+msgstr[0] "הוחל שינוי אחד מתוך {count} ({selected}). פעולת הביטול תחזיר את הסקריפט הקודם."
+msgstr[1] "הוחלו שני שינויים מתוך {count} ({selected}). פעולת הביטול תחזיר את הסקריפט הקודם."
+msgstr[2] "הוחלו {selected} מתוך {count} שינויים. פעולת הביטול תחזיר את הסקריפט הקודם."
+msgstr[3] "הוחלו {selected} מתוך {count} שינויים. פעולת הביטול תחזיר את הסקריפט הקודם."
 
 #: src/pine_studio/preview/state.rs
 msgid "Applied {title} · {count} bar"
 msgid_plural "Applied {title} · {count} bars"
-msgstr[0] "Applied {title} · {count} bar"
-msgstr[1] "Applied {title} · {count} bars"
-msgstr[2] "Applied {title} · {count} bars"
-msgstr[3] "Applied {title} · {count} bars"
+msgstr[0] "הוחל {title} · נר אחד ({count})"
+msgstr[1] "הוחל {title} · שני נרות ({count})"
+msgstr[2] "הוחל {title} · {count} נרות"
+msgstr[3] "הוחל {title} · {count} נרות"
 
 #: src/pine_studio/preview/state.rs
 msgid "Applied {title} · {count} bar · live"
 msgid_plural "Applied {title} · {count} bars · live"
-msgstr[0] "Applied {title} · {count} bar · live"
-msgstr[1] "Applied {title} · {count} bars · live"
-msgstr[2] "Applied {title} · {count} bars · live"
-msgstr[3] "Applied {title} · {count} bars · live"
+msgstr[0] "הוחל {title} · נר אחד ({count}) · בזמן אמת"
+msgstr[1] "הוחל {title} · שני נרות ({count}) · בזמן אמת"
+msgstr[2] "הוחל {title} · {count} נרות · בזמן אמת"
+msgstr[3] "הוחל {title} · {count} נרות · בזמן אמת"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Applied “{name}”"
-msgstr "Applied “{name}”"
+msgstr "„{name}” הוחל"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Applied “{name}” (colors and canvas only)."
-msgstr "Applied “{name}” (colors and canvas only)."
+msgstr "„{name}” הוחל (צבעים ומשטח הגרף בלבד)."
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Applied “{name}”."
-msgstr "Applied “{name}”."
+msgstr "„{name}” הוחל."
 
 #: src/pine_studio/ai/host.rs
 msgid "Applied. Undo brings the old script back."
-msgstr "Applied. Undo brings the old script back."
+msgstr "הוחל. פעולת הביטול תחזיר את הסקריפט הקודם."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Applies every change as one undo step"
-msgstr "Applies every change as one undo step"
+msgstr "מחיל את כל השינויים כפעולת ביטול אחת"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Applies the Stochastic to the RSI instead of price. It reaches the ends of its range far more often than RSI itself, so it times turns earlier and gives more false ones."
-msgstr "Applies the Stochastic to the RSI instead of price. It reaches the ends of its range far more often than RSI itself, so it times turns earlier and gives more false ones."
+msgstr "מחיל את המתנד הסטוכסטי על RSI במקום על המחיר. הוא מגיע לקצוות הטווח בתדירות גבוהה בהרבה מ־RSI עצמו, ולכן מזהה נקודות מפנה מוקדם יותר, אך גם מייצר יותר אותות שווא."
 
 #: src/ui/paper/account_sheet.rs
 msgid "Applies to every market. 1× means no borrowing."
-msgstr "Applies to every market. 1× means no borrowing."
+msgstr "חל על כל השווקים. ‎1× פירושו ללא מינוף או הלוואה."
 
 #: src/ui/pine/settings_popover.rs
 #: src/ui/pine/setup/dialog.rs
@@ -2204,15 +2204,15 @@ msgstr "החלה"
 
 #: src/model/mcp/mod.rs
 msgid "Apply a saved script to a chart, change its inputs or visibility, and remove it."
-msgstr "Apply a saved script to a chart, change its inputs or visibility, and remove it."
+msgstr "החל סקריפט שמור על גרף, שנה את הקלטים או את הנראות שלו, והסר אותו."
 
 #: src/model/mcp/operation.rs
 msgid "Apply a script to a chart"
-msgstr "Apply a script to a chart"
+msgstr "החל סקריפט על גרף"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Apply a strategy to the preview chart."
-msgstr "Apply a strategy to the preview chart."
+msgstr "החל אסטרטגיה על גרף התצוגה המקדימה."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Apply all"
@@ -2220,83 +2220,83 @@ msgstr "החלת הכול"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Apply all {total}"
-msgstr "Apply all {total}"
+msgstr "החל את כל {total}"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Apply all {total} anyway"
-msgstr "Apply all {total} anyway"
+msgstr "החל בכל זאת את כל {total}"
 
 #: src/model/mcp/mod.rs
 msgid "Apply and configure scripts on charts"
-msgstr "Apply and configure scripts on charts"
+msgstr "החל והגדר סקריפטים בגרפים"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Apply anyway"
-msgstr "Apply anyway"
+msgstr "החל בכל זאת"
 
 #: src/model/chart/template/mod.rs
 msgid "Apply appearance and canvas"
-msgstr "Apply appearance and canvas"
+msgstr "החל מראה ומשטח גרף"
 
 #: src/model/chart/template/mod.rs
 msgid "Apply colors and canvas only"
-msgstr "Apply colors and canvas only"
+msgstr "החל צבעים ומשטח גרף בלבד"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Apply current settings to all charts…"
-msgstr "Apply current settings to all charts…"
+msgstr "החל את ההגדרות הנוכחיות על כל הגרפים…"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Apply template {name}"
-msgstr "Apply template {name}"
+msgstr "החל את התבנית {name}"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Apply to All Charts"
-msgstr "Apply to All Charts"
+msgstr "החל על כל הגרפים"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Apply to all charts in this workspace?"
-msgstr "Apply to all charts in this workspace?"
+msgstr "להחיל על כל הגרפים בסביבת העבודה הזו?"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Apply to this chart"
-msgstr "Apply to this chart"
+msgstr "החל על הגרף הזה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Apply {selected} of {total}"
-msgstr "Apply {selected} of {total}"
+msgstr "החל {selected} מתוך {total}"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Apply {selected} of {total} anyway"
-msgstr "Apply {selected} of {total} anyway"
+msgstr "החל בכל זאת {selected} מתוך {total}"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Approve DegenView in the browser window that opened."
-msgstr "Approve DegenView in the browser window that opened."
+msgstr "אשר את DegenView בחלון הדפדפן שנפתח."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Approve and implement"
-msgstr "Approve and implement"
+msgstr "אשר והטמע"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Approve, revise or discard the plan first."
-msgstr "Approve, revise or discard the plan first."
+msgstr "תחילה יש לאשר, לשנות או לבטל את התוכנית."
 
 #: src/model/mcp/activity.rs
 msgid "Approved"
-msgstr "Approved"
+msgstr "אושר"
 
 #: src/ui/settings/snapshots.rs
 msgid "Approved destinations"
-msgstr "Approved destinations"
+msgstr "יעדים מאושרים"
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "Approximate: share counts differ between periods"
-msgstr "Approximate: share counts differ between periods"
+msgstr "משוער: מספר המניות שונה בין התקופות"
 
 #: src/model/drawings/tool.rs
 msgid "Arc"
-msgstr "Arc"
+msgstr "קשת"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Archived"
@@ -2304,19 +2304,19 @@ msgstr "בארכיון"
 
 #: src/model/fib/gann.rs
 msgid "Arcs"
-msgstr "Arcs"
+msgstr "קשתות"
 
 #: src/model/fib/gann.rs
 msgid "Arcs background"
-msgstr "Arcs background"
+msgstr "רקע הקשתות"
 
 #: src/model/labels.rs
 msgid "Area"
-msgstr "Area"
+msgstr "שטח"
 
 #: src/model/editor_theme/roles.rs
 msgid "Arithmetic, comparison, assignment and ?: operators."
-msgstr "Arithmetic, comparison, assignment and ?: operators."
+msgstr "אופרטורים חשבוניים, אופרטורי השוואה והשמה, וכן האופרטור ?:‎."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Aroon"
@@ -2324,11 +2324,11 @@ msgstr "Aroon"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Aroon Up and Aroon Down, each 0 to 100, say how many bars ago the highest high and the lowest low were. A strong Aroon Up with a weak Aroon Down is an uptrend."
-msgstr "Aroon Up and Aroon Down, each 0 to 100, say how many bars ago the highest high and the lowest low were. A strong Aroon Up with a weak Aroon Down is an uptrend."
+msgstr "Aroon Up ו־Aroon Down, כל אחד בטווח 0–100, מציינים כמה נרות עברו מאז השיא הגבוה ביותר והשפל הנמוך ביותר. ערך Aroon Up גבוה לצד Aroon Down נמוך מצביע על מגמת עלייה."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Around the clock"
-msgstr "Around the clock"
+msgstr "מסביב לשעון"
 
 #: src/model/cursor/mod.rs
 #: src/model/drawings/style.rs
@@ -2338,32 +2338,32 @@ msgstr "חץ"
 
 #: src/model/drawings/tool.rs
 msgid "Arrow mark down"
-msgstr "Arrow mark down"
+msgstr "סמן חץ כלפי מטה"
 
 #: src/model/drawings/tool.rs
 msgid "Arrow mark up"
-msgstr "Arrow mark up"
+msgstr "סמן חץ כלפי מעלה"
 
 #: src/model/drawings/tool.rs
 msgid "Arrow marker"
-msgstr "Arrow marker"
+msgstr "סמן חץ"
 
 #: src/ui/drawing/properties/style.rs
 #: src/ui/drawing/properties/tests.rs
 msgid "Arrowheads"
-msgstr "Arrowheads"
+msgstr "ראשי חצים"
 
 #: src/model/drawings/tool.rs
 msgid "Arrows"
-msgstr "Arrows"
+msgstr "חצים"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "As the Script Declares"
-msgstr "As the Script Declares"
+msgstr "לפי הגדרת הסקריפט"
 
 #: src/model/chart/context/mod.rs
 msgid "As the script declares"
-msgstr "As the script declares"
+msgstr "לפי הגדרת הסקריפט"
 
 #: src/pine_studio/ai/prompt.rs
 #: src/ui/doji/composer.rs
@@ -2373,31 +2373,31 @@ msgstr "מכירה"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Ask Doji ({shortcut})"
-msgstr "Ask Doji ({shortcut})"
+msgstr "שאל את Doji ({shortcut})"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Ask Doji to change this script"
-msgstr "Ask Doji to change this script"
+msgstr "בקש מ־Doji לשנות את הסקריפט הזה"
 
 #: src/model/mcp/mod.rs
 msgid "Ask a data source to read its file, web address or database again."
-msgstr "Ask a data source to read its file, web address or database again."
+msgstr "בקש ממקור נתונים לקרוא מחדש את הקובץ, כתובת האינטרנט או מסד הנתונים שלו."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Ask a question about the script"
-msgstr "Ask a question about the script"
+msgstr "שאל שאלה על הסקריפט"
 
 #: src/ui/doji/transcript.rs
 msgid "Ask about any chart you have open. Nothing is changed in Ask mode."
-msgstr "Ask about any chart you have open. Nothing is changed in Ask mode."
+msgstr "שאל על כל גרף פתוח. במצב שאלה לא מתבצעים שינויים."
 
 #: src/ui/doji/composer.rs
 msgid "Ask about your charts"
-msgstr "Ask about your charts"
+msgstr "שאל על הגרפים שלך"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Ask about {script}. Nothing is edited in Ask mode."
-msgstr "Ask about {script}. Nothing is edited in Ask mode."
+msgstr "שאל על {script}. במצב שאלה לא מתבצעת עריכה."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Ask again"
@@ -2405,59 +2405,59 @@ msgstr "שאל שוב"
 
 #: src/ui/settings/brokers.rs
 msgid "Ask before cancelling a single order"
-msgstr "Ask before cancelling a single order"
+msgstr "בקש אישור לפני ביטול הוראה בודדת"
 
 #: src/ui/settings/ai.rs
 msgid "Ask before changing things"
-msgstr "Ask before changing things"
+msgstr "בקש אישור לפני ביצוע שינויים"
 
 #: src/ui/settings/mcp/server.rs
 msgid "Ask before high-impact requests"
-msgstr "Ask before high-impact requests"
+msgstr "בקש אישור לפני פעולות בעלות השפעה משמעותית"
 
 #: src/ui/settings/brokers.rs
 msgid "Ask before sending a limit or stop-limit order"
-msgstr "Ask before sending a limit or stop-limit order"
+msgstr "בקש אישור לפני שליחת הוראת לימיט או סטופ־לימיט"
 
 #: src/ui/doji/transcript.rs
 msgid "Ask for analysis, drawings and Pine scripts. Deleting anything asks you first."
-msgstr "Ask for analysis, drawings and Pine scripts. Deleting anything asks you first."
+msgstr "בקש ניתוחים, ציורים וסקריפטים של Pine. לפני מחיקה של פריט כלשהו תתבקש לאשר זאת."
 
 #: src/ui/doji/composer.rs
 msgid "Ask for something to be done"
-msgstr "Ask for something to be done"
+msgstr "בקש לבצע פעולה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Ask size"
-msgstr "Ask size"
+msgstr "כמות היצע"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Ask {price}"
-msgstr "Ask {price}"
+msgstr "מחיר מכירה {price}"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Ask {size} ({worth})"
-msgstr "Ask {size} ({worth})"
+msgstr "כמות היצע {size} ({worth})"
 
 #: src/ui/doji/composer.rs
 msgid "Ask: Doji looks at your markets and answers. Nothing is changed."
-msgstr "Ask: Doji looks at your markets and answers. Nothing is changed."
+msgstr "מצב שאלה: Doji בוחן את השווקים שלך ומשיב. לא מתבצעים שינויים."
 
 #: src/ui/doji/transcript.rs
 msgid "Asked"
-msgstr "Asked"
+msgstr "נשאלה שאלה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Asked when connecting and after a gap. May use {placeholders}. It must name its columns as the messages do."
-msgstr "Asked when connecting and after a gap. May use {placeholders}. It must name its columns as the messages do."
+msgstr "נשלחת בקשה בעת ההתחברות ולאחר שנוצר פער בנתונים. ניתן להשתמש ב־{placeholders}. שמות העמודות חייבים להתאים לשמות שבהודעות."
 
 #: src/ui/broker/panel.rs
 msgid "Asking the broker to cancel…"
-msgstr "Asking the broker to cancel…"
+msgstr "נשלחת לברוקר בקשה לביטול…"
 
 #: src/ui/broker/panel.rs
 msgid "Asking the broker to check this change…"
-msgstr "Asking the broker to check this change…"
+msgstr "נשלחת לברוקר בקשה לבדוק את השינוי…"
 
 #: src/ui/broker/panel.rs
 #: src/ui/portfolio/charts.rs
@@ -2469,7 +2469,7 @@ msgstr "נכס"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Asset turnover"
-msgstr "Asset turnover"
+msgstr "מחזור נכסים"
 
 #: src/ui/portfolio/charts.rs
 #: src/ui/portfolio/statistics/mod.rs
@@ -2478,11 +2478,11 @@ msgstr "נכסים"
 
 #: src/ui/broker/panel.rs
 msgid "Assets held in this account appear here."
-msgstr "Assets held in this account appear here."
+msgstr "הנכסים המוחזקים בחשבון הזה יופיעו כאן."
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "Assets you hold appear here."
-msgstr "Assets you hold appear here."
+msgstr "הנכסים שבבעלותך יופיעו כאן."
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "At a loss"
@@ -2491,46 +2491,46 @@ msgstr "בהפסד"
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "At most {count} address range"
 msgid_plural "At most {count} address ranges"
-msgstr[0] "At most {count} address range"
-msgstr[1] "At most {count} address ranges"
-msgstr[2] "At most {count} address ranges"
-msgstr[3] "At most {count} address ranges"
+msgstr[0] "טווח כתובות אחד לכל היותר ({count})"
+msgstr[1] "שני טווחי כתובות לכל היותר ({count})"
+msgstr[2] "עד {count} טווחי כתובות"
+msgstr[3] "עד {count} טווחי כתובות"
 
 #: src/host/mcp/mod.rs
 msgid "At most {count} client is supported"
 msgid_plural "At most {count} clients are supported"
-msgstr[0] "At most {count} client is supported"
-msgstr[1] "At most {count} clients are supported"
-msgstr[2] "At most {count} clients are supported"
-msgstr[3] "At most {count} clients are supported"
+msgstr[0] "נתמך לקוח אחד לכל היותר ({count})"
+msgstr[1] "נתמכים שני לקוחות לכל היותר ({count})"
+msgstr[2] "נתמכים עד {count} לקוחות"
+msgstr[3] "נתמכים עד {count} לקוחות"
 
 #: src/ui/webhook/editor.rs
 msgid "At most {count} header"
 msgid_plural "At most {count} headers"
-msgstr[0] "At most {count} header"
-msgstr[1] "At most {count} headers"
-msgstr[2] "At most {count} headers"
-msgstr[3] "At most {count} headers"
+msgstr[0] "כותרת אחת לכל היותר ({count})"
+msgstr[1] "שתי כותרות לכל היותר ({count})"
+msgstr[2] "עד {count} כותרות"
+msgstr[3] "עד {count} כותרות"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "At the start: {count} line deleted since last save"
 msgid_plural "At the start: {count} lines deleted since last save"
-msgstr[0] "At the start: {count} line deleted since last save"
-msgstr[1] "At the start: {count} lines deleted since last save"
-msgstr[2] "At the start: {count} lines deleted since last save"
-msgstr[3] "At the start: {count} lines deleted since last save"
+msgstr[0] "בתחילת הקובץ: נמחקה שורה אחת מאז השמירה האחרונה ({count})"
+msgstr[1] "בתחילת הקובץ: נמחקו שתי שורות מאז השמירה האחרונה ({count})"
+msgstr[2] "בתחילת הקובץ: נמחקו {count} שורות מאז השמירה האחרונה"
+msgstr[3] "בתחילת הקובץ: נמחקו {count} שורות מאז השמירה האחרונה"
 
 #: src/model/drawings/style.rs
 msgid "Atom"
-msgstr "Atom"
+msgstr "אטום"
 
 #: src/ui/doji/composer.rs
 msgid "Attach a file"
-msgstr "Attach a file"
+msgstr "צרף קובץ"
 
 #: src/ui/doji/composer.rs
 msgid "Attach a text file. Its contents are sent to the model."
-msgstr "Attach a text file. Its contents are sent to the model."
+msgstr "צרף קובץ טקסט. התוכן שלו יישלח למודל."
 
 #: src/ui/settings/mcp/security.rs
 msgid "Authentication"
@@ -2552,20 +2552,20 @@ msgstr "אוטומטי"
 
 #: src/model/chart/context/mod.rs
 msgid "Auto (fits data to screen)"
-msgstr "Auto (fits data to screen)"
+msgstr "אוטומטי (התאמת הנתונים למסך)"
 
 #: src/ui/replay/bar.rs
 msgid "Auto · {interval}"
-msgstr "Auto · {interval}"
+msgstr "אוטומטי · {interval}"
 
 #: src/ui/portfolio/cmc_import.rs
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Auto-matched"
-msgstr "Auto-matched"
+msgstr "זוהה אוטומטית"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Auto: a change that compiles is applied when Doji finishes, as one undo step. Click to review each change yourself."
-msgstr "Auto: a change that compiles is applied when Doji finishes, as one undo step. Click to review each change yourself."
+msgstr "אוטומטי: שינוי שעובר קומפילציה יוחל כש־Doji יסיים, כפעולת ביטול אחת. לחץ כדי לבדוק ולאשר כל שינוי בעצמך."
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/graphics.rs
@@ -2575,11 +2575,11 @@ msgstr "אוטומטי"
 
 #: src/service/update/install/app_bundle.rs
 msgid "Automatic updates are not available on this platform."
-msgstr "Automatic updates are not available on this platform."
+msgstr "עדכונים אוטומטיים אינם זמינים בפלטפורמה הזו."
 
 #: src/ui/settings/metatrader.rs
 msgid "Automatic: {clock}"
-msgstr "Automatic: {clock}"
+msgstr "אוטומטי: {clock}"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Autosave"
@@ -2602,19 +2602,19 @@ msgstr "זמין"
 
 #: src/trading/paper/stats.rs
 msgid "Available funds as a share of equity"
-msgstr "Available funds as a share of equity"
+msgstr "הכספים הזמינים כחלק מההון העצמי"
 
 #: src/trading/broker/backend.rs
 msgid "Available margin"
-msgstr "Available margin"
+msgstr "מרווח זמין"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Available placeholders: {placeholders}"
-msgstr "Available placeholders: {placeholders}"
+msgstr "משתני התבנית הזמינים: {placeholders}"
 
 #: src/trading/broker/backend.rs
 msgid "Available {available}, used {used}"
-msgstr "Available {available}, used {used}"
+msgstr "זמין: {available}, בשימוש: {used}"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Average"
@@ -2622,19 +2622,19 @@ msgstr "ממוצע"
 
 #: src/ui/portfolio/asset_detail.rs
 msgid "Average Cost"
-msgstr "Average Cost"
+msgstr "עלות ממוצעת"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Average True Range: the typical bar size including gaps."
-msgstr "Average True Range: the typical bar size including gaps."
+msgstr "Average True Range ‏(ATR): טווח התנועה האופייני של נר, כולל פערי מחיר."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Average high-low"
-msgstr "Average high-low"
+msgstr "ממוצע בין השיא לשפל"
 
 #: src/ui/chart/settings/style.rs
 msgid "Averaged over the market's bars, as of the newest."
-msgstr "Averaged over the market's bars, as of the newest."
+msgstr "הממוצע מחושב על פני נרות השוק ועד לנר העדכני ביותר."
 
 #: src/ui/portfolio/holdings.rs
 msgid "Avg Cost"
@@ -2643,15 +2643,15 @@ msgstr "עלות ממוצעת"
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Avg trade"
-msgstr "Avg trade"
+msgstr "עסקה ממוצעת"
 
 #: src/ui/watchlist/sidebar/detail.rs
 msgid "Avg. volume (30D)"
-msgstr "Avg. volume (30D)"
+msgstr "נפח מסחר ממוצע (30 יום)"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Awesome Oscillator"
-msgstr "Awesome Oscillator"
+msgstr "מתנד Awesome"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "B"
@@ -2659,20 +2659,20 @@ msgstr "B"
 
 #: src/ui/chart/card/values_tooltip.rs
 msgid "BB basis"
-msgstr "BB basis"
+msgstr "קו האמצע של BB"
 
 #: src/ui/chart/card/values_tooltip.rs
 msgid "BB lower"
-msgstr "BB lower"
+msgstr "הקו התחתון של BB"
 
 #: src/ui/chart/card/values_tooltip.rs
 msgid "BB upper"
-msgstr "BB upper"
+msgstr "הקו העליון של BB"
 
 #: src/ui/broker/chart_trading.rs
 #: src/ui/trade/tables.rs
 msgid "BUY"
-msgstr "BUY"
+msgstr "קנייה"
 
 #: src/ui/broker/panel.rs
 #: src/ui/chart/symbol_picker/footer.rs
@@ -2686,27 +2686,27 @@ msgstr "חזרה"
 
 #: src/ui/replay/bar.rs
 msgid "Back to start"
-msgstr "Back to start"
+msgstr "חזרה להתחלה"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Back to stocks"
-msgstr "Back to stocks"
+msgstr "חזרה למניות"
 
 #: src/ui/doji/body.rs
 msgid "Back to the chat"
-msgstr "Back to the chat"
+msgstr "חזרה לצ'אט"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Back to the default style"
-msgstr "Back to the default style"
+msgstr "חזרה לסגנון ברירת המחדל"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Back to the themes"
-msgstr "Back to the themes"
+msgstr "חזרה לערכות הנושא"
 
 #: src/ui/snapshot_studio/window/footer.rs
 msgid "Back to the view the capture started with"
-msgstr "Back to the view the capture started with"
+msgstr "חזרה לתצוגה שבה התחיל הצילום"
 
 #: src/model/app_theme/color.rs
 #: src/model/editor_theme/roles.rs
@@ -2719,11 +2719,11 @@ msgstr "רקע"
 
 #: src/ui/settings/window.rs
 msgid "Background agent"
-msgstr "Background agent"
+msgstr "סוכן ברקע"
 
 #: src/ui/alert/center.rs
 msgid "Background agent active"
-msgstr "Background agent active"
+msgstr "הסוכן ברקע פעיל"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Background color"
@@ -2731,7 +2731,7 @@ msgstr "צבע רקע"
 
 #: src/ui/alert/center.rs
 msgid "Background monitoring available"
-msgstr "Background monitoring available"
+msgstr "ניטור ברקע זמין"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Background preview, a gradient"
@@ -28304,7 +28304,7 @@ msgstr "Solid"
 #: src/model/paper/format.rs
 msgctxt "badge"
 msgid "BUY"
-msgstr "BUY"
+msgstr "קנייה"
 
 #: src/model/paper/format.rs
 msgctxt "badge"
@@ -29002,7 +29002,7 @@ msgstr "TakeProfit"
 #: src/model/paper/note.rs
 msgctxt "order side in a sentence"
 msgid "BUY"
-msgstr "BUY"
+msgstr "קנייה"
 
 #: src/model/paper/note.rs
 msgctxt "order side in a sentence"
@@ -29446,7 +29446,7 @@ msgstr "time"
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgctxt "what the image shows"
 msgid "Area"
-msgstr "Area"
+msgstr "שטח"
 
 #: src/ui/window/chrome.rs
 msgctxt "window button"
