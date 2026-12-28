@@ -22933,15 +22933,15 @@ msgstr "Traded"
 
 #: src/ui/settings/metatrader.rs
 msgid "Traded volume"
-msgstr "Traded volume"
+msgstr "נפח מסחר"
 
 #: src/model/indicators/catalog.rs
 msgid "Traded volume under the candles."
-msgstr "Traded volume under the candles."
+msgstr "נפח המסחר מוצג מתחת לנרות."
 
 #: src/service/provider_message.rs
 msgid "Trader Workstation or IB Gateway is not connected to Interactive Brokers: sign in there"
-msgstr "Trader Workstation or IB Gateway is not connected to Interactive Brokers: sign in there"
+msgstr "Trader Workstation או IB Gateway אינם מחוברים ל־Interactive Brokers: התחבר שם."
 
 #: src/pine_studio/drawer/trades.rs
 #: src/ui/paper/tables.rs
@@ -22952,7 +22952,7 @@ msgstr "עסקאות"
 #: src/pine_studio/drawer/trades.rs
 #: src/ui/pine/report.rs
 msgid "Trades ({count})"
-msgstr "Trades ({count})"
+msgstr "עסקאות ({count})"
 
 #: src/ui/settings/brokers.rs
 msgid "Trading"
@@ -22960,7 +22960,7 @@ msgstr "מסחר"
 
 #: src/ui/webhook/editor.rs
 msgid "Trading Bot"
-msgstr "Trading Bot"
+msgstr "בוט מסחר"
 
 #: src/model/session_stats/mod.rs
 msgid "Trading days"
@@ -22968,11 +22968,11 @@ msgstr "ימי מסחר"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Trading fee"
-msgstr "Trading fee"
+msgstr "עמלת מסחר"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Trading fee ({percent}%)"
-msgstr "Trading fee ({percent}%)"
+msgstr "עמלת מסחר ({percent}%)"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Trading hours"
@@ -22984,7 +22984,7 @@ msgstr "סשן מסחר"
 
 #: src/ui/chart/session_menu.rs
 msgid "Trading session: {session}"
-msgstr "Trading session: {session}"
+msgstr "מושב מסחר: {session}"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Trading settings"
@@ -22993,11 +22993,11 @@ msgstr "הגדרות מסחר"
 #: src/ui/setup/step_page.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "TradingView unchanged"
-msgstr "TradingView unchanged"
+msgstr "TradingView ללא שינוי"
 
 #: src/service/tradingview/mod.rs
 msgid "TradingView’s data couldn’t be read: {error}"
-msgstr "TradingView’s data couldn’t be read: {error}"
+msgstr "לא ניתן היה לקרוא את הנתונים של TradingView: ‏{error}"
 
 #: src/model/labels.rs
 msgid "Traditional"
@@ -23009,7 +23009,7 @@ msgstr "עסקה"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Transaction not saved"
-msgstr "Transaction not saved"
+msgstr "העסקה לא נשמרה"
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/import_preview.rs
@@ -23021,7 +23021,7 @@ msgstr "עסקאות"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Transactions in this portfolio are valued in {currency}. You can still view it in any currency later."
-msgstr "Transactions in this portfolio are valued in {currency}. You can still view it in any currency later."
+msgstr "שווי העסקאות בתיק ההשקעות הזה מחושב ב־{currency}. עדיין תוכל להציג אותו בהמשך בכל מטבע אחר."
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Transfer"
@@ -23029,11 +23029,11 @@ msgstr "העברה"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Transfer In"
-msgstr "Transfer In"
+msgstr "העברה נכנסת"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Transfer Out"
-msgstr "Transfer Out"
+msgstr "העברה יוצאת"
 
 #: src/ui/kit/color_picker/inline.rs
 msgid "Transparency"
@@ -23046,11 +23046,11 @@ msgstr "מגמה"
 #: src/model/indicators/mod.rs
 #: src/ui/chart/settings/indicators.rs
 msgid "Trend Flips"
-msgstr "Trend Flips"
+msgstr "היפוכי מגמה"
 
 #: src/model/drawings/tool.rs
 msgid "Trend angle"
-msgstr "Trend angle"
+msgstr "זווית המגמה"
 
 #: src/model/drawings/tool.rs
 #: src/ui/drawing/properties/fib_pages.rs
@@ -23060,19 +23060,19 @@ msgstr "קו מגמה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Trend strength (ADX) with the +DI and -DI direction lines."
-msgstr "Trend strength (ADX) with the +DI and -DI direction lines."
+msgstr "עוצמת המגמה (ADX), יחד עם קווי הכיוון ‎+DI ו־‎-DI."
 
 #: src/model/drawings/tool.rs
 msgid "Trend-based fib extension"
-msgstr "Trend-based fib extension"
+msgstr "הרחבת פיבונאצ'י מבוססת מגמה"
 
 #: src/model/drawings/tool.rs
 msgid "Trend-based fib time"
-msgstr "Trend-based fib time"
+msgstr "זמן פיבונאצ'י מבוסס מגמה"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Trending on {provider}"
-msgstr "Trending on {provider}"
+msgstr "במגמה ב־{provider}"
 
 #: src/model/drawings/tool.rs
 msgid "Triangle"
@@ -23080,7 +23080,7 @@ msgstr "משולש"
 
 #: src/model/drawings/tool.rs
 msgid "Triangle pattern"
-msgstr "Triangle pattern"
+msgstr "תבנית משולש"
 
 #: src/ui/trade/tables.rs
 msgid "Trigger"
@@ -23093,11 +23093,11 @@ msgstr "Triggered"
 
 #: src/ui/alert/center.rs
 msgid "Triggers every time"
-msgstr "Triggers every time"
+msgstr "מופעל בכל פעם"
 
 #: src/ui/alert/center.rs
 msgid "Triggers once"
-msgstr "Triggers once"
+msgstr "מופעל פעם אחת"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Trump"
@@ -23106,11 +23106,11 @@ msgstr "Trump"
 #: src/ui/settings/about.rs
 #: src/ui/tradingview/result.rs
 msgid "Try Again"
-msgstr "Try Again"
+msgstr "נסה שוב"
 
 #: src/ui/settings/sync.rs
 msgid "Try Again…"
-msgstr "Try Again…"
+msgstr "נסה שוב…"
 
 #: src/pine_studio/ai/panel.rs
 #: src/pine_studio/profiler/ui.rs
@@ -23125,12 +23125,12 @@ msgstr "נסה שוב"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Tune a script without editing it"
-msgstr "Tune a script without editing it"
+msgstr "כוונן סקריפט בלי לערוך את הקוד שלו"
 
 #: src/ui/chart/settings/scripts/rows.rs
 #: src/ui/settings/mcp/security.rs
 msgid "Turn Off"
-msgstr "Turn Off"
+msgstr "כבה"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Turn On"
@@ -23138,91 +23138,91 @@ msgstr "הפעלה"
 
 #: src/ui/settings/sync.rs
 msgid "Turn Sync Off"
-msgstr "Turn Sync Off"
+msgstr "כבה את הסנכרון"
 
 #: src/model/mcp/mod.rs
 msgid "Turn built-in indicators on a chart and set their period."
-msgstr "Turn built-in indicators on a chart and set their period."
+msgstr "הפעל אינדיקטורים מובנים בגרף והגדר את התקופה שלהם."
 
 #: src/ui/doji/transcript.rs
 msgid "Turn my trading strategy into a backtest"
-msgstr "Turn my trading strategy into a backtest"
+msgstr "הפוך את אסטרטגיית המסחר שלי לבדיקת עבר"
 
 #: src/ui/settings/sync.rs
 msgid "Turn off anything you want to keep on this Mac only."
-msgstr "Turn off anything you want to keep on this Mac only."
+msgstr "כבה את הסנכרון של כל פריט שברצונך להשאיר רק במחשב Mac הזה."
 
 #: src/ui/settings/mcp/security.rs
 msgid "Turn off approvals?"
-msgstr "Turn off approvals?"
+msgstr "לכבות את האישורים?"
 
 #: src/model/chart/context/mod.rs
 msgid "Turn on Indicator titles to show inputs."
-msgstr "Turn on Indicator titles to show inputs."
+msgstr "הפעל את כותרות האינדיקטורים כדי להציג את הקלטים."
 
 #: src/service/provider_message.rs
 msgid "Turn on MetaTrader 5 in Settings to chart its symbols"
-msgstr "Turn on MetaTrader 5 in Settings to chart its symbols"
+msgstr "הפעל את MetaTrader 5 בהגדרות כדי להציג את הסמלים שלו בגרף"
 
 #: src/host/snapshot/mod.rs
 msgid "Turn on a snapshot host in Settings ▸ Snapshots to share."
-msgstr "Turn on a snapshot host in Settings ▸ Snapshots to share."
+msgstr "הפעל מארח תמונות מצב בהגדרות ▸ תמונות מצב כדי לשתף."
 
 #: src/service/provider_message.rs
 msgid "Turn on dxFeed in Settings to use its charts"
-msgstr "Turn on dxFeed in Settings to use its charts"
+msgstr "הפעל את dxFeed בהגדרות כדי להשתמש בגרפים שלו"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Turn on {name}"
-msgstr "Turn on {name}"
+msgstr "הפעל את {name}"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Turn the other way round."
-msgstr "Turn the other way round."
+msgstr "הפוך את הכיוון."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Turn the profiler off"
-msgstr "Turn the profiler off"
+msgstr "כבה את מנתח הביצועים"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Turn the profiler on with the stopwatch."
-msgstr "Turn the profiler on with the stopwatch."
+msgstr "הפעל את מנתח הביצועים באמצעות שעון העצר."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Turn the profiler on: see which lines of the script take the time"
-msgstr "Turn the profiler on: see which lines of the script take the time"
+msgstr "הפעל את מנתח הביצועים כדי לראות אילו שורות בסקריפט צורכות זמן"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Turn {what} off — it keeps its settings"
-msgstr "Turn {what} off — it keeps its settings"
+msgstr "כבה את {what} — ההגדרות שלו יישמרו"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Turn {what} on"
-msgstr "Turn {what} on"
+msgstr "הפעל את {what}"
 
 #: src/ui/webhook/picker.rs
 msgid "Turned off in Settings: skipped until you turn it back on"
-msgstr "Turned off in Settings: skipped until you turn it back on"
+msgstr "כבוי בהגדרות: מדולג עד שתפעיל אותו שוב"
 
 #: src/ui/settings/sync.rs
 msgid "Turning sync off keeps all your data here and removes nothing from iCloud."
-msgstr "Turning sync off keeps all your data here and removes nothing from iCloud."
+msgstr "כיבוי הסנכרון משאיר את כל הנתונים שלך כאן ואינו מסיר דבר מ־iCloud."
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Turnover per candle, drawn along the bottom of the chart."
-msgstr "Turnover per candle, drawn along the bottom of the chart."
+msgstr "מחזור המסחר בכל נר, מוצג לאורך תחתית הגרף."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Tweet image"
-msgstr "Tweet image"
+msgstr "תמונה לציוץ"
 
 #: src/model/watchlist/text.rs
 msgid "Twelve Data markets are written like AAPL, EUR/USD or BTC/USD"
-msgstr "Twelve Data markets are written like AAPL, EUR/USD or BTC/USD"
+msgstr "השווקים של Twelve Data נכתבים בפורמט כגון AAPL, ‏EUR/USD או BTC/USD"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Two columns are named {name}. Give one another name with AS."
-msgstr "Two columns are named {name}. Give one another name with AS."
+msgstr "לשתי עמודות יש שם זהה: {name}. תן לאחת מהן שם אחר באמצעות AS."
 
 #: src/trading/confirm.rs
 #: src/ui/broker/panel.rs
@@ -24055,16 +24055,16 @@ msgstr "Visibility"
 
 #: src/model/chart/canvas/mod.rs
 msgid "Visible on mouse over"
-msgstr "Visible on mouse over"
+msgstr "מוצג בעת מעבר עם העכבר"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Visual Order"
-msgstr "Visual Order"
+msgstr "סדר חזותי"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/card/overlay_card.rs
 msgid "Visual order"
-msgstr "Visual order"
+msgstr "סדר חזותי"
 
 #: src/model/watchlist/mod.rs
 msgid "Vol"
@@ -24086,19 +24086,19 @@ msgstr "נפח מסחר"
 
 #: src/model/indicators/catalog.rs
 msgid "Volume & Flow"
-msgstr "Volume & Flow"
+msgstr "נפח וזרימה"
 
 #: src/ui/chart/settings/indicators.rs
 msgid "Volume Bars"
-msgstr "Volume Bars"
+msgstr "עמודות נפח"
 
 #: src/model/labels.rs
 msgid "Volume Candles"
-msgstr "Volume Candles"
+msgstr "נרות נפח"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Volume weighted average price, restarted each day, with bands."
-msgstr "Volume weighted average price, restarted each day, with bands."
+msgstr "מחיר ממוצע משוקלל לפי נפח (VWAP), מתאפס בכל יום וכולל רצועות."
 
 #: src/model/drawings/tool.rs
 msgid "Volume-based"
@@ -24106,23 +24106,23 @@ msgstr "Volume-based"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "Volume: {volume}"
-msgstr "Volume: {volume}"
+msgstr "נפח: {volume}"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Wait for Doji to finish."
-msgstr "Wait for Doji to finish."
+msgstr "המתן עד ש־Doji יסיים."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Waiting for Alpaca"
-msgstr "Waiting for Alpaca"
+msgstr "ממתין ל־Alpaca"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Waiting for bars"
-msgstr "Waiting for bars"
+msgstr "ממתין לנרות"
 
 #: src/ui/alert/center.rs
 msgid "Waiting for current market data."
-msgstr "Waiting for current market data."
+msgstr "ממתין לנתוני שוק עדכניים."
 
 #: src/pine_studio/profiler/marks.rs
 #: src/ui/alert/center.rs
@@ -24133,59 +24133,59 @@ msgstr "ממתין לנתונים"
 
 #: src/ui/market_flow/mod.rs
 msgid "Waiting for liquidations"
-msgstr "Waiting for liquidations"
+msgstr "ממתין לנתוני חיסולים"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Waiting for the bridge to connect…"
-msgstr "Waiting for the bridge to connect…"
+msgstr "ממתין ליצירת חיבור דרך רכיב הגישור…"
 
 #: src/model/broker/chart.rs
 msgid "Waiting for the broker's connection. Orders are paused until it is back."
-msgstr "Waiting for the broker's connection. Orders are paused until it is back."
+msgstr "ממתין לחיבור לברוקר. הפקודות מושהות עד שהחיבור יחזור."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Waiting for the chart"
-msgstr "Waiting for the chart"
+msgstr "ממתין לגרף"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Waiting for the chart…"
-msgstr "Waiting for the chart…"
+msgstr "ממתין לגרף…"
 
 #: src/ui/settings/sync.rs
 msgid "Waiting for the network"
-msgstr "Waiting for the network"
+msgstr "ממתין לרשת"
 
 #: src/ui/alert/center.rs
 msgid "Waiting for the price to move back across the level before it can fire again."
-msgstr "Waiting for the price to move back across the level before it can fire again."
+msgstr "ממתין לכך שהמחיר יחצה שוב את הרמה בכיוון ההפוך לפני שניתן יהיה להפעיל זאת מחדש."
 
 #: src/pine_studio/profiler/host.rs
 msgid "Waiting for the script to compile."
-msgstr "Waiting for the script to compile."
+msgstr "ממתין לקימפול של הסקריפט."
 
 #: src/ui/market_flow/book/mod.rs
 msgid "Waiting for the {symbol} book."
-msgstr "Waiting for the {symbol} book."
+msgstr "ממתין לספר הפקודות של {symbol}."
 
 #: src/ui/market_flow/book/tape.rs
 msgid "Waiting for trades"
-msgstr "Waiting for trades"
+msgstr "ממתין לעסקאות"
 
 #: src/ui/settings/sync.rs
 msgid "Waiting for your OK"
-msgstr "Waiting for your OK"
+msgstr "ממתין לאישור שלך"
 
 #: src/ui/market_flow/flow.rs
 msgid "Waiting for {asset} trades"
-msgstr "Waiting for {asset} trades"
+msgstr "ממתין לעסקאות של {asset}"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Waiting to load"
-msgstr "Waiting to load"
+msgstr "ממתין לטעינה"
 
 #: src/ui/settings/sync.rs
 msgid "Waiting to upload"
-msgstr "Waiting to upload"
+msgstr "ממתין להעלאה"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Wallet"
@@ -24197,19 +24197,19 @@ msgstr "Warning"
 
 #: src/model/editor_theme/roles.rs
 msgid "Warning underline"
-msgstr "Warning underline"
+msgstr "קו תחתון לאזהרה"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Warnings don't block the import."
-msgstr "Warnings don't block the import."
+msgstr "אזהרות אינן מונעות את הייבוא."
 
 #: src/ui/alert/center.rs
 msgid "Watch on This Mac"
-msgstr "Watch on This Mac"
+msgstr "עקוב במחשב Mac זה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Watch this expression"
-msgstr "Watch this expression"
+msgstr "עקוב אחר הביטוי הזה"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Watches"
@@ -24221,7 +24221,7 @@ msgstr "Watching"
 
 #: src/ui/alert/center.rs
 msgid "Watching the market."
-msgstr "Watching the market."
+msgstr "עוקב אחר השוק."
 
 #: src/ui/settings/appearance.rs
 #: src/workspace/watchlist.rs
@@ -24230,15 +24230,15 @@ msgstr "רשימת מעקב"
 
 #: src/model/watchlist/mod.rs
 msgid "Watchlist Full"
-msgstr "Watchlist Full"
+msgstr "רשימת המעקב מלאה"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Watchlist options"
-msgstr "Watchlist options"
+msgstr "אפשרויות רשימת מעקב"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Watchlist: {title}"
-msgstr "Watchlist: {title}"
+msgstr "רשימת מעקב: {title}"
 
 #: src/model/mcp/mod.rs
 #: src/ui/chart/symbol_picker/search.rs
@@ -24252,19 +24252,19 @@ msgstr "רשימות מעקב"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Watchlists Unavailable"
-msgstr "Watchlists Unavailable"
+msgstr "רשימות המעקב אינן זמינות"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Watchlists are unavailable"
-msgstr "Watchlists are unavailable"
+msgstr "רשימות המעקב אינן זמינות"
 
 #: src/ui/settings/sync.rs
 msgid "Watchlists, layouts and drawings, templates, Pine scripts, alerts, portfolios, paper-trading accounts and preferences."
-msgstr "Watchlists, layouts and drawings, templates, Pine scripts, alerts, portfolios, paper-trading accounts and preferences."
+msgstr "רשימות מעקב, פריסות וציורים, תבניות, סקריפטים של Pine, התראות, תיקי השקעות, חשבונות מסחר מדומה והעדפות."
 
 #: src/ui/setup/words.rs
 msgid "Watchlists, layouts, drawings, templates and scripts, the same on every Mac"
-msgstr "Watchlists, layouts, drawings, templates and scripts, the same on every Mac"
+msgstr "רשימות מעקב, פריסות, ציורים, תבניות וסקריפטים — זהים בכל מחשבי ה־Mac."
 
 #: src/model/app_theme/color.rs
 #: src/ui/chart/settings/canvas.rs
@@ -24277,63 +24277,63 @@ msgstr "גל"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave 1"
-msgstr "Wave 1"
+msgstr "גל 1"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave 2"
-msgstr "Wave 2"
+msgstr "גל 2"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave 3"
-msgstr "Wave 3"
+msgstr "גל 3"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave 4"
-msgstr "Wave 4"
+msgstr "גל 4"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave 5"
-msgstr "Wave 5"
+msgstr "גל 5"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave A"
-msgstr "Wave A"
+msgstr "גל A"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave B"
-msgstr "Wave B"
+msgstr "גל B"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave C"
-msgstr "Wave C"
+msgstr "גל C"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave D"
-msgstr "Wave D"
+msgstr "גל D"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave E"
-msgstr "Wave E"
+msgstr "גל E"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave W"
-msgstr "Wave W"
+msgstr "גל W"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave X"
-msgstr "Wave X"
+msgstr "גל X"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave Y"
-msgstr "Wave Y"
+msgstr "גל Y"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Wave Z"
-msgstr "Wave Z"
+msgstr "גל Z"
 
 #: src/model/drawings/tool.rs
 msgid "Weak magnet"
-msgstr "Weak magnet"
+msgstr "הצמדה חלשה"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Weather"
@@ -24345,7 +24345,7 @@ msgstr "ממשק API לאינטרנט"
 
 #: src/ui/settings/dxfeed.rs
 msgid "WebSocket address"
-msgstr "WebSocket address"
+msgstr "כתובת WebSocket"
 
 #: src/ui/webhook/editor.rs
 msgid "Webhook URL"
@@ -24353,7 +24353,7 @@ msgstr "כתובת Webhook"
 
 #: src/ui/webhook/settings.rs
 msgid "Webhook is off"
-msgstr "Webhook is off"
+msgstr "ה־Webhook כבוי"
 
 #: src/ui/webhook/settings.rs
 msgid "Webhook not found"
@@ -24366,7 +24366,7 @@ msgstr "Webhooks"
 
 #: src/ui/alert/center.rs
 msgid "Webhooks {delivered}/{total} delivered"
-msgstr "Webhooks {delivered}/{total} delivered"
+msgstr "נמסרו {delivered} מתוך {total} Webhooks"
 
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
@@ -24379,91 +24379,91 @@ msgstr "שבועות"
 
 #: src/model/labels.rs
 msgid "Weeks go from 1 to {max}"
-msgstr "Weeks go from 1 to {max}"
+msgstr "מספר השבועות חייב להיות בין 1 ל־{max}"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Weights each bar's volume by where it closed inside its range and sums over N bars. Above zero means closes lean toward the highs (buying pressure). It needs volume."
-msgstr "Weights each bar's volume by where it closed inside its range and sums over N bars. Above zero means closes lean toward the highs (buying pressure). It needs volume."
+msgstr "משקלל את נפח כל נר לפי מיקום הסגירה שלו בתוך הטווח ומסכם על פני N נרות. ערך מעל אפס מצביע על סגירות הקרובות יותר לשיאים (לחץ קנייה). נדרשים נתוני נפח."
 
 #: src/ui/setup/words.rs
 msgid "Welcome to DegenView"
-msgstr "Welcome to DegenView"
+msgstr "ברוך הבא ל־DegenView"
 
 #: src/ui/settings/appearance.rs
 msgid "What a chart tab shows. The layout name and the price follow the tab's focused chart."
-msgstr "What a chart tab shows. The layout name and the price follow the tab's focused chart."
+msgstr "מה שמוצג בכרטיסיית הגרף. שם הפריסה והמחיר מתעדכנים לפי הגרף שנמצא במוקד בכרטיסייה."
 
 #: src/ui/settings/appearance.rs
 msgid "What a crypto or forex market's change is measured from. TradingView measures it since the previous daily close: 00:00 UTC for crypto, 17:00 New York for forex."
-msgstr "What a crypto or forex market's change is measured from. TradingView measures it since the previous daily close: 00:00 UTC for crypto, 17:00 New York for forex."
+msgstr "הנקודה שממנה נמדד השינוי בשוק קריפטו או מט״ח. TradingView מודדת מאז הסגירה היומית הקודמת: 00:00 UTC בקריפטו ו־17:00 לפי שעון ניו יורק במט״ח."
 
 #: src/platform.rs
 msgid "What connected clients asked DegenView to do, newest first. Kept on this Mac only, and holds ids and results, never what a request contained."
-msgstr "What connected clients asked DegenView to do, newest first. Kept on this Mac only, and holds ids and results, never what a request contained."
+msgstr "הפעולות שלקוחות מחוברים ביקשו מ־DegenView לבצע, מהחדשה לישנה. המידע נשמר רק במחשב Mac זה וכולל מזהים ותוצאות בלבד, לעולם לא את תוכן הבקשות."
 
 #: src/platform.rs
 msgid "What connected clients asked DegenView to do, newest first. Kept on this computer only, and holds ids and results, never what a request contained."
-msgstr "What connected clients asked DegenView to do, newest first. Kept on this computer only, and holds ids and results, never what a request contained."
+msgstr "הפעולות שלקוחות מחוברים ביקשו מ־DegenView לבצע, מהחדשה לישנה. המידע נשמר רק במחשב הזה וכולל מזהים ותוצאות בלבד, לעולם לא את תוכן הבקשות."
 
 #: src/platform.rs
 msgid "What connected clients asked DegenView to do. Kept on this Mac only; it holds ids and results, never what a request contained."
-msgstr "What connected clients asked DegenView to do. Kept on this Mac only; it holds ids and results, never what a request contained."
+msgstr "הפעולות שלקוחות מחוברים ביקשו מ־DegenView לבצע. המידע נשמר רק במחשב Mac זה וכולל מזהים ותוצאות בלבד, לעולם לא את תוכן הבקשות."
 
 #: src/platform.rs
 msgid "What connected clients asked DegenView to do. Kept on this computer only; it holds ids and results, never what a request contained."
-msgstr "What connected clients asked DegenView to do. Kept on this computer only; it holds ids and results, never what a request contained."
+msgstr "הפעולות שלקוחות מחוברים ביקשו מ־DegenView לבצע. המידע נשמר רק במחשב הזה וכולל מזהים ותוצאות בלבד, לעולם לא את תוכן הבקשות."
 
 #: src/pine_studio/ai/panel.rs
 msgid "What could go wrong with this logic?"
-msgstr "What could go wrong with this logic?"
+msgstr "מה עלול להשתבש בלוגיקה הזאת?"
 
 #: src/ui/settings/network/mod.rs
 msgid "What goes through the proxy"
-msgstr "What goes through the proxy"
+msgstr "מה עובר דרך שרת ה־Proxy"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "What is lost if the stop is reached."
-msgstr "What is lost if the stop is reached."
+msgstr "מה הולך לאיבוד אם הסטופ מופעל."
 
 #: src/ui/doji/transcript.rs
 msgid "What is on my charts right now?"
-msgstr "What is on my charts right now?"
+msgstr "מה מופיע כרגע בגרפים שלי?"
 
 #: src/pine_studio/ai/panel.rs
 msgid "What should be planned?"
-msgstr "What should be planned?"
+msgstr "מה צריך לתכנן?"
 
 #: src/ui/settings/sync.rs
 msgid "What syncs"
-msgstr "What syncs"
+msgstr "מה מסתנכרן"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "What trading this order is expected to cost. The venue's own check replaces the estimate once it has run."
-msgstr "What trading this order is expected to cost. The venue's own check replaces the estimate once it has run."
+msgstr "העלות הצפויה של ביצוע הפקודה הזאת. לאחר שהזירה תבצע בדיקה משלה, התוצאה שלה תחליף את ההערכה."
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "What was missed is asked for from the history."
-msgstr "What was missed is asked for from the history."
+msgstr "הנתונים שהוחמצו מתבקשים מחדש מתוך ההיסטוריה."
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "What was sent meanwhile is missing: no history address is set."
-msgstr "What was sent meanwhile is missing: no history address is set."
+msgstr "הנתונים שנשלחו בינתיים חסרים: לא הוגדרה כתובת להיסטוריה."
 
 #: src/ui/tradingview/mod.rs
 msgid "What will be added. Nothing of yours is replaced."
-msgstr "What will be added. Nothing of yours is replaced."
+msgstr "מה יתווסף. שום דבר מהנתונים שלך לא יוחלף."
 
 #: src/ui/webhook/editor.rs
 msgid "What will be requested, with the secret hidden"
-msgstr "What will be requested, with the secret hidden"
+msgstr "מה יתבקש, כשהסוד מוסתר"
 
 #: src/ui/setup/step_page.rs
 msgid "What you get"
-msgstr "What you get"
+msgstr "מה מתקבל"
 
 #: src/ui/portfolio/empty.rs
 msgid "What you put in"
-msgstr "What you put in"
+msgstr "מה שהזנת"
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "When (n = {days}): half by {median} · 90% by {p90}"
@@ -24471,63 +24471,63 @@ msgstr "When (n = {days}): half by {median} · 90% by {p90}"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "When applying"
-msgstr "When applying"
+msgstr "בעת החלה"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "When it happens"
-msgstr "When it happens"
+msgstr "כאשר זה קורה"
 
 #: src/ui/settings/ai.rs
 msgid "When you ask Doji for a change, the open script and your message are sent to {provider} with your key. DegenView has no server in between, and you pay {provider} for the usage."
-msgstr "When you ask Doji for a change, the open script and your message are sent to {provider} with your key. DegenView has no server in between, and you pay {provider} for the usage."
+msgstr "כאשר אתה מבקש מ־Doji לבצע שינוי, הסקריפט הפתוח וההודעה שלך נשלחים אל {provider} באמצעות המפתח שלך. אין שרת של DegenView בתווך, והתשלום על השימוש מתבצע ישירות מול {provider}."
 
 #: src/ui/settings/snapshots.rs
 msgid "Where Copy link, Open in new tab and Tweet image upload a snapshot. Turn one on to share; only one is used at a time."
-msgstr "Where Copy link, Open in new tab and Tweet image upload a snapshot. Turn one on to share; only one is used at a time."
+msgstr "המקום שאליו הפעולות Copy link, ‏Open in new tab ו־Tweet image מעלות תמונת מצב. הפעל אחת מהן כדי לשתף; רק אחת יכולה לפעול בכל פעם."
 
 #: src/ui/doji/body.rs
 msgid "Where Doji sits"
-msgstr "Where Doji sits"
+msgstr "היכן Doji פועל"
 
 #: src/ui/doji/engine.rs
 msgid "Where Doji's answers come from"
-msgstr "Where Doji's answers come from"
+msgstr "מהיכן מגיעות התשובות של Doji"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Where a message holds its rows"
-msgstr "Where a message holds its rows"
+msgstr "המיקום שבו הודעה שומרת את השורות שלה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Where a message holds its sequence number"
-msgstr "Where a message holds its sequence number"
+msgstr "המיקום שבו הודעה שומרת את מספר הרצף שלה"
 
 #: src/ui/settings/broker_words.rs
 msgid "Where the account was registered"
-msgstr "Where the account was registered"
+msgstr "האזור שבו החשבון נרשם"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Where the answer says what is next"
-msgstr "Where the answer says what is next"
+msgstr "המיקום שבו התשובה מציינת מה השלב הבא"
 
 #: src/ui/chart/settings/style.rs
 msgid "Where the baseline sits, as a percentage of the chart's height from the bottom."
-msgstr "Where the baseline sits, as a percentage of the chart's height from the bottom."
+msgstr "מיקום קו הבסיס כאחוז מגובה הגרף, החל מלמטה."
 
 #: src/ui/settings/metatrader.rs
 msgid "Where the broker reports it. Otherwise, and for currencies, volume is the number of price changes."
-msgstr "Where the broker reports it. Otherwise, and for currencies, volume is the number of price changes."
+msgstr "לפי דיווח הברוקר. אחרת, ובמטבעות, הנפח הוא מספר שינויי המחיר."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Where the close sits inside the recent range, 0 to 100."
-msgstr "Where the close sits inside the recent range, 0 to 100."
+msgstr "מיקום מחיר הסגירה בתוך הטווח האחרון, בסולם 0 עד 100."
 
 #: src/ui/drawing/properties/style.rs
 msgid "Where the median starts and ends."
-msgstr "Where the median starts and ends."
+msgstr "נקודות ההתחלה והסיום של החציון."
 
 #: src/pine_studio/rail.rs
 msgid "Where the preview chart sits next to the code"
-msgstr "Where the preview chart sits next to the code"
+msgstr "המיקום של גרף התצוגה המקדימה לצד הקוד"
 
 #: src/ui/settings/ibkr.rs
 msgid "Where the program listens"
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
