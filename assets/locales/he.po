@@ -11895,7 +11895,7 @@ msgstr "סמלי חברות ותוצאות חיפוש נשמרים במחשב ה
 #: src/ui/chart/card/logs_range.rs
 #: src/ui/replay/overlay.rs
 msgid "Logs"
-msgstr "יומני פעילות"
+msgstr "יומני רישום"
 
 #: src/ui/chart/card/logs_range.rs
 msgid "Logs · drag over the bars"
@@ -16092,7 +16092,7 @@ msgstr "בעיות"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Profile"
-msgstr "פרופיל"
+msgstr "מדוד ביצועים"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profile again"
@@ -18230,11 +18230,11 @@ msgstr "Script doesn't compile"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Script inputs"
-msgstr "Script inputs"
+msgstr "קלטי הסקריפט"
 
 #: src/pine_studio/sheets.rs
 msgid "Script name"
-msgstr "Script name"
+msgstr "שם הסקריפט"
 
 #: src/ui/alert/script_list.rs
 msgid "Script stopped with an error"
@@ -19996,7 +19996,7 @@ msgstr "Stop comparing this market?"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Stop debugging"
-msgstr "Stop debugging"
+msgstr "עצור את ניפוי השגיאות"
 
 #: src/ui/replay/overlay.rs
 msgid "Stop here"
