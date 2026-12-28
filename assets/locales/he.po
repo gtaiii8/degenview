@@ -17928,7 +17928,7 @@ msgstr "נשמר"
 #: src/ui/broker/chart_trading.rs
 #: src/ui/trade/tables.rs
 msgid "SELL"
-msgstr "SELL"
+msgstr "מכירה"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "SYMBOL"
@@ -19976,7 +19976,7 @@ msgstr "מניות, מט״ח, מתכות ומטבעות"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stop"
-msgstr "Stop"
+msgstr "סטופ"
 
 #: src/ui/alert/center.rs
 msgid "Stop Watching on This Mac"
@@ -20166,7 +20166,7 @@ msgstr "מעוצב"
 
 #: src/model/pattern/elliott.rs
 msgid "Subminuette"
-msgstr "Subminuette"
+msgstr "תת־מינוט"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Submitted the plan · {count} step"
@@ -28125,11 +28125,11 @@ msgstr "{when} · שלב {number} מתוך {count}"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "{width} px"
-msgstr "{width} px"
+msgstr "{width} פיקסלים"
 
 #: src/ui/drawing/properties/content.rs
 msgid "{width} × {height} pixels"
-msgstr "{width} × {height} pixels"
+msgstr "{width} × {height} פיקסלים"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "{width}px"
@@ -28137,11 +28137,11 @@ msgstr "{width}px"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "{width}px dashed"
-msgstr "{width}px dashed"
+msgstr "{width}px מקווקו"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "{width}px dotted"
-msgstr "{width}px dotted"
+msgstr "{width}px מנוקד"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "{winners} in profit · {losers} at a loss"
@@ -28226,19 +28226,19 @@ msgstr[3] "„{name}”: {count} מקטעים"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "↑↓  navigate      ↵  open      esc  close"
-msgstr "↑↓  navigate      ↵  open      esc  close"
+msgstr "↑↓ ניווט      ↵ פתיחה      esc סגירה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "↑↓ move · space toggles"
-msgstr "↑↓ move · space toggles"
+msgstr "↑↓ להזזה · Space להפעלה/כיבוי"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "− Column"
-msgstr "− Column"
+msgstr "− עמודה"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "− Row"
-msgstr "− Row"
+msgstr "− שורה"
 
 #: src/ui/market_flow/book/state.rs
 msgid "≥ {amount}"
@@ -28254,11 +28254,11 @@ msgstr[3] "⋯ {count} שורות ללא שינוי · לחץ להצגה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "✓ Accepted"
-msgstr "✓ Accepted"
+msgstr "✓ התקבלה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "✕ Rejected"
-msgstr "✕ Rejected"
+msgstr "✕ נדחתה"
 
 #: src/model/mcp/activity.rs
 msgctxt "MCP call"
@@ -29337,7 +29337,7 @@ msgstr "חודש אחד"
 #: src/ui/doji/composer.rs
 msgctxt "stop button"
 msgid "Stop"
-msgstr "עצור"
+msgstr "סטופ"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgctxt "symbol picker tab"
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
