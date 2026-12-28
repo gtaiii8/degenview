@@ -3734,7 +3734,7 @@ msgstr "אישור דיגיטלי"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Chaikin Money Flow"
-msgstr "Chaikin Money Flow"
+msgstr "זרימת כספים של צ'ייקין"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Chance of a loss"
@@ -6373,7 +6373,7 @@ msgstr "בורסות מבוזרות (DEX) ומאגדי נתונים"
 
 #: src/ui/settings/network/dns.rs
 msgid "DNS over HTTPS"
-msgstr "DNS over HTTPS"
+msgstr "DNS דרך HTTPS"
 
 #: src/ui/settings/network/dns.rs
 msgid "DNS server URL"
@@ -9678,7 +9678,7 @@ msgstr "גובה"
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/pine/report.rs
 msgid "Heikin Ashi"
-msgstr "Heikin Ashi"
+msgstr "הייקין אשי"
 
 #: src/model/mcp/activity.rs
 msgid "Held"
@@ -11391,7 +11391,7 @@ msgstr "קו – פתיחה"
 #: src/model/labels.rs
 #: src/ui/pine/report.rs
 msgid "Line Break"
-msgstr "Line Break"
+msgstr "שבירת קו"
 
 #: src/ui/chart/settings/style.rs
 msgid "Line above"
@@ -13144,7 +13144,7 @@ msgstr "עדיין אין היסטוריה"
 #: src/ui/portfolio/cards/top_performers.rs
 #: src/ui/portfolio/holdings.rs
 msgid "No Holdings"
-msgstr "No Holdings"
+msgstr "אין אחזקות"
 
 #: src/ui/watchlist/sidebar/content.rs
 msgid "No Matches"
@@ -13152,7 +13152,7 @@ msgstr "אין התאמות"
 
 #: src/ui/portfolio/transactions.rs
 msgid "No Matching Transactions"
-msgstr "No Matching Transactions"
+msgstr "לא נמצאו עסקאות תואמות"
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "No Open Positions"
@@ -13161,11 +13161,11 @@ msgstr "אין פוזיציות פתוחות"
 #: src/ui/portfolio/cards/mod.rs
 #: src/ui/portfolio/sheets.rs
 msgid "No Portfolios"
-msgstr "No Portfolios"
+msgstr "אין תיקי השקעות"
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "No Price History"
-msgstr "No Price History"
+msgstr "אין היסטוריית מחירים"
 
 #: src/ui/alert/center.rs
 msgid "No Results"
@@ -13173,24 +13173,24 @@ msgstr "אין תוצאות"
 
 #: src/ui/portfolio/statistics/pnl.rs
 msgid "No Results Yet"
-msgstr "No Results Yet"
+msgstr "עדיין אין תוצאות"
 
 #: src/ui/alert/center.rs
 #: src/ui/portfolio/asset_picker.rs
 msgid "No Results for “{query}”"
-msgstr "No Results for “{query}”"
+msgstr "לא נמצאו תוצאות עבור „{query}”"
 
 #: src/ui/portfolio/holdings.rs
 msgid "No Results for “{search}”"
-msgstr "No Results for “{search}”"
+msgstr "לא נמצאו תוצאות עבור „{search}”"
 
 #: src/ui/alert/center.rs
 msgid "No Script Alerts"
-msgstr "No Script Alerts"
+msgstr "אין התראות סקריפט"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "No Section"
-msgstr "No Section"
+msgstr "אין מקטע"
 
 #: src/ui/watchlist/sidebar/content.rs
 msgid "No Symbols"
@@ -13204,7 +13204,7 @@ msgstr "אין עסקאות"
 
 #: src/ui/alert/center.rs
 msgid "No Trigger History"
-msgstr "No Trigger History"
+msgstr "אין היסטוריית הפעלות"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "No Watchlists"
@@ -13212,96 +13212,96 @@ msgstr "אין רשימות מעקב"
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "No Win Rate Yet"
-msgstr "No Win Rate Yet"
+msgstr "עדיין אין שיעור הצלחה"
 
 #: src/ui/settings/mcp/mod.rs
 msgid "No access"
-msgstr "No access"
+msgstr "אין גישה"
 
 #: src/ui/paper/header.rs
 msgid "No account"
-msgstr "No account"
+msgstr "אין חשבון"
 
 #: src/ui/setup/words.rs
 msgid "No account needed for the demo, which runs about 15 minutes late"
-msgstr "No account needed for the demo, which runs about 15 minutes late"
+msgstr "לצורך ההדגמה אין צורך בחשבון; הנתונים בה מתעכבים בכ־15 דקות."
 
 #: src/ui/alert/center.rs
 msgid "No alerts yet"
-msgstr "No alerts yet"
+msgstr "עדיין אין התראות"
 
 #: src/ui/broker/panel.rs
 msgid "No balances"
-msgstr "No balances"
+msgstr "אין יתרות"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "No bar opens at or after {time}"
-msgstr "No bar opens at or after {time}"
+msgstr "אין נר שנפתח בזמן {time} או אחריו"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "No bars on the chart yet"
-msgstr "No bars on the chart yet"
+msgstr "עדיין אין נרות בגרף"
 
 #: src/ui/chart/table_view.rs
 msgid "No bars to show yet"
-msgstr "No bars to show yet"
+msgstr "עדיין אין נרות להצגה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "No breakpoints"
-msgstr "No breakpoints"
+msgstr "אין נקודות עצירה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "No call stack"
-msgstr "No call stack"
+msgstr "אין מחסנית קריאות"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "No changes you would notice."
-msgstr "No changes you would notice."
+msgstr "אין שינויים שתבחין בהם."
 
 #: src/ui/chart/symbol_picker/detail/chart.rs
 msgid "No chart for this market"
-msgstr "No chart for this market"
+msgstr "אין גרף עבור השוק הזה"
 
 #: src/ui/settings/mcp/clients.rs
 msgid "No clients yet. Generate a credential above to connect one."
-msgstr "No clients yet. Generate a credential above to connect one."
+msgstr "עדיין אין לקוחות. צור פרטי גישה למעלה כדי לחבר לקוח."
 
 #: src/ui/paper/tables.rs
 msgid "No closed trades"
-msgstr "No closed trades"
+msgstr "אין עסקאות סגורות"
 
 #: src/pine_studio/drawer/trades.rs
 msgid "No closed trades yet"
-msgstr "No closed trades yet"
+msgstr "עדיין אין עסקאות סגורות"
 
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "No colors match “{query}”."
-msgstr "No colors match “{query}”."
+msgstr "אין צבעים התואמים ל„{query}”."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "No contract expires on this date."
-msgstr "No contract expires on this date."
+msgstr "אין חוזה שתאריך הפקיעה שלו חל בתאריך זה."
 
 #: src/model/chart/context/mod.rs
 msgid "No copied drawings to paste"
-msgstr "No copied drawings to paste"
+msgstr "אין ציורים שהועתקו להדבקה"
 
 #: src/ui/portfolio/statistics/hero.rs
 msgid "No cost basis yet"
-msgstr "No cost basis yet"
+msgstr "עדיין אין עלות רכישה"
 
 #: src/ui/webhook/editor.rs
 msgid "No custom headers yet."
-msgstr "No custom headers yet."
+msgstr "עדיין אין כותרות מותאמות אישית."
 
 #: src/host/custom/mod.rs
 msgid "No data arrived in 10 seconds."
-msgstr "No data arrived in 10 seconds."
+msgstr "לא התקבלו נתונים במשך 10 שניות."
 
 #: src/host/custom/mod.rs
 msgid "No data arrived. The server's last message: {message}"
-msgstr "No data arrived. The server's last message: {message}"
+msgstr "לא התקבלו נתונים. ההודעה האחרונה מהשרת: {message}"
 
 #: src/ui/chart/card/error_state.rs
 msgid "No data available"
@@ -13309,35 +13309,35 @@ msgstr "אין נתונים זמינים"
 
 #: src/service/provider_message.rs
 msgid "No data is available for {symbol} on Alpaca's free {feed} feed."
-msgstr "No data is available for {symbol} on Alpaca's free {feed} feed."
+msgstr "אין נתונים זמינים עבור {symbol} בערוץ הנתונים החינמי {feed} של Alpaca."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "No data series yet"
-msgstr "No data series yet"
+msgstr "עדיין אין סדרות נתונים"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "No day in these bars can answer this question."
-msgstr "No day in these bars can answer this question."
+msgstr "אין יום בנרות האלה שיכול לספק תשובה לשאלה הזאת."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "No day in these bars matches every condition. Loosen one, or load more history."
-msgstr "No day in these bars matches every condition. Loosen one, or load more history."
+msgstr "אין יום בנרות האלה שעומד בכל התנאים. הקל בדרישה אחת או טען היסטוריה נוספת."
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "No days qualify"
-msgstr "No days qualify"
+msgstr "אין ימים שעומדים בתנאים"
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "No days qualify."
-msgstr "No days qualify."
+msgstr "אין ימים שעומדים בתנאים."
 
 #: src/ui/fundamentals/financials/dividends.rs
 msgid "No dividends"
-msgstr "No dividends"
+msgstr "אין דיבידנדים"
 
 #: src/ui/mcp/activity.rs
 msgid "No entries match these filters."
-msgstr "No entries match these filters."
+msgstr "אין רשומות התואמות למסננים האלה."
 
 #: src/ui/calendar/panel.rs
 msgid "No events"
@@ -13345,154 +13345,154 @@ msgstr "אין אירועים"
 
 #: src/ui/tradingview/words.rs
 msgid "No exchange here lists it"
-msgstr "No exchange here lists it"
+msgstr "אף בורסה באזור הזה אינה מציעה אותו"
 
 #: src/model/paper/mod.rs
 msgid "No executable market price is available."
-msgstr "No executable market price is available."
+msgstr "אין מחיר שוק זמין שניתן לבצע לפיו עסקה."
 
 #: src/ui/alert/pine_editor.rs
 msgid "No expiration"
-msgstr "No expiration"
+msgstr "אין תאריך פקיעה"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "No favorites yet. Star an indicator to keep it here."
-msgstr "No favorites yet. Star an indicator to keep it here."
+msgstr "עדיין אין מועדפים. סמן אינדיקטור בכוכב כדי לשמור אותו כאן."
 
 #: src/ui/portfolio/transactions.rs
 msgid "No fees paid"
-msgstr "No fees paid"
+msgstr "לא שולמו עמלות"
 
 #: src/ui/fundamentals/financials/mod.rs
 #: src/ui/fundamentals/summary/mod.rs
 msgid "No figures to show"
-msgstr "No figures to show"
+msgstr "אין נתונים מספריים להצגה"
 
 #: src/ui/broker/panel.rs
 msgid "No fills yet"
-msgstr "No fills yet"
+msgstr "עדיין אין ביצועים של פקודות"
 
 #: src/ui/broker/panel.rs
 msgid "No finished orders"
-msgstr "No finished orders"
+msgstr "אין פקודות שהושלמו"
 
 #: src/ui/market_flow/flow.rs
 msgid "No flow for this market"
-msgstr "No flow for this market"
+msgstr "אין נתוני זרימה עבור השוק הזה"
 
 #: src/model/session_stats/mod.rs
 msgid "No gaps on this market"
-msgstr "No gaps on this market"
+msgstr "אין פערי מחיר בשוק הזה"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "No index or portfolio view matches “{query}”."
-msgstr "No index or portfolio view matches “{query}”."
+msgstr "אין תצוגת מדד או תיק השקעות התואמת ל„{query}”."
 
 #: src/ui/chart/indicator_host.rs
 msgid "No indicators match “{query}”."
-msgstr "No indicators match “{query}”."
+msgstr "אין אינדיקטורים התואמים ל„{query}”."
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "No indicators on this chart"
-msgstr "No indicators on this chart"
+msgstr "אין אינדיקטורים בגרף הזה"
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "No installed monospaced font matches."
-msgstr "No installed monospaced font matches."
+msgstr "לא נמצא גופן ברוחב קבוע התואם לבחירה."
 
 #: src/ui/paper/tables.rs
 msgid "No journal entries"
-msgstr "No journal entries"
+msgstr "אין רשומות ביומן"
 
 #: src/ui/settings/broker_words.rs
 msgid "No key is used, so there is nothing to grant. Press Connect."
-msgstr "No key is used, so there is nothing to grant. Press Connect."
+msgstr "לא נעשה שימוש במפתח, ולכן אין הרשאות להעניק. לחץ על „התחבר”."
 
 #: src/ui/settings/ai.rs
 msgid "No key needed for a local server"
-msgstr "No key needed for a local server"
+msgstr "אין צורך במפתח עבור שרת מקומי"
 
 #: src/service/tradingview/mod.rs
 msgid "No layouts, watchlists or scripts were found. Open them in TradingView first, then try again."
-msgstr "No layouts, watchlists or scripts were found. Open them in TradingView first, then try again."
+msgstr "לא נמצאו פריסות, רשימות מעקב או סקריפטים. פתח אותם תחילה ב־TradingView ולאחר מכן נסה שוב."
 
 #: src/ui/mcp/activity.rs
 msgid "No limit"
-msgstr "No limit"
+msgstr "ללא הגבלה"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "No line took a measurable share of the time."
-msgstr "No line took a measurable share of the time."
+msgstr "אף שורה לא תפסה חלק מדיד מהזמן."
 
 #: src/ui/settings/mcp/security.rs
 msgid "No local network address found. Type the one to listen on"
-msgstr "No local network address found. Type the one to listen on"
+msgstr "לא נמצאה כתובת רשת מקומית. הקלד את הכתובת שבה השרת יאזין."
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "No market in focus"
-msgstr "No market in focus"
+msgstr "אין שוק במוקד"
 
 #: src/ui/chart/settings/compare.rs
 msgid "No market matches “{query}”"
-msgstr "No market matches “{query}”"
+msgstr "אין שוק התואם ל„{query}”"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "No market matches “{query}”. Searched: {searched}. Try a topic like Bitcoin or the Fed."
-msgstr "No market matches “{query}”. Searched: {searched}. Try a topic like Bitcoin or the Fed."
+msgstr "אין שוק התואם ל„{query}”. החיפוש בוצע ב־{searched}. נסה נושא כמו Bitcoin או הפדרל ריזרב."
 
 #: src/pine_studio/debug/panel/mod.rs
 #: src/ui/chart/object_tree/mod.rs
 msgid "No matches"
-msgstr "No matches"
+msgstr "לא נמצאו התאמות"
 
 #: src/ui/chart/type_menu.rs
 msgid "No matching chart type"
-msgstr "No matching chart type"
+msgstr "לא נמצא סוג גרף תואם"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "No matching messages"
-msgstr "No matching messages"
+msgstr "לא נמצאו הודעות תואמות"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "No message"
-msgstr "No message"
+msgstr "אין הודעה"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "No message passes the level, date and search filters."
-msgstr "No message passes the level, date and search filters."
+msgstr "אין הודעה שעומדת במסנני הרמה, התאריך והחיפוש."
 
 #: src/ui/kit/menu/model.rs
 msgid "No model matches."
-msgstr "No model matches."
+msgstr "לא נמצא מודל תואם."
 
 #: src/ui/chart/card/header.rs
 msgid "No new data for longer than expected"
-msgstr "No new data for longer than expected"
+msgstr "לא התקבלו נתונים חדשים במשך זמן רב מהצפוי"
 
 #: src/ui/portfolio/asset_detail.rs
 msgid "No open position — the transactions below net to zero."
-msgstr "No open position — the transactions below net to zero."
+msgstr "אין פוזיציה פתוחה — סכום העסקאות שלהלן מתאפס."
 
 #: src/ui/broker/positions.rs
 #: src/ui/paper/tables.rs
 msgid "No open positions"
-msgstr "No open positions"
+msgstr "אין פוזיציות פתוחות"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "No options for {symbol}"
-msgstr "No options for {symbol}"
+msgstr "אין אופציות עבור {symbol}"
 
 #: src/ui/market_flow/book/mod.rs
 msgid "No order book"
-msgstr "No order book"
+msgstr "אין ספר פקודות"
 
 #: src/ui/paper/tables.rs
 msgid "No order events"
-msgstr "No order events"
+msgstr "אין אירועי פקודות"
 
 #: src/ui/paper/tables.rs
 msgid "No order history"
-msgstr "No order history"
+msgstr "אין היסטוריית פקודות"
 
 #: src/ui/trade/tables.rs
 msgid "No orders"
@@ -13500,7 +13500,7 @@ msgstr "אין הוראות"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "No panes"
-msgstr "No panes"
+msgstr "אין חלוניות"
 
 #: src/ui/paper/header.rs
 msgid "No paper account"
@@ -13508,11 +13508,11 @@ msgstr "אין חשבון מסחר מדומה"
 
 #: src/ui/portfolio/sheets.rs
 msgid "No portfolios yet · Create one to start tracking."
-msgstr "No portfolios yet · Create one to start tracking."
+msgstr "עדיין אין תיקי השקעות · צור תיק כדי להתחיל לעקוב."
 
 #: src/ui/drawing/properties/content.rs
 msgid "No preview fetched. Choose Preview on the card's toolbar to ask for one."
-msgstr "No preview fetched. Choose Preview on the card's toolbar to ask for one."
+msgstr "לא נטענה תצוגה מקדימה. בחר „תצוגה מקדימה” בסרגל הכלים של הכרטיס כדי לבקש אחת."
 
 #: src/ui/fundamentals/labels.rs
 #: src/ui/portfolio/statistics/win_rate.rs
@@ -13521,28 +13521,28 @@ msgstr "ללא מחיר"
 
 #: src/model/chart/context/mod.rs
 msgid "No price at this point"
-msgstr "No price at this point"
+msgstr "אין מחיר בנקודה הזאת"
 
 #: src/ui/alert/editor.rs
 msgid "No price yet"
-msgstr "No price yet"
+msgstr "עדיין אין מחיר"
 
 #: src/ui/portfolio/overview/summary.rs
 msgid "No priced holdings yet"
-msgstr "No priced holdings yet"
+msgstr "עדיין אין אחזקות עם מחיר"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/pine_studio/editor/status.rs
 msgid "No problems"
-msgstr "No problems"
+msgstr "אין בעיות"
 
 #: src/ui/settings/network/mod.rs
 msgid "No proxy server set"
-msgstr "No proxy server set"
+msgstr "לא הוגדר שרת Proxy"
 
 #: src/model/watchlist/quote.rs
 msgid "No quote"
-msgstr "No quote"
+msgstr "אין הצעת מחיר"
 
 #: src/model/watchlist/quote.rs
 #: src/ui/chart/symbol_picker/detail/mod.rs
@@ -14342,91 +14342,91 @@ msgstr "פעם אחת בעת סגירת הנר"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "One answer holds all"
-msgstr "One answer holds all"
+msgstr "תשובה אחת כוללת את הכול"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "One color, or a gradient from top to bottom, behind the plot, its scales and every pane."
-msgstr "One color, or a gradient from top to bottom, behind the plot, its scales and every pane."
+msgstr "צבע אחיד או מעבר צבע מלמעלה למטה, כרקע לתרשים, לסרגלי המדידה שלו ולכל החלוניות."
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "One earlier event. Zoom in to see it on its own."
 msgid_plural "{count} earlier events. Zoom in to separate them."
-msgstr[0] "One earlier event. Zoom in to see it on its own."
-msgstr[1] "{count} earlier events. Zoom in to separate them."
-msgstr[2] "{count} earlier events. Zoom in to separate them."
-msgstr[3] "{count} earlier events. Zoom in to separate them."
+msgstr[0] "אירוע מוקדם אחד. התקרב כדי לראות אותו בנפרד."
+msgstr[1] "{count} אירועים מוקדמים. התקרב כדי להפריד ביניהם."
+msgstr[2] "{count} אירועים מוקדמים. התקרב כדי להפריד ביניהם."
+msgstr[3] "{count} אירועים מוקדמים. התקרב כדי להפריד ביניהם."
 
 #: src/ui/settings/data_sources/push.rs
 msgid "One file, nothing to install. It runs on Windows, on the computer that runs MetaTrader 5 and DegenView."
-msgstr "One file, nothing to install. It runs on Windows, on the computer that runs MetaTrader 5 and DegenView."
+msgstr "קובץ אחד, ללא צורך בהתקנה. הוא פועל ב־Windows, במחשב שבו פועלות MetaTrader 5 ו־DegenView."
 
 #: src/trading/broker/commands.rs
 msgid "One order could not be found (it may already be finished)."
-msgstr "One order could not be found (it may already be finished)."
+msgstr "לא ניתן למצוא פקודה אחת (ייתכן שהיא כבר הושלמה)."
 
 #: src/trading/broker/commands.rs
 msgid "One order did not get an answer: it may or may not be cancelled, and is being read again."
-msgstr "One order did not get an answer: it may or may not be cancelled, and is being read again."
+msgstr "לא התקבלה תשובה לגבי פקודה אחת: ייתכן שהיא בוטלה וייתכן שלא. המערכת בודקת את מצבה שוב."
 
 #: src/trading/broker/commands.rs
 msgid "One order had already filled."
-msgstr "One order had already filled."
+msgstr "פקודה אחת כבר בוצעה."
 
 #: src/trading/broker/commands.rs
 msgid "One order is being edited; try again in a moment."
-msgstr "One order is being edited; try again in a moment."
+msgstr "פקודה אחת נמצאת בתהליך עריכה; נסה שוב בעוד רגע."
 
 #: src/ui/watchlist/sidebar/modals.rs
 msgid "One symbol per line as SOURCE:SYMBOL, for example BINANCE:BTCUSDT or COINBASE:ETH-USD. Lines starting with ### become sections. A single comma-separated line from TradingView is read too; markets DegenView has no provider for are skipped."
-msgstr "One symbol per line as SOURCE:SYMBOL, for example BINANCE:BTCUSDT or COINBASE:ETH-USD. Lines starting with ### become sections. A single comma-separated line from TradingView is read too; markets DegenView has no provider for are skipped."
+msgstr "סמל אחד בכל שורה בתבנית SOURCE:SYMBOL, למשל BINANCE:BTCUSDT או COINBASE:ETH-USD. שורות שמתחילות ב־### הופכות למקטעים. ניתן גם לייבא שורה אחת מ־TradingView שבה הסמלים מופרדים בפסיקים; שווקים שאין להם ספק נתונים ב־DegenView יידלגו."
 
 #: src/model/labels.rs
 msgid "One-hour candles"
-msgstr "One-hour candles"
+msgstr "נרות של שעה אחת"
 
 #: src/model/labels.rs
 msgid "One-minute candles"
-msgstr "One-minute candles"
+msgstr "נרות של דקה אחת"
 
 #: src/model/labels.rs
 msgid "One-second candles"
-msgstr "One-second candles"
+msgstr "נרות של שנייה אחת"
 
 #: src/model/labels.rs
 msgid "Only 1Y is a year; use up to 12M for anything shorter"
-msgstr "Only 1Y is a year; use up to 12M for anything shorter"
+msgstr "רק 1Y מציין שנה. לכל תקופה קצרה יותר השתמש בעד 12M."
 
 #: src/service/annotation/ingest.rs
 msgid "Only PNG and JPEG pictures can be added."
-msgstr "Only PNG and JPEG pictures can be added."
+msgstr "ניתן להוסיף תמונות בפורמט PNG או JPEG בלבד."
 
 #: src/ui/settings/graphics.rs
 msgid "Only change this if the app fails to start or still feels wrong."
-msgstr "Only change this if the app fails to start or still feels wrong."
+msgstr "שנה אפשרות זו רק אם האפליקציה אינה מופעלת או אם עדיין משהו אינו פועל כראוי."
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Only count days that…"
-msgstr "Only count days that…"
+msgstr "לספור רק ימים שבהם…"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Only from these addresses"
-msgstr "Only from these addresses"
+msgstr "רק מהכתובות האלה"
 
 #: src/ui/chart/settings/events.rs
 msgid "Only future events"
-msgstr "Only future events"
+msgstr "אירועים עתידיים בלבד"
 
 #: src/ui/calendar/panel.rs
 msgid "Only high importance"
-msgstr "Only high importance"
+msgstr "חשיבות גבוהה בלבד"
 
 #: src/model/annotation/link_card.rs
 msgid "Only https links are supported."
-msgstr "Only https links are supported."
+msgstr "קישורי HTTPS בלבד נתמכים."
 
 #: src/ui/settings/network/mod.rs
 msgid "Only if the proxy asks for a user name and password."
-msgstr "Only if the proxy asks for a user name and password."
+msgstr "רק אם שרת ה־Proxy מבקש שם משתמש וסיסמה."
 
 #: src/ui/alert/pine_editor.rs
 msgid "Only once"
@@ -14434,35 +14434,35 @@ msgstr "פעם אחת בלבד"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Only one statement can be run: remove what follows the semicolon."
-msgstr "Only one statement can be run: remove what follows the semicolon."
+msgstr "ניתן להריץ פקודה אחת בלבד: הסר את כל מה שמופיע אחרי נקודה־פסיק."
 
 #: src/model/broker/ticket.rs
 msgid "Only open orders can be edited."
-msgstr "Only open orders can be edited."
+msgstr "ניתן לערוך פקודות פתוחות בלבד."
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Only transactions for matched tickers are imported. Skip a ticker to leave all of its transactions out."
-msgstr "Only transactions for matched tickers are imported. Skip a ticker to leave all of its transactions out."
+msgstr "מיובאות רק עסקאות של סמלים שנמצאה להם התאמה. דלג על סמל כדי לא לכלול אף אחת מהעסקאות שלו."
 
 #: src/ui/tradingview/choose/mod.rs
 msgid "Only what the TradingView app has opened recently on this computer is here. Missing something? Open it there, then reload."
-msgstr "Only what the TradingView app has opened recently on this computer is here. Missing something? Open it there, then reload."
+msgstr "כאן מופיעים רק פריטים שאפליקציית TradingView פתחה לאחרונה במחשב הזה. חסר משהו? פתח אותו שם ואז טען מחדש."
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Only when you ask, for the one link you chose"
-msgstr "Only when you ask, for the one link you chose"
+msgstr "רק לפי בקשתך, ורק עבור הקישור שבחרת"
 
 #: src/ui/market_flow/flow.rs
 msgid "Only {observed} of the last 5 minutes was observed: the sockets were not connected for the rest."
-msgstr "Only {observed} of the last 5 minutes was observed: the sockets were not connected for the rest."
+msgstr "נאספו נתונים רק במשך {observed} מתוך חמש הדקות האחרונות; בשאר הזמן חיבורי התקשורת לא היו פעילים."
 
 #: src/ui/market_flow/flow.rs
 msgid "Only {observed} of the last hour was observed: the sockets were not connected for the rest."
-msgstr "Only {observed} of the last hour was observed: the sockets were not connected for the rest."
+msgstr "נאספו נתונים רק במשך {observed} מתוך השעה האחרונה; בשאר הזמן חיבורי התקשורת לא היו פעילים."
 
 #: src/ui/market_flow/flow.rs
 msgid "Only {observed} of the last minute was observed: the sockets were not connected for the rest."
-msgstr "Only {observed} of the last minute was observed: the sockets were not connected for the rest."
+msgstr "נאספו נתונים רק במשך {observed} מתוך הדקה האחרונה; בשאר הזמן חיבורי התקשורת לא היו פעילים."
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Opacity"
@@ -14470,11 +14470,11 @@ msgstr "אטימות"
 
 #: src/ui/drawing/properties/content.rs
 msgid "Opacity (%)"
-msgstr "Opacity (%)"
+msgstr "אטימות (%)"
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Opacity percent"
-msgstr "Opacity percent"
+msgstr "אטימות באחוזים"
 
 #: src/pine_studio/library/picker.rs
 #: src/ui/drawing/layer/menu.rs
@@ -14485,15 +14485,15 @@ msgstr "פתיחה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Open 24/5"
-msgstr "Open 24/5"
+msgstr "פתוח 24/5"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Open 24/7"
-msgstr "Open 24/7"
+msgstr "פתוח 24/7"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Open Again"
-msgstr "Open Again"
+msgstr "פתח שוב"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Open Alpaca Connect"
@@ -14501,7 +14501,7 @@ msgstr "Open Alpaca Connect"
 
 #: src/ui/settings/api_keys.rs
 msgid "Open Bitpanda’s API keys page"
-msgstr "Open Bitpanda’s API keys page"
+msgstr "פתח את עמוד מפתחות ה־API של Bitpanda"
 
 #: src/ui/alert/script_list.rs
 msgid "Open Chart"
@@ -14509,20 +14509,20 @@ msgstr "פתח גרף"
 
 #: src/ui/doji/ball.rs
 msgid "Open Doji"
-msgstr "Open Doji"
+msgstr "פתח Doji"
 
 #: src/ui/watchlist/sidebar/modals.rs
 msgid "Open File…"
-msgstr "Open File…"
+msgstr "פתח קובץ…"
 
 #: src/ui/tradingview/done.rs
 msgid "Open Layout"
-msgstr "Open Layout"
+msgstr "פתח פריסה"
 
 #: src/service/provider_message.rs
 #: src/ui/settings/metatrader.rs
 msgid "Open MetaTrader 5 and sign in to see its prices"
-msgstr "Open MetaTrader 5 and sign in to see its prices"
+msgstr "פתח את MetaTrader 5 והתחבר כדי לראות את המחירים שלה"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
@@ -14531,25 +14531,25 @@ msgstr "רווח והפסד פתוח"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "Open P&L: {amount}"
-msgstr "Open P&L: {amount}"
+msgstr "רווח/הפסד פתוח: {amount}"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/indicator_host.rs
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Open Pine Studio"
-msgstr "Open Pine Studio"
+msgstr "פתח את Pine Studio"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Open Pine Studio to create a script first."
-msgstr "Open Pine Studio to create a script first."
+msgstr "פתח תחילה את Pine Studio כדי ליצור סקריפט."
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Open SEC filing ({form})"
-msgstr "Open SEC filing ({form})"
+msgstr "פתח את הדיווח ל־SEC ({form})"
 
 #: src/pine_studio/menu_bar/file.rs
 msgid "Open Script…"
-msgstr "Open Script…"
+msgstr "פתח סקריפט…"
 
 #: src/pine_studio/ai/panel.rs
 #: src/pine_studio/preview/chart.rs
@@ -14560,39 +14560,39 @@ msgstr "Open Script…"
 #: src/ui/doji/transcript.rs
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Open Settings"
-msgstr "Open Settings"
+msgstr "פתח הגדרות"
 
 #: src/ui/settings/api_keys.rs
 msgid "Open Tiingo’s API page"
-msgstr "Open Tiingo’s API page"
+msgstr "פתח את עמוד ה־API של Tiingo"
 
 #: src/ui/settings/api_keys.rs
 msgid "Open Twelve Data’s API keys page"
-msgstr "Open Twelve Data’s API keys page"
+msgstr "פתח את עמוד מפתחות ה־API של Twelve Data"
 
 #: src/pine_studio/workspace.rs
 msgid "Open a Script"
-msgstr "Open a Script"
+msgstr "פתח סקריפט"
 
 #: src/ui/chart/indicator_host.rs
 msgid "Open a chart to add indicators to it."
-msgstr "Open a chart to add indicators to it."
+msgstr "פתח גרף כדי להוסיף לו אינדיקטורים."
 
 #: src/ui/settings/mcp/clients.rs
 msgid "Open a client to choose what it may do, whether it can be used from other machines, or to revoke it. Revoking cuts it off at once."
-msgstr "Open a client to choose what it may do, whether it can be used from other machines, or to revoke it. Revoking cuts it off at once."
+msgstr "פתח לקוח כדי לבחור אילו פעולות מותר לו לבצע, האם ניתן להשתמש בו ממחשבים אחרים, או לבטל את הגישה שלו. ביטול הגישה מנתק אותו מיד."
 
 #: src/pine_studio/bar.rs
 msgid "Open a script"
-msgstr "Open a script"
+msgstr "פתח סקריפט"
 
 #: src/ui/chart/settings/style.rs
 msgid "Open and close ticks"
-msgstr "Open and close ticks"
+msgstr "עדכוני מחיר בפתיחה ובסגירה"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Open in Focused Chart"
-msgstr "Open in Focused Chart"
+msgstr "פתח בגרף ממוקד"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Open in New Tab"
@@ -14600,7 +14600,7 @@ msgstr "פתח בלשונית חדשה"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Open in new tab"
-msgstr "Open in new tab"
+msgstr "פתח בכרטיסייה חדשה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Open interest"
@@ -14622,39 +14622,39 @@ msgstr "פוזיציות פתוחות"
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the API Keys section of the dashboard and generate a key."
-msgstr "Open the API Keys section of the dashboard and generate a key."
+msgstr "פתח את אזור מפתחות ה־API בלוח הבקרה וצור מפתח."
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the API keys page of your dashboard and copy your key."
-msgstr "Open the API keys page of your dashboard and copy your key."
+msgstr "פתח את עמוד מפתחות ה־API בלוח הבקרה שלך והעתק את המפתח."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Open the API page and copy your API key."
-msgstr "Open the API page and copy your API key."
+msgstr "פתח את עמוד ה־API והעתק את מפתח ה־API שלך."
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the API section of your account and copy your API token."
-msgstr "Open the API section of your account and copy your API token."
+msgstr "פתח את אזור ה־API בחשבון שלך והעתק את אסימון ה־API."
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the Alpaca dashboard"
-msgstr "Open the Alpaca dashboard"
+msgstr "פתח את לוח הבקרה של Alpaca"
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the CoinMarketCap sign-up"
-msgstr "Open the CoinMarketCap sign-up"
+msgstr "פתח את עמוד ההרשמה של CoinMarketCap"
 
 #: src/ui/settings/broker_words.rs
 msgid "Open the Coinbase Developer Platform (portal.cdp.coinbase.com) and sign in."
-msgstr "Open the Coinbase Developer Platform (portal.cdp.coinbase.com) and sign in."
+msgstr "פתח את פלטפורמת המפתחים של Coinbase ‏(portal.cdp.coinbase.com) והתחבר."
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the Oanda API documentation"
-msgstr "Open the Oanda API documentation"
+msgstr "פתח את תיעוד ה־API של Oanda"
 
 #: src/ui/settings/about.rs
 msgid "Open the release page on GitHub"
-msgstr "Open the release page on GitHub"
+msgstr "פתח את עמוד הגרסאות ב־GitHub"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "Open watchlist"
@@ -14662,7 +14662,7 @@ msgstr "פתח רשימת מעקב"
 
 #: src/pine_studio/library/picker.rs
 msgid "Open your copy"
-msgstr "Open your copy"
+msgstr "פתח את העותק שלך"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "Open {layout}"
@@ -14670,7 +14670,7 @@ msgstr "פתיחת {layout}"
 
 #: src/ui/chart/settings/status_line.rs
 msgid "Open, high, low and close above the chart, for the bar under the crosshair or else the last one."
-msgstr "Open, high, low and close above the chart, for the bar under the crosshair or else the last one."
+msgstr "מחירי הפתיחה, הגבוה, הנמוך והסגירה מוצגים מעל הגרף עבור הנר שמתחת לסמן הצלב, או עבור הנר האחרון אם הסמן אינו מעל נר."
 
 #: src/service/llm/mod.rs
 msgid "OpenAI-compatible"
@@ -14678,11 +14678,11 @@ msgstr "תואם OpenAI"
 
 #: src/platform.rs
 msgid "OpenRouter, Ollama, LM Studio and similar. Use https://, or http:// for this Mac, a local network IP address or a .local name."
-msgstr "OpenRouter, Ollama, LM Studio and similar. Use https://, or http:// for this Mac, a local network IP address or a .local name."
+msgstr "OpenRouter, Ollama, LM Studio ושירותים דומים. השתמש ב־https://, או ב־http:// עבור מחשב Mac זה, כתובת IP ברשת המקומית או שם שמסתיים ב־.local."
 
 #: src/platform.rs
 msgid "OpenRouter, Ollama, LM Studio and similar. Use https://, or http:// for this computer, a local network IP address or a .local name."
-msgstr "OpenRouter, Ollama, LM Studio and similar. Use https://, or http:// for this computer, a local network IP address or a .local name."
+msgstr "OpenRouter, Ollama, LM Studio ושירותים דומים. השתמש ב־https://, או ב־http:// עבור מחשב זה, כתובת IP ברשת המקומית או שם שמסתיים ב־.local."
 
 #: src/ui/settings/about.rs
 msgid "Open…"
@@ -14690,7 +14690,7 @@ msgstr "פתח…"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Operating expenses"
-msgstr "Operating expenses"
+msgstr "הוצאות תפעול"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Operating income"
@@ -14717,11 +14717,11 @@ msgstr "Opus"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Or drop a picture on the chart"
-msgstr "Or drop a picture on the chart"
+msgstr "או גרור תמונה אל הגרף"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Or type its path"
-msgstr "Or type its path"
+msgstr "או הקלד את הנתיב שלה"
 
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
@@ -14738,7 +14738,7 @@ msgstr "ההוראה בוטלה"
 
 #: src/model/paper/mod.rs
 msgid "Order cannot be simulated reliably because market data is stale."
-msgstr "Order cannot be simulated reliably because market data is stale."
+msgstr "לא ניתן לדמות את הפקודה באופן אמין מפני שנתוני השוק אינם עדכניים."
 
 #: src/model/broker/ticket.rs
 msgid "Order expired"
@@ -14750,23 +14750,23 @@ msgstr "ההוראה בוצעה"
 
 #: src/ui/broker/panel.rs
 msgid "Order not changed"
-msgstr "Order not changed"
+msgstr "הפקודה לא שונתה"
 
 #: src/model/broker/ticket.rs
 msgid "Order not placed"
-msgstr "Order not placed"
+msgstr "הפקודה לא נשלחה"
 
 #: src/model/broker/ticket.rs
 msgid "Order partly filled"
-msgstr "Order partly filled"
+msgstr "הפקודה בוצעה חלקית"
 
 #: src/model/broker/ticket.rs
 msgid "Order placed"
-msgstr "Order placed"
+msgstr "הפקודה נשלחה"
 
 #: src/ui/trade/order_sheet/state.rs
 msgid "Order placed."
-msgstr "Order placed."
+msgstr "הפקודה נשלחה."
 
 #: src/model/broker/ticket.rs
 msgid "Order rejected"
@@ -14774,7 +14774,7 @@ msgstr "ההוראה נדחתה"
 
 #: src/model/paper/mod.rs
 msgid "Order rejected: insufficient available funds. Required margin: {required}; available funds: {available}."
-msgstr "Order rejected: insufficient available funds. Required margin: {required}; available funds: {available}."
+msgstr "הפקודה נדחתה: אין מספיק כספים זמינים. הביטחונות הנדרשים: {required}; הכספים הזמינים: {available}."
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Order value"
@@ -14787,23 +14787,23 @@ msgstr "הוראות"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Orders are available as soon as it is connected."
-msgstr "Orders are available as soon as it is connected."
+msgstr "הפקודות יהיו זמינות מיד לאחר החיבור."
 
 #: src/trading/broker/backend.rs
 msgid "Orders resting at the broker or being sent"
-msgstr "Orders resting at the broker or being sent"
+msgstr "פקודות הממתינות אצל הברוקר או נמצאות בתהליך שליחה"
 
 #: src/model/broker/ticket.rs
 msgid "Orders sized by an amount to spend cannot be edited."
-msgstr "Orders sized by an amount to spend cannot be edited."
+msgstr "לא ניתן לערוך פקודות שהגודל שלהן נקבע לפי סכום ההוצאה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Orders the key may place"
-msgstr "Orders the key may place"
+msgstr "הפקודות שהמפתח רשאי לשלוח"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Orders unavailable"
-msgstr "Orders unavailable"
+msgstr "פקודות אינן זמינות"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Orientation"
@@ -14826,43 +14826,43 @@ msgstr "אחר"
 
 #: src/ui/portfolio/charts.rs
 msgid "Other ({count})"
-msgstr "Other ({count})"
+msgstr "אחר ({count})"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Other computers connect over TLS, with a credential that has remote access (set on that client)."
-msgstr "Other computers connect over TLS, with a credential that has remote access (set on that client)."
+msgstr "מחשבים אחרים מתחברים באמצעות TLS ופרטי גישה הכוללים הרשאה לגישה מרחוק (יש להגדיר אותם באותו לקוח)."
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Other exchange"
-msgstr "Other exchange"
+msgstr "בורסה אחרת"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Other numbers"
-msgstr "Other numbers"
+msgstr "מספרים אחרים"
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Other provider"
-msgstr "Other provider"
+msgstr "ספק אחר"
 
 #: src/model/editor_theme/roles.rs
 msgid "Other uses of the name under the caret."
-msgstr "Other uses of the name under the caret."
+msgstr "שימושים נוספים בשם שמתחת לסמן."
 
 #: src/ui/chart/settings/style.rs
 msgid "Outline the bodies."
-msgstr "Outline the bodies."
+msgstr "הצג קווי מתאר של גופי הנרות."
 
 #: src/model/drawings/style.rs
 msgid "Outlined star"
-msgstr "Outlined star"
+msgstr "כוכב בקווי מתאר"
 
 #: src/ui/pine/style_view.rs
 msgid "Outputs without a color well take their color bar by bar from the script."
-msgstr "Outputs without a color well take their color bar by bar from the script."
+msgstr "פלטים ללא בורר צבע מקבלים את צבעם מהסקריפט, נר אחר נר."
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "Over {period}"
-msgstr "Over {period}"
+msgstr "במהלך {period}"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Overlays"
@@ -14874,7 +14874,7 @@ msgstr "לילה"
 
 #: src/ui/watchlist/rows.rs
 msgid "Overnight {price} ({percent})"
-msgstr "Overnight {price} ({percent})"
+msgstr "מחוץ לשעות המסחר: {price} ({percent})"
 
 #: src/ui/fundamentals/financials/mod.rs
 #: src/ui/portfolio/tab/mod.rs
@@ -14883,11 +14883,11 @@ msgstr "סקירה כללית"
 
 #: src/model/mcp/mod.rs
 msgid "Overwrite a script's saved source with its draft."
-msgstr "Overwrite a script's saved source with its draft."
+msgstr "החלף את קוד המקור השמור של הסקריפט בטיוטה שלו."
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Own pane"
-msgstr "Own pane"
+msgstr "חלונית נפרדת"
 
 #: src/ui/portfolio/holdings.rs
 msgid "P&L"
@@ -14895,11 +14895,11 @@ msgstr "רווח והפסד"
 
 #: src/ui/portfolio/statistics/pnl.rs
 msgid "P&L by Asset"
-msgstr "P&L by Asset"
+msgstr "רווח/הפסד לפי נכס"
 
 #: src/ui/portfolio/overview/hero.rs
 msgid "P&L · {period}"
-msgstr "P&L · {period}"
+msgstr "רווח/הפסד · {period}"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "P&L: —"
@@ -14907,35 +14907,35 @@ msgstr "P&L: —"
 
 #: src/model/paper/note.rs
 msgid "PAPER OCO counterpart canceled"
-msgstr "PAPER OCO counterpart canceled"
+msgstr "הפקודה המקבילה של OCO בחשבון הדמו בוטלה"
 
 #: src/model/paper/note.rs
 msgid "PAPER account created with {balance} {currency}"
-msgstr "PAPER account created with {balance} {currency}"
+msgstr "נוצר חשבון דמו עם {balance} {currency}"
 
 #: src/model/paper/note.rs
 msgid "PAPER account reset to {balance} {currency}"
-msgstr "PAPER account reset to {balance} {currency}"
+msgstr "חשבון הדמו אופס ל־{balance} {currency}"
 
 #: src/model/paper/note.rs
 msgid "PAPER order accepted"
-msgstr "PAPER order accepted"
+msgstr "פקודת הדמו התקבלה"
 
 #: src/model/paper/note.rs
 msgid "PAPER order canceled"
-msgstr "PAPER order canceled"
+msgstr "פקודת הדמו בוטלה"
 
 #: src/model/paper/note.rs
 msgid "PAPER order for {symbol} canceled: it is priced in {quote}, which a {currency} account cannot book"
-msgstr "PAPER order for {symbol} canceled: it is priced in {quote}, which a {currency} account cannot book"
+msgstr "פקודת הדמו עבור {symbol} בוטלה: המחיר נקוב ב־{quote}, שאותו חשבון במטבע {currency} אינו יכול לרשום."
 
 #: src/model/paper/note.rs
 msgid "PAPER order for {symbol} canceled: it was not placed at the contract's size"
-msgstr "PAPER order for {symbol} canceled: it was not placed at the contract's size"
+msgstr "פקודת הדמו עבור {symbol} בוטלה: היא לא נשלחה בגודל החוזה."
 
 #: src/model/paper/note.rs
 msgid "PAPER order modified"
-msgstr "PAPER order modified"
+msgstr "פקודת הדמו עודכנה"
 
 #: src/model/paper/note.rs
 msgid "PAPER position of {quantity} {symbol} removed with no profit or loss: it is priced in {quote}, which a {currency} account cannot book"
