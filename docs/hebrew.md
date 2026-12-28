@@ -37,7 +37,7 @@ cargo build --release --locked
 
 The first build needs network access to fetch the exact egui source revision pinned in `Cargo.toml` and `Cargo.lock`. Keep `--locked`; do not run `cargo update` while using this experimental RTL branch.
 
-The resulting executable is at `target/release/degenview.exe` on Windows. Place it in a separate folder with `packaging/windows/Run-DegenView-Hebrew.bat`, then start it through that BAT file. On Windows, the app's self-update check looks only at releases of this fork, not at the original DegenView repository.
+The resulting executable is at `target/release/degenview.exe` on Windows. Place it in a separate folder with the root-level `Run-DegenView-Hebrew.bat`, then start it through that BAT file. On Windows, the app's self-update check looks only at releases of this fork, not at the original DegenView repository.
 
 ## Enable Hebrew in DegenView
 
