@@ -1046,7 +1046,7 @@ msgstr "הוסף עותק של העסקה הזו ולאחר מכן ערוך או
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Add a data source"
-msgstr "הוספת מקור נתונים"
+msgstr "הוסף מקור נתונים"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Add a database…"
@@ -6429,7 +6429,7 @@ msgstr "מסד נתונים"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Database file"
-msgstr "קובץ מסד הנתונים"
+msgstr "קובץ מסד נתונים"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Database name"
@@ -24349,7 +24349,7 @@ msgstr "WebSocket address"
 
 #: src/ui/webhook/editor.rs
 msgid "Webhook URL"
-msgstr "Webhook URL"
+msgstr "כתובת Webhook"
 
 #: src/ui/webhook/settings.rs
 msgid "Webhook is off"
@@ -24357,7 +24357,7 @@ msgstr "Webhook is off"
 
 #: src/ui/webhook/settings.rs
 msgid "Webhook not found"
-msgstr "Webhook not found"
+msgstr "Webhook לא נמצא"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/settings/window.rs
