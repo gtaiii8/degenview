@@ -24467,7 +24467,7 @@ msgstr "מה שהזנת"
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "When (n = {days}): half by {median} · 90% by {p90}"
-msgstr "When (n = {days}): half by {median} · 90% by {p90}"
+msgstr "מועד (n = {days}): חצי מהאירועים עד {median} · ‏90% עד {p90}"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "When applying"
@@ -24531,7 +24531,7 @@ msgstr "המיקום של גרף התצוגה המקדימה לצד הקוד"
 
 #: src/ui/settings/ibkr.rs
 msgid "Where the program listens"
-msgstr "Where the program listens"
+msgstr "כתובת ההאזנה של התוכנית"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Where the time goes"
@@ -24539,19 +24539,19 @@ msgstr "Where the time goes"
 
 #: src/ui/settings/graphics.rs
 msgid "Which API starts the app first. A change needs a restart; if it cannot start, the app falls back to another."
-msgstr "Which API starts the app first. A change needs a restart; if it cannot start, the app falls back to another."
+msgstr "איזה ממשק API יאותחל ראשון עם הפעלת האפליקציה. שינוי דורש הפעלה מחדש; אם לא ניתן להפעיל אותו, האפליקציה תעבור לממשק אחר."
 
 #: src/ui/settings/metatrader.rs
 msgid "Which terminal"
-msgstr "Which terminal"
+msgstr "איזה מסוף"
 
 #: src/ui/settings/broker_words.rs
 msgid "While in demo trading, open API key management and create a Demo API key with a passphrase. A demo key works only for demo trading; a live key is refused here."
-msgstr "While in demo trading, open API key management and create a Demo API key with a passphrase. A demo key works only for demo trading; a live key is refused here."
+msgstr "במצב מסחר הדגמה, פתח את ניהול מפתחות ה־API וצור מפתח Demo API עם סיסמת גישה. מפתח הדגמה פועל רק במסחר הדגמה; מפתח לחשבון אמיתי לא יתקבל כאן."
 
 #: src/model/drawings/style.rs
 msgid "White flag"
-msgstr "White flag"
+msgstr "דגל לבן"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -24565,7 +24565,7 @@ msgstr "פתילים"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Wide landscape"
-msgstr "Wide landscape"
+msgstr "תצוגה אופקית רחבה"
 
 #: src/ui/drawing/properties/content.rs
 #: src/ui/drawing/properties/forecast_pages.rs
@@ -24577,23 +24577,23 @@ msgstr "רוחב"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Width point"
-msgstr "Width point"
+msgstr "נקודת רוחב"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Wilder's Average True Range, in price units or as a percent of the close. It measures volatility, not direction, and is widely used to size stops and positions."
-msgstr "Wilder's Average True Range, in price units or as a percent of the close. It measures volatility, not direction, and is widely used to size stops and positions."
+msgstr "מדד הטווח האמיתי הממוצע של ויילדר (ATR), ביחידות מחיר או כאחוז ממחיר הסגירה. הוא מודד תנודתיות ולא כיוון, ומשמש רבות לקביעת מרחקי סטופ וגודל פוזיציות."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Wilder's Parabolic Stop and Reverse puts a dot below the bars while the trend is up and above them while it is down, speeding up as the trend runs. A dot that flips side is a reversal signal."
-msgstr "Wilder's Parabolic Stop and Reverse puts a dot below the bars while the trend is up and above them while it is down, speeding up as the trend runs. A dot that flips side is a reversal signal."
+msgstr "מדד Parabolic Stop and Reverse של ויילדר מציג נקודה מתחת לנרות כאשר המגמה עולה ומעליהם כאשר היא יורדת, ומאיץ ככל שהמגמה נמשכת. מעבר של הנקודה לצד השני הוא אות להיפוך מגמה."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Wilder's momentum oscillator: the average gain over the average loss across the last N bars, scaled from 0 to 100. Above the upper level is conventionally overbought and below the lower level oversold."
-msgstr "Wilder's momentum oscillator: the average gain over the average loss across the last N bars, scaled from 0 to 100. Above the upper level is conventionally overbought and below the lower level oversold."
+msgstr "מתנד המומנטום של ויילדר: היחס בין העלייה הממוצעת לירידה הממוצעת לאורך N הנרות האחרונים, בסולם 0 עד 100. מעל הרמה העליונה נחשב בדרך כלל לקניית יתר, ומתחת לרמה התחתונה למכירת יתר."
 
 #: src/pine_studio/commands.rs
 msgid "Will be saved as “{name}”."
-msgstr "Will be saved as “{name}”."
+msgstr "יישמר בשם „{name}”."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Williams %R"
@@ -24601,7 +24601,7 @@ msgstr "Williams %R"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Williams Fractals"
-msgstr "Williams Fractals"
+msgstr "פרקטלים של ויליאמס"
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "Win Rate"
@@ -24614,112 +24614,112 @@ msgstr "שיעור הצלחה"
 
 #: src/platform.rs
 msgid "Windows Notifications"
-msgstr "Windows Notifications"
+msgstr "התראות Windows"
 
 #: src/mcp/transport/tls_protect.rs
 msgid "Windows could not protect the TLS key (error {code})"
-msgstr "Windows could not protect the TLS key (error {code})"
+msgstr "Windows לא הצליחה להגן על מפתח ה־TLS (שגיאה {code})"
 
 #: src/ui/settings/network/dns.rs
 msgid "With an address in place of a name, such as https://192.0.2.1/dns-query, your system is not asked for the server either."
-msgstr "With an address in place of a name, such as https://192.0.2.1/dns-query, your system is not asked for the server either."
+msgstr "כאשר משתמשים בכתובת במקום בשם, למשל https://192.0.2.1/dns-query, המערכת שלך אינה מתבקשת גם לבחור שרת."
 
 #: src/ui/settings/broker_words.rs
 msgid "With fee tiers, where the account has them"
-msgstr "With fee tiers, where the account has them"
+msgstr "כולל מדרגות עמלות, אם הן מוגדרות בחשבון"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "With {placeholder} only what is new is asked for."
-msgstr "With {placeholder} only what is new is asked for."
+msgstr "עם {placeholder} מתבקשים רק הנתונים החדשים."
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Without an Alpaca key, US stocks are matched on Yahoo Finance, which needs none. Add an Alpaca key in Settings to chart them on Alpaca’s own feed instead."
-msgstr "Without an Alpaca key, US stocks are matched on Yahoo Finance, which needs none. Add an Alpaca key in Settings to chart them on Alpaca’s own feed instead."
+msgstr "ללא מפתח Alpaca, מניות אמריקאיות מותאמות באמצעות Yahoo Finance, שאינו דורש מפתח. הוסף מפתח Alpaca בהגדרות כדי להציג אותן במקום זאת דרך ערוץ הנתונים של Alpaca."
 
 #: src/ui/settings/broker_words.rs
 msgid "Without fee tiers"
-msgstr "Without fee tiers"
+msgstr "ללא מדרגות עמלות"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Won’t be imported"
-msgstr "Won’t be imported"
+msgstr "לא ייובא"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Worked from the volume of the bars the chart draws: no volume, no line."
-msgstr "Worked from the volume of the bars the chart draws: no volume, no line."
+msgstr "מחושב לפי נפח הנרות שמוצגים בגרף: ללא נתוני נפח לא יוצג קו."
 
 #: src/ui/fundamentals/financials/grid.rs
 msgid "Worked out from other figures"
-msgstr "Worked out from other figures"
+msgstr "מחושב מנתונים אחרים"
 
 #: src/ui/trade/order_sheet/open_orders.rs
 #: src/ui/trade/tables.rs
 msgid "Working orders rest here until they fill or are cancelled."
-msgstr "Working orders rest here until they fill or are cancelled."
+msgstr "פקודות פעילות נשארות כאן עד שהן מתבצעות או מבוטלות."
 
 #: src/ui/setup/words.rs
 msgid "Works with practice and live accounts"
-msgstr "Works with practice and live accounts"
+msgstr "פועל עם חשבונות תרגול וחשבונות אמיתיים"
 
 #: src/ui/portfolio/overview/summary.rs
 msgid "Worst Performer"
-msgstr "Worst Performer"
+msgstr "הנכס בעל הביצועים הגרועים ביותר"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Wrap text"
-msgstr "Wrap text"
+msgstr "גלישת טקסט"
 
 #: src/ui/doji/transcript.rs
 msgid "Write a Pine indicator that marks RSI divergences and add it to this chart"
-msgstr "Write a Pine indicator that marks RSI divergences and add it to this chart"
+msgstr "כתוב אינדיקטור Pine שמסמן סטיות RSI והוסף אותו לגרף הזה"
 
 #: src/model/mcp/operation.rs
 msgid "Write a script draft"
-msgstr "Write a script draft"
+msgstr "כתוב טיוטת סקריפט"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Write changes to this layout a moment after you make them."
-msgstr "Write changes to this layout a moment after you make them."
+msgstr "שמור שינויים בפריסה הזאת זמן קצר לאחר ביצועם."
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Write one in the Pine Studio and it shows up here."
-msgstr "Write one in the Pine Studio and it shows up here."
+msgstr "כתוב סקריפט ב־Pine Studio והוא יופיע כאן."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Write one query that starts with SELECT or WITH."
-msgstr "Write one query that starts with SELECT or WITH."
+msgstr "כתוב שאילתה אחת שמתחילה ב־SELECT או ב־WITH."
 
 #: src/pine_studio/drawer/intro.rs
 msgid "Write or edit the script; it is checked as you type."
-msgstr "Write or edit the script; it is checked as you type."
+msgstr "כתוב או ערוך את הסקריפט; הוא נבדק בזמן ההקלדה."
 
 #: src/model/chart/price_format.rs
 msgid "Write out the zeros"
-msgstr "Write out the zeros"
+msgstr "הצג את האפסים במפורש"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Write the reply to wait for as a JSON Pointer, =, and a value, such as {example}, and the messages to send after it."
-msgstr "Write the reply to wait for as a JSON Pointer, =, and a value, such as {example}, and the messages to send after it."
+msgstr "כתוב את התשובה שיש להמתין לה בתבנית JSON Pointer, אחריה = וערך, למשל {example}, ולאחר מכן את ההודעות שיש לשלוח."
 
 #: src/pine_studio/library/empty_library.rs
 msgid "Write your own scripts"
-msgstr "Write your own scripts"
+msgstr "כתוב סקריפטים משלך"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Write {name} without quotes."
-msgstr "Write {name} without quotes."
+msgstr "כתוב את {name} ללא מרכאות."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Write {placeholder} in the message where the key goes."
-msgstr "Write {placeholder} in the message where the key goes."
+msgstr "כתוב {placeholder} בהודעה במקום שבו המפתח אמור להופיע."
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Write, edit and organise scripts"
-msgstr "Write, edit and organise scripts"
+msgstr "כתוב, ערוך וארגן סקריפטים"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Writes the day of the week before the date."
-msgstr "Writes the day of the week before the date."
+msgstr "מציג את היום בשבוע לפני התאריך."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Writing the script… {count} line so far"
@@ -24731,11 +24731,11 @@ msgstr[3] "Writing the script… {count} lines so far"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Writing up the plan"
-msgstr "Writing up the plan"
+msgstr "מנסח את התוכנית"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Written as"
-msgstr "Written as"
+msgstr "נכתב בתור"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Wrote a script · {count} line"
@@ -24751,23 +24751,23 @@ msgstr "X"
 
 #: src/ui/chart/settings/style.rs
 msgid "X columns"
-msgstr "X columns"
+msgstr "עמודות X"
 
 #: src/model/drawings/tool.rs
 msgid "XABCD pattern"
-msgstr "XABCD pattern"
+msgstr "תבנית XABCD"
 
 #: src/ui/chart/session_menu.rs
 msgid "Yahoo reports no volume outside regular hours."
-msgstr "Yahoo reports no volume outside regular hours."
+msgstr "Yahoo אינה מספקת נתוני נפח מחוץ לשעות המסחר הרגילות."
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Yearly High"
-msgstr "Yearly High"
+msgstr "שיא שנתי"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Yearly Low"
-msgstr "Yearly Low"
+msgstr "שפל שנתי"
 
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
@@ -24785,7 +24785,7 @@ msgstr "Yen"
 
 #: src/workspace/drawing/mod.rs
 msgid "Yes, remove them"
-msgstr "Yes, remove them"
+msgstr "כן, הסר אותם"
 
 #: src/model/alert/feed.rs
 #: src/ui/chart/cmc_gauge.rs
@@ -24794,7 +24794,7 @@ msgstr "אתמול"
 
 #: src/model/drawings/style.rs
 msgid "Yin and yang"
-msgstr "Yin and yang"
+msgstr "יין ויאנג"
 
 #: src/model/indicators/catalog.rs
 msgid "You"
@@ -24802,23 +24802,23 @@ msgstr "You"
 
 #: src/ui/settings/snapshots.rs
 msgid "You agreed to upload to {hosts}. DegenView asks again for any other host."
-msgstr "You agreed to upload to {hosts}. DegenView asks again for any other host."
+msgstr "אישרת העלאה אל {hosts}. ‏DegenView יבקש אישור נוסף עבור כל מארח אחר."
 
 #: src/model/editor_theme/theme/mod.rs
 msgid "You can keep at most {max} custom themes."
-msgstr "You can keep at most {max} custom themes."
+msgstr "ניתן לשמור עד {max} ערכות נושא מותאמות אישית."
 
 #: src/host/mcp/confirmation.rs
 msgid "You can undo it in the app."
-msgstr "You can undo it in the app."
+msgstr "ניתן לבטל את הפעולה מתוך האפליקציה."
 
 #: src/workspace/drawing/mod.rs
 msgid "You have locked drawings on this symbol. Do you want to remove the locked drawings too?"
-msgstr "You have locked drawings on this symbol. Do you want to remove the locked drawings too?"
+msgstr "יש ציורים נעולים עבור הסמל הזה. האם ברצונך להסיר גם את הציורים הנעולים?"
 
 #: src/pine_studio/library/disk_banner.rs
 msgid "You have unsaved changes too. Saving is on hold until you choose."
-msgstr "You have unsaved changes too. Saving is on hold until you choose."
+msgstr "יש גם שינויים שלא נשמרו. השמירה מושהית עד שתבחר כיצד להמשיך."
 
 #: src/model/broker/ticket.rs
 msgid "You have {available} {asset} available; this needs about {needed}."
@@ -25628,31 +25628,31 @@ msgstr "לפני {ago} עד {next} דקות: לא נצפתה פעילות, חי�
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "{allowed} of {total}"
-msgstr "{allowed} of {total}"
+msgstr "{allowed} מתוך {total}"
 
 #: src/model/broker/ticket.rs
 msgid "{amount} (spend)"
-msgstr "{amount} (spend)"
+msgstr "{amount} (סכום להוצאה)"
 
 #: src/ui/chart/table_view.rs
 msgid "{amount} bar"
 msgid_plural "{amount} bars"
-msgstr[0] "{amount} bar"
-msgstr[1] "{amount} bars"
-msgstr[2] "{amount} bars"
-msgstr[3] "{amount} bars"
+msgstr[0] "{amount} נר"
+msgstr[1] "{amount} נרות"
+msgstr[2] "{amount} נרות"
+msgstr[3] "{amount} נרות"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "{amount} day"
 msgid_plural "{amount} days"
-msgstr[0] "{amount} day"
-msgstr[1] "{amount} days"
-msgstr[2] "{amount} days"
-msgstr[3] "{amount} days"
+msgstr[0] "{amount} יום"
+msgstr[1] "{amount} ימים"
+msgstr[2] "{amount} ימים"
+msgstr[3] "{amount} ימים"
 
 #: src/ui/portfolio/cards/value_chart.rs
 msgid "{amount} vs invested"
-msgstr "{amount} vs invested"
+msgstr "{amount} לעומת הסכום שהושקע"
 
 #: src/ui/portfolio/cards/value_chart.rs
 msgid "{arrow} {amount}"
@@ -25672,27 +25672,27 @@ msgstr "{arrow} {amount} · {percent}  24h"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "{arrow} {change} vs yesterday"
-msgstr "{arrow} {change} vs yesterday"
+msgstr "{arrow} {change} לעומת אתמול"
 
 #: src/trading/broker/backend.rs
 msgid "{assets} · {unpriced} unpriced"
-msgstr "{assets} · {unpriced} unpriced"
+msgstr "{assets} · ‏{unpriced} ללא תמחור"
 
 #: src/trading/broker/backend.rs
 msgid "{asset} equity"
-msgstr "{asset} equity"
+msgstr "ההון העצמי של {asset}"
 
 #: src/ui/market_flow/flow.rs
 msgid "{asset}USDT, spot and perpetual, on Binance and Bybit, and {asset}-EUR on Bitvavo, converted to dollars at the day's reference rate. Net flow is what takers bought minus what they sold: it says who was aggressive, not who was right. Figures marked partial, muted figures and faded bars cover only the time the sockets were connected: a trade from before is not in them."
-msgstr "{asset}USDT, spot and perpetual, on Binance and Bybit, and {asset}-EUR on Bitvavo, converted to dollars at the day's reference rate. Net flow is what takers bought minus what they sold: it says who was aggressive, not who was right. Figures marked partial, muted figures and faded bars cover only the time the sockets were connected: a trade from before is not in them."
+msgstr "צמדי {asset}USDT בספוט וב־Perpetual ב־Binance וב־Bybit, וכן {asset}-EUR ב־Bitvavo, מומר לדולרים לפי שער הייחוס היומי. הזרימה נטו היא כמות הקניות של לוקחי הנזילות פחות כמות המכירות שלהם: היא מציינת מי פעל באגרסיביות, לא מי צדק. נתונים המסומנים כחלקיים, נתונים מוחלשים ועמודות דהויות מכסים רק את פרק הזמן שבו חיבורי התקשורת היו פעילים; עסקאות מוקדמות יותר אינן כלולות בהם."
 
 #: src/ui/alert/center.rs
 msgid "{away}% away"
-msgstr "{away}% away"
+msgstr "מרחק של {away}%"
 
 #: src/ui/drawing/layer/gann_shapes.rs
 msgid "{bars} bars"
-msgstr "{bars} bars"
+msgstr "{bars} נרות"
 
 #: src/ui/drawing/render.rs
 msgid "{bars} · {duration}"
@@ -25701,54 +25701,54 @@ msgstr "{bars} · {duration}"
 #: src/ui/alert/script_list.rs
 msgid "{base} · {count} webhook"
 msgid_plural "{base} · {count} webhooks"
-msgstr[0] "{base} · {count} webhook"
-msgstr[1] "{base} · {count} webhooks"
-msgstr[2] "{base} · {count} webhooks"
-msgstr[3] "{base} · {count} webhooks"
+msgstr[0] "{base} · ‏{count} Webhook"
+msgstr[1] "{base} · ‏{count} Webhooks"
+msgstr[2] "{base} · ‏{count} Webhooks"
+msgstr[3] "{base} · ‏{count} Webhooks"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "{caption} · Cached exchange rates"
-msgstr "{caption} · Cached exchange rates"
+msgstr "{caption} · שערי חליפין שמורים במטמון"
 
 #: src/host/mcp/confirmation.rs
 msgid "{chart} in “{workspace}”"
-msgstr "{chart} in “{workspace}”"
+msgstr "{chart} בתוך „{workspace}”"
 
 #: src/model/chart/time_format.rs
 msgid "{clock} AM"
-msgstr "{clock} AM"
+msgstr "{clock} לפנה״צ"
 
 #: src/model/chart/time_format.rs
 msgid "{clock} PM"
-msgstr "{clock} PM"
+msgstr "{clock} אחה״צ"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "{code} at line {line}: {message}"
-msgstr "{code} at line {line}: {message}"
+msgstr "{code} בשורה {line}: ‏{message}"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "{code}, line {line}: {message}"
-msgstr "{code}, line {line}: {message}"
+msgstr "{code}, שורה {line}: ‏{message}"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "{code}: {message}"
-msgstr "{code}: {message}"
+msgstr "{code}: ‏{message}"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "{color} (click to unlink)"
-msgstr "{color} (click to unlink)"
+msgstr "{color} (לחץ כדי לנתק את הקישור)"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "{color}, selected. Choose again to unlink"
-msgstr "{color}, selected. Choose again to unlink"
+msgstr "{color}, נבחר. בחר שוב כדי לנתק את הקישור"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "{column} is empty"
-msgstr "{column} is empty"
+msgstr "העמודה {column} ריקה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "{column} is not a number"
-msgstr "{column} is not a number"
+msgstr "העמודה {column} אינה מכילה מספר"
 
 #: src/ui/chart/table_view.rs
 msgid "{column} {value}"
@@ -25757,34 +25757,34 @@ msgstr "{column} {value}"
 #: src/ui/portfolio/cmc_import.rs
 msgid "{count} CSV error requires attention"
 msgid_plural "{count} CSV errors require attention"
-msgstr[0] "{count} CSV error requires attention"
-msgstr[1] "{count} CSV errors require attention"
-msgstr[2] "{count} CSV errors require attention"
-msgstr[3] "{count} CSV errors require attention"
+msgstr[0] "שגיאת CSV אחת דורשת טיפול"
+msgstr[1] "{count} שגיאות CSV דורשות טיפול"
+msgstr[2] "{count} שגיאות CSV דורשות טיפול"
+msgstr[3] "{count} שגיאות CSV דורשות טיפול"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} Fibonacci or Gann drawing uses DegenView’s levels"
 msgid_plural "{count} Fibonacci or Gann drawings use DegenView’s levels"
-msgstr[0] "{count} Fibonacci or Gann drawing uses DegenView’s levels"
-msgstr[1] "{count} Fibonacci or Gann drawings use DegenView’s levels"
-msgstr[2] "{count} Fibonacci or Gann drawings use DegenView’s levels"
-msgstr[3] "{count} Fibonacci or Gann drawings use DegenView’s levels"
+msgstr[0] "ציור פיבונאצ'י או גאן אחד משתמש ברמות של DegenView"
+msgstr[1] "{count} ציורי פיבונאצ'י או גאן משתמשים ברמות של DegenView"
+msgstr[2] "{count} ציורי פיבונאצ'י או גאן משתמשים ברמות של DegenView"
+msgstr[3] "{count} ציורי פיבונאצ'י או גאן משתמשים ברמות של DegenView"
 
 #: src/ui/settings/sync.rs
 msgid "{count} Pine script"
 msgid_plural "{count} Pine scripts"
-msgstr[0] "{count} Pine script"
-msgstr[1] "{count} Pine scripts"
-msgstr[2] "{count} Pine scripts"
-msgstr[3] "{count} Pine scripts"
+msgstr[0] "סקריפט Pine אחד"
+msgstr[1] "{count} סקריפטים של Pine"
+msgstr[2] "{count} סקריפטים של Pine"
+msgstr[3] "{count} סקריפטים של Pine"
 
 #: src/ui/alert/center.rs
 msgid "{count} active"
 msgid_plural "{count} active"
-msgstr[0] "{count} active"
-msgstr[1] "{count} active"
-msgstr[2] "{count} active"
-msgstr[3] "{count} active"
+msgstr[0] "{count} פעיל"
+msgstr[1] "{count} פעילים"
+msgstr[2] "{count} פעילים"
+msgstr[3] "{count} פעילים"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/ui/alert/center.rs
@@ -25798,15 +25798,15 @@ msgstr[3] "{count} התראות"
 
 #: src/model/watchlist/text.rs
 msgid "{count} already in the list"
-msgstr "{count} already in the list"
+msgstr "{count} כבר נמצאים ברשימה"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} anchored VWAP loses its percentage bands"
 msgid_plural "{count} anchored VWAPs lose their percentage bands"
-msgstr[0] "{count} anchored VWAP loses its percentage bands"
-msgstr[1] "{count} anchored VWAPs lose their percentage bands"
-msgstr[2] "{count} anchored VWAPs lose their percentage bands"
-msgstr[3] "{count} anchored VWAPs lose their percentage bands"
+msgstr[0] "VWAP מעוגן אחד מאבד את רצועות האחוזים שלו"
+msgstr[1] "{count} ערכי VWAP מעוגנים מאבדים את רצועות האחוזים שלהם"
+msgstr[2] "{count} ערכי VWAP מעוגנים מאבדים את רצועות האחוזים שלהם"
+msgstr[3] "{count} ערכי VWAP מעוגנים מאבדים את רצועות האחוזים שלהם"
 
 #: src/trading/broker/backend.rs
 #: src/ui/portfolio/cards/allocation.rs
@@ -25818,18 +25818,18 @@ msgstr[3] "{count} anchored VWAPs lose their percentage bands"
 #: src/ui/portfolio/sheets.rs
 msgid "{count} asset"
 msgid_plural "{count} assets"
-msgstr[0] "{count} asset"
-msgstr[1] "{count} assets"
-msgstr[2] "{count} assets"
-msgstr[3] "{count} assets"
+msgstr[0] "נכס אחד"
+msgstr[1] "{count} נכסים"
+msgstr[2] "{count} נכסים"
+msgstr[3] "{count} נכסים"
 
 #: src/ui/portfolio/cards/value.rs
 msgid "{count} asset could not be priced"
 msgid_plural "{count} assets could not be priced"
-msgstr[0] "{count} asset could not be priced"
-msgstr[1] "{count} assets could not be priced"
-msgstr[2] "{count} assets could not be priced"
-msgstr[3] "{count} assets could not be priced"
+msgstr[0] "לא ניתן היה לתמחר נכס אחד"
+msgstr[1] "לא ניתן היה לתמחר {count} נכסים"
+msgstr[2] "לא ניתן היה לתמחר {count} נכסים"
+msgstr[3] "לא ניתן היה לתמחר {count} נכסים"
 
 #: src/model/drawings/mod.rs
 #: src/pine_studio/drawer/mod.rs
@@ -25839,386 +25839,386 @@ msgstr[3] "{count} assets could not be priced"
 #: src/ui/drawing/render.rs
 msgid "{count} bar"
 msgid_plural "{count} bars"
-msgstr[0] "{count} bar"
-msgstr[1] "{count} bars"
-msgstr[2] "{count} bars"
-msgstr[3] "{count} bars"
+msgstr[0] "נר אחד"
+msgstr[1] "{count} נרות"
+msgstr[2] "{count} נרות"
+msgstr[3] "{count} נרות"
 
 #: src/ui/portfolio/statistics/mod.rs
 msgid "{count} buy"
 msgid_plural "{count} buys"
-msgstr[0] "{count} buy"
-msgstr[1] "{count} buys"
-msgstr[2] "{count} buys"
-msgstr[3] "{count} buys"
+msgstr[0] "קנייה אחת"
+msgstr[1] "{count} קניות"
+msgstr[2] "{count} קניות"
+msgstr[3] "{count} קניות"
 
 #: src/ui/settings/storage.rs
 msgid "{count} byte"
 msgid_plural "{count} bytes"
-msgstr[0] "{count} byte"
-msgstr[1] "{count} bytes"
-msgstr[2] "{count} bytes"
-msgstr[3] "{count} bytes"
+msgstr[0] "בייט אחד"
+msgstr[1] "{count} בייטים"
+msgstr[2] "{count} בייטים"
+msgstr[3] "{count} בייטים"
 
 #: src/pine_studio/editor/navigation.rs
 msgid "{count} call"
 msgid_plural "{count} calls"
-msgstr[0] "{count} call"
-msgstr[1] "{count} calls"
-msgstr[2] "{count} calls"
-msgstr[3] "{count} calls"
+msgstr[0] "קריאה אחת"
+msgstr[1] "{count} קריאות"
+msgstr[2] "{count} קריאות"
+msgstr[3] "{count} קריאות"
 
 #: src/ui/mcp/activity.rs
 msgid "{count} call refused within a minute"
 msgid_plural "{count} calls refused within a minute"
-msgstr[0] "{count} call refused within a minute"
-msgstr[1] "{count} calls refused within a minute"
-msgstr[2] "{count} calls refused within a minute"
-msgstr[3] "{count} calls refused within a minute"
+msgstr[0] "קריאה אחת נדחתה בתוך דקה"
+msgstr[1] "{count} קריאות נדחו בתוך דקה"
+msgstr[2] "{count} קריאות נדחו בתוך דקה"
+msgstr[3] "{count} קריאות נדחו בתוך דקה"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "{count} candle missing"
 msgid_plural "{count} candles missing"
-msgstr[0] "{count} candle missing"
-msgstr[1] "{count} candles missing"
-msgstr[2] "{count} candles missing"
-msgstr[3] "{count} candles missing"
+msgstr[0] "נר אחד חסר"
+msgstr[1] "{count} נרות חסרים"
+msgstr[2] "{count} נרות חסרים"
+msgstr[3] "{count} נרות חסרים"
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/settings/sync.rs
 msgid "{count} change"
 msgid_plural "{count} changes"
-msgstr[0] "{count} change"
-msgstr[1] "{count} changes"
-msgstr[2] "{count} changes"
-msgstr[3] "{count} changes"
+msgstr[0] "שינוי אחד"
+msgstr[1] "{count} שינויים"
+msgstr[2] "{count} שינויים"
+msgstr[3] "{count} שינויים"
 
 #: src/ui/tradingview/words.rs
 #: src/ui/workspace/grid/menu.rs
 msgid "{count} chart"
 msgid_plural "{count} charts"
-msgstr[0] "{count} chart"
-msgstr[1] "{count} charts"
-msgstr[2] "{count} charts"
-msgstr[3] "{count} charts"
+msgstr[0] "גרף אחד"
+msgstr[1] "{count} גרפים"
+msgstr[2] "{count} גרפים"
+msgstr[3] "{count} גרפים"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} chart TradingView keeps but doesn’t show"
 msgid_plural "{count} charts TradingView keeps but doesn’t show"
-msgstr[0] "{count} chart TradingView keeps but doesn’t show"
-msgstr[1] "{count} charts TradingView keeps but doesn’t show"
-msgstr[2] "{count} charts TradingView keeps but doesn’t show"
-msgstr[3] "{count} charts TradingView keeps but doesn’t show"
+msgstr[0] "גרף אחד ש־TradingView שומרת אך אינה מציגה"
+msgstr[1] "{count} גרפים ש־TradingView שומרת אך אינה מציגה"
+msgstr[2] "{count} גרפים ש־TradingView שומרת אך אינה מציגה"
+msgstr[3] "{count} גרפים ש־TradingView שומרת אך אינה מציגה"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "{count} chart · {timeframe}"
 msgid_plural "{count} charts · {timeframe}"
-msgstr[0] "{count} chart · {timeframe}"
-msgstr[1] "{count} charts · {timeframe}"
-msgstr[2] "{count} charts · {timeframe}"
-msgstr[3] "{count} charts · {timeframe}"
+msgstr[0] "גרף אחד · {timeframe}"
+msgstr[1] "{count} גרפים · {timeframe}"
+msgstr[2] "{count} גרפים · {timeframe}"
+msgstr[3] "{count} גרפים · {timeframe}"
 
 #: src/ui/chart/symbol_picker/predictions/mod.rs
 msgid "{count} choice"
 msgid_plural "{count} choices"
-msgstr[0] "{count} choice"
-msgstr[1] "{count} choices"
-msgstr[2] "{count} choices"
-msgstr[3] "{count} choices"
+msgstr[0] "בחירה אחת"
+msgstr[1] "{count} בחירות"
+msgstr[2] "{count} בחירות"
+msgstr[3] "{count} בחירות"
 
 #: src/ui/chart/symbol_picker/predictions/mod.rs
 msgid "{count} choice · {symbol} {chance}"
 msgid_plural "{count} choices · {symbol} {chance}"
-msgstr[0] "{count} choice · {symbol} {chance}"
-msgstr[1] "{count} choices · {symbol} {chance}"
-msgstr[2] "{count} choices · {symbol} {chance}"
-msgstr[3] "{count} choices · {symbol} {chance}"
+msgstr[0] "בחירה אחת · {symbol} {chance}"
+msgstr[1] "{count} בחירות · {symbol} {chance}"
+msgstr[2] "{count} בחירות · {symbol} {chance}"
+msgstr[3] "{count} בחירות · {symbol} {chance}"
 
 #: src/model/paper/export.rs
 msgid "{count} closed trade"
 msgid_plural "{count} closed trades"
-msgstr[0] "{count} closed trade"
-msgstr[1] "{count} closed trades"
-msgstr[2] "{count} closed trades"
-msgstr[3] "{count} closed trades"
+msgstr[0] "עסקה סגורה אחת"
+msgstr[1] "{count} עסקאות סגורות"
+msgstr[2] "{count} עסקאות סגורות"
+msgstr[3] "{count} עסקאות סגורות"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "{count} column"
 msgid_plural "{count} columns"
-msgstr[0] "{count} column"
-msgstr[1] "{count} columns"
-msgstr[2] "{count} columns"
-msgstr[3] "{count} columns"
+msgstr[0] "עמודה אחת"
+msgstr[1] "{count} עמודות"
+msgstr[2] "{count} עמודות"
+msgstr[3] "{count} עמודות"
 
 #: src/pine_studio/ai/panel.rs
 msgid "{count} compile error"
 msgid_plural "{count} compile errors"
-msgstr[0] "{count} compile error"
-msgstr[1] "{count} compile errors"
-msgstr[2] "{count} compile errors"
-msgstr[3] "{count} compile errors"
+msgstr[0] "שגיאת קומפילציה אחת"
+msgstr[1] "{count} שגיאות קומפילציה"
+msgstr[2] "{count} שגיאות קומפילציה"
+msgstr[3] "{count} שגיאות קומפילציה"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "{count} compile error with this selection"
 msgid_plural "{count} compile errors with this selection"
-msgstr[0] "{count} compile error with this selection"
-msgstr[1] "{count} compile errors with this selection"
-msgstr[2] "{count} compile errors with this selection"
-msgstr[3] "{count} compile errors with this selection"
+msgstr[0] "שגיאת קומפילציה אחת עם הבחירה הזאת"
+msgstr[1] "{count} שגיאות קומפילציה עם הבחירה הזאת"
+msgstr[2] "{count} שגיאות קומפילציה עם הבחירה הזאת"
+msgstr[3] "{count} שגיאות קומפילציה עם הבחירה הזאת"
 
 #: src/ui/mcp/activity.rs
 msgid "{count} could not be read"
 msgid_plural "{count} could not be read"
-msgstr[0] "{count} could not be read"
-msgstr[1] "{count} could not be read"
-msgstr[2] "{count} could not be read"
-msgstr[3] "{count} could not be read"
+msgstr[0] "פריט אחד לא ניתן לקריאה"
+msgstr[1] "{count} פריטים לא ניתנו לקריאה"
+msgstr[2] "{count} פריטים לא ניתנו לקריאה"
+msgstr[3] "{count} פריטים לא ניתנו לקריאה"
 
 #: src/model/labels.rs
 #: src/pine_studio/inputs.rs
 msgid "{count} day"
 msgid_plural "{count} days"
-msgstr[0] "{count} day"
-msgstr[1] "{count} days"
-msgstr[2] "{count} days"
-msgstr[3] "{count} days"
+msgstr[0] "יום אחד"
+msgstr[1] "{count} ימים"
+msgstr[2] "{count} ימים"
+msgstr[3] "{count} ימים"
 
 #: src/ui/kit/time_text.rs
 #: src/ui/portfolio/statistics/mod.rs
 msgid "{count} day ago"
 msgid_plural "{count} days ago"
-msgstr[0] "{count} day ago"
-msgstr[1] "{count} days ago"
-msgstr[2] "{count} days ago"
-msgstr[3] "{count} days ago"
+msgstr[0] "לפני יום אחד"
+msgstr[1] "לפני {count} ימים"
+msgstr[2] "לפני {count} ימים"
+msgstr[3] "לפני {count} ימים"
 
 #: src/mcp/chart/mod.rs
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing"
 msgid_plural "{count} drawings"
-msgstr[0] "{count} drawing"
-msgstr[1] "{count} drawings"
-msgstr[2] "{count} drawings"
-msgstr[3] "{count} drawings"
+msgstr[0] "ציור אחד"
+msgstr[1] "{count} ציורים"
+msgstr[2] "{count} ציורים"
+msgstr[3] "{count} ציורים"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing is hidden, as in TradingView: show it from the Object tree"
 msgid_plural "{count} drawings are hidden, as in TradingView: show them from the Object tree"
-msgstr[0] "{count} drawing is hidden, as in TradingView: show it from the Object tree"
-msgstr[1] "{count} drawings are hidden, as in TradingView: show them from the Object tree"
-msgstr[2] "{count} drawings are hidden, as in TradingView: show them from the Object tree"
-msgstr[3] "{count} drawings are hidden, as in TradingView: show them from the Object tree"
+msgstr[0] "ציור אחד מוסתר, כמו ב־TradingView: הצג אותו דרך עץ האובייקטים"
+msgstr[1] "{count} ציורים מוסתרים, כמו ב־TradingView: הצג אותם דרך עץ האובייקטים"
+msgstr[2] "{count} ציורים מוסתרים, כמו ב־TradingView: הצג אותם דרך עץ האובייקטים"
+msgstr[3] "{count} ציורים מוסתרים, כמו ב־TradingView: הצג אותם דרך עץ האובייקטים"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing is on {symbol} ({exchange}): switch the chart to that market to see it"
 msgid_plural "{count} drawings are on {symbol} ({exchange}): switch the chart to that market to see them"
-msgstr[0] "{count} drawing is on {symbol} ({exchange}): switch the chart to that market to see it"
-msgstr[1] "{count} drawings are on {symbol} ({exchange}): switch the chart to that market to see them"
-msgstr[2] "{count} drawings are on {symbol} ({exchange}): switch the chart to that market to see them"
-msgstr[3] "{count} drawings are on {symbol} ({exchange}): switch the chart to that market to see them"
+msgstr[0] "ציור אחד נמצא ב־{symbol} ‏({exchange}): עבור לגרף של השוק הזה כדי לראות אותו"
+msgstr[1] "{count} ציורים נמצאים ב־{symbol} ‏({exchange}): עבור לגרף של השוק הזה כדי לראות אותם"
+msgstr[2] "{count} ציורים נמצאים ב־{symbol} ‏({exchange}): עבור לגרף של השוק הזה כדי לראות אותם"
+msgstr[3] "{count} ציורים נמצאים ב־{symbol} ‏({exchange}): עבור לגרף של השוק הזה כדי לראות אותם"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing is synced in the layout, as in TradingView: every chart of its market shows it"
 msgid_plural "{count} drawings are synced in the layout, as in TradingView: every chart of their market shows them"
-msgstr[0] "{count} drawing is synced in the layout, as in TradingView: every chart of its market shows it"
-msgstr[1] "{count} drawings are synced in the layout, as in TradingView: every chart of their market shows them"
-msgstr[2] "{count} drawings are synced in the layout, as in TradingView: every chart of their market shows them"
-msgstr[3] "{count} drawings are synced in the layout, as in TradingView: every chart of their market shows them"
+msgstr[0] "ציור אחד מסונכרן בפריסה, כמו ב־TradingView: הוא מוצג בכל גרף של אותו שוק"
+msgstr[1] "{count} ציורים מסונכרנים בפריסה, כמו ב־TradingView: הם מוצגים בכל גרף של אותו שוק"
+msgstr[2] "{count} ציורים מסונכרנים בפריסה, כמו ב־TradingView: הם מוצגים בכל גרף של אותו שוק"
+msgstr[3] "{count} ציורים מסונכרנים בפריסה, כמו ב־TradingView: הם מוצגים בכל גרף של אותו שוק"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing isn’t shown on its chart’s interval, as in TradingView"
 msgid_plural "{count} drawings aren’t shown on their chart’s interval, as in TradingView"
-msgstr[0] "{count} drawing isn’t shown on its chart’s interval, as in TradingView"
-msgstr[1] "{count} drawings aren’t shown on their chart’s interval, as in TradingView"
-msgstr[2] "{count} drawings aren’t shown on their chart’s interval, as in TradingView"
-msgstr[3] "{count} drawings aren’t shown on their chart’s interval, as in TradingView"
+msgstr[0] "ציור אחד אינו מוצג במסגרת הזמן של הגרף שלו, כמו ב־TradingView"
+msgstr[1] "{count} ציורים אינם מוצגים במסגרת הזמן של הגרפים שלהם, כמו ב־TradingView"
+msgstr[2] "{count} ציורים אינם מוצגים במסגרת הזמן של הגרפים שלהם, כמו ב־TradingView"
+msgstr[3] "{count} ציורים אינם מוצגים במסגרת הזמן של הגרפים שלהם, כמו ב־TradingView"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing on {symbol}, which has no market"
 msgid_plural "{count} drawings on {symbol}, which has no market"
-msgstr[0] "{count} drawing on {symbol}, which has no market"
-msgstr[1] "{count} drawings on {symbol}, which has no market"
-msgstr[2] "{count} drawings on {symbol}, which has no market"
-msgstr[3] "{count} drawings on {symbol}, which has no market"
+msgstr[0] "ציור אחד נמצא על {symbol}, שאין לו שוק"
+msgstr[1] "{count} ציורים נמצאים על {symbol}, שאין לו שוק"
+msgstr[2] "{count} ציורים נמצאים על {symbol}, שאין לו שוק"
+msgstr[3] "{count} ציורים נמצאים על {symbol}, שאין לו שוק"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing pinned to the screen can’t be brought over"
 msgid_plural "{count} drawings pinned to the screen can’t be brought over"
-msgstr[0] "{count} drawing pinned to the screen can’t be brought over"
-msgstr[1] "{count} drawings pinned to the screen can’t be brought over"
-msgstr[2] "{count} drawings pinned to the screen can’t be brought over"
-msgstr[3] "{count} drawings pinned to the screen can’t be brought over"
+msgstr[0] "לא ניתן להעביר ציור אחד שמוצמד למסך"
+msgstr[1] "לא ניתן להעביר {count} ציורים שמוצמדים למסך"
+msgstr[2] "לא ניתן להעביר {count} ציורים שמוצמדים למסך"
+msgstr[3] "לא ניתן להעביר {count} ציורים שמוצמדים למסך"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing that couldn’t be read"
 msgid_plural "{count} drawings that couldn’t be read"
-msgstr[0] "{count} drawing that couldn’t be read"
-msgstr[1] "{count} drawings that couldn’t be read"
-msgstr[2] "{count} drawings that couldn’t be read"
-msgstr[3] "{count} drawings that couldn’t be read"
+msgstr[0] "ציור אחד שלא ניתן היה לקרוא"
+msgstr[1] "{count} ציורים שלא ניתן היה לקרוא"
+msgstr[2] "{count} ציורים שלא ניתן היה לקרוא"
+msgstr[3] "{count} ציורים שלא ניתן היה לקרוא"
 
 #: src/ui/tradingview/words.rs
 msgid "{count} drawing was imported before and isn’t added again"
 msgid_plural "{count} drawings were imported before and aren’t added again"
-msgstr[0] "{count} drawing was imported before and isn’t added again"
-msgstr[1] "{count} drawings were imported before and aren’t added again"
-msgstr[2] "{count} drawings were imported before and aren’t added again"
-msgstr[3] "{count} drawings were imported before and aren’t added again"
+msgstr[0] "ציור אחד כבר יובא בעבר ולא יתווסף שוב"
+msgstr[1] "{count} ציורים כבר יובאו בעבר ולא יתווספו שוב"
+msgstr[2] "{count} ציורים כבר יובאו בעבר ולא יתווספו שוב"
+msgstr[3] "{count} ציורים כבר יובאו בעבר ולא יתווספו שוב"
 
 #: src/workspace/drawing/mod.rs
 msgid "{count} drawing will be removed from this chart. You can undo it."
 msgid_plural "{count} drawings will be removed from this chart. You can undo it."
-msgstr[0] "{count} drawing will be removed from this chart. You can undo it."
-msgstr[1] "{count} drawings will be removed from this chart. You can undo it."
-msgstr[2] "{count} drawings will be removed from this chart. You can undo it."
-msgstr[3] "{count} drawings will be removed from this chart. You can undo it."
+msgstr[0] "ציור אחד יוסר מהגרף הזה. ניתן לבטל את הפעולה."
+msgstr[1] "{count} ציורים יוסרו מהגרף הזה. ניתן לבטל את הפעולה."
+msgstr[2] "{count} ציורים יוסרו מהגרף הזה. ניתן לבטל את הפעולה."
+msgstr[3] "{count} ציורים יוסרו מהגרף הזה. ניתן לבטל את הפעולה."
 
 #: src/ui/mcp/activity.rs
 #: src/ui/paper/tables.rs
 msgid "{count} entry"
 msgid_plural "{count} entries"
-msgstr[0] "{count} entry"
-msgstr[1] "{count} entries"
-msgstr[2] "{count} entries"
-msgstr[3] "{count} entries"
+msgstr[0] "רשומה אחת"
+msgstr[1] "{count} רשומות"
+msgstr[2] "{count} רשומות"
+msgstr[3] "{count} רשומות"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/pine_studio/editor/status.rs
 msgid "{count} error"
 msgid_plural "{count} errors"
-msgstr[0] "{count} error"
-msgstr[1] "{count} errors"
-msgstr[2] "{count} errors"
-msgstr[3] "{count} errors"
+msgstr[0] "שגיאה אחת"
+msgstr[1] "{count} שגיאות"
+msgstr[2] "{count} שגיאות"
+msgstr[3] "{count} שגיאות"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "{count} error to fix"
 msgid_plural "{count} errors to fix"
-msgstr[0] "{count} error to fix"
-msgstr[1] "{count} errors to fix"
-msgstr[2] "{count} errors to fix"
-msgstr[3] "{count} errors to fix"
+msgstr[0] "שגיאה אחת לתיקון"
+msgstr[1] "{count} שגיאות לתיקון"
+msgstr[2] "{count} שגיאות לתיקון"
+msgstr[3] "{count} שגיאות לתיקון"
 
 #: src/ui/paper/tables.rs
 msgid "{count} event"
 msgid_plural "{count} events"
-msgstr[0] "{count} event"
-msgstr[1] "{count} events"
-msgstr[2] "{count} events"
-msgstr[3] "{count} events"
+msgstr[0] "אירוע אחד"
+msgstr[1] "{count} אירועים"
+msgstr[2] "{count} אירועים"
+msgstr[3] "{count} אירועים"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "{count} fee is in a currency other than USD needs a historical rate to be converted."
 msgid_plural "{count} fees are in a currency other than USD need a historical rate to be converted."
-msgstr[0] "{count} fee is in a currency other than USD needs a historical rate to be converted."
-msgstr[1] "{count} fees are in a currency other than USD need a historical rate to be converted."
-msgstr[2] "{count} fees are in a currency other than USD need a historical rate to be converted."
-msgstr[3] "{count} fees are in a currency other than USD need a historical rate to be converted."
+msgstr[0] "עמלה אחת נקובה במטבע שאינו USD ודורשת שער היסטורי לצורך המרה."
+msgstr[1] "{count} עמלות נקובות במטבע שאינו USD ודורשות שער היסטורי לצורך המרה."
+msgstr[2] "{count} עמלות נקובות במטבע שאינו USD ודורשות שער היסטורי לצורך המרה."
+msgstr[3] "{count} עמלות נקובות במטבע שאינו USD ודורשות שער היסטורי לצורך המרה."
 
 #: src/ui/settings/storage.rs
 msgid "{count} file · {size}"
 msgid_plural "{count} files · {size}"
-msgstr[0] "{count} file · {size}"
-msgstr[1] "{count} files · {size}"
-msgstr[2] "{count} files · {size}"
-msgstr[3] "{count} files · {size}"
+msgstr[0] "קובץ אחד · {size}"
+msgstr[1] "{count} קבצים · {size}"
+msgstr[2] "{count} קבצים · {size}"
+msgstr[3] "{count} קבצים · {size}"
 
 #: src/model/paper/export.rs
 msgid "{count} fill"
 msgid_plural "{count} fills"
-msgstr[0] "{count} fill"
-msgstr[1] "{count} fills"
-msgstr[2] "{count} fills"
-msgstr[3] "{count} fills"
+msgstr[0] "ביצוע אחד"
+msgstr[1] "{count} ביצועים"
+msgstr[2] "{count} ביצועים"
+msgstr[3] "{count} ביצועים"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "{count} fixed"
 msgid_plural "{count} fixed"
-msgstr[0] "{count} fixed"
-msgstr[1] "{count} fixed"
-msgstr[2] "{count} fixed"
-msgstr[3] "{count} fixed"
+msgstr[0] "פריט אחד תוקן"
+msgstr[1] "{count} פריטים תוקנו"
+msgstr[2] "{count} פריטים תוקנו"
+msgstr[3] "{count} פריטים תוקנו"
 
 #: src/ui/settings/mcp/clients.rs
 msgid "{count} granted permission held back by the maximum"
 msgid_plural "{count} granted permissions held back by the maximum"
-msgstr[0] "{count} granted permission held back by the maximum"
-msgstr[1] "{count} granted permissions held back by the maximum"
-msgstr[2] "{count} granted permissions held back by the maximum"
-msgstr[3] "{count} granted permissions held back by the maximum"
+msgstr[0] "הרשאה אחת שאושרה נמנעה בשל מגבלת ההרשאות"
+msgstr[1] "{count} הרשאות שאושרו נמנעו בשל מגבלת ההרשאות"
+msgstr[2] "{count} הרשאות שאושרו נמנעו בשל מגבלת ההרשאות"
+msgstr[3] "{count} הרשאות שאושרו נמנעו בשל מגבלת ההרשאות"
 
 #: src/ui/settings/mcp/clients.rs
 msgid "{count} granted permission held back by the remote ceiling"
 msgid_plural "{count} granted permissions held back by the remote ceiling"
-msgstr[0] "{count} granted permission held back by the remote ceiling"
-msgstr[1] "{count} granted permissions held back by the remote ceiling"
-msgstr[2] "{count} granted permissions held back by the remote ceiling"
-msgstr[3] "{count} granted permissions held back by the remote ceiling"
+msgstr[0] "הרשאה אחת שאושרה נמנעה בשל תקרת ההרשאות מרחוק"
+msgstr[1] "{count} הרשאות שאושרו נמנעו בשל תקרת ההרשאות מרחוק"
+msgstr[2] "{count} הרשאות שאושרו נמנעו בשל תקרת ההרשאות מרחוק"
+msgstr[3] "{count} הרשאות שאושרו נמנעו בשל תקרת ההרשאות מרחוק"
 
 #: src/ui/webhook/settings.rs
 msgid "{count} header"
 msgid_plural "{count} headers"
-msgstr[0] "{count} header"
-msgstr[1] "{count} headers"
-msgstr[2] "{count} headers"
-msgstr[3] "{count} headers"
+msgstr[0] "כותרת אחת"
+msgstr[1] "{count} כותרות"
+msgstr[2] "{count} כותרות"
+msgstr[3] "{count} כותרות"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "{count} historical"
 msgid_plural "{count} historical"
-msgstr[0] "{count} historical"
-msgstr[1] "{count} historical"
-msgstr[2] "{count} historical"
-msgstr[3] "{count} historical"
+msgstr[0] "נתון היסטורי אחד"
+msgstr[1] "{count} נתונים היסטוריים"
+msgstr[2] "{count} נתונים היסטוריים"
+msgstr[3] "{count} נתונים היסטוריים"
 
 #: src/model/labels.rs
 #: src/pine_studio/inputs.rs
 msgid "{count} hour"
 msgid_plural "{count} hours"
-msgstr[0] "{count} hour"
-msgstr[1] "{count} hours"
-msgstr[2] "{count} hours"
-msgstr[3] "{count} hours"
+msgstr[0] "שעה אחת"
+msgstr[1] "{count} שעות"
+msgstr[2] "{count} שעות"
+msgstr[3] "{count} שעות"
 
 #: src/ui/kit/time_text.rs
 msgid "{count} hr. ago"
 msgid_plural "{count} hr. ago"
-msgstr[0] "{count} hr. ago"
-msgstr[1] "{count} hr. ago"
-msgstr[2] "{count} hr. ago"
-msgstr[3] "{count} hr. ago"
+msgstr[0] "לפני שעה"
+msgstr[1] "לפני {count} שעות"
+msgstr[2] "לפני {count} שעות"
+msgstr[3] "לפני {count} שעות"
 
 #: src/workspace/chart/context/mod.rs
 msgid "{count} indicator will be removed from this chart. Saved scripts are kept, and you can undo it."
 msgid_plural "{count} indicators will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[0] "{count} indicator will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[1] "{count} indicators will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[2] "{count} indicators will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[3] "{count} indicators will be removed from this chart. Saved scripts are kept, and you can undo it."
+msgstr[0] "אינדיקטור אחד יוסר מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[1] "{count} אינדיקטורים יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[2] "{count} אינדיקטורים יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[3] "{count} אינדיקטורים יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
 
 #: src/workspace/chart/context/mod.rs
 msgid "{count} indicator, the compared symbol included, will be removed from this chart. Saved scripts are kept, and you can undo it."
 msgid_plural "{count} indicators, the compared symbol included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[0] "{count} indicator, the compared symbol included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[1] "{count} indicators, the compared symbol included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[2] "{count} indicators, the compared symbol included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[3] "{count} indicators, the compared symbol included, will be removed from this chart. Saved scripts are kept, and you can undo it."
+msgstr[0] "אינדיקטור אחד, כולל הסמל המושווה, יוסר מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[1] "{count} אינדיקטורים, כולל הסמלים המושווים, יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[2] "{count} אינדיקטורים, כולל הסמלים המושווים, יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[3] "{count} אינדיקטורים, כולל הסמלים המושווים, יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
 
 #: src/workspace/chart/context/mod.rs
 msgid "{count} indicator, the {compared} compared symbols included, will be removed from this chart. Saved scripts are kept, and you can undo it."
 msgid_plural "{count} indicators, the {compared} compared symbols included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[0] "{count} indicator, the {compared} compared symbols included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[1] "{count} indicators, the {compared} compared symbols included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[2] "{count} indicators, the {compared} compared symbols included, will be removed from this chart. Saved scripts are kept, and you can undo it."
-msgstr[3] "{count} indicators, the {compared} compared symbols included, will be removed from this chart. Saved scripts are kept, and you can undo it."
+msgstr[0] "אינדיקטור אחד, כולל {compared} הסמלים המושווים, יוסר מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[1] "{count} אינדיקטורים, כולל {compared} הסמלים המושווים, יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[2] "{count} אינדיקטורים, כולל {compared} הסמלים המושווים, יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
+msgstr[3] "{count} אינדיקטורים, כולל {compared} הסמלים המושווים, יוסרו מהגרף הזה. סקריפטים שמורים יישארו, וניתן לבטל את הפעולה."
 
 #: src/ui/settings/sync.rs
 msgid "{count} item"
 msgid_plural "{count} items"
-msgstr[0] "{count} item"
-msgstr[1] "{count} items"
-msgstr[2] "{count} items"
-msgstr[3] "{count} items"
+msgstr[0] "פריט אחד"
+msgstr[1] "{count} פריטים"
+msgstr[2] "{count} פריטים"
+msgstr[3] "{count} פריטים"
 
 #: src/ui/settings/sync.rs
 msgid "{count} item is too large to sync"
@@ -29452,6 +29452,7 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
 
