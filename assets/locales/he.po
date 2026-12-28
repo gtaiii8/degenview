@@ -17970,17 +17970,17 @@ msgstr "Saudi exchange days"
 #: src/ui/settings/data_sources/sheet/mod.rs
 #: src/ui/workspace/layout_prompts.rs
 msgid "Save"
-msgstr "שמירה"
+msgstr "שמור"
 
 #: src/pine_studio/library/unsaved.rs
 msgid "Save All"
-msgstr "שמירת הכול"
+msgstr "שמור הכול"
 
 #: src/ui/alert/editor.rs
 #: src/ui/portfolio/transaction_editor.rs
 #: src/ui/webhook/editor.rs
 msgid "Save Changes"
-msgstr "Save Changes"
+msgstr "שמור שינויים"
 
 #: src/ui/workspace/layout_prompts.rs
 msgid "Save Layout"
@@ -18044,7 +18044,7 @@ msgstr "Save it as the secret so it is kept in your Keychain instead of in plain
 
 #: src/ui/workspace/toolbar.rs
 msgid "Save layout"
-msgstr "שמירת פריסה"
+msgstr "שמור פריסה"
 
 #: src/model/mcp/mod.rs
 msgid "Save scripts over their saved source"
@@ -18084,7 +18084,7 @@ msgstr "Saved in your system's secure storage. Type a new one to replace it."
 
 #: src/host/tradingview/apply.rs
 msgid "Saved layouts"
-msgstr "Saved layouts"
+msgstr "פריסות שמורות"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Saved looks for charts. Star one to start new charts with it. Presets are fixed; duplicate one to make it your own."
@@ -18340,7 +18340,7 @@ msgstr "Search logs"
 #: src/ui/chart/settings/compare.rs
 #: src/ui/workspace/empty_state/mod.rs
 msgid "Search markets"
-msgstr "חיפוש שווקים"
+msgstr "חפש שווקים"
 
 #: src/ui/chart/symbol_picker/search.rs
 #: src/ui/portfolio/asset_picker.rs
@@ -18357,7 +18357,7 @@ msgstr "Search matches"
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Search scripts"
-msgstr "Search scripts"
+msgstr "חפש סקריפטים"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Search stocks and crypto"
@@ -18477,7 +18477,7 @@ msgstr "Sector"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Security"
-msgstr "Security"
+msgstr "אבטחה"
 
 #: src/ui/calendar/release_popover.rs
 msgid "See all economic events"
@@ -18515,7 +18515,7 @@ msgstr "זוהתה באיחור: המחיר חצה את הרמה בזמן ש־De
 #: src/ui/chart/symbol_picker/footer.rs
 #: src/ui/replay/bar.rs
 msgid "Select"
-msgstr "בחירה"
+msgstr "בחר"
 
 #: src/pine_studio/menu_bar/edit.rs
 #: src/ui/kit/text_edit/menu.rs
@@ -18528,7 +18528,7 @@ msgstr "בחר נר בגרף"
 
 #: src/ui/tradingview/choose/cards.rs
 msgid "Select all"
-msgstr "בחירת הכול"
+msgstr "בחר הכול"
 
 #: src/ui/indicator_picker/detail.rs
 msgid "Select an indicator"
@@ -18596,7 +18596,7 @@ msgstr "אישור בחתימה עצמית עבור כתובת זו. לקוח ח
 
 #: src/ui/trade/fields.rs
 msgid "Sell"
-msgstr "מכירה"
+msgstr "מכור"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Sell {asset}"
@@ -18633,7 +18633,7 @@ msgstr "חצי שנתי"
 #: src/pine_studio/ai/panel.rs
 #: src/ui/doji/composer.rs
 msgid "Send"
-msgstr "שליחה"
+msgstr "שלח"
 
 #: src/ui/settings/window.rs
 msgid "Send alert messages to external HTTP endpoints, such as a trading bot or a chat channel."
@@ -18785,7 +18785,7 @@ msgstr "שירותים"
 #: src/ui/alert/pine_editor.rs
 #: src/ui/chart/session_menu.rs
 msgid "Session"
-msgstr "סשן מסחר"
+msgstr "סשן"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/session_stats_view/mod.rs
@@ -18982,7 +18982,7 @@ msgstr "פוזיציות שורט שחוסלו"
 #: src/ui/settings/brokers.rs
 #: src/ui/webhook/editor.rs
 msgid "Show"
-msgstr "הצגה"
+msgstr "הצג"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
@@ -18992,7 +18992,7 @@ msgstr "הצג גרף של חודש אחד"
 #: src/native_bridge.rs
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Show All"
-msgstr "הצגת הכול"
+msgstr "הצג הכול"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Show Changes"
@@ -19054,7 +19054,7 @@ msgstr "הצג הכול"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Show all drawings"
-msgstr "הצגת כל הציורים"
+msgstr "הצג את כל הציורים"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Show an emoji on the marker at the anchor."
@@ -19470,7 +19470,7 @@ msgstr "Six moving averages of increasing length."
 #: src/ui/paper/tables.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Size"
-msgstr "גודל"
+msgstr "כמות"
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "Size applies to the Styled look"
@@ -19621,7 +19621,7 @@ msgstr "מקור"
 #: src/ui/chart/legend/mod.rs
 #: src/ui/pine/logs_view/mod.rs
 msgid "Source code"
-msgstr "Source code"
+msgstr "קוד מקור"
 
 #: src/ui/settings/about.rs
 msgid "Source code, issues and releases"
@@ -19740,11 +19740,11 @@ msgstr "Star one to put it on the toolbar"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Start"
-msgstr "התחלה"
+msgstr "התחל"
 
 #: src/ui/replay/date_sheet.rs
 msgid "Start Replay"
-msgstr "Start Replay"
+msgstr "התחל הפעלה חוזרת"
 
 #: src/ui/settings/sync.rs
 msgid "Start Syncing"
@@ -19829,7 +19829,7 @@ msgstr "Start, step, seek and stop a workspace's replay. While it runs every cha
 
 #: src/mcp/state.rs
 msgid "Starting"
-msgstr "Starting"
+msgstr "מתחיל"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Starting balance"
@@ -19837,7 +19837,7 @@ msgstr "Starting balance"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Starting…"
-msgstr "Starting…"
+msgstr "מתחיל…"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Starts where the chart does, so the axis reads this market's own change."
@@ -19976,7 +19976,7 @@ msgstr "Stocks, forex, metals and coins"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stop"
-msgstr "עצירה"
+msgstr "עצור"
 
 #: src/ui/alert/center.rs
 msgid "Stop Watching on This Mac"
@@ -20010,7 +20010,7 @@ msgstr "סטופ לוס"
 #: src/trading/edit/mod.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Stop price"
-msgstr "Stop price"
+msgstr "מחיר Stop"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stop reached"
@@ -20100,12 +20100,12 @@ msgstr "Stored in your Mac's Keychain, never in a file."
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Strategies"
-msgstr "Strategies"
+msgstr "אסטרטגיות"
 
 #: src/model/pine/script.rs
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Strategy"
-msgstr "Strategy"
+msgstr "אסטרטגיה"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Strategy order fills are unavailable as alert conditions."
@@ -20113,7 +20113,7 @@ msgstr "Strategy order fills are unavailable as alert conditions."
 
 #: src/ui/pine/report.rs
 msgid "Strategy report"
-msgstr "Strategy report"
+msgstr "דוח אסטרטגיה"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Strategy · {count} trade"
@@ -20179,7 +20179,7 @@ msgstr[3] "Submitted the plan · {count} steps"
 #: src/ui/drawing/layer/forecast_shapes.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Success"
-msgstr "Success"
+msgstr "הצלחה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Suggest how to simplify this script"
@@ -20271,7 +20271,7 @@ msgstr "חרבות"
 #: src/ui/watchlist/rows.rs
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Symbol"
-msgstr "סימול"
+msgstr "סמל"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
@@ -29058,7 +29058,7 @@ msgstr "נדחה"
 #: src/trading/broker/backend.rs
 msgctxt "order status"
 msgid "Sending…"
-msgstr "Sending…"
+msgstr "שולח…"
 
 #: src/trading/broker/backend.rs
 msgctxt "order status"
@@ -29085,7 +29085,7 @@ msgstr "שוק"
 #: src/trading/paper/backend.rs
 msgctxt "order type"
 msgid "Stop"
-msgstr "עצירה"
+msgstr "עצור"
 
 #: src/trading/model.rs
 msgctxt "order type"
@@ -29111,7 +29111,7 @@ msgstr "שוק"
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
 msgid "Stop"
-msgstr "עצירה"
+msgstr "עצור"
 
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
@@ -29253,7 +29253,7 @@ msgstr "חדש"
 #: src/ui/replay/bar.rs
 msgctxt "replay button"
 msgid "Start"
-msgstr "התחלה"
+msgstr "התחל"
 
 #: src/ui/pine/settings_popover.rs
 msgctxt "script inputs"
@@ -29326,7 +29326,7 @@ msgstr "קנייה"
 #: src/ui/trade/order_sheet/open_orders.rs
 msgctxt "side"
 msgid "Sell"
-msgstr "מכירה"
+msgstr "מכור"
 
 #: src/ui/watchlist/rows.rs
 msgctxt "sparkline column"
@@ -29337,7 +29337,7 @@ msgstr "1M"
 #: src/ui/doji/composer.rs
 msgctxt "stop button"
 msgid "Stop"
-msgstr "עצירה"
+msgstr "עצור"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgctxt "symbol picker tab"
@@ -29355,7 +29355,7 @@ msgstr "בדיקה"
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgctxt "text or image size"
 msgid "Size"
-msgstr "גודל"
+msgstr "כמות"
 
 #: src/model/labels.rs
 msgctxt "trading session"
