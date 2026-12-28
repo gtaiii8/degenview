@@ -2369,7 +2369,7 @@ msgstr "לפי הגדרת הסקריפט"
 #: src/ui/doji/composer.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Ask"
-msgstr "מכירה"
+msgstr "שאל"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Ask Doji ({shortcut})"
@@ -2429,7 +2429,7 @@ msgstr "בקש לבצע פעולה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Ask size"
-msgstr "כמות היצע"
+msgstr "כמות מכירה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Ask {price}"
@@ -2929,7 +2929,7 @@ msgstr "הטוב ביותר · {ticker}"
 #: src/ui/market_flow/book/ladder.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Bid"
-msgstr "קנייה"
+msgstr "מחיר קנייה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Bid / ask"
@@ -2998,7 +2998,7 @@ msgstr "כחול"
 
 #: src/ui/chart/settings/style.rs
 msgid "Body"
-msgstr "גוף הנר"
+msgstr "גוף"
 
 #: src/ui/drawing/properties/tests.rs
 #: src/ui/drawing/properties/text.rs
@@ -3086,7 +3086,7 @@ msgstr "קווי מתאר של תיבות"
 
 #: src/ui/chart/settings/style.rs
 msgid "Box size"
-msgstr "גודל תיבה"
+msgstr "גודל התיבה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Boxes against a column that start the next one."
@@ -3285,7 +3285,7 @@ msgstr "כפתורים ופקדי הגדלה והקטנה"
 
 #: src/ui/trade/fields.rs
 msgid "Buy"
-msgstr "קנה"
+msgstr "קנייה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Buy BTC"
@@ -4397,7 +4397,7 @@ msgstr "מינוי Claude"
 #: src/ui/settings/brokers.rs
 #: src/ui/workspace/empty_state/tabs.rs
 msgid "Clear"
-msgstr "ניקוי"
+msgstr "נקה"
 
 #: src/ui/settings/storage.rs
 msgid "Clear Cache"
@@ -4590,7 +4590,7 @@ msgstr "רזולוציית השעון"
 #: src/ui/tradingview/done.rs
 #: src/ui/window/chrome.rs
 msgid "Close"
-msgstr "סגירה"
+msgstr "סגור"
 
 #: src/pine_studio/ai/review_view.rs
 msgid "Close (Esc)"
@@ -4713,7 +4713,7 @@ msgstr "סגור את {title}"
 
 #: src/ui/paper/tables.rs
 msgid "Closed"
-msgstr "נסגר"
+msgstr "סגור"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 msgid "Closed P&L: {amount}"
@@ -4911,7 +4911,7 @@ msgstr "חיפוש חברות לפי שם, דיבידנדים ופיצולי מ�
 #: src/ui/chart/symbol_picker/footer.rs
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Compare"
-msgstr "השוואה"
+msgstr "השווה"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Compare Changes"
@@ -4919,7 +4919,7 @@ msgstr "השווה שינויים"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Compare markets"
-msgstr "השווה בין שווקים"
+msgstr "השווה שווקים"
 
 #: src/ui/chart/symbol_picker/list.rs
 msgid "Compare on this chart"
@@ -5038,7 +5038,7 @@ msgstr "אושר"
 #: src/ui/settings/brokers.rs
 #: src/ui/trade/connect_list.rs
 msgid "Connect"
-msgstr "התחברות"
+msgstr "התחבר"
 
 #: src/service/provider_message.rs
 msgid "Connect Alpaca in Settings to see stock quotes"
@@ -5293,7 +5293,7 @@ msgstr "הועתק: {text}"
 #: src/ui/settings/mcp/server.rs
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Copy"
-msgstr "העתקה"
+msgstr "העתק"
 
 #: src/ui/settings/mcp/credentials.rs
 msgid "Copy Connection Details"
@@ -5904,7 +5904,7 @@ msgstr "מדינות"
 #: src/ui/alert/pine_editor.rs
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Create"
-msgstr "יצירה"
+msgstr "צור"
 
 #: src/ui/paper/account_sheet.rs
 #: src/ui/paper/header.rs
@@ -6263,7 +6263,7 @@ msgstr "מספר השורה הנוכחית"
 
 #: src/ui/alert/editor.rs
 msgid "Current price"
-msgstr "המחיר הנוכחי"
+msgstr "מחיר נוכחי"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Current ratio"
@@ -6701,7 +6701,7 @@ msgstr "התראת מחיר מושהית עבור {symbol}"
 #: src/ui/watchlist/sidebar/modals.rs
 #: src/ui/webhook/settings.rs
 msgid "Delete"
-msgstr "מחיקה"
+msgstr "מחק"
 
 #: src/pine_studio/sheets.rs
 msgid "Delete \"{name}\"?"
@@ -7058,7 +7058,7 @@ msgstr "בטל את כל השינויים"
 
 #: src/ui/settings/brokers.rs
 msgid "Disconnect"
-msgstr "ניתוק"
+msgstr "נתק"
 
 #: src/ui/settings/brokers.rs
 msgid "Disconnect {name}?"
@@ -7539,7 +7539,7 @@ msgstr "שחרר כדי להוסיף את התמונה"
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Duplicate"
-msgstr "שכפול"
+msgstr "שכפל"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
@@ -7721,7 +7721,7 @@ msgstr "אירועים כלכליים"
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/transactions.rs
 msgid "Edit"
-msgstr "עריכה"
+msgstr "ערוך"
 
 #: src/pine_studio/debug/panel/lists.rs
 #: src/pine_studio/editor/gutter/breakpoints.rs
@@ -28384,7 +28384,7 @@ msgstr "B"
 #: src/pine_studio/menu_bar/edit.rs
 msgctxt "changed lines of the script"
 msgid "Change"
-msgstr "שנה"
+msgstr "שינוי"
 
 #: src/model/labels.rs
 msgctxt "chart type"
@@ -28850,7 +28850,7 @@ msgstr "אופציה"
 #: src/pine_studio/menu_bar/mod.rs
 msgctxt "menu bar"
 msgid "Edit"
-msgstr "עריכה"
+msgstr "ערוך"
 
 #: src/native_bridge.rs
 msgctxt "menu bar"
@@ -28903,12 +28903,12 @@ msgstr "נרות"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Ask"
-msgstr "מכירה"
+msgstr "שאל"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Bid"
-msgstr "קנייה"
+msgstr "מחיר קנייה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 #: src/ui/chart/symbol_picker/options/rows.rs
@@ -28962,7 +28962,7 @@ msgstr "נפח מסחר"
 #: src/ui/market_flow/book/ladder.rs
 msgctxt "order book"
 msgid "Ask"
-msgstr "מכירה"
+msgstr "שאל"
 
 #: src/trading/model.rs
 msgctxt "order duration"
@@ -29147,7 +29147,7 @@ msgstr "טרום־מסחר"
 #: src/model/labels.rs
 msgctxt "price"
 msgid "Close"
-msgstr "סגירה"
+msgstr "סגור"
 
 #: src/ui/settings/market_data.rs
 msgctxt "price"
@@ -29178,12 +29178,12 @@ msgstr "LastPriceFallback"
 #: src/model/watchlist/mod.rs
 msgctxt "price change, column header"
 msgid "Change"
-msgstr "שנה"
+msgstr "שינוי"
 
 #: src/model/watchlist/mod.rs
 msgctxt "price change, spoken in full"
 msgid "Change"
-msgstr "שנה"
+msgstr "שינוי"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
@@ -29313,7 +29313,7 @@ msgstr "הגדר"
 #: src/ui/trade/order_sheet/open_orders.rs
 msgctxt "side"
 msgid "Buy"
-msgstr "קנה"
+msgstr "קנייה"
 
 #: src/model/broker/ticket.rs
 #: src/model/paper/format.rs
