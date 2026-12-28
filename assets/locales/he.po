@@ -11986,27 +11986,27 @@ msgstr "נמוך"
 
 #: src/ui/calendar/mod.rs
 msgid "Low importance"
-msgstr "Low importance"
+msgstr "חשיבות נמוכה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Low line"
-msgstr "Low line"
+msgstr "קו נמוך"
 
 #: src/ui/portfolio/statistics/range.rs
 msgid "Low · {date}"
-msgstr "Low · {date}"
+msgstr "שפל · {date}"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Lower deviation"
-msgstr "Lower deviation"
+msgstr "סטייה תחתונה"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Lower line"
-msgstr "Lower line"
+msgstr "קו תחתון"
 
 #: src/ui/market_flow/mod.rs
 msgid "Lower the size to see the smaller ones."
-msgstr "Lower the size to see the smaller ones."
+msgstr "הקטן את הכמות כדי לראות גם את הפריטים הקטנים יותר."
 
 #: src/model/pine/bundled/mod.rs
 msgid "MACD"
@@ -12019,27 +12019,27 @@ msgstr "שרת MCP"
 
 #: src/host/mcp/mod.rs
 msgid "MCP access was reset: every credential is revoked and the server is off"
-msgstr "MCP access was reset: every credential is revoked and the server is off"
+msgstr "הגישה דרך MCP אופסה: כל פרטי הגישה בוטלו והשרת כבוי."
 
 #: src/platform.rs
 msgid "MCP credentials cannot be protected against edits to the database on this Mac ({error})"
-msgstr "MCP credentials cannot be protected against edits to the database on this Mac ({error})"
+msgstr "לא ניתן להגן על פרטי הגישה של MCP מפני שינויים במסד הנתונים במחשב Mac זה ({error})."
 
 #: src/platform.rs
 msgid "MCP credentials cannot be protected against edits to the database on this computer ({error})"
-msgstr "MCP credentials cannot be protected against edits to the database on this computer ({error})"
+msgstr "לא ניתן להגן על פרטי הגישה של MCP מפני שינויים במסד הנתונים במחשב הזה ({error})."
 
 #: src/host/mcp/mod.rs
 msgid "MCP settings are unreadable; nothing can be changed"
-msgstr "MCP settings are unreadable; nothing can be changed"
+msgstr "לא ניתן לקרוא את הגדרות MCP; לא ניתן לבצע שינויים."
 
 #: src/model/watchlist/text.rs
 msgid "MOEX markets are written like SBER or GAZP"
-msgstr "MOEX markets are written like SBER or GAZP"
+msgstr "שווקי MOEX נכתבים בסמלים כגון SBER או GAZP"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Made when you apply an address"
-msgstr "Made when you apply an address"
+msgstr "נוצר בעת החלת כתובת"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Magnet"
@@ -12047,7 +12047,7 @@ msgstr "מגנט"
 
 #: src/model/drawings/tool.rs
 msgid "Magnet off"
-msgstr "Magnet off"
+msgstr "מגנט כבוי"
 
 #: src/ui/portfolio/empty.rs
 msgid "Main"
@@ -12060,7 +12060,7 @@ msgstr "יצירת עותק"
 
 #: src/ui/watchlist/sidebar/header.rs
 msgid "Make a Copy…"
-msgstr "Make a Copy…"
+msgstr "צור עותק…"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Make a copy"
@@ -12068,47 +12068,47 @@ msgstr "יצירת עותק"
 
 #: src/model/mcp/mod.rs
 msgid "Make a data source read again"
-msgstr "Make a data source read again"
+msgstr "בקש ממקור הנתונים לקרוא מחדש"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Make a new token for {name}?"
-msgstr "Make a new token for {name}?"
+msgstr "ליצור אסימון חדש עבור {name}?"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "Make this the default {tool}"
-msgstr "Make this the default {tool}"
+msgstr "הגדר את {tool} כברירת מחדל"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Make your own"
-msgstr "Make your own"
+msgstr "צור משלך"
 
 #: src/trading/broker/backend.rs
 msgid "Maker / taker"
-msgstr "Maker / taker"
+msgstr "יוצר / לוקח נזילות"
 
 #: src/trading/broker/backend.rs
 msgid "Maker / taker, {tier}"
-msgstr "Maker / taker, {tier}"
+msgstr "יוצר / לוקח נזילות, {tier}"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Manage Portfolios"
-msgstr "Manage Portfolios"
+msgstr "נהל תיקי השקעות"
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Manage Portfolios…"
-msgstr "Manage Portfolios…"
+msgstr "נהל תיקי השקעות…"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Manage Templates"
-msgstr "Manage Templates"
+msgstr "נהל תבניות"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Manage Templates…"
-msgstr "Manage Templates…"
+msgstr "נהל תבניות…"
 
 #: src/model/chart/context/mod.rs
 msgid "Manage templates…"
-msgstr "Manage templates…"
+msgstr "נהל תבניות…"
 
 #: src/model/watchlist/mod.rs
 #: src/pine_studio/ai/panel.rs
@@ -12119,20 +12119,20 @@ msgstr "ידני"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Manual: you review and apply each change. Click to apply changes that compile automatically."
-msgstr "Manual: you review and apply each change. Click to apply changes that compile automatically."
+msgstr "ידני: בדוק והחל כל שינוי בנפרד. לחץ כדי להחיל אוטומטית שינויים שעוברים קומפילציה."
 
 #: src/ui/broker/positions.rs
 #: src/ui/trade/order_sheet/form.rs
 msgid "Margin"
-msgstr "Margin"
+msgstr "מרווח"
 
 #: src/trading/paper/stats.rs
 msgid "Margin buffer"
-msgstr "Margin buffer"
+msgstr "כרית ביטחון למרווח"
 
 #: src/trading/paper/stats.rs
 msgid "Margin used"
-msgstr "Margin used"
+msgstr "מרווח בשימוש"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Margins"
@@ -12141,19 +12141,19 @@ msgstr "שוליים"
 #: src/ui/broker/positions.rs
 #: src/ui/paper/tables.rs
 msgid "Mark"
-msgstr "Mark"
+msgstr "מחיר סימון"
 
 #: src/ui/chart/settings/events.rs
 msgid "Mark events along the bottom of the chart. Prices are not changed."
-msgstr "Mark events along the bottom of the chart. Prices are not changed."
+msgstr "סמן אירועים לאורך החלק התחתון של הגרף. המחירים אינם משתנים."
 
 #: src/ui/drawing/properties/style.rs
 msgid "Marker"
-msgstr "Marker"
+msgstr "סמן"
 
 #: src/ui/chart/settings/style.rs
 msgid "Marker size"
-msgstr "Marker size"
+msgstr "גודל הסמן"
 
 #: src/model/app_theme/color.rs
 #: src/trading/confirm.rs
@@ -12173,50 +12173,50 @@ msgstr "נתוני שוק"
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Market capitalization"
-msgstr "Market capitalization"
+msgstr "שווי שוק"
 
 #: src/model/watchlist/quote.rs
 #: src/ui/chart/symbol_picker/detail/mod.rs
 #: src/ui/fundamentals/event_popover.rs
 msgid "Market closed"
-msgstr "Market closed"
+msgstr "השוק סגור"
 
 #: src/ui/alert/script_list.rs
 msgid "Market data unavailable"
-msgstr "Market data unavailable"
+msgstr "נתוני השוק אינם זמינים"
 
 #: src/ui/settings/network/mod.rs
 msgid "Market data, live price feeds, updates, link previews, webhooks, AI requests, chart sharing and live trading."
-msgstr "Market data, live price feeds, updates, link previews, webhooks, AI requests, chart sharing and live trading."
+msgstr "נתוני שוק, זרמי מחירים בזמן אמת, עדכונים, תצוגות מקדימות של קישורים, Webhooks, בקשות לבינה מלאכותית, שיתוף גרפים ומסחר אמיתי."
 
 #: src/ui/chart/card/error_state.rs
 msgid "Market not found"
-msgstr "Market not found"
+msgstr "השוק לא נמצא"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Market open"
-msgstr "Market open"
+msgstr "השוק פתוח"
 
 #: src/ui/settings/brokers.rs
 msgid "Market orders, changing an order and Cancel all always ask."
-msgstr "Market orders, changing an order and Cancel all always ask."
+msgstr "הוראות Market, שינוי הוראה וביטול הכול תמיד דורשים אישור."
 
 #: src/ui/settings/market_data.rs
 #: src/ui/setup/words.rs
 msgid "Market sentiment charts"
-msgstr "Market sentiment charts"
+msgstr "גרפים של סנטימנט השוק"
 
 #: src/ui/settings/market_data.rs
 msgid "Market sentiment charts, with optional higher API rate limits."
-msgstr "Market sentiment charts, with optional higher API rate limits."
+msgstr "גרפים של סנטימנט השוק, עם אפשרות להגדלת מכסת בקשות ה־API."
 
 #: src/model/watchlist/mod.rs
 msgid "Market status"
-msgstr "Market status"
+msgstr "מצב השוק"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Market value unavailable · {error}"
-msgstr "Market value unavailable · {error}"
+msgstr "שווי השוק אינו זמין · {error}"
 
 #: src/model/mcp/mod.rs
 msgid "Markets"
@@ -12224,110 +12224,110 @@ msgstr "שווקים"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Markets on the chart's scale are drawn from where the chart starts, so their prices only line up as a change. Read them on a relative axis:"
-msgstr "Markets on the chart's scale are drawn from where the chart starts, so their prices only line up as a change. Read them on a relative axis:"
+msgstr "שווקים שמוצגים בקנה המידה של הגרף מצוירים מנקודת ההתחלה שלו, ולכן המחירים שלהם תואמים רק מבחינת השינוי. יש לקרוא אותם לפי ציר יחסי:"
 
 #: src/ui/workspace/empty_state/tabs.rs
 msgid "Markets you open will show up here."
-msgstr "Markets you open will show up here."
+msgstr "שווקים שתפתח יופיעו כאן."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Marks swing highs and lows confirmed by the bars on each side."
-msgstr "Marks swing highs and lows confirmed by the bars on each side."
+msgstr "מסמן שיאים ושפלים של תנודות, שאושרו על ידי הנרות שמשני הצדדים."
 
 #: src/model/indicators/catalog.rs
 msgid "Marks where a Supertrend (10, 3) changes direction."
-msgstr "Marks where a Supertrend (10, 3) changes direction."
+msgstr "מסמן את הנקודות שבהן Supertrend ‏(10, 3) משנה כיוון."
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Match case"
-msgstr "Match case"
+msgstr "התאם אותיות גדולות וקטנות"
 
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Match symbols to markets"
-msgstr "Match symbols to markets"
+msgstr "התאם סמלים לשווקים"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Match tokens to markets"
-msgstr "Match tokens to markets"
+msgstr "התאם אסימונים לשווקים"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Match whole word"
-msgstr "Match whole word"
+msgstr "התאם מילה שלמה"
 
 #: src/host/tradingview/mod.rs
 #: src/ui/portfolio/tab/import.rs
 msgid "Match {symbol}"
-msgstr "Match {symbol}"
+msgstr "התאם את {symbol}"
 
 #: src/model/editor_theme/roles.rs
 msgid "Matches of the search in the find bar."
-msgstr "Matches of the search in the find bar."
+msgstr "התוצאות התואמות לחיפוש בסרגל החיפוש."
 
 #: src/model/editor_theme/roles.rs
 msgid "Matching bracket"
-msgstr "Matching bracket"
+msgstr "סוגר תואם"
 
 #: src/model/editor_theme/roles.rs
 msgid "Matching bracket border"
-msgstr "Matching bracket border"
+msgstr "מסגרת הסוגר התואם"
 
 #: src/ui/kit/matching.rs
 msgid "Match…"
-msgstr "Match…"
+msgstr "התאם…"
 
 #: src/model/chart/replay.rs
 msgid "Max"
-msgstr "Max"
+msgstr "מקסימום"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
 msgid "Max drawdown"
-msgstr "Max drawdown"
+msgstr "ירידה מרבית"
 
 #: src/ui/window/chrome.rs
 msgid "Maximize"
-msgstr "Maximize"
+msgstr "הגדל"
 
 #: src/ui/chart/buttons.rs
 msgid "Maximize pane"
-msgstr "Maximize pane"
+msgstr "הגדל חלונית"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 #: src/ui/settings/mcp/security.rs
 msgid "Maximum permissions"
-msgstr "Maximum permissions"
+msgstr "הרשאות מרביות"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "May add and describe symbols"
-msgstr "May add and describe symbols"
+msgstr "רשאי להוסיף סמלים ולתאר אותם"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "May remove symbols and history"
-msgstr "May remove symbols and history"
+msgstr "רשאי להסיר סמלים והיסטוריה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "May use {placeholders}, filled in when asking."
-msgstr "May use {placeholders}, filled in when asking."
+msgstr "רשאי להשתמש במשתני התבנית {placeholders}, שיוזנו בעת שליחת הבקשה."
 
 #: src/model/drawings/tool.rs
 msgid "Measure"
-msgstr "Measure"
+msgstr "מדוד"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Measurements printed beside the arrow."
-msgstr "Measurements printed beside the arrow."
+msgstr "המדידות מוצגות לצד החץ."
 
 #: src/ui/drawing/properties/style.rs
 msgid "Measurements printed beside the line."
-msgstr "Measurements printed beside the line."
+msgstr "המדידות מוצגות לצד הקו."
 
 #: src/model/drawings/tool.rs
 msgid "Measurers"
-msgstr "Measurers"
+msgstr "כלי מדידה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Measures how far the typical price is from its moving average in units of the mean deviation. Readings beyond +100 or -100 mark an unusually strong move."
-msgstr "Measures how far the typical price is from its moving average in units of the mean deviation. Readings beyond +100 or -100 mark an unusually strong move."
+msgstr "מודד עד כמה המחיר האופייני רחוק מהממוצע הנע שלו, ביחידות של הסטייה הממוצעת. ערכים מעל ‎+100 או מתחת ל־‎-100 מצביעים על תנועה חזקה באופן חריג."
 
 #: src/pine_studio/drawer/simulation.rs
 #: src/ui/drawing/properties/style.rs
@@ -12336,43 +12336,43 @@ msgstr "חציון"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Median color"
-msgstr "Median color"
+msgstr "צבע קו האמצע"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Median drawdown"
-msgstr "Median drawdown"
+msgstr "ירידה חציונית"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Median result"
-msgstr "Median result"
+msgstr "תוצאה חציונית"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Median {value}"
-msgstr "Median {value}"
+msgstr "חציון {value}"
 
 #: src/ui/calendar/mod.rs
 msgid "Medium importance"
-msgstr "Medium importance"
+msgstr "חשיבות בינונית"
 
 #: src/model/app_theme/color.rs
 msgid "Menus"
-msgstr "Menus"
+msgstr "תפריטים"
 
 #: src/ui/settings/sync.rs
 msgid "Merge (Recommended)"
-msgstr "Merge (Recommended)"
+msgstr "מזג (מומלץ)"
 
 #: src/native_bridge.rs
 msgid "Merge All Windows"
-msgstr "Merge All Windows"
+msgstr "מזג את כל החלונות"
 
 #: src/ui/settings/sync.rs
 msgid "Merge Into This Account"
-msgstr "Merge Into This Account"
+msgstr "מזג לחשבון הזה"
 
 #: src/ui/settings/sync.rs
 msgid "Merge keeps everything from both. Using iCloud's data replaces this Mac's watchlists, layouts and templates after saving a copy you can restore; scripts, alerts, portfolios and paper accounts are always merged."
-msgstr "Merge keeps everything from both. Using iCloud's data replaces this Mac's watchlists, layouts and templates after saving a copy you can restore; scripts, alerts, portfolios and paper accounts are always merged."
+msgstr "מיזוג שומר את כל הנתונים משני הצדדים. שימוש בנתוני iCloud מחליף את רשימות המעקב, הפריסות והתבניות במחשב Mac הזה לאחר שמירת עותק שניתן לשחזר; סקריפטים, התראות, תיקי השקעות וחשבונות מסחר מדומה תמיד מתמזגים."
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/webhook/picker.rs
@@ -12381,19 +12381,19 @@ msgstr "הודעה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Message to send now and then"
-msgstr "Message to send now and then"
+msgstr "הודעה שתישלח מדי פעם"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Messages the script writes in realtime are not kept while logging is off."
-msgstr "Messages the script writes in realtime are not kept while logging is off."
+msgstr "הודעות שהסקריפט כותב בזמן אמת אינן נשמרות כאשר הרישום כבוי."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Messages to send after that reply, one a line"
-msgstr "Messages to send after that reply, one a line"
+msgstr "הודעות שיש לשלוח לאחר התשובה הזו, הודעה אחת בכל שורה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Messages to send once connected, one a line"
-msgstr "Messages to send once connected, one a line"
+msgstr "הודעות שיש לשלוח לאחר ההתחברות, הודעה אחת בכל שורה"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "MetaTrader 5"
@@ -12401,36 +12401,36 @@ msgstr "MetaTrader 5"
 
 #: src/ui/settings/metatrader.rs
 msgid "MetaTrader 5 did not answer: {error}"
-msgstr "MetaTrader 5 did not answer: {error}"
+msgstr "MetaTrader 5 לא השיבה: {error}"
 
 #: src/host/custom/mod.rs
 msgid "MetaTrader 5 is already set up. To connect it again, use More ▸ New token… on its card."
-msgstr "MetaTrader 5 is already set up. To connect it again, use More ▸ New token… on its card."
+msgstr "MetaTrader 5 כבר מוגדרת. כדי להתחבר אליה מחדש, בחר בכרטיס שלה באפשרות עוד ▸ אסימון חדש…"
 
 #: src/ui/chart/card/body.rs
 #: src/ui/settings/metatrader.rs
 msgid "MetaTrader 5 is busy downloading history"
-msgstr "MetaTrader 5 is busy downloading history"
+msgstr "MetaTrader 5 עסוקה בהורדת היסטוריית נתונים"
 
 #: src/service/provider_message.rs
 msgid "MetaTrader 5 is downloading this history. It shows in a moment"
-msgstr "MetaTrader 5 is downloading this history. It shows in a moment"
+msgstr "MetaTrader 5 מורידה את ההיסטוריה הזו. היא תוצג בעוד רגע."
 
 #: src/ui/setup/words.rs
 msgid "MetaTrader 5 is running on this computer. DegenView can chart your broker's symbols from it. It only reads: it never signs in or places orders."
-msgstr "MetaTrader 5 is running on this computer. DegenView can chart your broker's symbols from it. It only reads: it never signs in or places orders."
+msgstr "MetaTrader 5 פועלת במחשב הזה. DegenView יכולה להציג גרפים של סמלי הברוקר שלך באמצעותה. היא קוראת נתונים בלבד: היא אינה מתחברת לחשבון ואינה שולחת הוראות מסחר."
 
 #: src/ui/settings/metatrader.rs
 msgid "MetaTrader 5 is still starting"
-msgstr "MetaTrader 5 is still starting"
+msgstr "MetaTrader 5 עדיין מופעלת"
 
 #: src/ui/settings/metatrader.rs
 msgid "MetaTrader 5 runs on Windows only"
-msgstr "MetaTrader 5 runs on Windows only"
+msgstr "MetaTrader 5 פועלת ב־Windows בלבד"
 
 #: src/ui/settings/metatrader.rs
 msgid "MetaTrader stamps its bars with the broker's own time. Change it only if candles show at the wrong hour."
-msgstr "MetaTrader stamps its bars with the broker's own time. Change it only if candles show at the wrong hour."
+msgstr "MetaTrader מסמנת את הנרות לפי השעה של הברוקר. שנה את ההגדרה רק אם הנרות מופיעים בשעה שגויה."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Method"
@@ -12438,35 +12438,35 @@ msgstr "שיטה"
 
 #: src/model/drawings/style.rs
 msgid "Middle"
-msgstr "Middle"
+msgstr "אמצע"
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Middle 90% of runs"
-msgstr "Middle 90% of runs"
+msgstr "90% האמצעיים של הריצות"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Middle line"
-msgstr "Middle line"
+msgstr "קו אמצע"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Middle line color"
-msgstr "Middle line color"
+msgstr "צבע קו האמצע"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Middle line style"
-msgstr "Middle line style"
+msgstr "סגנון קו האמצע"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Middle point"
-msgstr "Middle point"
+msgstr "נקודת אמצע"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Midline averages and a projected cloud that frames the trend."
-msgstr "Midline averages and a projected cloud that frames the trend."
+msgstr "ממוצעים של קווי אמצע וענן חזוי שמגדיר את גבולות המגמה."
 
 #: src/model/paper/ticket.rs
 msgid "Minimum is {minimum}."
-msgstr "Minimum is {minimum}."
+msgstr "הערך המזערי הוא {minimum}."
 
 #: src/ui/portfolio/transactions.rs
 msgid "Mining"
@@ -12474,41 +12474,41 @@ msgstr "כרייה"
 
 #: src/model/pattern/elliott.rs
 msgid "Minor"
-msgstr "Minor"
+msgstr "דרגה משנית"
 
 #: src/model/pattern/elliott.rs
 msgid "Minuette"
-msgstr "Minuette"
+msgstr "דרגת Minuette"
 
 #: src/model/pattern/elliott.rs
 msgid "Minute"
-msgstr "Minute"
+msgstr "דקה"
 
 #: src/ui/kit/timeframe_picker/grid.rs
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Minutes"
-msgstr "Minutes"
+msgstr "דקות"
 
 #: src/model/labels.rs
 msgid "Minutes go from 1 to {max}"
-msgstr "Minutes go from 1 to {max}"
+msgstr "מספר הדקות נע בין 1 ל־{max}"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Mirrored"
-msgstr "Mirrored"
+msgstr "משוקף"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Missing and revised data are counted in the newest {count} observations."
-msgstr "Missing and revised data are counted in the newest {count} observations."
+msgstr "נתונים חסרים ומתוקנים נספרים בתוך {count} התצפיות העדכניות ביותר."
 
 #: src/model/portfolio/csv.rs
 msgid "Missing columns: {columns}."
-msgstr "Missing columns: {columns}."
+msgstr "עמודות חסרות: {columns}."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Mode"
-msgstr "Mode"
+msgstr "מצב"
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/doji/engine.rs
@@ -12518,48 +12518,48 @@ msgstr "מודל"
 
 #: src/model/paper/format.rs
 msgid "Modified"
-msgstr "Modified"
+msgstr "שונה"
 
 #: src/model/drawings/mod.rs
 msgid "Modified Schiff"
-msgstr "Modified Schiff"
+msgstr "Schiff מותאם"
 
 #: src/model/drawings/tool.rs
 msgid "Modified Schiff pitchfork"
-msgstr "Modified Schiff pitchfork"
+msgstr "מזלג Schiff מותאם"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Modified line {line}"
-msgstr "Modified line {line}"
+msgstr "שונתה שורה {line}"
 
 #: src/pine_studio/editor/diff_view.rs
 msgid "Modified lines {first}–{last}"
-msgstr "Modified lines {first}–{last}"
+msgstr "שונו שורות {first}–{last}"
 
 #: src/model/indicators/catalog.rs
 msgid "Momentum"
-msgstr "Momentum"
+msgstr "מומנטום"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Money Flow Index"
-msgstr "Money Flow Index"
+msgstr "מדד זרימת הכסף"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Monthly"
-msgstr "Monthly"
+msgstr "חודשי"
 
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
 msgid "Monthly candles"
-msgstr "Monthly candles"
+msgstr "נרות חודשיים"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Months"
-msgstr "Months"
+msgstr "חודשים"
 
 #: src/model/labels.rs
 msgid "Months go from 1 to {max}"
-msgstr "Months go from 1 to {max}"
+msgstr "מספר החודשים נע בין 1 ל־{max}"
 
 #: src/ui/chart/legend/mod.rs
 #: src/ui/chart/settings/compare.rs
@@ -12570,25 +12570,25 @@ msgstr "עוד"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More Fibonacci and Gann tools"
-msgstr "More Fibonacci and Gann tools"
+msgstr "כלי פיבונאצ'י ו־Gann נוספים"
 
 #: src/ui/alert/center.rs
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/paper/tables.rs
 msgid "More actions"
-msgstr "More actions"
+msgstr "פעולות נוספות"
 
 #: src/ui/webhook/settings.rs
 msgid "More actions for {name}"
-msgstr "More actions for {name}"
+msgstr "פעולות נוספות עבור {name}"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More brushes, arrows and shapes"
-msgstr "More brushes, arrows and shapes"
+msgstr "מברשות, חצים וצורות נוספים"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More chart patterns, Elliott waves and cycles"
-msgstr "More chart patterns, Elliott waves and cycles"
+msgstr "תבניות גרפיות, גלי אליוט ומחזורים נוספים"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More cursors"
@@ -12596,180 +12596,180 @@ msgstr "סמנים נוספים"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "More financials"
-msgstr "More financials"
+msgstr "נתונים כספיים נוספים"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More forecasting, volume and measurement tools"
-msgstr "More forecasting, volume and measurement tools"
+msgstr "כלי תחזית, נפח ומדידה נוספים"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "More info"
-msgstr "More info"
+msgstr "מידע נוסף"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More lines, channels and pitchforks"
-msgstr "More lines, channels and pitchforks"
+msgstr "קווים, ערוצים ומזלגות נוספים"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "More pages"
-msgstr "More pages"
+msgstr "עמודים נוספים"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "More text and notes"
-msgstr "More text and notes"
+msgstr "טקסט והערות נוספים"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "More to explore"
-msgstr "More to explore"
+msgstr "עוד דברים שכדאי לגלות"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "More {symbol} dividends"
-msgstr "More {symbol} dividends"
+msgstr "דיבידנדים נוספים של {symbol}"
 
 #: src/ui/settings/graphics.rs
 msgid "Mouse and display"
-msgstr "Mouse and display"
+msgstr "עכבר ותצוגה"
 
 #: src/service/update/install/app_bundle.rs
 msgid "Move DegenView to the Applications folder first."
-msgstr "Move DegenView to the Applications folder first."
+msgstr "תחילה העבר את DegenView לתיקיית היישומים."
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Move Down"
-msgstr "Move Down"
+msgstr "העבר למטה"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Move Line Down"
-msgstr "Move Line Down"
+msgstr "העבר שורה למטה"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Move Line Up"
-msgstr "Move Line Up"
+msgstr "העבר שורה למעלה"
 
 #: src/native_bridge.rs
 #: src/ui/window/tab_bar/menu.rs
 msgid "Move Tab to New Window"
-msgstr "Move Tab to New Window"
+msgstr "העבר לשונית לחלון חדש"
 
 #: src/ui/window/tab_bar/menu.rs
 #: src/ui/window/tab_bar/tests.rs
 msgid "Move Tab to Window"
-msgstr "Move Tab to Window"
+msgstr "העבר לשונית לחלון"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Move Up"
-msgstr "Move Up"
+msgstr "העבר למעלה"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Move down"
-msgstr "Move down"
+msgstr "הזז למטה"
 
 #: src/ui/workspace/favorites_bar.rs
 msgid "Move favorites toolbar"
-msgstr "Move favorites toolbar"
+msgstr "הזז את סרגל המועדפים"
 
 #: src/ui/settings/brokers.rs
 msgid "Move funds"
-msgstr "Move funds"
+msgstr "העבר כספים"
 
 #: src/ui/chart/buttons.rs
 msgid "Move pane down"
-msgstr "Move pane down"
+msgstr "העבר חלונית למטה"
 
 #: src/ui/chart/buttons.rs
 msgid "Move pane up"
-msgstr "Move pane up"
+msgstr "העבר חלונית למעלה"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Move this asset's transactions to a different market."
-msgstr "Move this asset's transactions to a different market."
+msgstr "העבר את העסקאות של הנכס הזה לשוק אחר."
 
 #: src/ui/webhook/editor.rs
 msgid "Move to Secret"
-msgstr "Move to Secret"
+msgstr "העבר לערך סודי"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Move to Section"
-msgstr "Move to Section"
+msgstr "העבר למקטע"
 
 #: src/ui/chart/card/overlay_card.rs
 msgid "Move to its own pane"
-msgstr "Move to its own pane"
+msgstr "העבר לחלונית נפרדת"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Move up"
-msgstr "Move up"
+msgstr "הזז למעלה"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Move, collapse, maximize and remove, on each script pane."
-msgstr "Move, collapse, maximize and remove, on each script pane."
+msgstr "העבר, כווץ, הגדל והסר כל חלונית סקריפט."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Moving Average Convergence Divergence with signal and histogram."
-msgstr "Moving Average Convergence Divergence with signal and histogram."
+msgstr "מדד MACD ‏(התכנסות והתבדרות של ממוצעים נעים), עם קו אות והיסטוגרמה."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Moving Average Ribbon"
-msgstr "Moving Average Ribbon"
+msgstr "סרט ממוצעים נעים"
 
 #: src/ui/snapshot_studio/window/preview.rs
 msgid "Moving the picture is not available for several charts"
-msgstr "Moving the picture is not available for several charts"
+msgstr "לא ניתן להזיז את התמונה כאשר מוצגים כמה גרפים"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Multiply prices by"
-msgstr "Multiply prices by"
+msgstr "הכפל מחירים ב־"
 
 #: src/model/paper/ticket.rs
 msgid "Must be a multiple of {step}."
-msgstr "Must be a multiple of {step}."
+msgstr "הערך חייב להיות כפולה של {step}."
 
 #: src/model/paper/ticket.rs
 msgid "Must be above {price}."
-msgstr "Must be above {price}."
+msgstr "הערך חייב להיות גבוה מ־{price}."
 
 #: src/model/paper/ticket.rs
 msgid "Must be below {price}."
-msgstr "Must be below {price}."
+msgstr "הערך חייב להיות נמוך מ־{price}."
 
 #: src/ui/paper/account_sheet.rs
 msgid "Must be between 1× and 1000×."
-msgstr "Must be between 1× and 1000×."
+msgstr "הערך חייב להיות בין ‎1× ל־‎1000×."
 
 #: src/model/paper/ticket.rs
 #: src/model/portfolio/editor.rs
 #: src/ui/paper/account_sheet.rs
 msgid "Must be greater than zero."
-msgstr "Must be greater than zero."
+msgstr "הערך חייב להיות גדול מאפס."
 
 #: src/workspace/layout/mod.rs
 msgid "My Chart"
-msgstr "My Chart"
+msgstr "הגרף שלי"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "My Template"
-msgstr "My Template"
+msgstr "התבנית שלי"
 
 #: src/ui/settings/dxfeed.rs
 msgid "My account"
-msgstr "My account"
+msgstr "החשבון שלי"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "My program"
-msgstr "My program"
+msgstr "התוכנית שלי"
 
 #: src/ui/indicator_picker/sections.rs
 msgid "My scripts"
-msgstr "My scripts"
+msgstr "הסקריפטים שלי"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/templates/mod.rs
 msgid "My templates"
-msgstr "My templates"
+msgstr "התבניות שלי"
 
 #: src/ui/drawing/properties/templates.rs
 msgid "My {tool}"
-msgstr "My {tool}"
+msgstr "{tool} שלי"
 
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/drawing/properties/content.rs
@@ -12784,23 +12784,23 @@ msgstr "שם"
 
 #: src/ui/portfolio/empty.rs
 msgid "Name it and pick the currency it reports in."
-msgstr "Name it and pick the currency it reports in."
+msgstr "תן לו שם ובחר את המטבע שבו הוא מדווח."
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Name the copy."
-msgstr "Name the copy."
+msgstr "תן שם לעותק."
 
 #: src/ui/chart/settings/style.rs
 msgid "Name the highest high and lowest low in view."
-msgstr "Name the highest high and lowest low in view."
+msgstr "תן שם לשיא הגבוה ביותר ולשפל הנמוך ביותר שמוצגים בתצוגה."
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Name the new watchlist."
-msgstr "Name the new watchlist."
+msgstr "תן שם לרשימת המעקב החדשה."
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Name the new watchlist. {name} will be added to it."
-msgstr "Name the new watchlist. {name} will be added to it."
+msgstr "תן שם לרשימת המעקב החדשה. {name} יתווסף אליה."
 
 #: src/ui/drawing/properties/content.rs
 msgid "Name this image"
