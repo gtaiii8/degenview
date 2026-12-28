@@ -19025,7 +19025,7 @@ msgstr "הצג חלונית מסחר"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Trading panel"
-msgstr "חלונית המסחר"
+msgstr "חלונית מסחר"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Show Preview Chart"
@@ -20435,7 +20435,7 @@ msgstr "צלם תמונות של גרפים"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Take profit"
-msgstr "טייק פרופיט"
+msgstr "Take Profit"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Take profit / stop loss"
@@ -22636,7 +22636,7 @@ msgstr "Tiingo's free plan covers forex pairs, metals and index CFDs. DegenView 
 #: src/ui/trade/tables.rs
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Time"
-msgstr "שעה"
+msgstr "זמן"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Time (UTC)"
@@ -22644,7 +22644,7 @@ msgstr "Time (UTC)"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Time axis"
-msgstr "Time axis"
+msgstr "ציר הזמן"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Time column"
@@ -22656,11 +22656,11 @@ msgstr "Time cycles"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Time format"
-msgstr "Time format"
+msgstr "תבנית שעה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Time in force"
-msgstr "Time in force"
+msgstr "תוקף ההוראה"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Time label"
@@ -22681,7 +22681,7 @@ msgstr "Time of the replay cursor, in your time zone"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Time range"
-msgstr "Time range"
+msgstr "טווח זמן"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Time windows"
@@ -22722,7 +22722,7 @@ msgstr "Timeframe: {timeframe}. Choose another"
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "Timeframes"
-msgstr "Timeframes"
+msgstr "טווחי זמן"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Times are when candles closed"
@@ -22822,7 +22822,7 @@ msgstr "Tool: {tool}"
 #: src/model/drawings/style.rs
 #: src/ui/chart/settings/canvas.rs
 msgid "Top"
-msgstr "Top"
+msgstr "עליון"
 
 #: src/ui/calendar/panel.rs
 msgid "Top 20 economies"
@@ -22838,7 +22838,7 @@ msgstr "Top Performers"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Top labels"
-msgstr "Top labels"
+msgstr "תוויות למעלה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Top-left corner"
@@ -22877,19 +22877,19 @@ msgstr "Total ({currency})"
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/statistics/hero.rs
 msgid "Total P&L"
-msgstr "Total P&L"
+msgstr "רווח והפסד כולל"
 
 #: src/ui/portfolio/holdings.rs
 msgid "Total Value"
-msgstr "Total Value"
+msgstr "שווי כולל"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Total assets"
-msgstr "Total assets"
+msgstr "סך הנכסים"
 
 #: src/model/portfolio/editor.rs
 msgid "Total cost"
-msgstr "Total cost"
+msgstr "עלות כוללת"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Total debt"
@@ -22976,7 +22976,7 @@ msgstr "Trading fee ({percent}%)"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Trading hours"
-msgstr "Trading hours"
+msgstr "שעות מסחר"
 
 #: src/model/chart/context/mod.rs
 msgid "Trading session"
@@ -23005,7 +23005,7 @@ msgstr "Traditional"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Transaction"
-msgstr "Transaction"
+msgstr "עסקה"
 
 #: src/ui/portfolio/transaction_editor.rs
 msgid "Transaction not saved"
@@ -23041,7 +23041,7 @@ msgstr "Transparency"
 
 #: src/model/indicators/catalog.rs
 msgid "Trend"
-msgstr "Trend"
+msgstr "מגמה"
 
 #: src/model/indicators/mod.rs
 #: src/ui/chart/settings/indicators.rs
@@ -23084,7 +23084,7 @@ msgstr "Triangle pattern"
 
 #: src/ui/trade/tables.rs
 msgid "Trigger"
-msgstr "Trigger"
+msgstr "הפעלה"
 
 #: src/ui/alert/center.rs
 #: src/ui/alert/script_list.rs
@@ -23432,7 +23432,7 @@ msgstr "אזור הזמן אינו מוכר. השתמש בשם כגון America/
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Unlock"
-msgstr "ביטול נעילה"
+msgstr "בטל נעילה"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Unlock all drawings"
@@ -23531,7 +23531,7 @@ msgstr "בקרוב"
 #: src/ui/window/update_indicator.rs
 #: src/ui/window/update_sheet/mod.rs
 msgid "Update"
-msgstr "עדכון"
+msgstr "עדכן"
 
 #: src/ui/doji/transcript.rs
 msgid "Update Claude Code to use it here."
@@ -23596,7 +23596,7 @@ msgstr "מעדכן {percent}%"
 
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Upload"
-msgstr "העלאה"
+msgstr "העלה"
 
 #: src/ui/settings/sync.rs
 msgid "Upload This Mac's Data Again"
@@ -23991,7 +23991,7 @@ msgstr "תצוגה"
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "View All"
-msgstr "הצגת הכול"
+msgstr "הצג הכול"
 
 #: src/ui/mcp/activity.rs
 msgid "View All Activity…"
@@ -24082,7 +24082,7 @@ msgstr "Volatility"
 #: src/ui/settings/data_sources/words.rs
 #: src/ui/watchlist/sidebar/detail.rs
 msgid "Volume"
-msgstr "נפח"
+msgstr "נפח מסחר"
 
 #: src/model/indicators/catalog.rs
 msgid "Volume & Flow"
@@ -24129,7 +24129,7 @@ msgstr "Waiting for current market data."
 #: src/ui/alert/script_list.rs
 #: src/ui/settings/window.rs
 msgid "Waiting for data"
-msgstr "Waiting for data"
+msgstr "ממתין לנתונים"
 
 #: src/ui/market_flow/mod.rs
 msgid "Waiting for liquidations"
@@ -24371,7 +24371,7 @@ msgstr "Webhooks {delivered}/{total} delivered"
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
 msgid "Weekly candles"
-msgstr "Weekly candles"
+msgstr "נרות שבועיים"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Weeks"
@@ -24573,7 +24573,7 @@ msgstr "Wide landscape"
 #: src/ui/snapshot_studio/window/footer.rs
 #: src/ui/snapshot_studio/window/tests.rs
 msgid "Width"
-msgstr "Width"
+msgstr "רוחב"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Width point"
@@ -24772,7 +24772,7 @@ msgstr "Yearly Low"
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
 msgid "Yearly candles"
-msgstr "Yearly candles"
+msgstr "נרות שנתיים"
 
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
@@ -24989,12 +24989,12 @@ msgstr "ערך אפס מחשב אותו לפי שתי נקודות העיגון.
 #: src/ui/chart/buttons.rs
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Zoom in"
-msgstr "התקרבות"
+msgstr "הגדל"
 
 #: src/ui/chart/buttons.rs
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Zoom out"
-msgstr "התרחקות"
+msgstr "הקטן"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Zoom, scroll and reset, at the foot of the chart."
@@ -28957,7 +28957,7 @@ msgstr "מחיר תיאורטי"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Volume"
-msgstr "נפח"
+msgstr "נפח מסחר"
 
 #: src/ui/market_flow/book/ladder.rs
 msgctxt "order book"
