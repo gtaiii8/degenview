@@ -13148,7 +13148,7 @@ msgstr "No Holdings"
 
 #: src/ui/watchlist/sidebar/content.rs
 msgid "No Matches"
-msgstr "No Matches"
+msgstr "אין התאמות"
 
 #: src/ui/portfolio/transactions.rs
 msgid "No Matching Transactions"
@@ -13156,7 +13156,7 @@ msgstr "No Matching Transactions"
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "No Open Positions"
-msgstr "No Open Positions"
+msgstr "אין פוזיציות פתוחות"
 
 #: src/ui/portfolio/cards/mod.rs
 #: src/ui/portfolio/sheets.rs
@@ -13169,7 +13169,7 @@ msgstr "No Price History"
 
 #: src/ui/alert/center.rs
 msgid "No Results"
-msgstr "No Results"
+msgstr "אין תוצאות"
 
 #: src/ui/portfolio/statistics/pnl.rs
 msgid "No Results Yet"
@@ -13194,13 +13194,13 @@ msgstr "No Section"
 
 #: src/ui/watchlist/sidebar/content.rs
 msgid "No Symbols"
-msgstr "No Symbols"
+msgstr "אין סמלים"
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/import_preview.rs
 #: src/ui/portfolio/transactions.rs
 msgid "No Transactions"
-msgstr "No Transactions"
+msgstr "אין עסקאות"
 
 #: src/ui/alert/center.rs
 msgid "No Trigger History"
@@ -13208,7 +13208,7 @@ msgstr "No Trigger History"
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "No Watchlists"
-msgstr "No Watchlists"
+msgstr "אין רשימות מעקב"
 
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "No Win Rate Yet"
@@ -13305,7 +13305,7 @@ msgstr "No data arrived. The server's last message: {message}"
 
 #: src/ui/chart/card/error_state.rs
 msgid "No data available"
-msgstr "No data available"
+msgstr "אין נתונים זמינים"
 
 #: src/service/provider_message.rs
 msgid "No data is available for {symbol} on Alpaca's free {feed} feed."
@@ -13341,7 +13341,7 @@ msgstr "No entries match these filters."
 
 #: src/ui/calendar/panel.rs
 msgid "No events"
-msgstr "No events"
+msgstr "אין אירועים"
 
 #: src/ui/tradingview/words.rs
 msgid "No exchange here lists it"
@@ -13496,7 +13496,7 @@ msgstr "No order history"
 
 #: src/ui/trade/tables.rs
 msgid "No orders"
-msgstr "No orders"
+msgstr "אין הוראות"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "No panes"
@@ -13504,7 +13504,7 @@ msgstr "No panes"
 
 #: src/ui/paper/header.rs
 msgid "No paper account"
-msgstr "No paper account"
+msgstr "אין חשבון מסחר מדומה"
 
 #: src/ui/portfolio/sheets.rs
 msgid "No portfolios yet · Create one to start tracking."
@@ -14481,7 +14481,7 @@ msgstr "Opacity percent"
 #: src/ui/settings/data_sources/words.rs
 #: src/ui/tradingview/done.rs
 msgid "Open"
-msgstr "פתיחה"
+msgstr "פתח"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Open 24/5"
@@ -14505,7 +14505,7 @@ msgstr "Open Bitpanda’s API keys page"
 
 #: src/ui/alert/script_list.rs
 msgid "Open Chart"
-msgstr "Open Chart"
+msgstr "פתח גרף"
 
 #: src/ui/doji/ball.rs
 msgid "Open Doji"
@@ -14596,7 +14596,7 @@ msgstr "Open in Focused Chart"
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Open in New Tab"
-msgstr "Open in New Tab"
+msgstr "פתח בלשונית חדשה"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Open in new tab"
@@ -14604,12 +14604,12 @@ msgstr "Open in new tab"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Open interest"
-msgstr "Open interest"
+msgstr "ריבית פתוחה"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/content.rs
 msgid "Open link"
-msgstr "Open link"
+msgstr "פתח קישור"
 
 #: src/trading/broker/backend.rs
 #: src/ui/trade/order_sheet/open_orders.rs
@@ -14618,7 +14618,7 @@ msgstr "הוראות פתוחות"
 
 #: src/trading/broker/backend.rs
 msgid "Open positions"
-msgstr "Open positions"
+msgstr "פוזיציות פתוחות"
 
 #: src/ui/settings/api_keys.rs
 msgid "Open the API Keys section of the dashboard and generate a key."
@@ -14658,7 +14658,7 @@ msgstr "Open the release page on GitHub"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "Open watchlist"
-msgstr "פתיחת רשימת המעקב"
+msgstr "פתח רשימת מעקב"
 
 #: src/pine_studio/library/picker.rs
 msgid "Open your copy"
@@ -14734,7 +14734,7 @@ msgstr "הוראה"
 
 #: src/model/broker/ticket.rs
 msgid "Order cancelled"
-msgstr "Order cancelled"
+msgstr "ההוראה בוטלה"
 
 #: src/model/paper/mod.rs
 msgid "Order cannot be simulated reliably because market data is stale."
@@ -14746,7 +14746,7 @@ msgstr "Order expired"
 
 #: src/model/broker/ticket.rs
 msgid "Order filled"
-msgstr "Order filled"
+msgstr "ההוראה בוצעה"
 
 #: src/ui/broker/panel.rs
 msgid "Order not changed"
@@ -14770,7 +14770,7 @@ msgstr "Order placed."
 
 #: src/model/broker/ticket.rs
 msgid "Order rejected"
-msgstr "Order rejected"
+msgstr "ההוראה נדחתה"
 
 #: src/model/paper/mod.rs
 msgid "Order rejected: insufficient available funds. Required margin: {required}; available funds: {available}."
@@ -29038,7 +29038,7 @@ msgstr "בוצע"
 #: src/trading/paper/backend.rs
 msgctxt "order status"
 msgid "Open"
-msgstr "פתיחה"
+msgstr "פתח"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
@@ -29158,7 +29158,7 @@ msgstr "חינם"
 #: src/model/labels.rs
 msgctxt "price"
 msgid "Open"
-msgstr "פתיחה"
+msgstr "פתח"
 
 #: src/model/paper/note.rs
 msgctxt "price a fill used"
