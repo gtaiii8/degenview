@@ -126,7 +126,7 @@ fn port_control(
     {
         actions.push(McpAction::SetPort(value));
     }
-    let response = field(ui, id, &mut state.port_text, "8765", 72.0);
+    let response = field(ui, id, &mut state.port_text, "8766", 72.0);
     // Digits only: nothing else is a port.
     state.port_text.retain(|c| c.is_ascii_digit());
     state.port_text.truncate(5);
