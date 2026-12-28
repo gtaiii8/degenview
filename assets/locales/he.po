@@ -14939,35 +14939,35 @@ msgstr "פקודת הדמו עודכנה"
 
 #: src/model/paper/note.rs
 msgid "PAPER position of {quantity} {symbol} removed with no profit or loss: it is priced in {quote}, which a {currency} account cannot book"
-msgstr "PAPER position of {quantity} {symbol} removed with no profit or loss: it is priced in {quote}, which a {currency} account cannot book"
+msgstr "פוזיציית מסחר מדומה של {quantity} {symbol} הוסרה ללא רווח או הפסד: המחיר נקוב ב־{quote}, שאותו חשבון במטבע {currency} אינו יכול לרשום."
 
 #: src/model/paper/note.rs
 msgid "PAPER position of {quantity} {symbol} removed with no profit or loss: it was not opened at the contract's size"
-msgstr "PAPER position of {quantity} {symbol} removed with no profit or loss: it was not opened at the contract's size"
+msgstr "פוזיציית מסחר מדומה של {quantity} {symbol} הוסרה ללא רווח או הפסד: היא לא נפתחה בגודל החוזה."
 
 #: src/model/paper/note.rs
 msgid "PAPER protection canceled; the position is closed"
-msgstr "PAPER protection canceled; the position is closed"
+msgstr "ההגנה של הפוזיציה המדומה בוטלה; הפוזיציה נסגרה."
 
 #: src/model/paper/note.rs
 msgid "PAPER protection canceled; the position reversed"
-msgstr "PAPER protection canceled; the position reversed"
+msgstr "ההגנה של הפוזיציה המדומה בוטלה; הפוזיציה שינתה כיוון."
 
 #: src/model/paper/note.rs
 msgid "PAPER protection resized to the remaining {size}"
-msgstr "PAPER protection resized to the remaining {size}"
+msgstr "ההגנה של הפוזיציה המדומה הותאמה לגודל שנותר: {size}."
 
 #: src/model/paper/note.rs
 msgid "PAPER {role} protection activated"
-msgstr "PAPER {role} protection activated"
+msgstr "הגנת {role} בחשבון המסחר המדומה הופעלה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Page numbers"
-msgstr "Page numbers"
+msgstr "מספרי עמודים"
 
 #: src/ui/mcp/activity.rs
 msgid "Page {page} of {pages}"
-msgstr "Page {page} of {pages}"
+msgstr "עמוד {page} מתוך {pages}"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Pane"
@@ -14975,11 +14975,11 @@ msgstr "חלונית"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Pane separators"
-msgstr "Pane separators"
+msgstr "מפרידי חלוניות"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Panning one chart moves the others to the same point in time."
-msgstr "Panning one chart moves the others to the same point in time."
+msgstr "הזזת התצוגה בגרף אחד מעבירה גם את שאר הגרפים לאותה נקודת זמן."
 
 #: src/model/mcp/mod.rs
 msgid "Paper Trading"
@@ -14987,19 +14987,19 @@ msgstr "מסחר מדומה"
 
 #: src/model/paper/mod.rs
 msgid "Paper account not found."
-msgstr "Paper account not found."
+msgstr "חשבון המסחר המדומה לא נמצא."
 
 #: src/ui/settings/broker_words.rs
 msgid "Paper keys read and trade the paper account only. No real money is involved."
-msgstr "Paper keys read and trade the paper account only. No real money is involved."
+msgstr "מפתחות למסחר מדומה מאפשרים קריאה וביצוע עסקאות בחשבון המדומה בלבד. לא מעורב כסף אמיתי."
 
 #: src/model/paper/mod.rs
 msgid "Paper order not found."
-msgstr "Paper order not found."
+msgstr "פקודת המסחר המדומה לא נמצאה."
 
 #: src/workspace/chart/context/mod.rs
 msgid "Paper orders are not available during replay."
-msgstr "Paper orders are not available during replay."
+msgstr "פקודות מסחר מדומה אינן זמינות במהלך הפעלה חוזרת."
 
 #: src/trading/paper/backend.rs
 #: src/ui/settings/brokers.rs
@@ -15009,11 +15009,11 @@ msgstr "מסחר מדומה"
 
 #: src/trading/paper/backend.rs
 msgid "Paper trading has no price for this chart."
-msgstr "Paper trading has no price for this chart."
+msgstr "למסחר המדומה אין מחיר זמין עבור הגרף הזה."
 
 #: src/workspace/chart/context/mod.rs
 msgid "Paper trading is not available for this chart."
-msgstr "Paper trading is not available for this chart."
+msgstr "מסחר מדומה אינו זמין עבור הגרף הזה."
 
 #: src/ui/paper/panel/mod.rs
 #: src/ui/paper/panel_gallery.rs
@@ -15022,7 +15022,7 @@ msgstr "הגדרות מסחר מדומה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Parabolic SAR"
-msgstr "Parabolic SAR"
+msgstr "SAR פרבולי"
 
 #: src/model/drawings/tool.rs
 msgid "Parallel channel"
@@ -15030,11 +15030,11 @@ msgstr "ערוץ מקביל"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Parameter name"
-msgstr "Parameter name"
+msgstr "שם פרמטר"
 
 #: src/model/editor_theme/roles.rs
 msgid "Parameters of the script's own functions, and name= labels in calls to them."
-msgstr "Parameters of the script's own functions, and name= labels in calls to them."
+msgstr "הפרמטרים של הפונקציות שהסקריפט מגדיר בעצמו, וכן תוויות name= בקריאות אליהן."
 
 #: src/model/paper/format.rs
 msgid "Partial fill"
@@ -15042,27 +15042,27 @@ msgstr "ביצוע חלקי"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Partial profile"
-msgstr "Partial profile"
+msgstr "פרופיל חלקי"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Partial: cancelled after {bars} bars."
-msgstr "Partial: cancelled after {bars} bars."
+msgstr "חלקי: בוטל לאחר {bars} נרות."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Partial: cancelled during bar {bars}."
-msgstr "Partial: cancelled during bar {bars}."
+msgstr "חלקי: בוטל במהלך נר {bars}."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Partial: the script failed on bar {bars}: {message}"
-msgstr "Partial: the script failed on bar {bars}: {message}"
+msgstr "חלקי: הסקריפט נכשל בנר {bars}: ‏{message}"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Partial: the script ran out of time after {bars} bars."
-msgstr "Partial: the script ran out of time after {bars} bars."
+msgstr "חלקי: הזמן שהוקצב לסקריפט הסתיים לאחר {bars} נרות."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Partial: the script ran out of time during bar {bars}."
-msgstr "Partial: the script ran out of time during bar {bars}."
+msgstr "חלקי: הזמן שהוקצב לסקריפט הסתיים במהלך נר {bars}."
 
 #: src/ui/settings/broker_words.rs
 msgid "Passphrase"
@@ -15076,7 +15076,7 @@ msgstr "סיסמה"
 
 #: src/ui/portfolio/cards/value.rs
 msgid "Past month"
-msgstr "Past month"
+msgstr "החודש הקודם"
 
 #: src/model/chart/context/mod.rs
 #: src/native_bridge.rs
@@ -15088,15 +15088,15 @@ msgstr "הדבק"
 
 #: src/model/annotation/link_card.rs
 msgid "Paste a link."
-msgstr "Paste a link."
+msgstr "הדבק קישור."
 
 #: src/ui/settings/broker_words.rs
 msgid "Paste both into the fields below."
-msgstr "Paste both into the fields below."
+msgstr "הדבק את שניהם בשדות שלהלן."
 
 #: src/ui/settings/broker_words.rs
 msgid "Paste both into the fields below. Orders placed here use simulated money: nothing real is bought or sold."
-msgstr "Paste both into the fields below. Orders placed here use simulated money: nothing real is bought or sold."
+msgstr "הדבק את שניהם בשדות שלהלן. פקודות שנשלחות כאן משתמשות בכסף מדומה: לא מתבצעת קנייה או מכירה אמיתית."
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Paste from clipboard"
@@ -15104,19 +15104,19 @@ msgstr "הדבק מלוח ההעתקה"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Paste it below and turn ImgBB on."
-msgstr "Paste it below and turn ImgBB on."
+msgstr "הדבק אותו למטה והפעל את ImgBB."
 
 #: src/ui/settings/api_keys.rs
 msgid "Paste it here."
-msgstr "Paste it here."
+msgstr "הדבק אותו כאן."
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Paste style"
-msgstr "Paste style"
+msgstr "הדבק סגנון"
 
 #: src/ui/watchlist/sidebar/modals.rs
 msgid "Paste symbols or open a text file."
-msgstr "Paste symbols or open a text file."
+msgstr "הדבק סמלים או פתח קובץ טקסט."
 
 #: src/ui/settings/broker_words.rs
 msgid "Paste the API key and your private key into the fields below. The private key never leaves this computer."
@@ -15570,7 +15570,7 @@ msgstr "הצג סמן כאשר האות חוצה את הרמה"
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/pine/report.rs
 msgid "Point & Figure"
-msgstr "Point & Figure"
+msgstr "נקודות ועמודות"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Point 1"
@@ -15971,28 +15971,28 @@ msgstr "טווח מחירים"
 
 #: src/ui/chart/scale_menu.rs
 msgid "Price scale: Logarithmic, shown linear while a price is at or below zero"
-msgstr "Price scale: Logarithmic, shown linear while a price is at or below zero"
+msgstr "סולם מחירים: לוגריתמי; מוצג ליניארית כאשר המחיר אפס או נמוך ממנו"
 
 #: src/ui/chart/scale_menu.rs
 msgid "Price scale: {mode}"
-msgstr "Price scale: {mode}"
+msgstr "סולם מחירים: {mode}"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Price to book"
-msgstr "Price to book"
+msgstr "מחיר להון עצמי"
 
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Price to earnings"
-msgstr "Price to earnings"
+msgstr "מכפיל רווח"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Price to sales"
-msgstr "Price to sales"
+msgstr "מכפיל מכירות"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Price {price}"
-msgstr "Price {price}"
+msgstr "מחיר {price}"
 
 #: src/model/labels.rs
 msgid "Price-Based"
@@ -16003,7 +16003,7 @@ msgstr "Price-Based"
 #: src/ui/portfolio/statistics/pnl.rs
 #: src/ui/portfolio/statistics/win_rate.rs
 msgid "Priced holdings appear here."
-msgstr "Priced holdings appear here."
+msgstr "אחזקות שעבורן קיים מחיר יופיעו כאן."
 
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/settings/data_sources/words.rs
@@ -16012,31 +16012,31 @@ msgstr "מחירים"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Prices and fees in {currency}"
-msgstr "Prices and fees in {currency}"
+msgstr "מחירים ועמלות ב־{currency}"
 
 #: src/ui/portfolio/history_notice.rs
 msgid "Prices for {assets} could not be loaded, so this history leaves it out. DegenView tries again later."
 msgid_plural "Prices for {assets} could not be loaded, so this history leaves them out. DegenView tries again later."
-msgstr[0] "Prices for {assets} could not be loaded, so this history leaves it out. DegenView tries again later."
-msgstr[1] "Prices for {assets} could not be loaded, so this history leaves them out. DegenView tries again later."
-msgstr[2] "Prices for {assets} could not be loaded, so this history leaves them out. DegenView tries again later."
-msgstr[3] "Prices for {assets} could not be loaded, so this history leaves them out. DegenView tries again later."
+msgstr[0] "לא ניתן לטעון מחירים עבור {assets}, ולכן הם לא נכללים בהיסטוריה הזאת. DegenView ינסה שוב מאוחר יותר."
+msgstr[1] "לא ניתן לטעון מחירים עבור {assets}, ולכן הם לא נכללים בהיסטוריה הזאת. DegenView ינסה שוב מאוחר יותר."
+msgstr[2] "לא ניתן לטעון מחירים עבור {assets}, ולכן הם לא נכללים בהיסטוריה הזאת. DegenView ינסה שוב מאוחר יותר."
+msgstr[3] "לא ניתן לטעון מחירים עבור {assets}, ולכן הם לא נכללים בהיסטוריה הזאת. DegenView ינסה שוב מאוחר יותר."
 
 #: src/ui/portfolio/history_notice.rs
 msgid "Prices for {assets} could only be loaded from {date} on, so this history leaves it out before then. DegenView tries again later."
 msgid_plural "Prices for {assets} could only be loaded from {date} on, so this history leaves them out before then. DegenView tries again later."
-msgstr[0] "Prices for {assets} could only be loaded from {date} on, so this history leaves it out before then. DegenView tries again later."
-msgstr[1] "Prices for {assets} could only be loaded from {date} on, so this history leaves them out before then. DegenView tries again later."
-msgstr[2] "Prices for {assets} could only be loaded from {date} on, so this history leaves them out before then. DegenView tries again later."
-msgstr[3] "Prices for {assets} could only be loaded from {date} on, so this history leaves them out before then. DegenView tries again later."
+msgstr[0] "ניתן לטעון מחירים עבור {assets} רק החל מ־{date}, ולכן הם לא נכללים בהיסטוריה שלפני מועד זה. DegenView ינסה שוב מאוחר יותר."
+msgstr[1] "ניתן לטעון מחירים עבור {assets} רק החל מ־{date}, ולכן הם לא נכללים בהיסטוריה שלפני מועד זה. DegenView ינסה שוב מאוחר יותר."
+msgstr[2] "ניתן לטעון מחירים עבור {assets} רק החל מ־{date}, ולכן הם לא נכללים בהיסטוריה שלפני מועד זה. DegenView ינסה שוב מאוחר יותר."
+msgstr[3] "ניתן לטעון מחירים עבור {assets} רק החל מ־{date}, ולכן הם לא נכללים בהיסטוריה שלפני מועד זה. DegenView ינסה שוב מאוחר יותר."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Prices grow downward instead of upward."
-msgstr "Prices grow downward instead of upward."
+msgstr "המחירים עולים כלפי מטה במקום כלפי מעלה."
 
 #: src/ui/portfolio/empty.rs
 msgid "Prices stream in for every asset you hold."
-msgstr "Prices stream in for every asset you hold."
+msgstr "מחירים מתקבלים ברציפות עבור כל נכס שבאחזקתך."
 
 #: src/model/pattern/elliott.rs
 msgid "Primary"
@@ -16044,31 +16044,31 @@ msgstr "ראשי"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Print each level's price."
-msgstr "Print each level's price."
+msgstr "הצג את המחיר של כל רמה."
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Print each level's value."
-msgstr "Print each level's value."
+msgstr "הצג את הערך של כל רמה."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Print how closely the price follows the line (-1 to 1)."
-msgstr "Print how closely the price follows the line (-1 to 1)."
+msgstr "הצג עד כמה המחיר עוקב אחר הקו (‎-1 עד 1)."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Print the Fibonacci ratio of each leg on the dashed line it is measured along."
-msgstr "Print the Fibonacci ratio of each leg on the dashed line it is measured along."
+msgstr "הצג את יחס פיבונאצ'י של כל מקטע על הקו המקווקו שלאורכו הוא נמדד."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Print the name of each pivot beside it."
-msgstr "Print the name of each pivot beside it."
+msgstr "הצג לצד כל נקודת מפנה את שמה."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Print the name of each wave at its end."
-msgstr "Print the name of each wave at its end."
+msgstr "הצג את שם כל גל בקצה שלו."
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Print values as percentages."
-msgstr "Print values as percentages."
+msgstr "הצג ערכים באחוזים."
 
 #: src/ui/calendar/mod.rs
 msgid "Prior"
@@ -16076,7 +16076,7 @@ msgstr "קודם"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Prior day"
-msgstr "Prior day"
+msgstr "היום הקודם"
 
 #: src/ui/settings/snapshots.rs
 msgid "Privacy"
@@ -16096,35 +16096,35 @@ msgstr "מדוד ביצועים"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profile again"
-msgstr "Profile again"
+msgstr "צור פרופיל מחדש"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profile failed"
-msgstr "Profile failed"
+msgstr "יצירת הפרופיל נכשלה"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profile out of date"
-msgstr "Profile out of date"
+msgstr "הפרופיל אינו עדכני"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profile ready"
-msgstr "Profile ready"
+msgstr "הפרופיל מוכן"
 
 #: src/pine_studio/ai/profile.rs
 msgid "Profiled the draft · {count} bar · {time}"
 msgid_plural "Profiled the draft · {count} bars · {time}"
-msgstr[0] "Profiled the draft · {count} bar · {time}"
-msgstr[1] "Profiled the draft · {count} bars · {time}"
-msgstr[2] "Profiled the draft · {count} bars · {time}"
-msgstr[3] "Profiled the draft · {count} bars · {time}"
+msgstr[0] "נוצר פרופיל לטיוטה · {count} נר · {time}"
+msgstr[1] "נוצר פרופיל לטיוטה · {count} נרות · {time}"
+msgstr[2] "נוצר פרופיל לטיוטה · {count} נרות · {time}"
+msgstr[3] "נוצר פרופיל לטיוטה · {count} נרות · {time}"
 
 #: src/pine_studio/ai/profile.rs
 msgid "Profiled the draft · {count} bar · {time} · hottest line {line} ({share})"
 msgid_plural "Profiled the draft · {count} bars · {time} · hottest line {line} ({share})"
-msgstr[0] "Profiled the draft · {count} bar · {time} · hottest line {line} ({share})"
-msgstr[1] "Profiled the draft · {count} bars · {time} · hottest line {line} ({share})"
-msgstr[2] "Profiled the draft · {count} bars · {time} · hottest line {line} ({share})"
-msgstr[3] "Profiled the draft · {count} bars · {time} · hottest line {line} ({share})"
+msgstr[0] "נוצר פרופיל לטיוטה · {count} נר · {time} · השורה העמוסה ביותר {line} ({share})"
+msgstr[1] "נוצר פרופיל לטיוטה · {count} נרות · {time} · השורה העמוסה ביותר {line} ({share})"
+msgstr[2] "נוצר פרופיל לטיוטה · {count} נרות · {time} · השורה העמוסה ביותר {line} ({share})"
+msgstr[3] "נוצר פרופיל לטיוטה · {count} נרות · {time} · השורה העמוסה ביותר {line} ({share})"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Profiler"
@@ -16132,15 +16132,15 @@ msgstr "מנתח ביצועים"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profiler off"
-msgstr "Profiler off"
+msgstr "מנתח הביצועים כבוי"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Profiler overhead"
-msgstr "Profiler overhead"
+msgstr "תקורת מנתח הביצועים"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Profiling the draft"
-msgstr "Profiling the draft"
+msgstr "מתבצע ניתוח ביצועי הטיוטה"
 
 #: src/pine_studio/profiler/mod.rs
 #: src/pine_studio/profiler/ui.rs
@@ -16149,7 +16149,7 @@ msgstr "Profiling…"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Profiling… {done} of {total} bars"
-msgstr "Profiling… {done} of {total} bars"
+msgstr "מנתח… {done} מתוך {total} נרות"
 
 #: src/pine_studio/drawer/figures.rs
 #: src/ui/pine/report.rs
@@ -16158,15 +16158,15 @@ msgstr "מקדם רווח"
 
 #: src/trading/broker/backend.rs
 msgid "Profit or loss of the open positions at the mark price"
-msgstr "Profit or loss of the open positions at the mark price"
+msgstr "הרווח או ההפסד של הפוזיציות הפתוחות לפי מחיר הסימון"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Proposed change"
-msgstr "Proposed change"
+msgstr "שינוי מוצע"
 
 #: src/ui/paper/header.rs
 msgid "Protective take-profit and stop-loss orders are canceled too."
-msgstr "Protective take-profit and stop-loss orders are canceled too."
+msgstr "גם פקודות ההגנה של מימוש הרווח והסטופ־לוס מבוטלות."
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/settings/ai.rs
@@ -16175,7 +16175,7 @@ msgstr "ספק"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Provision for credit losses"
-msgstr "Provision for credit losses"
+msgstr "הפרשה להפסדי אשראי"
 
 #: src/ui/settings/window.rs
 msgid "Provisional"
@@ -16187,31 +16187,31 @@ msgstr "שרת Proxy"
 
 #: src/ui/settings/network/mod.rs
 msgid "Proxy off"
-msgstr "Proxy off"
+msgstr "שרת ה־Proxy כבוי"
 
 #: src/ui/settings/api_keys.rs
 msgid "Public API mode"
-msgstr "Public API mode"
+msgstr "מצב API ציבורי"
 
 #: src/ui/settings/dxfeed.rs
 msgid "Public demo"
-msgstr "Public demo"
+msgstr "הדגמה ציבורית"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Publication time column"
-msgstr "Publication time column"
+msgstr "עמודת שעת הפרסום"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Published days after the date"
-msgstr "Published days after the date"
+msgstr "פורסם מספר ימים לאחר התאריך"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Pull/Stack: size added (+) or taken away (−) at the price over the last 10 seconds, not counting what traded"
-msgstr "Pull/Stack: size added (+) or taken away (−) at the price over the last 10 seconds, not counting what traded"
+msgstr "משיכה/היערמות: הכמות שנוספה (+) או נגרעה (−) במחיר הזה במהלך 10 השניות האחרונות, ללא הכמות שנסחרה"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Pulled {size} in the last 10 s"
-msgstr "Pulled {size} in the last 10 s"
+msgstr "נמשכה כמות של {size} במהלך 10 השניות האחרונות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Punctuation"
@@ -16224,11 +16224,11 @@ msgstr "סגול"
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Push source"
-msgstr "Push source"
+msgstr "מקור Push"
 
 #: src/ui/webhook/editor.rs
 msgid "Put the secret in the URL or in a header"
-msgstr "Put the secret in the URL or in a header"
+msgstr "הזן את הסוד בכתובת ה־URL או בכותרת בקשה"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgid "Puts"
@@ -16236,11 +16236,11 @@ msgstr "אופציות מכר"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Puts every setting on this page back. Candle colors and the chart type are not touched."
-msgstr "Puts every setting on this page back. Candle colors and the chart type are not touched."
+msgstr "מחזיר את כל ההגדרות בעמוד הזה לברירת המחדל. צבעי הנרות וסוג הגרף אינם משתנים."
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Puts the chart type and its settings, the colors and the whole canvas back to the defaults. Indicators, scripts, drawings and alerts stay. The price axis' decimals stay too."
-msgstr "Puts the chart type and its settings, the colors and the whole canvas back to the defaults. Indicators, scripts, drawings and alerts stay. The price axis' decimals stay too."
+msgstr "מחזיר את סוג הגרף וההגדרות שלו, את הצבעים ואת כל משטח העבודה לברירות המחדל. האינדיקטורים, הסקריפטים, הציורים וההתראות נשארים. גם מספר הספרות העשרוניות בציר המחיר נשמר."
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/holdings.rs
@@ -16261,7 +16261,7 @@ msgstr "רבעוני"
 #: src/model/drawings/style.rs
 #: src/model/labels.rs
 msgid "Quarterly candles"
-msgstr "Quarterly candles"
+msgstr "נרות רבעוניים"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Query"
@@ -16269,11 +16269,11 @@ msgstr "שאילתה"
 
 #: src/ui/settings/broker_words.rs
 msgid "Query Funds, Query open orders & trades and Query closed orders & trades let DegenView read balances, orders and fills. Create & modify orders and Cancel & close orders let it place, change and cancel spot orders, and WebSocket interface lets it follow them live. Deposit, Withdraw and Earn are never needed."
-msgstr "Query Funds, Query open orders & trades and Query closed orders & trades let DegenView read balances, orders and fills. Create & modify orders and Cancel & close orders let it place, change and cancel spot orders, and WebSocket interface lets it follow them live. Deposit, Withdraw and Earn are never needed."
+msgstr "ההרשאות Query Funds, ‏Query open orders & trades ו־Query closed orders & trades מאפשרות ל־DegenView לקרוא יתרות, פקודות וביצועים. ההרשאות Create & modify orders ו־Cancel & close orders מאפשרות לו לשלוח, לשנות ולבטל פקודות ספוט, וממשק WebSocket מאפשר לעקוב אחריהן בזמן אמת. אין צורך בהרשאות Deposit, ‏Withdraw או Earn."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Query parameter"
-msgstr "Query parameter"
+msgstr "פרמטר שאילתה"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Question"
@@ -16281,11 +16281,11 @@ msgstr "Question"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Quick ratio"
-msgstr "Quick ratio"
+msgstr "יחס מהיר"
 
 #: src/native_bridge.rs
 msgid "Quit {app}"
-msgstr "Quit {app}"
+msgstr "צא מ־{app}"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Q{part} '{year}"
@@ -16301,19 +16301,19 @@ msgstr "Radiation"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Radius and first arm"
-msgstr "Radius and first arm"
+msgstr "רדיוס והזרוע הראשונה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Radius point"
-msgstr "Radius point"
+msgstr "נקודת רדיוס"
 
 #: src/model/app_theme/color.rs
 msgid "Raised selection"
-msgstr "Raised selection"
+msgstr "בחירה מוגבהת"
 
 #: src/model/app_theme/color.rs
 msgid "Raised surfaces"
-msgstr "Raised surfaces"
+msgstr "משטחים מוגבהים"
 
 #: src/ui/replay/bar.rs
 #: src/ui/replay/date_sheet.rs
@@ -16328,11 +16328,11 @@ msgstr "טווח"
 
 #: src/ui/chart/card/crosshair.rs
 msgid "Range bar"
-msgstr "Range bar"
+msgstr "נר טווח"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Ranges and ratio"
-msgstr "Ranges and ratio"
+msgstr "טווחים ויחס"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Rate"
@@ -16340,15 +16340,15 @@ msgstr "קצב"
 
 #: src/ui/mcp/activity.rs
 msgid "Rate limit reached"
-msgstr "Rate limit reached"
+msgstr "הגעת למגבלת קצב הבקשות"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Rate limited"
-msgstr "Rate limited"
+msgstr "הבקשות הוגבלו לפי קצב"
 
 #: src/service/provider_message.rs
 msgid "Rate limited by the provider"
-msgstr "Rate limited by the provider"
+msgstr "ספק השירות הגביל את קצב הבקשות"
 
 #: src/ui/drawing/properties/levels.rs
 #: src/ui/fundamentals/event_popover.rs
@@ -16375,47 +16375,47 @@ msgstr "Re-enable"
 
 #: src/model/alert/notification.rs
 msgid "Reached {price}"
-msgstr "Reached {price}"
+msgstr "הגיע למחיר {price}"
 
 #: src/ui/settings/mcp/mod.rs
 msgid "Read & write"
-msgstr "Read & write"
+msgstr "קריאה וכתיבה"
 
 #: src/ui/settings/metatrader.rs
 msgid "Read MetaTrader 5"
-msgstr "Read MetaTrader 5"
+msgstr "קריאה מ־MetaTrader 5"
 
 #: src/model/mcp/operation.rs
 msgid "Read a data source again"
-msgstr "Read a data source again"
+msgstr "קרא מחדש את מקור הנתונים"
 
 #: src/model/mcp/mod.rs
 msgid "Read chart candles"
-msgstr "Read chart candles"
+msgstr "קריאת נרות הגרף"
 
 #: src/model/mcp/mod.rs
 msgid "Read chart drawings"
-msgstr "Read chart drawings"
+msgstr "קריאת הציורים בגרף"
 
 #: src/model/mcp/mod.rs
 msgid "Read input definitions and applied-script settings."
-msgstr "Read input definitions and applied-script settings."
+msgstr "קרא את הגדרות הקלט ואת ההגדרות של הסקריפטים שהוחלו."
 
 #: src/ui/settings/broker_words.rs
 msgid "Read lets DegenView read balances and orders. Trade lets it place, change and cancel spot orders. Withdraw is never needed."
-msgstr "Read lets DegenView read balances and orders. Trade lets it place, change and cancel spot orders. Withdraw is never needed."
+msgstr "הרשאת Read מאפשרת ל־DegenView לקרוא יתרות ופקודות. הרשאת Trade מאפשרת לו לשלוח, לשנות ולבטל פקודות ספוט. אין צורך בהרשאת Withdraw."
 
 #: src/ui/settings/broker_words.rs
 msgid "Read lets DegenView read balances, orders and prices. Trade lets it place and cancel orders. Leave Transfer off: DegenView never moves money. A key lasts a year at most."
-msgstr "Read lets DegenView read balances, orders and prices. Trade lets it place and cancel orders. Leave Transfer off: DegenView never moves money. A key lasts a year at most."
+msgstr "הרשאת Read מאפשרת ל־DegenView לקרוא יתרות, פקודות ומחירים. הרשאת Trade מאפשרת לו לשלוח ולבטל פקודות. השאר את Transfer כבויה: DegenView לעולם אינו מעביר כספים. תוקף מפתח הוא שנה לכל היותר."
 
 #: src/pine_studio/ai/tools.rs
 msgid "Read lines {start}–{end}"
-msgstr "Read lines {start}–{end}"
+msgstr "קרא שורות {start}–{end}"
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Read now"
-msgstr "Read now"
+msgstr "קרא כעת"
 
 #: src/ui/settings/mcp/mod.rs
 #: src/ui/settings/mcp/permissions_sheet.rs
@@ -16424,15 +16424,15 @@ msgstr "קריאה בלבד"
 
 #: src/model/mcp/mod.rs
 msgid "Read paper trading"
-msgstr "Read paper trading"
+msgstr "קריאת נתוני מסחר מדומה"
 
 #: src/model/mcp/mod.rs
 msgid "Read paper-trading accounts, positions, orders, fills and closed trades."
-msgstr "Read paper-trading accounts, positions, orders, fills and closed trades."
+msgstr "קרא חשבונות מסחר מדומה, פוזיציות, פקודות, ביצועים ועסקאות סגורות."
 
 #: src/model/mcp/mod.rs
 msgid "Read plot and style options of applied scripts."
-msgstr "Read plot and style options of applied scripts."
+msgstr "קרא את אפשרויות התרשים והסגנון של הסקריפטים שהוחלו."
 
 #: src/model/mcp/mod.rs
 msgid "Read portfolios"
@@ -16440,59 +16440,59 @@ msgstr "קריאת תיקי השקעות"
 
 #: src/model/mcp/mod.rs
 msgid "Read portfolios, what they hold and what it is worth, and their transactions. Nothing can be changed."
-msgstr "Read portfolios, what they hold and what it is worth, and their transactions. Nothing can be changed."
+msgstr "קרא תיקי השקעות, את הנכסים שהם מחזיקים ואת שוויים, וכן את העסקאות שלהם. לא ניתן לשנות דבר."
 
 #: src/model/mcp/mod.rs
 msgid "Read price alerts"
-msgstr "Read price alerts"
+msgstr "קריאת התראות מחיר"
 
 #: src/model/mcp/mod.rs
 msgid "Read script alerts"
-msgstr "Read script alerts"
+msgstr "קריאת התראות סקריפט"
 
 #: src/model/mcp/mod.rs
 msgid "Read script inputs"
-msgstr "Read script inputs"
+msgstr "קריאת קלטים של סקריפט"
 
 #: src/model/mcp/mod.rs
 msgid "Read script source"
-msgstr "Read script source"
+msgstr "קריאת קוד המקור של הסקריפט"
 
 #: src/model/mcp/mod.rs
 msgid "Read script source code."
-msgstr "Read script source code."
+msgstr "קרא את קוד המקור של הסקריפט."
 
 #: src/model/mcp/mod.rs
 msgid "Read script style options"
-msgstr "Read script style options"
+msgstr "קריאת אפשרויות הסגנון של הסקריפט"
 
 #: src/model/mcp/mod.rs
 msgid "Read strategy backtest reports."
-msgstr "Read strategy backtest reports."
+msgstr "קרא דוחות בדיקת עבר של אסטרטגיה."
 
 #: src/model/mcp/mod.rs
 msgid "Read strategy reports"
-msgstr "Read strategy reports"
+msgstr "קריאת דוחות אסטרטגיה"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Read the file"
-msgstr "Read the file"
+msgstr "קרא את הקובץ"
 
 #: src/model/mcp/mod.rs
 msgid "Read the price candles a chart has loaded: open, high, low, close and volume."
-msgstr "Read the price candles a chart has loaded: open, high, low, close and volume."
+msgstr "קרא את נרות המחיר שנטענו בגרף: פתיחה, גבוה, נמוך, סגירה ונפח."
 
 #: src/pine_studio/ai/tools.rs
 msgid "Read the script"
-msgstr "Read the script"
+msgstr "קרא את הסקריפט"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Read the script · {count} line"
 msgid_plural "Read the script · {count} lines"
-msgstr[0] "Read the script · {count} line"
-msgstr[1] "Read the script · {count} lines"
-msgstr[2] "Read the script · {count} lines"
-msgstr[3] "Read the script · {count} lines"
+msgstr[0] "קריאת הסקריפט · {count} שורה"
+msgstr[1] "קריאת הסקריפט · {count} שורות"
+msgstr[2] "קריאת הסקריפט · {count} שורות"
+msgstr[3] "קריאת הסקריפט · {count} שורות"
 
 #: src/model/mcp/mod.rs
 msgid "Read watchlists"
@@ -16500,27 +16500,27 @@ msgstr "קריאת רשימות מעקב"
 
 #: src/model/mcp/mod.rs
 msgid "Read workspaces and charts"
-msgstr "Read workspaces and charts"
+msgstr "קריאת סביבות עבודה וגרפים"
 
 #: src/model/mcp/mod.rs
 msgid "Read your own data"
-msgstr "Read your own data"
+msgstr "קריאת הנתונים שלך"
 
 #: src/ui/settings/brokers.rs
 msgid "Read {name}'s instructions"
-msgstr "Read {name}'s instructions"
+msgstr "קרא את ההוראות של {name}"
 
 #: src/ui/settings/broker_words.rs
 msgid "Read-Only lets DegenView read balances and orders. Read-Write with Spot Trade lets it place, change and cancel spot orders. Withdrawal and transfer permissions are never needed."
-msgstr "Read-Only lets DegenView read balances and orders. Read-Write with Spot Trade lets it place, change and cancel spot orders. Withdrawal and transfer permissions are never needed."
+msgstr "הרשאת קריאה בלבד מאפשרת ל־DegenView לקרוא יתרות ופקודות. הרשאת קריאה וכתיבה עם Spot Trade מאפשרת לו לשלוח, לשנות ולבטל פקודות ספוט. אין צורך בהרשאות משיכה או העברה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Read-only lets DegenView read balances and orders. Enabling spot trading lets it place and cancel spot orders. Withdrawal and transfer permissions are never needed."
-msgstr "Read-only lets DegenView read balances and orders. Enabling spot trading lets it place and cancel spot orders. Withdrawal and transfer permissions are never needed."
+msgstr "הרשאת קריאה בלבד מאפשרת ל־DegenView לקרוא יתרות ופקודות. הפעלת מסחר ספוט מאפשרת לו לשלוח ולבטל פקודות ספוט. אין צורך בהרשאות משיכה או העברה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Read-only lets DegenView read balances and orders. Read and write trading lets it place, change and cancel spot orders. Withdrawal and transfer permissions are never needed."
-msgstr "Read-only lets DegenView read balances and orders. Read and write trading lets it place, change and cancel spot orders. Withdrawal and transfer permissions are never needed."
+msgstr "הרשאת קריאה בלבד מאפשרת ל־DegenView לקרוא יתרות ופקודות. הרשאת מסחר עם קריאה וכתיבה מאפשרת לו לשלוח, לשנות ולבטל פקודות ספוט. אין צורך בהרשאות משיכה או העברה."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Reading"
@@ -16529,47 +16529,47 @@ msgstr "קריאה"
 #: src/ui/tradingview/result.rs
 #: src/ui/tradingview/welcome/mod.rs
 msgid "Reading TradingView’s data…"
-msgstr "Reading TradingView’s data…"
+msgstr "קורא את הנתונים של TradingView…"
 
 #: src/ui/broker/panel.rs
 msgid "Reading finished orders from the broker."
-msgstr "Reading finished orders from the broker."
+msgstr "קורא פקודות שהושלמו מהברוקר."
 
 #: src/pine_studio/ai/tools.rs
 msgid "Reading from line {start}"
-msgstr "Reading from line {start}"
+msgstr "קורא משורה {start}"
 
 #: src/ui/settings/broker_words.rs
 msgid "Reading lets DegenView read balances and orders. Placing and cancelling orders lets it trade. The Crypto Trading API cannot move money or crypto out of the account."
-msgstr "Reading lets DegenView read balances and orders. Placing and cancelling orders lets it trade. The Crypto Trading API cannot move money or crypto out of the account."
+msgstr "הרשאת קריאה מאפשרת ל־DegenView לקרוא יתרות ופקודות. הרשאות שליחת פקודות וביטולן מאפשרות לו לסחור. ממשק Crypto Trading API אינו יכול להעביר כסף או מטבעות קריפטוגרפיים אל מחוץ לחשבון."
 
 #: src/ui/settings/broker_words.rs
 msgid "Reading lets DegenView read balances and orders. Spot & Margin Trading lets it place and cancel spot orders. Withdrawals and transfers are never needed."
-msgstr "Reading lets DegenView read balances and orders. Spot & Margin Trading lets it place and cancel spot orders. Withdrawals and transfers are never needed."
+msgstr "הרשאת קריאה מאפשרת ל־DegenView לקרוא יתרות ופקודות. הרשאת Spot & Margin Trading מאפשרת לו לשלוח ולבטל פקודות ספוט. אין צורך בהרשאות משיכה או העברה."
 
 #: src/pine_studio/ai/tools.rs
 msgid "Reading lines {start}–{end}"
-msgstr "Reading lines {start}–{end}"
+msgstr "קורא שורות {start}–{end}"
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "Reading price history…"
-msgstr "Reading price history…"
+msgstr "קורא את היסטוריית המחירים…"
 
 #: src/model/broker/chart.rs
 msgid "Reading the market's rules…"
-msgstr "Reading the market's rules…"
+msgstr "קורא את כללי השוק…"
 
 #: src/ui/drawing/content/sheet.rs
 msgid "Reading the picture…"
-msgstr "Reading the picture…"
+msgstr "קורא את התמונה…"
 
 #: src/pine_studio/ai/tools.rs
 msgid "Reading the script"
-msgstr "Reading the script"
+msgstr "קורא את הסקריפט"
 
 #: src/ui/settings/brokers.rs
 msgid "Reading your account…"
-msgstr "Reading your account…"
+msgstr "קורא את החשבון שלך…"
 
 #: src/ui/settings/brokers.rs
 #: src/ui/settings/sync.rs
@@ -16579,19 +16579,19 @@ msgstr "מוכן"
 #: src/ui/portfolio/import_preview.rs
 #: src/ui/tradingview/preview/mod.rs
 msgid "Ready to import"
-msgstr "Ready to import"
+msgstr "מוכן לייבוא"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Ready to profile"
-msgstr "Ready to profile"
+msgstr "מוכן לניתוח ביצועים"
 
 #: src/ui/trade/connect_list.rs
 msgid "Real money"
-msgstr "Real money"
+msgstr "כסף אמיתי"
 
 #: src/trading/broker/backend.rs
 msgid "Real orders on your {broker} account."
-msgstr "Real orders on your {broker} account."
+msgstr "פקודות אמיתיות בחשבון {broker} שלך."
 
 #: src/ui/paper/tables.rs
 #: src/ui/portfolio/statistics/hero.rs
@@ -16606,7 +16606,7 @@ msgstr "רווח והפסד ממומשים"
 
 #: src/model/paper/note.rs
 msgid "Realized gross P&L {amount} before commission"
-msgstr "Realized gross P&L {amount} before commission"
+msgstr "רווח/הפסד ממומש ברוטו {amount}, לפני עמלות"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Realtime"
@@ -16614,11 +16614,11 @@ msgstr "בזמן אמת"
 
 #: src/ui/tradingview/choose/cards.rs
 msgid "Rebuilt from its drawings"
-msgstr "Rebuilt from its drawings"
+msgstr "נבנה מחדש מתוך הציורים שלו"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Receipt ratio unknown"
-msgstr "Receipt ratio unknown"
+msgstr "יחס הקבלה אינו ידוע"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Receivables"
@@ -29452,3 +29452,4 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
