@@ -601,6 +601,7 @@ mod tests {
             ("AppData", r"C:\Users\me\AppData\Roaming"),
             ("LOCALAPPDATA", r"C:\Users\me\AppData\Local"),
             ("SystemRoot", r"C:\Windows"),
+            ("DEGENVIEW_DATA_DIR", r"C:\data"),
             ("DEGENVIEW_CACHE_DIR", r"C:\cache"),
             ("DEGENVIEW_ALPACA_KEY_ID", "canary-id"),
             ("DEGENVIEW_ALPACA_SECRET_KEY", "canary-secret"),
