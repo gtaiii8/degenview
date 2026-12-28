@@ -12010,7 +12010,7 @@ msgstr "הקטן את הכמות כדי לראות גם את הפריטים הק
 
 #: src/model/pine/bundled/mod.rs
 msgid "MACD"
-msgstr "MACD"
+msgstr "התכנסות והתבדרות של ממוצעים נעים (MACD)"
 
 #: src/ui/settings/mcp/server.rs
 #: src/ui/settings/window.rs
@@ -12542,7 +12542,7 @@ msgstr "מומנטום"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Money Flow Index"
-msgstr "מדד זרימת הכסף"
+msgstr "מדד זרימת הכסף (MFI)"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Monthly"
@@ -12710,7 +12710,7 @@ msgstr "מדד MACD ‏(התכנסות והתבדרות של ממוצעים נע
 
 #: src/model/pine/bundled/mod.rs
 msgid "Moving Average Ribbon"
-msgstr "סרט ממוצעים נעים"
+msgstr "רצועת ממוצעים נעים"
 
 #: src/ui/snapshot_studio/window/preview.rs
 msgid "Moving the picture is not available for several charts"
@@ -19929,11 +19929,11 @@ msgstr "Steps of the chart's last printed price place."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Stochastic"
-msgstr "Stochastic"
+msgstr "מתנד סטוכסטי"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Stochastic RSI"
-msgstr "Stochastic RSI"
+msgstr "RSI סטוכסטי"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Stock"
