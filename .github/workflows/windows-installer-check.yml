@@ -17,7 +17,7 @@ permissions:
 env:
   # Keep in step with release.yml.
   INNO_SETUP_VERSION: "6.7.1"
-  APP_ID: "{79717C79-2D1E-4206-B25A-F3E626438640}"
+  APP_ID: "{9D6E0A8A-4CCB-4A4C-9F72-4E6FCE8C2B31}"
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
@@ -87,7 +87,7 @@ jobs:
           $setup = Get-Item "dist\DegenView-v0.0.0-check-windows-$($env:ARCH)-setup.exe"
           $dir = Join-Path $env:RUNNER_TEMP 'DegenViewInstall'
           $key = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$($env:APP_ID)_is1"
-          $data = Join-Path $env:APPDATA 'es.nico.degenview'
+          $data = Join-Path $env:APPDATA 'DegenView Hebrew\\Data'
           New-Item -Force -ItemType Directory $data | Out-Null
           Set-Content (Join-Path $data 'keep.txt') 'user data'
 
@@ -95,10 +95,10 @@ jobs:
             -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/DIR=$dir"
 
           foreach ($path in @(
-              "$dir\degenview.exe", "$dir\unins000.exe",
+              "$dir\degenview.exe", "$dir\Run-DegenView-Hebrew.bat", "$dir\unins000.exe",
               "$dir\licenses\OFL-JetBrainsMono.txt", "$dir\licenses\OFL-NotoSansSymbols2.txt", "$dir\licenses\OFL-Inter.txt", "$dir\licenses\OFL-NotoSansSC.txt", "$dir\licenses\OFL-NotoSansDevanagari.txt",
               "$dir\licenses\FONTS.md",
-              "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\DegenView.lnk")) {
+              "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\DegenView Hebrew.lnk")) {
             if (-not (Test-Path -LiteralPath $path)) { throw "missing after install: $path" }
           }
           $entry = Get-ItemProperty -LiteralPath $key

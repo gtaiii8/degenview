@@ -9,7 +9,7 @@ pub const BUILD_ID: &str = env!("DEGENVIEW_BUILD_ID");
 /// The window's application id (Wayland `app_id`, X11 class): what a Linux launcher or taskbar
 /// matches to the `.desktop` file, and so to its icon. Windows notifications use it as the
 /// AppUserModelID. Permanent; see `docs/flatpak.md`.
-pub const APP_ID: &str = "es.nico.degenview";
+pub const APP_ID: &str = "es.nico.degenview.hebrew";
 /// The PNG of the app icon with its corners rounded, shared by the window icon and Windows
 /// notifications.
 #[cfg(not(target_os = "macos"))]

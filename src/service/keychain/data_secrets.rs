@@ -13,7 +13,7 @@ use serde::{Deserialize, Serialize};
 use std::sync::OnceLock;
 
 const SCOPE: Scope = Scope {
-    service: "es.nico.degenview.data",
+    service: "es.nico.degenview.hebrew.data",
     shared_group: true,
 };
 

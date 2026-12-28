@@ -11,8 +11,8 @@
 #ifndef ExePath
   #error Pass /DExePath=<path to degenview.exe>
 #endif
-; The CPU the exe in ExePath is built for. One script makes both installers; they share the AppId below,
-; so installing the arm64 one over an x64 install is an in-place move to the native build.
+; The CPU the exe in ExePath is built for. The Hebrew build has its own AppId and install folder,
+; so it can be installed beside the original DegenView.
 #ifndef Arch
   #define Arch "x64"
 #endif
@@ -31,17 +31,17 @@
 ; makes the next installer install beside the old one instead of over it. The app writes the same
 ; id (`INSTALLER_APP_ID` in src/service/update/install/installed_version.rs, kept in step by a test) to keep
 ; the displayed version current after a self-update.
-AppId={{79717C79-2D1E-4206-B25A-F3E626438640}
-AppName=DegenView
+AppId={{9D6E0A8A-4CCB-4A4C-9F72-4E6FCE8C2B31}
+AppName=DegenView Hebrew
 AppVersion={#AppVersion}
 AppPublisher=Nico Oelgart
-AppPublisherURL=https://github.com/degenview/degenview
-AppSupportURL=https://github.com/degenview/degenview/issues
+AppPublisherURL=https://github.com/gtaiii8/degenview
+AppSupportURL=https://github.com/gtaiii8/degenview/issues
 ; Per-user only, on purpose. With no admin rights {autopf} is %LOCALAPPDATA%\Programs, a folder the
 ; app can write to, which is what the self-updater needs; an all-users install under Program Files
 ; could not update itself. So there is no PrivilegesRequiredOverridesAllowed.
 PrivilegesRequired=lowest
-DefaultDirName={autopf}\DegenView
+DefaultDirName={autopf}\DegenView Hebrew
 DisableProgramGroupPage=yes
 ArchitecturesAllowed={#ArchAllowed}
 ArchitecturesInstallIn64BitMode={#ArchAllowed}
@@ -77,6 +77,7 @@ Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
 ; Inno Setup ships no Hindi file either.
 Name: "hi"; MessagesFile: "Hindi.isl"
 Name: "pl"; MessagesFile: "compiler:Languages\Polish.isl"
+Name: "he"; MessagesFile: "compiler:Languages\Hebrew.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
@@ -84,6 +85,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 ; The exe carries no version resource, so Inno cannot compare versions: install what this setup holds.
 Source: "{#ExePath}"; DestDir: "{app}"; DestName: "degenview.exe"; Flags: ignoreversion
+Source: "..\\..\\Run-DegenView-Hebrew.bat"; DestDir: "{app}"; Flags: ignoreversion
 ; The fonts built into the app are under the SIL OFL, which wants its text to come with them.
 Source: "..\..\assets\fonts\OFL-JetBrainsMono.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
 Source: "..\..\assets\fonts\OFL-NotoSansSymbols2.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
@@ -93,18 +95,18 @@ Source: "..\..\assets\fonts\OFL-NotoSansDevanagari.txt"; DestDir: "{app}\license
 Source: "..\..\assets\fonts\README.md"; DestDir: "{app}\licenses"; DestName: "FONTS.md"; Flags: ignoreversion
 
 [Icons]
-Name: "{autoprograms}\DegenView"; Filename: "{app}\degenview.exe"
-Name: "{autodesktop}\DegenView"; Filename: "{app}\degenview.exe"; Tasks: desktopicon
+Name: "{autoprograms}\DegenView Hebrew"; Filename: "{app}\Run-DegenView-Hebrew.bat"; IconFilename: "{app}\degenview.exe"
+Name: "{autodesktop}\DegenView Hebrew"; Filename: "{app}\Run-DegenView-Hebrew.bat"; IconFilename: "{app}\degenview.exe"; Tasks: desktopicon
 
 [Registry]
 ; The name and icon Windows notifications show under. The app rewrites both at each start
 ; (`service::alert::macos_notifications`); uninstalling takes them away.
-Root: HKCU; Subkey: "Software\Classes\AppUserModelId\es.nico.degenview"; ValueType: string; ValueName: "DisplayName"; ValueData: "DegenView"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\AppUserModelId\es.nico.degenview.hebrew"; ValueType: string; ValueName: "DisplayName"; ValueData: "DegenView Hebrew"; Flags: uninsdeletekey
 
 [Run]
-Filename: "{app}\degenview.exe"; Description: "{cm:LaunchProgram,DegenView}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Run-DegenView-Hebrew.bat"; Description: "{cm:LaunchProgram,DegenView Hebrew}"; Flags: nowait postinstall skipifsilent shellexec
 
 [UninstallDelete]
-; What the self-updater leaves next to the exe. The user's data (%APPDATA%\es.nico.degenview) and
+; What the self-updater leaves next to the exe. The Hebrew instance's data (%APPDATA%\DegenView Hebrew) and
 ; cache are not the installer's and are kept.
 Type: filesandordirs; Name: "{app}\.DegenView-update"

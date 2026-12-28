@@ -52,7 +52,8 @@ ignore = [
 unknown-registry = "deny"
 unknown-git = "deny"
 allow-registry = ["https://github.com/rust-lang/crates.io-index"]
-allow-git = []
+# Temporary, exact-revision egui source for RTL; remove when released on crates.io.
+allow-git = ["https://github.com/ahmedhosnypro/egui"]
 
 [bans]
 # Two versions of a crate are common in a tree this size and are not a security question.

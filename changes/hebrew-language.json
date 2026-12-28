@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "new",
+    "rank": 7,
+    "text": {
+      "en": "DegenView now offers an experimental Hebrew interface with right-to-left layout.",
+      "de": "DegenView bietet jetzt eine experimentelle hebräische Benutzeroberfläche mit Rechts-nach-links-Layout.",
+      "es": "DegenView ofrece ahora una interfaz experimental en hebreo con diseño de derecha a izquierda.",
+      "hi": "DegenView अब दाएँ-से-बाएँ लेआउट वाला प्रायोगिक हिब्रू इंटरफ़ेस उपलब्ध कराता है।",
+      "pl": "DegenView oferuje teraz eksperymentalny interfejs po hebrajsku z układem od prawej do lewej.",
+      "ru": "В DegenView появился экспериментальный интерфейс на иврите с направлением справа налево.",
+      "zh": "DegenView 现已提供支持从右向左布局的实验性希伯来语界面。",
+      "zh-Hant": "DegenView 現已提供支援由右至左版面的實驗性希伯來文介面。",
+      "he": "DegenView מציעה כעת ממשק ניסיוני בעברית עם פריסה מימין לשמאל."
+    }
+  }
+]

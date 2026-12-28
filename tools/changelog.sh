@@ -67,6 +67,7 @@ native_name() {
         es) echo "Español" ;;
         hi) echo "हिन्दी" ;;
         pl) echo "Polski" ;;
+        he) echo "עברית" ;;
         ru) echo "Русский" ;;
         zh) echo "简体中文" ;;
         zh-Hant) echo "繁體中文" ;;

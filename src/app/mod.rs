@@ -528,6 +528,8 @@ impl eframe::App for DegenViewApp {
     }
 
     fn logic(&mut self, ctx: &egui::Context, frame: &mut eframe::Frame) {
+        // Keep egui's bidi shaping and reading direction aligned with the selected interface locale.
+        ctx.set_locale(crate::i18n::current().tag());
         crate::ui::theme::sync(ctx);
         self.process_commands(ctx);
         crate::graphics::apply_surface(frame, self.graphics_prefs);

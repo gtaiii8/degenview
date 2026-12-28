@@ -409,14 +409,15 @@ Devanagari among others): deleting a word at the end of such a field panicked. `
 repairs the glyph list, so every field is made with it, never with `egui::TextEdit`; a test keeps it
 so. Drop it once egui fixes [egui#8576](https://github.com/emilk/egui/issues/8576).
 
+### Hebrew
+
+`assets/locales/he.po` is an experimental catalog for modern Israeli Hebrew (`he`; `he-IL` falls back to it). At this revision it contains all 6,732 source messages, with 553 messages translated into Hebrew; the remaining entries intentionally retain their English source text. The language appears in Settings ▸ Appearance ▸ Language as `עברית`. The catalog is compiled into the app with `include_str!`, not loaded from the installed executable's folder. See [Hebrew interface setup](hebrew.md) for the file location, build instructions and current limitations.
+
+The app applies the active BCP 47 tag to egui with `Context::set_locale`. Hebrew uses the pinned egui implementation from [PR #8836](https://github.com/emilk/egui/pull/8836) for bidirectional text shaping, cursor/selection handling and mirrored widget layouts. The exact source revision is temporary and unmerged upstream; replace it with an equivalent released version when available.
+
 ## Not done yet
 
-- **Right-to-left languages.** Arabic, Hebrew and Persian draw with the system's font, and each word
-  is shaped right, but egui has no bidirectional algorithm: the words of a phrase stand in the order
-  typed (left to right), the caret and selection in such text are drawn in the wrong places, and
-  layouts are not mirrored. An interface catalog in these languages waits on that. Upstream:
-  [egui#8576](https://github.com/emilk/egui/issues/8576) (caret),
-  [egui#8818](https://github.com/emilk/egui/pull/8818) (visual order).
+- **RTL beyond the Hebrew first pass.** Hebrew uses a temporary, exact-commit egui implementation from [PR #8836](https://github.com/emilk/egui/pull/8836). Arabic and Persian have not yet been added or visually verified in DegenView. Replace the Git pin when the same implementation is released on crates.io.
 - **IME.** Pinyin composition on macOS works in the symbol search (a plain `TextEdit`) and in the Pine
   editor: the preedit is drawn underlined and the committed text arrives. Windows, Linux and the other
   input methods (Japanese, Korean) are unchecked.

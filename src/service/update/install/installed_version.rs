@@ -12,7 +12,7 @@ use super::portable_binary::plain;
 
 /// The installer's `AppId` (`packaging/windows/degenview.iss`), which Inno Setup also uses to name
 /// the per-user uninstall entry. A test keeps the two in step.
-const INSTALLER_APP_ID: &str = "79717C79-2D1E-4206-B25A-F3E626438640";
+const INSTALLER_APP_ID: &str = "9D6E0A8A-4CCB-4A4C-9F72-4E6FCE8C2B31";
 
 /// Where Inno Setup records a per-user install, under `HKEY_CURRENT_USER`.
 fn uninstall_key_path() -> String {

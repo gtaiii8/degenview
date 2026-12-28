@@ -10,6 +10,7 @@
   <summary xml:lang="ru">Рыночная панель с локальным движком Pine Script</summary>
   <summary xml:lang="hi">स्थानीय Pine Script इंजन वाला मार्केट डैशबोर्ड</summary>
   <summary xml:lang="pl">Panel rynkowy z lokalnym silnikiem Pine Script</summary>
+  <summary xml:lang="he">לוח שווקים עם מנוע Pine Script מקומי</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-only</project_license>
   <developer id="es.nico">
@@ -43,6 +44,9 @@
     </p>
     <p xml:lang="pl">
       DegenView śledzi kryptowaluty, akcje, rynki predykcyjne i indeksy CoinMarketCap na konfigurowalnych, powiązanych ze sobą wykresach.
+    </p>
+    <p xml:lang="he">
+      DegenView מציגה מטבעות קריפטוגרפיים, מניות, שווקי תחזיות ומדדי CoinMarketCap בגרפים הניתנים להתאמה ולקישור.
     </p>
     <p>
       Its headline feature is a Pine Script v6 engine that runs on your own machine: write
