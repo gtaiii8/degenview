@@ -18489,27 +18489,27 @@ msgstr "See all {symbol} earnings"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "See how a strategy would have traded."
-msgstr "See how a strategy would have traded."
+msgstr "ראה כיצד אסטרטגיה הייתה סוחרת בעבר."
 
 #: src/ui/chart/settings/compare.rs
 msgid "See how other markets move against {market} on the same chart and time axis. Any number can be added, each with its own colour and scale."
-msgstr "See how other markets move against {market} on the same chart and time axis. Any number can be added, each with its own colour and scale."
+msgstr "ראה כיצד שווקים אחרים נעים ביחס ל־{market}, באותו גרף ועל אותו ציר זמן. ניתן להוסיף כל מספר של שווקים, כאשר לכל אחד צבע וקנה מידה משלו."
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "See what your script does, bar by bar."
-msgstr "See what your script does, bar by bar."
+msgstr "ראה מה הסקריפט שלך עושה, נר אחר נר."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "See where its time goes, line by line."
-msgstr "See where its time goes, line by line."
+msgstr "ראה היכן מושקע זמן הריצה שלו, שורה אחר שורה."
 
 #: src/model/mcp/mod.rs
 msgid "See workspaces, charts and the indicators on them."
-msgstr "See workspaces, charts and the indicators on them."
+msgstr "הצג סביבות עבודה, גרפים והאינדיקטורים שמופיעים בהם."
 
 #: src/ui/alert/center.rs
 msgid "Seen late: the price crossed while DegenView was not watching."
-msgstr "Seen late: the price crossed while DegenView was not watching."
+msgstr "זוהתה באיחור: המחיר חצה את הרמה בזמן ש־DegenView לא עקבה אחריו."
 
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/footer.rs
@@ -18520,11 +18520,11 @@ msgstr "בחירה"
 #: src/pine_studio/menu_bar/edit.rs
 #: src/ui/kit/text_edit/menu.rs
 msgid "Select All"
-msgstr "Select All"
+msgstr "בחר הכול"
 
 #: src/ui/replay/bar.rs
 msgid "Select Bar on Chart"
-msgstr "Select Bar on Chart"
+msgstr "בחר נר בגרף"
 
 #: src/ui/tradingview/choose/cards.rs
 msgid "Select all"
@@ -18532,19 +18532,19 @@ msgstr "בחירת הכול"
 
 #: src/ui/indicator_picker/detail.rs
 msgid "Select an indicator"
-msgstr "Select an indicator"
+msgstr "בחר אינדיקטור"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Select bar"
-msgstr "Select bar"
+msgstr "בחר נר"
 
 #: src/ui/replay/bar.rs
 msgid "Select bar on chart"
-msgstr "Select bar on chart"
+msgstr "בחר נר בגרף"
 
 #: src/ui/tradingview/choose/cards.rs
 msgid "Select none"
-msgstr "Select none"
+msgstr "בטל את כל הבחירות"
 
 #: src/ui/workspace/snapshot_menu.rs
 msgid "Select portion"
@@ -18552,47 +18552,47 @@ msgstr "בחירת אזור"
 
 #: src/host/portfolio/import_flow.rs
 msgid "Select the destination portfolio before importing CoinMarketCap transactions."
-msgstr "Select the destination portfolio before importing CoinMarketCap transactions."
+msgstr "בחר את תיק ההשקעות שאליו ייובאו הנתונים לפני ייבוא עסקאות מ־CoinMarketCap."
 
 #: src/ui/trade/tables.rs
 msgid "Select to cancel several orders at once"
-msgstr "Select to cancel several orders at once"
+msgstr "בחר כדי לבטל כמה הוראות בבת אחת"
 
 #: src/ui/chart/picker_kit/widgets.rs
 msgid "Selected"
-msgstr "Selected"
+msgstr "נבחר"
 
 #: src/model/chart/snapshot/studio.rs
 msgid "Selected portion"
-msgstr "Selected portion"
+msgstr "החלק שנבחר"
 
 #: src/model/app_theme/color.rs
 msgid "Selected row"
-msgstr "Selected row"
+msgstr "השורה שנבחרה"
 
 #: src/model/app_theme/color.rs
 msgid "Selected segment"
-msgstr "Selected segment"
+msgstr "המקטע שנבחר"
 
 #: src/model/editor_theme/roles.rs
 msgid "Selected suggestion"
-msgstr "Selected suggestion"
+msgstr "ההצעה שנבחרה"
 
 #: src/model/editor_theme/roles.rs
 msgid "Selected text"
-msgstr "Selected text"
+msgstr "הטקסט שנבחר"
 
 #: src/model/editor_theme/roles.rs
 msgid "Selected text. Translucent colors let the text show through."
-msgstr "Selected text. Translucent colors let the text show through."
+msgstr "הטקסט שנבחר. צבעים שקופים למחצה מאפשרים לראות את הטקסט מבעדם."
 
 #: src/model/editor_theme/roles.rs
 msgid "Selection"
-msgstr "Selection"
+msgstr "בחירה"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Self-signed for this address. A client must trust exactly this certificate: compare the fingerprint, never click through a warning."
-msgstr "Self-signed for this address. A client must trust exactly this certificate: compare the fingerprint, never click through a warning."
+msgstr "אישור בחתימה עצמית עבור כתובת זו. לקוח חייב לתת אמון דווקא באישור הזה: השווה את טביעת האצבע שלו ולעולם אל תעקוף אזהרת אבטחה."
 
 #: src/ui/trade/fields.rs
 msgid "Sell"
@@ -18600,35 +18600,35 @@ msgstr "מכירה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Sell {asset}"
-msgstr "Sell {asset}"
+msgstr "מכור את {asset}"
 
 #: src/model/chart/context/mod.rs
 msgid "Sell {quantity}{symbol} @ {price} limit"
-msgstr "Sell {quantity}{symbol} @ {price} limit"
+msgstr "מכור {quantity}{symbol} במחיר לימיט {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Sell {quantity}{symbol} @ {price} market"
-msgstr "Sell {quantity}{symbol} @ {price} market"
+msgstr "מכור {quantity}{symbol} במחיר השוק {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Sell {quantity}{symbol} @ {price} stop"
-msgstr "Sell {quantity}{symbol} @ {price} stop"
+msgstr "מכור {quantity}{symbol} בהוראת Stop במחיר {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Sell {quantity}{symbol} @ {price} stop limit"
-msgstr "Sell {quantity}{symbol} @ {price} stop limit"
+msgstr "מכור {quantity}{symbol} בהוראת Stop-Limit במחיר {price}"
 
 #: src/model/chart/context/mod.rs
 msgid "Sell {symbol} limit"
-msgstr "Sell {symbol} limit"
+msgstr "הוראת מכירת לימיט עבור {symbol}"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Selling, general & admin"
-msgstr "Selling, general & admin"
+msgstr "מכירה, הנהלה וכלליות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Semiannual"
-msgstr "Semiannual"
+msgstr "חצי שנתי"
 
 #: src/pine_studio/ai/panel.rs
 #: src/ui/doji/composer.rs
@@ -18637,133 +18637,133 @@ msgstr "שליחה"
 
 #: src/ui/settings/window.rs
 msgid "Send alert messages to external HTTP endpoints, such as a trading bot or a chat channel."
-msgstr "Send alert messages to external HTTP endpoints, such as a trading bot or a chat channel."
+msgstr "שלח הודעות התראה לכתובות HTTP חיצוניות, כגון בוט מסחר או ערוץ צ'אט."
 
 #: src/platform.rs
 msgid "Send alerts as Windows notifications while DegenView is open."
-msgstr "Send alerts as Windows notifications while DegenView is open."
+msgstr "שלח התראות כהודעות Windows כאשר DegenView פתוחה."
 
 #: src/platform.rs
 msgid "Send alerts through Notification Center, including in the background."
-msgstr "Send alerts through Notification Center, including in the background."
+msgstr "שלח התראות דרך מרכז ההתראות, גם כאשר התוכנה פועלת ברקע."
 
 #: src/ui/webhook/picker.rs
 msgid "Send alerts to your own server or bot."
-msgstr "Send alerts to your own server or bot."
+msgstr "שלח התראות לשרת או לבוט שלך."
 
 #: src/ui/webhook/editor.rs
 msgid "Send as a Bearer token"
-msgstr "Send as a Bearer token"
+msgstr "שלח כאסימון Bearer"
 
 #: src/ui/webhook/editor.rs
 msgid "Send as an X-API-Key header"
-msgstr "Send as an X-API-Key header"
+msgstr "שלח ככותרת X-API-Key"
 
 #: src/ui/chart/card/overlay_card.rs
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/chart/settings/compare.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Send backward"
-msgstr "Send backward"
+msgstr "העבר שכבה אחת לאחור"
 
 #: src/model/chart/context/mod.rs
 msgid "Send behind chart"
-msgstr "Send behind chart"
+msgstr "העבר אל מאחורי הגרף"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Send data to DegenView"
-msgstr "Send data to DegenView"
+msgstr "שלח נתונים אל DegenView"
 
 #: src/ui/webhook/editor.rs
 msgid "Send in a custom header…"
-msgstr "Send in a custom header…"
+msgstr "שלח בכותרת מותאמת אישית…"
 
 #: src/ui/webhook/settings.rs
 msgid "Send the test payload to this webhook, even if it is disabled"
-msgstr "Send the test payload to this webhook, even if it is disabled"
+msgstr "שלח את נתוני הבדיקה ל־Webhook הזה, גם אם הוא כבוי"
 
 #: src/ui/chart/settings/scripts/rows.rs
 msgid "Send to Back"
-msgstr "Send to Back"
+msgstr "העבר לרקע"
 
 #: src/ui/chart/card/overlay_card.rs
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/chart/settings/compare.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Send to back"
-msgstr "Send to back"
+msgstr "העבר לרקע"
 
 #: src/ui/webhook/picker.rs
 msgid "Send to webhooks"
-msgstr "Send to webhooks"
+msgstr "שלח ל־Webhooks"
 
 #: src/ui/settings/provider_card.rs
 msgid "Sends a one-pixel test image to check the settings."
-msgstr "Sends a one-pixel test image to check the settings."
+msgstr "שולח תמונת בדיקה בגודל פיקסל אחד כדי לבדוק את ההגדרות."
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Sent as a bearer token, if the host asks for one."
-msgstr "Sent as a bearer token, if the host asks for one."
+msgstr "נשלח כאסימון Bearer, אם השרת מבקש זאת."
 
 #: src/ui/webhook/picker.rs
 msgid "Sent as application/json"
-msgstr "Sent as application/json"
+msgstr "נשלח בפורמט application/json"
 
 #: src/ui/webhook/picker.rs
 msgid "Sent as text/plain"
-msgstr "Sent as text/plain"
+msgstr "נשלח בפורמט text/plain"
 
 #: src/ui/webhook/picker.rs
 msgid "Sent as the request body. Leave empty for the default."
-msgstr "Sent as the request body. Leave empty for the default."
+msgstr "נשלח כגוף הבקשה. השאר ריק כדי להשתמש בברירת המחדל."
 
 #: src/ui/webhook/settings.rs
 msgid "Sent by each Test button. Valid JSON goes out as application/json, anything else as text/plain."
-msgstr "Sent by each Test button. Valid JSON goes out as application/json, anything else as text/plain."
+msgstr "נשלח באמצעות כל כפתור בדיקה. JSON תקין נשלח בפורמט application/json וכל תוכן אחר בפורמט text/plain."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Sent to {provider}  ·  Ask never edits  ·  {context}"
-msgstr "Sent to {provider}  ·  Ask never edits  ·  {context}"
+msgstr "נשלח אל {provider} · מצב שאלה אינו עורך לעולם · {context}"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Sent to {provider}  ·  Auto-applies clean changes  ·  {context}"
-msgstr "Sent to {provider}  ·  Auto-applies clean changes  ·  {context}"
+msgstr "נשלח אל {provider} · שינויים תקינים מוחלים אוטומטית · {context}"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Sent to {provider}  ·  Plan never edits  ·  {context}"
-msgstr "Sent to {provider}  ·  Plan never edits  ·  {context}"
+msgstr "נשלח אל {provider} · מצב תכנון אינו עורך לעולם · {context}"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Sent to {provider}  ·  {context}"
-msgstr "Sent to {provider}  ·  {context}"
+msgstr "נשלח אל {provider} · {context}"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Sentiment"
-msgstr "Sentiment"
+msgstr "סנטימנט"
 
 #: src/ui/setup/words.rs
 msgid "Sentiment charts such as Fear and Greed and Altcoin Season come from CoinMarketCap. They work without a key; a free one raises the request limits."
-msgstr "Sentiment charts such as Fear and Greed and Altcoin Season come from CoinMarketCap. They work without a key; a free one raises the request limits."
+msgstr "גרפי סנטימנט כגון Fear and Greed ו־Altcoin Season מתקבלים מ־CoinMarketCap. הם פועלים ללא מפתח; מפתח חינמי מגדיל את מכסת הבקשות."
 
 #: src/ui/indicator_picker/sections.rs
 msgid "Separate pane"
-msgstr "Separate pane"
+msgstr "חלונית נפרדת"
 
 #: src/ui/doji/body.rs
 msgid "Separate window"
-msgstr "Separate window"
+msgstr "חלון נפרד"
 
 #: src/ui/settings/network/mod.rs
 msgid "Separated by commas. A name also covers its subdomains; use 192.168.1.* for a block of addresses, or <local> for every name without a dot. Local addresses (localhost, 10.*, 192.168.*, 172.16-31.*, .local) never use the proxy."
-msgstr "Separated by commas. A name also covers its subdomains; use 192.168.1.* for a block of addresses, or <local> for every name without a dot. Local addresses (localhost, 10.*, 192.168.*, 172.16-31.*, .local) never use the proxy."
+msgstr "יש להפריד בין הערכים באמצעות פסיקים. שם מארח כולל גם את תתי־הדומיינים שלו; השתמש ב־192.168.1.* עבור טווח כתובות או ב־<local> עבור כל שם ללא נקודה. כתובות מקומיות (localhost,‏ 10.*,‏ 192.168.*,‏ 172.16-31.*,‏ ‎.local) לעולם אינן משתמשות בשרת ה־Proxy."
 
 #: src/ui/settings/network/dns.rs
 msgid "Separated by commas. Local names such as nas.lan, names in your hosts file and hosts that skip the proxy are already looked up by your system."
-msgstr "Separated by commas. Local names such as nas.lan, names in your hosts file and hosts that skip the proxy are already looked up by your system."
+msgstr "יש להפריד בין הערכים באמצעות פסיקים. שמות מקומיים כגון nas.lan, שמות שמופיעים בקובץ hosts שלך ושמות שעוקפים את שרת ה־Proxy כבר נפתרים באמצעות המערכת."
 
 #: src/model/app_theme/color.rs
 msgid "Separators"
-msgstr "Separators"
+msgstr "מפרידים"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/network/mod.rs
@@ -18772,15 +18772,15 @@ msgstr "שרת"
 
 #: src/ui/settings/ai.rs
 msgid "Server Base URL"
-msgstr "Server Base URL"
+msgstr "כתובת URL בסיסית של השרת"
 
 #: src/mcp/mod.rs
 msgid "Server stopped"
-msgstr "Server stopped"
+msgstr "השרת נעצר"
 
 #: src/native_bridge.rs
 msgid "Services"
-msgstr "Services"
+msgstr "שירותים"
 
 #: src/ui/alert/pine_editor.rs
 #: src/ui/chart/session_menu.rs
@@ -18790,11 +18790,11 @@ msgstr "סשן מסחר"
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Session statistics"
-msgstr "Session statistics"
+msgstr "סטטיסטיקת סשן"
 
 #: src/model/session_stats/mod.rs
 msgid "Session statistics need hourly or daily bars."
-msgstr "Session statistics need hourly or daily bars."
+msgstr "לצורך חישוב סטטיסטיקת סשן נדרשים נרות שעתיים או יומיים."
 
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Set Flag"
@@ -18802,68 +18802,68 @@ msgstr "הגדרת דגל"
 
 #: src/ui/setup/mod.rs
 msgid "Set Up Later"
-msgstr "Set Up Later"
+msgstr "הגדר מאוחר יותר"
 
 #: src/model/alert/draft/mod.rs
 msgid "Set a level to create the alert."
-msgstr "Set a level to create the alert."
+msgstr "הגדר רמה כדי ליצור את ההתראה."
 
 #: src/workspace/pine/setup/mod.rs
 msgid "Set the “{name}” price for “{script}”"
-msgstr "Set the “{name}” price for “{script}”"
+msgstr "הגדר את מחיר „{name}” עבור „{script}”"
 
 #: src/workspace/pine/setup/mod.rs
 msgid "Set the “{name}” time and price for “{script}”"
-msgstr "Set the “{name}” time and price for “{script}”"
+msgstr "הגדר את השעה ואת המחיר של „{name}” עבור „{script}”"
 
 #: src/workspace/pine/setup/mod.rs
 msgid "Set the “{name}” time for “{script}”"
-msgstr "Set the “{name}” time for “{script}”"
+msgstr "הגדר את השעה של „{name}” עבור „{script}”"
 
 #: src/ui/settings/brokers.rs
 #: src/ui/settings/provider_card.rs
 msgid "Set up"
-msgstr "Set up"
+msgstr "הגדר"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Set up Alpaca to open a stock"
-msgstr "Set up Alpaca to open a stock"
+msgstr "הגדר את Alpaca כדי לפתוח גרף מניה"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Set up Bitpanda to search its markets"
-msgstr "Set up Bitpanda to search its markets"
+msgstr "הגדר את Bitpanda כדי לחפש בשווקים שלה"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Set up Oanda to search forex"
-msgstr "Set up Oanda to search forex"
+msgstr "הגדר את Oanda כדי לחפש צמדי מטבעות"
 
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Set up SEC EDGAR"
-msgstr "Set up SEC EDGAR"
+msgstr "הגדר את SEC EDGAR"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Set up Tiingo to search forex"
-msgstr "Set up Tiingo to search forex"
+msgstr "הגדר את Tiingo כדי לחפש צמדי מטבעות"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Set up Twelve Data to search its markets"
-msgstr "Set up Twelve Data to search its markets"
+msgstr "הגדר את Twelve Data כדי לחפש בשווקים שלה"
 
 #: src/service/provider_message.rs
 msgid "Set up this provider's API key in Settings first."
-msgstr "Set up this provider's API key in Settings first."
+msgstr "תחילה הגדר את מפתח ה־API של הספק הזה בהגדרות."
 
 #: src/service/provider_message.rs
 msgid "Set up your Oanda account in Settings before using Oanda charts."
-msgstr "Set up your Oanda account in Settings before using Oanda charts."
+msgstr "הגדר את חשבון Oanda שלך בהגדרות לפני השימוש בגרפים של Oanda."
 
 #: src/service/provider_message.rs
 msgid "Set up your Tiingo API key in Settings before using Tiingo charts."
-msgstr "Set up your Tiingo API key in Settings before using Tiingo charts."
+msgstr "הגדר את מפתח ה־API של Tiingo בהגדרות לפני השימוש בגרפים של Tiingo."
 
 #: src/service/provider_message.rs
 msgid "Set up your Twelve Data API key in Settings before using Twelve Data charts."
-msgstr "Set up your Twelve Data API key in Settings before using Twelve Data charts."
+msgstr "הגדר את מפתח ה־API של Twelve Data בהגדרות לפני השימוש בגרפים של Twelve Data."
 
 #: src/app/window.rs
 #: src/ui/chart/card/overlay_card.rs
@@ -18881,73 +18881,73 @@ msgstr "הגדרות"
 #: src/ui/chart/settings/scripts/rows.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Settings…"
-msgstr "Settings…"
+msgstr "הגדרות…"
 
 #: src/ui/settings/about.rs
 #: src/ui/setup/words.rs
 msgid "Setup Assistant"
-msgstr "Setup Assistant"
+msgstr "אשף ההגדרה"
 
 #: src/native_bridge.rs
 msgid "Setup Assistant…"
-msgstr "Setup Assistant…"
+msgstr "אשף ההגדרה…"
 
 #: src/ui/settings/provider_card.rs
 msgid "Setup needed"
-msgstr "Setup needed"
+msgstr "נדרשת הגדרה"
 
 #: src/ui/settings/metatrader.rs
 msgid "Several terminals are running: choose one"
-msgstr "Several terminals are running: choose one"
+msgstr "כמה מסופים פועלים: בחר אחד מהם"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Shade between each band and its mirror."
-msgstr "Shade between each band and its mirror."
+msgstr "הוסף הצללה בין כל רצועה לבין תמונת הראי שלה."
 
 #: src/ui/drawing/properties/style.rs
 msgid "Shape"
-msgstr "Shape"
+msgstr "צורה"
 
 #: src/model/drawings/tool.rs
 msgid "Shapes"
-msgstr "Shapes"
+msgstr "צורות"
 
 #: src/ui/settings/window.rs
 msgid "Share a picture of a chart, and choose what it shows."
-msgstr "Share a picture of a chart, and choose what it shows."
+msgstr "שתף תמונה של גרף ובחר מה יוצג בה."
 
 #: src/ui/fundamentals/labels.rs
 msgid "Share count unknown"
-msgstr "Share count unknown"
+msgstr "מספר המניות אינו ידוע"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Share repurchases"
-msgstr "Share repurchases"
+msgstr "רכישה חוזרת של מניות"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Shared by all push sources."
-msgstr "Shared by all push sources."
+msgstr "משותף לכל מקורות ה־Push."
 
 #: src/ui/fundamentals/labels.rs
 msgid "Shareholders' equity"
-msgstr "Shareholders' equity"
+msgstr "הון בעלי המניות"
 
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Shares outstanding"
-msgstr "Shares outstanding"
+msgstr "מספר המניות שבמחזור"
 
 #: src/ui/settings/snapshots.rs
 msgid "Sharing is off"
-msgstr "Sharing is off"
+msgstr "השיתוף כבוי"
 
 #: src/ui/settings/snapshots.rs
 msgid "Sharing to {host}"
-msgstr "Sharing to {host}"
+msgstr "משתף אל {host}"
 
 #: src/model/app_theme/color.rs
 msgid "Sheets and dialogs"
-msgstr "Sheets and dialogs"
+msgstr "חלונות גיליון ותיבות דו־שיח"
 
 #: src/pine_studio/drawer/trades.rs
 #: src/ui/drawing/layer/forecast_shapes.rs
@@ -18958,19 +18958,19 @@ msgstr "שורט"
 
 #: src/model/drawings/tool.rs
 msgid "Short position"
-msgstr "Short position"
+msgstr "פוזיציית שורט"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Short-term debt"
-msgstr "Short-term debt"
+msgstr "חוב לטווח קצר"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Shorter tags."
-msgstr "Shorter tags."
+msgstr "תוויות קצרות יותר."
 
 #: src/ui/market_flow/mod.rs
 msgid "Shorts liquidated"
-msgstr "Shorts liquidated"
+msgstr "פוזיציות שורט שחוסלו"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/card/overlay_card.rs
@@ -18987,7 +18987,7 @@ msgstr "הצגה"
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Show 1M Chart"
-msgstr "Show 1M Chart"
+msgstr "הצג גרף של חודש אחד"
 
 #: src/native_bridge.rs
 #: src/ui/watchlist/sidebar/header.rs
@@ -18996,20 +18996,20 @@ msgstr "הצגת הכול"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Show Changes"
-msgstr "Show Changes"
+msgstr "הצג שינויים"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Show Deleted Lines"
-msgstr "Show Deleted Lines"
+msgstr "הצג שורות שנמחקו"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Show Details"
-msgstr "Show Details"
+msgstr "הצג פרטים"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Show Drawer"
-msgstr "Show Drawer"
+msgstr "הצג חלונית"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Show Market Flow"
@@ -19017,11 +19017,11 @@ msgstr "הצגת זרימת השוק"
 
 #: src/native_bridge.rs
 msgid "Show Next Tab"
-msgstr "Show Next Tab"
+msgstr "הצג את הלשונית הבאה"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Show trading panel"
-msgstr "Show trading panel"
+msgstr "הצג חלונית מסחר"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Trading panel"
@@ -19029,16 +19029,16 @@ msgstr "חלונית המסחר"
 
 #: src/pine_studio/menu_bar/view.rs
 msgid "Show Preview Chart"
-msgstr "Show Preview Chart"
+msgstr "הצג גרף תצוגה מקדימה"
 
 #: src/native_bridge.rs
 msgid "Show Previous Tab"
-msgstr "Show Previous Tab"
+msgstr "הצג את הלשונית הקודמת"
 
 #: src/ui/watchlist/sidebar/header.rs
 #: src/ui/watchlist/sidebar/menus.rs
 msgid "Show Symbol Subtitle"
-msgstr "Show Symbol Subtitle"
+msgstr "הצג כותרת משנה של הסמל"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Show Watchlists"
@@ -19046,11 +19046,11 @@ msgstr "הצגת רשימות המעקב"
 
 #: src/ui/settings/window.rs
 msgid "Show alerts inside DegenView while the app is open."
-msgstr "Show alerts inside DegenView while the app is open."
+msgstr "הצג התראות בתוך DegenView כאשר היישום פתוח."
 
 #: src/ui/chart/settings/compare.rs
 msgid "Show all"
-msgstr "Show all"
+msgstr "הצג הכול"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Show all drawings"
@@ -19058,233 +19058,233 @@ msgstr "הצגת כל הציורים"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Show an emoji on the marker at the anchor."
-msgstr "Show an emoji on the marker at the anchor."
+msgstr "הצג אימוג'י על הסמן בנקודת העיגון."
 
 #: src/ui/chart/settings/style.rs
 msgid "Show candle bodies."
-msgstr "Show candle bodies."
+msgstr "הצג את גופי הנרות."
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Show choices"
-msgstr "Show choices"
+msgstr "הצג אפשרויות"
 
 #: src/ui/alert/lines.rs
 msgid "Show details"
-msgstr "Show details"
+msgstr "הצג פרטים"
 
 #: src/ui/alert/lines.rs
 msgid "Show details · drag to change the price"
-msgstr "Show details · drag to change the price"
+msgstr "הצג פרטים · גרור כדי לשנות את המחיר"
 
 #: src/ui/alert/lines.rs
 msgid "Show details, {caption}"
-msgstr "Show details, {caption}"
+msgstr "הצג פרטים, {caption}"
 
 #: src/ui/chart/card/events.rs
 msgid "Show dividends"
-msgstr "Show dividends"
+msgstr "הצג דיבידנדים"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Show earlier themes"
-msgstr "Show earlier themes"
+msgstr "הצג ערכות נושא קודמות"
 
 #: src/ui/chart/card/events.rs
 msgid "Show earnings"
-msgstr "Show earnings"
+msgstr "הצג דוחות רווחים"
 
 #: src/ui/workspace/empty_state/tiles.rs
 msgid "Show every favorite in the watchlist"
-msgstr "Show every favorite in the watchlist"
+msgstr "הצג את כל המועדפים ברשימת המעקב"
 
 #: src/platform.rs
 msgid "Show in Explorer"
-msgstr "Show in Explorer"
+msgstr "הצג בסייר הקבצים"
 
 #: src/platform.rs
 msgid "Show in File Manager"
-msgstr "Show in File Manager"
+msgstr "הצג במנהל הקבצים"
 
 #: src/platform.rs
 msgid "Show in Finder"
-msgstr "Show in Finder"
+msgstr "הצג ב־Finder"
 
 #: src/model/chart/context/mod.rs
 msgid "Show in Paper panel"
-msgstr "Show in Paper panel"
+msgstr "הצג בחלונית המסחר המדומה"
 
 #: src/ui/chart/legend/mod.rs
 msgid "Show indicators legend"
-msgstr "Show indicators legend"
+msgstr "הצג מקרא אינדיקטורים"
 
 #: src/pine_studio/debug/panel/tree.rs
 msgid "Show more ({loaded} of {total} shown)"
-msgstr "Show more ({loaded} of {total} shown)"
+msgstr "הצג עוד ({loaded} מתוך {total} מוצגים)"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Show more themes"
-msgstr "Show more themes"
+msgstr "הצג ערכות נושא נוספות"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Show object tree ({shortcut})"
-msgstr "Show object tree ({shortcut})"
+msgstr "הצג עץ אובייקטים ({shortcut})"
 
 #: src/ui/drawing/properties/visibility.rs
 msgid "Show on"
-msgstr "Show on"
+msgstr "הצג ב־"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Show on the chart"
-msgstr "Show on the chart"
+msgstr "הצג בגרף"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Show only messages written on bars you drag over on the chart"
-msgstr "Show only messages written on bars you drag over on the chart"
+msgstr "הצג רק הודעות שנכתבו בנרות שעליהם תגרור בגרף"
 
 #: src/ui/chart/symbol_picker/detail/action.rs
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Show options"
-msgstr "Show options"
+msgstr "הצג אפשרויות"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Show panel"
-msgstr "Show panel"
+msgstr "הצג חלונית"
 
 #: src/pine_studio/preview/chart.rs
 msgid "Show problems"
-msgstr "Show problems"
+msgstr "הצג בעיות"
 
 #: src/ui/settings/metatrader.rs
 msgid "Show recent candles first"
-msgstr "Show recent candles first"
+msgstr "הצג תחילה את הנרות העדכניים"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Show settings"
-msgstr "Show settings"
+msgstr "הצג הגדרות"
 
 #: src/ui/chart/card/events.rs
 msgid "Show splits"
-msgstr "Show splits"
+msgstr "הצג פיצולי מניות"
 
 #: src/ui/drawing/properties/text.rs
 msgid "Show text"
-msgstr "Show text"
+msgstr "הצג טקסט"
 
 #: src/ui/chart/settings/style.rs
 msgid "Show the bars' highs and lows on the bricks."
-msgstr "Show the bars' highs and lows on the bricks."
+msgstr "הצג את השיאים והשפלים של הנרות על הלבנים."
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Show the debugger: controls, breakpoints, variables, watches"
-msgstr "Show the debugger: controls, breakpoints, variables, watches"
+msgstr "הצג את כלי ניפוי השגיאות: פקדים, נקודות עצירה, משתנים ומעקב"
 
 #: src/ui/chart/settings/style.rs
 msgid "Show the high and low as wicks."
-msgstr "Show the high and low as wicks."
+msgstr "הצג את השיא והשפל כפתילים."
 
 #: src/pine_studio/rail.rs
 msgid "Show the preview chart"
-msgstr "Show the preview chart"
+msgstr "הצג את גרף התצוגה המקדימה"
 
 #: src/ui/drawing/properties/fib_pages.rs
 msgid "Show the time range, the price range and their ratio."
-msgstr "Show the time range, the price range and their ratio."
+msgstr "הצג את טווח הזמן, את טווח המחירים ואת היחס ביניהם."
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Show this frame's variables and watches"
-msgstr "Show this frame's variables and watches"
+msgstr "הצג את המשתנים ואת פריטי המעקב של הפריים הזה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Show this line"
-msgstr "Show this line"
+msgstr "הצג שורה זו"
 
 #: src/ui/trade/panel_header.rs
 msgid "Show trading on charts"
-msgstr "Show trading on charts"
+msgstr "הצג מסחר על גבי הגרפים"
 
 #: src/ui/settings/brokers.rs
 msgid "Show working orders on charts"
-msgstr "Show working orders on charts"
+msgstr "הצג הוראות פעילות על הגרפים"
 
 #: src/ui/pine/style_view.rs
 msgid "Show {output}"
-msgstr "Show {output}"
+msgstr "הצג {output}"
 
 #: src/ui/kit/field.rs
 msgid "Show {title}"
-msgstr "Show {title}"
+msgstr "הצג {title}"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Showing messages written on these bars"
-msgstr "Showing messages written on these bars"
+msgstr "מוצגות הודעות שנכתבו בנרות האלה"
 
 #: src/pine_studio/drawer/mod.rs
 #: src/pine_studio/drawer/trades.rs
 msgid "Showing the latest {shown} of {total}"
-msgstr "Showing the latest {shown} of {total}"
+msgstr "מוצגים {shown} האחרונים מתוך {total}"
 
 #: src/ui/mcp/activity.rs
 msgid "Showing the newest {shown} of {total}"
-msgstr "Showing the newest {shown} of {total}"
+msgstr "מוצגים {shown} החדשים ביותר מתוך {total}"
 
 #: src/ui/settings/broker_words.rs
 msgid "Shown on the API key management page of your account"
-msgstr "Shown on the API key management page of your account"
+msgstr "מוצג בעמוד ניהול מפתחות ה־API של החשבון שלך"
 
 #: src/ui/settings/broker_words.rs
 msgid "Shown on the API management page of your account"
-msgstr "Shown on the API management page of your account"
+msgstr "מוצג בעמוד ניהול ה־API של החשבון שלך"
 
 #: src/ui/settings/broker_words.rs
 msgid "Shown on the API page of your account"
-msgstr "Shown on the API page of your account"
+msgstr "מוצג בעמוד ה־API של החשבון שלך"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Shown once the bars say whether the price reached the target in time."
-msgstr "Shown once the bars say whether the price reached the target in time."
+msgstr "מוצג לאחר שהנרות קובעים אם המחיר הגיע ליעד בזמן."
 
 #: src/ui/settings/broker_words.rs
 msgid "Shown once, when the key is created"
-msgstr "Shown once, when the key is created"
+msgstr "מוצג פעם אחת בלבד, בעת יצירת המפתח"
 
 #: src/ui/settings/broker_words.rs
 msgid "Shown once, when the key is created: 88 characters ending in =="
-msgstr "Shown once, when the key is created: 88 characters ending in =="
+msgstr "מוצג פעם אחת בלבד, בעת יצירת המפתח: 88 תווים המסתיימים ב־=="
 
 #: src/ui/settings/broker_words.rs
 msgid "Shown once, when the key is generated"
-msgstr "Shown once, when the key is generated"
+msgstr "מוצג פעם אחת בלבד, בעת יצירת המפתח"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Shown when the market has any."
-msgstr "Shown when the market has any."
+msgstr "מוצג כאשר השוק מספק נתון כזה."
 
 #: src/pine_studio/library/disk_banner.rs
 msgid "Shows the file's text. Undo brings your changes back."
-msgstr "Shows the file's text. Undo brings your changes back."
+msgstr "מציג את הטקסט שבקובץ. פעולת הביטול תחזיר את השינויים שלך."
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "Shows this asset's transactions"
-msgstr "Shows this asset's transactions"
+msgstr "מציג את העסקאות של הנכס הזה"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Shows where the close is relative to the highest high of the last N bars. Above -20 is overbought and below -80 is oversold. It is the Stochastic turned upside down."
-msgstr "Shows where the close is relative to the highest high of the last N bars. Above -20 is overbought and below -80 is oversold. It is the Stochastic turned upside down."
+msgstr "מציג את מיקום מחיר הסגירה ביחס לשיא הגבוה ביותר ב־N הנרות האחרונים. ערך מעל ‎-20 מצביע על קניית יתר ומתחת ל־‎-80 על מכירת יתר. זהו המתנד הסטוכסטי כשהוא הפוך."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Shows {count} decimal place on the price axis."
 msgid_plural "Shows {count} decimal places on the price axis."
-msgstr[0] "Shows {count} decimal place on the price axis."
-msgstr[1] "Shows {count} decimal places on the price axis."
-msgstr[2] "Shows {count} decimal places on the price axis."
-msgstr[3] "Shows {count} decimal places on the price axis."
+msgstr[0] "מציג ספרה אחת אחרי הנקודה בציר המחיר ({count})."
+msgstr[1] "מציג שתי ספרות אחרי הנקודה בציר המחיר ({count})."
+msgstr[2] "מציג {count} ספרות אחרי הנקודה בציר המחיר."
+msgstr[3] "מציג {count} ספרות אחרי הנקודה בציר המחיר."
 
 #: src/ui/doji/body.rs
 msgid "Shrink to a ball"
-msgstr "Shrink to a ball"
+msgstr "כווץ לכדור"
 
 #: src/ui/indicator_picker/grid.rs
 msgid "Shuffle"
-msgstr "Shuffle"
+msgstr "ערבב"
 
 #: src/trading/confirm.rs
 #: src/ui/broker/panel.rs
@@ -19298,11 +19298,11 @@ msgstr "צד"
 
 #: src/ui/doji/body.rs
 msgid "Sidebar"
-msgstr "Sidebar"
+msgstr "סרגל צד"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Sign Out"
-msgstr "Sign Out"
+msgstr "התנתק"
 
 #: src/ui/settings/network/mod.rs
 msgid "Sign in"
@@ -19310,7 +19310,7 @@ msgstr "התחברות"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Sign in on Alpaca's website instead of copying API keys."
-msgstr "Sign in on Alpaca's website instead of copying API keys."
+msgstr "התחבר באתר של Alpaca במקום להעתיק מפתחות API."
 
 #: src/ui/settings/api_keys.rs
 msgid "Sign in to Bitpanda and open API keys in your account settings."
@@ -29300,7 +29300,7 @@ msgstr "RTH"
 #: src/ui/setup/welcome_page.rs
 msgctxt "setup status"
 msgid "Set up"
-msgstr "Set up"
+msgstr "הגדר"
 
 #: src/model/broker/ticket.rs
 #: src/model/paper/format.rs
