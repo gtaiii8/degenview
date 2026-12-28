@@ -87,7 +87,7 @@ jobs:
           $setup = Get-Item "dist\DegenView-v0.0.0-check-windows-$($env:ARCH)-setup.exe"
           $dir = Join-Path $env:RUNNER_TEMP 'DegenViewInstall'
           $key = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$($env:APP_ID)_is1"
-          $data = Join-Path $env:APPDATA 'es.nico.degenview'
+          $data = Join-Path $env:APPDATA 'DegenView Hebrew\\Data'
           New-Item -Force -ItemType Directory $data | Out-Null
           Set-Content (Join-Path $data 'keep.txt') 'user data'
 
