@@ -23237,152 +23237,152 @@ msgstr "סוג"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Type a message; until then the breakpoint stops as usual."
-msgstr "Type a message; until then the breakpoint stops as usual."
+msgstr "הקלד הודעה; עד אז נקודת העצירה תעצור כרגיל."
 
 #: src/model/labels.rs
 msgid "Type a number and a unit: 30s, 22m, 3h, 2D, 1W, 3M"
-msgstr "Type a number and a unit: 30s, 22m, 3h, 2D, 1W, 3M"
+msgstr "הקלד מספר ויחידת זמן: 30s,‏ 22m,‏ 3h,‏ 2D,‏ 1W,‏ 3M"
 
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Type a number, then choose a unit"
-msgstr "Type a number, then choose a unit"
+msgstr "הקלד מספר ולאחר מכן בחר יחידה"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Type a ticker, a company or a pair: BTC, AAPL, ETHUSDT."
-msgstr "Type a ticker, a company or a pair: BTC, AAPL, ETHUSDT."
+msgstr "הקלד סמל מסחר, שם חברה או צמד: BTC,‏ AAPL,‏ ETHUSDT."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type a web address that starts with https://."
-msgstr "Type a web address that starts with https://."
+msgstr "הקלד כתובת אינטרנט שמתחילה ב־https://."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type an address that starts with wss://."
-msgstr "Type an address that starts with wss://."
+msgstr "הקלד כתובת שמתחילה ב־wss://."
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Type an index name or ticker: US500, DE30, JP225."
-msgstr "Type an index name or ticker: US500, DE30, JP225."
+msgstr "הקלד שם של מדד או סמל מסחר: US500,‏ DE30,‏ JP225."
 
 #: src/ui/kit/timeframe_picker/mod.rs
 msgid "Type any timeframe: 22m, 3h, 2D"
-msgstr "Type any timeframe: 22m, 3h, 2D"
+msgstr "הקלד כל טווח זמן, לדוגמה: 22m,‏ 3h,‏ 2D"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the database and the user."
-msgstr "Type the database and the user."
+msgstr "הקלד את שם מסד הנתונים ואת שם המשתמש."
 
 #: src/host/custom/mod.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the key or password."
-msgstr "Type the key or password."
+msgstr "הקלד את המפתח או הסיסמה."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the name of the header or parameter, or the user name."
-msgstr "Type the name of the header or parameter, or the user name."
+msgstr "הקלד את שם הכותרת או הפרמטר, או את שם המשתמש."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the seconds between heartbeats as a whole number."
-msgstr "Type the seconds between heartbeats as a whole number."
+msgstr "הקלד את מספר השניות בין אותות החיים כמספר שלם."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the seconds of silence as a whole number."
-msgstr "Type the seconds of silence as a whole number."
+msgstr "הקלד את משך השקט בשניות כמספר שלם."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the server's name, such as db.example.com."
-msgstr "Type the server's name, such as db.example.com."
+msgstr "הקלד את שם השרת, לדוגמה db.example.com."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Type the start as a date, such as 2024-01-31."
-msgstr "Type the start as a date, such as 2024-01-31."
+msgstr "הקלד את תאריך ההתחלה, לדוגמה 2024-01-31."
 
 #: src/ui/settings/sync.rs
 msgid "Type “{word}” to confirm"
-msgstr "Type “{word}” to confirm"
+msgstr "הקלד „{word}” כדי לאשר"
 
 #: src/model/editor_theme/roles.rs
 msgid "Types"
-msgstr "Types"
+msgstr "סוגים"
 
 #: src/ui/settings/pine_studio/mod.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Typography"
-msgstr "Typography"
+msgstr "טיפוגרפיה"
 
 #: src/model/alert/mod.rs
 #: src/model/portfolio/mod.rs
 msgid "US Dollar"
-msgstr "US Dollar"
+msgstr "דולר אמריקאי"
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "US indices"
-msgstr "US indices"
+msgstr "מדדים אמריקאיים"
 
 #: src/model/session_stats/mod.rs
 msgid "US regular hours"
-msgstr "US regular hours"
+msgstr "שעות המסחר הרגילות בארה״ב"
 
 #: src/ui/settings/market_data.rs
 msgid "US shares and funds"
-msgstr "US shares and funds"
+msgstr "מניות וקרנות אמריקאיות"
 
 #: src/ui/setup/words.rs
 msgid "US stock data comes from Alpaca. A free account is enough: connect it here. Without one, stock charts use Yahoo Finance."
-msgstr "US stock data comes from Alpaca. A free account is enough: connect it here. Without one, stock charts use Yahoo Finance."
+msgstr "נתוני המניות האמריקאיות מגיעים מ־Alpaca. מספיק חשבון חינמי: התחבר אליו כאן. ללא חשבון כזה, גרפי המניות משתמשים ב־Yahoo Finance."
 
 #: src/ui/settings/data_sources/words.rs
 msgid "US stock sessions"
-msgstr "US stock sessions"
+msgstr "סשנים של מניות אמריקאיות"
 
 #: src/ui/portfolio/asset_picker.rs
 msgid "US stock symbol or company name (e.g. AAPL)"
-msgstr "US stock symbol or company name (e.g. AAPL)"
+msgstr "סמל מסחר של מניה אמריקאית או שם חברה (למשל AAPL)"
 
 #: src/ui/settings/market_data.rs
 #: src/ui/setup/words.rs
 msgid "US stocks and ETFs"
-msgstr "US stocks and ETFs"
+msgstr "מניות וקרנות סל אמריקאיות"
 
 #: src/ui/setup/words.rs
 msgid "US stocks and indices"
-msgstr "US stocks and indices"
+msgstr "מניות ומדדים אמריקאיים"
 
 #: src/ui/settings/market_data.rs
 msgid "US stocks, indices, forex and futures"
-msgstr "US stocks, indices, forex and futures"
+msgstr "מניות, מדדים, מט״ח וחוזים עתידיים אמריקאיים"
 
 #: src/model/session_stats/mod.rs
 msgid "UTC days"
-msgstr "UTC days"
+msgstr "ימים לפי UTC"
 
 #: src/model/drawings/style.rs
 msgid "Umbrella"
-msgstr "Umbrella"
+msgstr "מטרייה"
 
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/settings/window.rs
 msgid "Unavailable"
-msgstr "Unavailable"
+msgstr "לא זמין"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Unconfirmed"
-msgstr "Unconfirmed"
+msgstr "לא אושר"
 
 #: src/ui/settings/broker_words.rs
 msgid "Under IP access restrictions, restrict the key to this computer's public IP address. Binance then refuses the key anywhere else."
-msgstr "Under IP access restrictions, restrict the key to this computer's public IP address. Binance then refuses the key anywhere else."
+msgstr "בהגבלות גישה לפי IP, הגבל את המפתח לכתובת ה־IP הציבורית של המחשב הזה. לאחר מכן Binance תדחה שימוש במפתח מכל כתובת אחרת."
 
 #: src/ui/settings/broker_words.rs
 msgid "Under IP access, link the key to this computer's public IP address. OKX then refuses the key anywhere else; OKX may also delete a key that has no IP address after a period of not being used."
-msgstr "Under IP access, link the key to this computer's public IP address. OKX then refuses the key anywhere else; OKX may also delete a key that has no IP address after a period of not being used."
+msgstr "בהגדרות גישה לפי IP, קשר את המפתח לכתובת ה־IP הציבורית של המחשב הזה. לאחר מכן OKX תדחה שימוש במפתח מכל כתובת אחרת; OKX עשויה גם למחוק מפתח שאינו משויך לכתובת IP לאחר תקופה שבה לא נעשה בו שימוש."
 
 #: src/ui/settings/broker_words.rs
 msgid "Under IP address restriction, enter this computer's public IP address. Kraken then refuses the key anywhere else. Give the key an expiry date if you can."
-msgstr "Under IP address restriction, enter this computer's public IP address. Kraken then refuses the key anywhere else. Give the key an expiry date if you can."
+msgstr "בהגבלת כתובת IP, הזן את כתובת ה־IP הציבורית של המחשב הזה. לאחר מכן Kraken תדחה שימוש במפתח מכל כתובת אחרת. מומלץ להגדיר למפתח תאריך תפוגה, אם ניתן."
 
 #: src/ui/settings/broker_words.rs
 msgid "Under IP restrictions, link the key to this computer's public IP address. Bybit then refuses the key anywhere else, and expires keys that have no IP address after a while."
-msgstr "Under IP restrictions, link the key to this computer's public IP address. Bybit then refuses the key anywhere else, and expires keys that have no IP address after a while."
+msgstr "בהגבלות IP, קשר את המפתח לכתובת ה־IP הציבורית של המחשב הזה. לאחר מכן Bybit תדחה שימוש במפתח מכל כתובת אחרת ותבטל לאחר זמן מה מפתחות שאינם משויכים לכתובת IP."
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Undo"
@@ -23394,7 +23394,7 @@ msgstr "ביטול ({shortcut})"
 
 #: src/ui/pine/settings_popover.rs
 msgid "Undock"
-msgstr "Undock"
+msgstr "נתק מהחלונית"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Unit"
@@ -23402,23 +23402,23 @@ msgstr "יחידה"
 
 #: src/ui/settings/broker_words.rs
 msgid "United States and Australia (app.okx.com)"
-msgstr "United States and Australia (app.okx.com)"
+msgstr "ארצות הברית ואוסטרליה (app.okx.com)"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Unix microseconds"
-msgstr "Unix microseconds"
+msgstr "מיקרו־שניות של Unix"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Unix milliseconds"
-msgstr "Unix milliseconds"
+msgstr "אלפיות שנייה של Unix"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Unix nanoseconds"
-msgstr "Unix nanoseconds"
+msgstr "ננו־שניות של Unix"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Unix seconds"
-msgstr "Unix seconds"
+msgstr "שניות של Unix"
 
 #: src/model/broker/ticket.rs
 #: src/ui/settings/window.rs
@@ -23427,7 +23427,7 @@ msgstr "לא ידוע"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Unknown time zone. Use a name such as America/New_York."
-msgstr "Unknown time zone. Use a name such as America/New_York."
+msgstr "אזור הזמן אינו מוכר. השתמש בשם כגון America/New_York."
 
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/drawing/layer/menu.rs
@@ -23436,48 +23436,48 @@ msgstr "ביטול נעילה"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Unlock all drawings"
-msgstr "Unlock all drawings"
+msgstr "בטל נעילה של כל הציורים"
 
 #: src/ui/chart/object_tree/mod.rs
 msgid "Unlock to delete"
-msgstr "Unlock to delete"
+msgstr "בטל נעילה כדי למחוק"
 
 #: src/model/chart/context/mod.rs
 msgid "Unlock vertical cursor line"
-msgstr "Unlock vertical cursor line"
+msgstr "בטל נעילה של קו הסמן האנכי"
 
 #: src/workspace/layout/mod.rs
 #: src/workspace/toolbar.rs
 msgid "Unnamed"
-msgstr "Unnamed"
+msgstr "ללא שם"
 
 #: src/model/mcp/activity.rs
 msgid "Unnamed client"
-msgstr "Unnamed client"
+msgstr "לקוח ללא שם"
 
 #: src/service/update/install/mod.rs
 msgid "Unpacking and checking it…"
-msgstr "Unpacking and checking it…"
+msgstr "מחלץ ובודק…"
 
 #: src/ui/broker/positions.rs
 #: src/ui/paper/tables.rs
 #: src/ui/portfolio/statistics/hero.rs
 msgid "Unrealized"
-msgstr "Unrealized"
+msgstr "לא ממומש"
 
 #: src/trading/broker/backend.rs
 #: src/ui/portfolio/asset_detail.rs
 #: src/ui/portfolio/overview/summary.rs
 msgid "Unrealized P&L"
-msgstr "Unrealized P&L"
+msgstr "רווח והפסד לא ממומשים"
 
 #: src/ui/alert/center.rs
 msgid "Unsupported"
-msgstr "Unsupported"
+msgstr "לא נתמך"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Untitled condition"
-msgstr "Untitled condition"
+msgstr "תנאי ללא שם"
 
 #: src/ui/chart/session_stats_view/mod.rs
 msgid "Up"
@@ -23485,7 +23485,7 @@ msgstr "עלייה"
 
 #: src/model/app_theme/color.rs
 msgid "Up and buy"
-msgstr "Up and buy"
+msgstr "עלייה וקנייה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Up bars"
@@ -23498,35 +23498,35 @@ msgstr "גוף נר עולה"
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Up border"
-msgstr "Up border"
+msgstr "גבול של נר עולה"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Up candle"
-msgstr "Up candle"
+msgstr "נר עולה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Up columns"
-msgstr "Up columns"
+msgstr "עמודות עולות"
 
 #: src/ui/settings/sync.rs
 msgid "Up to date"
-msgstr "Up to date"
+msgstr "מעודכן"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Up volume"
-msgstr "Up volume"
+msgstr "נפח בעלייה"
 
 #: src/ui/chart/settings/style.rs
 msgid "Up wick"
-msgstr "Up wick"
+msgstr "פתיל עליון של נר עולה"
 
 #: src/model/forecast/style.rs
 msgid "Up/Down"
-msgstr "Up/Down"
+msgstr "עלייה/ירידה"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Upcoming"
-msgstr "Upcoming"
+msgstr "בקרוב"
 
 #: src/ui/window/update_indicator.rs
 #: src/ui/window/update_sheet/mod.rs
@@ -23535,48 +23535,48 @@ msgstr "עדכון"
 
 #: src/ui/doji/transcript.rs
 msgid "Update Claude Code to use it here."
-msgstr "Update Claude Code to use it here."
+msgstr "עדכן את Claude Code כדי להשתמש בו כאן."
 
 #: src/model/chart/object_tree/mod.rs
 msgid "Update DegenView to see it"
-msgstr "Update DegenView to see it"
+msgstr "עדכן את DegenView כדי לצפות בו"
 
 #: src/ui/alert/script_list.rs
 msgid "Update Script…"
-msgstr "Update Script…"
+msgstr "עדכן סקריפט…"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Update Template"
-msgstr "Update Template"
+msgstr "עדכן תבנית"
 
 #: src/ui/window/update_indicator.rs
 msgid "Update failed"
-msgstr "Update failed"
+msgstr "העדכון נכשל"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Update from this chart"
-msgstr "Update from this chart"
+msgstr "עדכן לפי הגרף הזה"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "Update to DegenView {version}"
-msgstr "Update to DegenView {version}"
+msgstr "עדכן ל־DegenView {version}"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Update “{name}”?"
-msgstr "Update “{name}”?"
+msgstr "לעדכן את „{name}”?"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Updated {time}"
-msgstr "Updated {time}"
+msgstr "עודכן {time}"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Updated “{name}” from this chart."
-msgstr "Updated “{name}” from this chart."
+msgstr "„{name}” עודכן לפי הגרף הזה."
 
 #: src/service/update/install/app_bundle.rs
 #: src/service/update/install/portable_binary.rs
 msgid "Updated, but could not restart: {error}. Reopen DegenView."
-msgstr "Updated, but could not restart: {error}. Reopen DegenView."
+msgstr "העדכון הושלם, אך לא ניתן היה להפעיל מחדש: {error}. פתח את DegenView מחדש."
 
 #: src/ui/settings/about.rs
 msgid "Update…"
@@ -23584,15 +23584,15 @@ msgstr "עדכון…"
 
 #: src/model/broker/ticket.rs
 msgid "Updating"
-msgstr "Updating"
+msgstr "מעדכן"
 
 #: src/ui/settings/about.rs
 msgid "Updating DegenView…"
-msgstr "Updating DegenView…"
+msgstr "מעדכן את DegenView…"
 
 #: src/ui/window/update_indicator.rs
 msgid "Updating {percent}%"
-msgstr "Updating {percent}%"
+msgstr "מעדכן {percent}%"
 
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Upload"
@@ -23600,257 +23600,257 @@ msgstr "העלאה"
 
 #: src/ui/settings/sync.rs
 msgid "Upload This Mac's Data Again"
-msgstr "Upload This Mac's Data Again"
+msgstr "העלה שוב את נתוני מחשב Mac זה"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Upload address"
-msgstr "Upload address"
+msgstr "כתובת העלאה"
 
 #: src/workspace/chart/snapshot/mod.rs
 msgid "Upload this chart image?"
-msgstr "Upload this chart image?"
+msgstr "להעלות את תמונת הגרף הזו?"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Upload to a server you run"
-msgstr "Upload to a server you run"
+msgstr "העלה לשרת שבבעלותך"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Uploads to {host}"
-msgstr "Uploads to {host}"
+msgstr "מעלה ל־{host}"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Upper deviation"
-msgstr "Upper deviation"
+msgstr "סטייה עליונה"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Upper line"
-msgstr "Upper line"
+msgstr "קו עליון"
 
 #: src/ui/kit/menu/model.rs
 msgid "Use \"{model}\""
-msgstr "Use \"{model}\""
+msgstr "השתמש ב־\"{model}\""
 
 #: src/ui/settings/api_keys.rs
 msgid "Use API keys"
-msgstr "Use API keys"
+msgstr "השתמש במפתחות API"
 
 #: src/ui/portfolio/tab/import.rs
 #: src/ui/portfolio/tab/mod.rs
 msgid "Use Asset"
-msgstr "Use Asset"
+msgstr "השתמש בנכס"
 
 #: src/ui/paper/tables.rs
 msgid "Use BUY or SELL in a chart's header to open one."
-msgstr "Use BUY or SELL in a chart's header to open one."
+msgstr "השתמש בכפתורי BUY או SELL בכותרת הגרף כדי לפתוח הוראה."
 
 #: src/ui/settings/network/dns.rs
 msgid "Use DNS over HTTPS"
-msgstr "Use DNS over HTTPS"
+msgstr "השתמש ב־DNS over HTTPS"
 
 #: src/host/tradingview/mod.rs
 msgid "Use Market"
-msgstr "Use Market"
+msgstr "השתמש בשוק"
 
 #: src/ui/settings/sync.rs
 msgid "Use This Account"
-msgstr "Use This Account"
+msgstr "השתמש בחשבון הזה"
 
 #: src/ui/settings/sync.rs
 msgid "Use This Account's Data"
-msgstr "Use This Account's Data"
+msgstr "השתמש בנתונים של החשבון הזה"
 
 #: src/model/portfolio/editor.rs
 msgid "Use YYYY-MM-DD HH:MM."
-msgstr "Use YYYY-MM-DD HH:MM."
+msgstr "השתמש בפורמט YYYY-MM-DD HH:MM."
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/mod.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Use a saved setup…"
-msgstr "Use a saved setup…"
+msgstr "השתמש בהגדרה שמורה…"
 
 #: src/model/webhook/policy.rs
 msgid "Use an http:// or https:// address."
-msgstr "Use an http:// or https:// address."
+msgstr "השתמש בכתובת שמתחילה ב־http:// או ב־https://."
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Use an https:// address. Plain http:// is only for this computer."
-msgstr "Use an https:// address. Plain http:// is only for this computer."
+msgstr "השתמש בכתובת https://. כתובת http:// רגילה מיועדת למחשב הזה בלבד."
 
 #: src/ui/webhook/picker.rs
 msgid "Use default"
-msgstr "Use default"
+msgstr "השתמש בברירת מחדל"
 
 #: src/ui/settings/dxfeed.rs
 msgid "Use dxFeed"
-msgstr "Use dxFeed"
+msgstr "השתמש ב־dxFeed"
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "Use from other machines"
-msgstr "Use from other machines"
+msgstr "אפשר שימוש ממחשבים אחרים"
 
 #: src/platform.rs
 msgid "Use https://, or http:// only for this Mac, a local network IP address or a .local name."
-msgstr "Use https://, or http:// only for this Mac, a local network IP address or a .local name."
+msgstr "השתמש ב־https://, או ב־http:// רק עבור מחשב Mac זה, כתובת IP ברשת המקומית או שם שמסתיים ב־.local."
 
 #: src/platform.rs
 msgid "Use https://, or http:// only for this computer, a local network IP address or a .local name."
-msgstr "Use https://, or http:// only for this computer, a local network IP address or a .local name."
+msgstr "השתמש ב־https://, או ב־http:// רק עבור המחשב הזה, כתובת IP ברשת המקומית או שם שמסתיים ב־.local."
 
 #: src/ui/settings/sync.rs
 msgid "Use iCloud's Data"
-msgstr "Use iCloud's Data"
+msgstr "השתמש בנתוני iCloud"
 
 #: src/ui/settings/broker_words.rs
 msgid "Use it to try the order ticket and its previews without a real account. Nothing here reaches your Coinbase account."
-msgstr "Use it to try the order ticket and its previews without a real account. Nothing here reaches your Coinbase account."
+msgstr "השתמש בו כדי לבדוק את טופס ההוראה ואת התצוגות המקדימות שלו ללא חשבון אמיתי. שום דבר מכאן לא מגיע לחשבון Coinbase שלך."
 
 #: src/model/webhook/policy.rs
 msgid "Use letters, numbers and - _ . only."
-msgstr "Use letters, numbers and - _ . only."
+msgstr "השתמש באותיות, במספרים ובסימנים ‎- _ . בלבד."
 
 #: src/ui/settings/ai.rs
 msgid "Use my Claude subscription"
-msgstr "Use my Claude subscription"
+msgstr "השתמש במינוי Claude שלי"
 
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/drawing/properties/levels.rs
 msgid "Use one color"
-msgstr "Use one color"
+msgstr "השתמש בצבע אחד"
 
 #: src/model/webhook/policy.rs
 msgid "Use plain letters, numbers and symbols (no line breaks)."
-msgstr "Use plain letters, numbers and symbols (no line breaks)."
+msgstr "השתמש באותיות, במספרים ובסמלים רגילים (ללא מעברי שורה)."
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Use regular expression"
-msgstr "Use regular expression"
+msgstr "השתמש בביטוי רגולרי"
 
 #: src/ui/webhook/editor.rs
 msgid "Use secret"
-msgstr "Use secret"
+msgstr "השתמש בערך סודי"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Use the <log functions>."
-msgstr "Use the <log functions>."
+msgstr "השתמש בפונקציות הרישום <log functions>."
 
 #: src/ui/settings/sync.rs
 msgid "Use the Apple Account signed in on this Mac?"
-msgstr "Use the Apple Account signed in on this Mac?"
+msgstr "להשתמש בחשבון Apple שמחובר במחשב Mac הזה?"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Use the editor's own font"
-msgstr "Use the editor's own font"
+msgstr "השתמש בגופן שהוגדר בעורך"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Use the editor's own line height"
-msgstr "Use the editor's own line height"
+msgstr "השתמש בגובה השורה שהוגדר בעורך"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Use the editor's own size"
-msgstr "Use the editor's own size"
+msgstr "השתמש בגודל שהוגדר בעורך"
 
 #: src/ui/settings/provider_card.rs
 msgid "Use {name}"
-msgstr "Use {name}"
+msgstr "השתמש ב־{name}"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Used for rising and falling prices."
-msgstr "Used for rising and falling prices."
+msgstr "משמש למחירים עולים ויורדים."
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Used for times that name no zone of their own."
-msgstr "Used for times that name no zone of their own."
+msgstr "משמש לזמנים שאינם מציינים אזור זמן משלהם."
 
 #: src/ui/webhook/editor.rs
 msgid "Used in the URL"
-msgstr "Used in the URL"
+msgstr "משמש בכתובת ה־URL"
 
 #: src/ui/webhook/editor.rs
 msgid "Used in the URL and {count} header"
 msgid_plural "Used in the URL and {count} headers"
-msgstr[0] "Used in the URL and {count} header"
-msgstr[1] "Used in the URL and {count} headers"
-msgstr[2] "Used in the URL and {count} headers"
-msgstr[3] "Used in the URL and {count} headers"
+msgstr[0] "משמש בכתובת ה־URL ובכותרת אחת ({count})"
+msgstr[1] "משמש בכתובת ה־URL ובשתי כותרות ({count})"
+msgstr[2] "משמש בכתובת ה־URL וב־{count} כותרות"
+msgstr[3] "משמש בכתובת ה־URL וב־{count} כותרות"
 
 #: src/ui/webhook/editor.rs
 msgid "Used in {count} header"
 msgid_plural "Used in {count} headers"
-msgstr[0] "Used in {count} header"
-msgstr[1] "Used in {count} headers"
-msgstr[2] "Used in {count} headers"
-msgstr[3] "Used in {count} headers"
+msgstr[0] "משמש בכותרת אחת ({count})"
+msgstr[1] "משמש בשתי כותרות ({count})"
+msgstr[2] "משמש ב־{count} כותרות"
+msgstr[3] "משמש ב־{count} כותרות"
 
 #: src/trading/broker/backend.rs
 msgid "Used margin"
-msgstr "Used margin"
+msgstr "מרווח בשימוש"
 
 #: src/ui/doji/transcript.rs
 msgid "Used {count} tool"
 msgid_plural "Used {count} tools"
-msgstr[0] "Used {count} tool"
-msgstr[1] "Used {count} tools"
-msgstr[2] "Used {count} tools"
-msgstr[3] "Used {count} tools"
+msgstr[0] "נעשה שימוש בכלי אחד ({count})"
+msgstr[1] "נעשה שימוש בשני כלים ({count})"
+msgstr[2] "נעשה שימוש ב־{count} כלים"
+msgstr[3] "נעשה שימוש ב־{count} כלים"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "User and password"
-msgstr "User and password"
+msgstr "שם משתמש וסיסמה"
 
 #: src/ui/settings/about.rs
 msgid "User guide for every feature"
-msgstr "User guide for every feature"
+msgstr "מדריך למשתמש עבור כל התכונות"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 #: src/ui/settings/data_sources/sheet/request.rs
 #: src/ui/settings/network/mod.rs
 msgid "User name"
-msgstr "User name"
+msgstr "שם משתמש"
 
 #: src/model/editor_theme/roles.rs
 msgid "User variables"
-msgstr "User variables"
+msgstr "משתני משתמש"
 
 #: src/model/editor_theme/roles.rs
 msgid "User-defined functions"
-msgstr "User-defined functions"
+msgstr "פונקציות שהוגדרו על ידי המשתמש"
 
 #: src/platform.rs
 msgid "Uses a secret kept in Windows Credential Manager"
-msgstr "Uses a secret kept in Windows Credential Manager"
+msgstr "משתמש בערך סודי שנשמר במנהל האישורים של Windows"
 
 #: src/platform.rs
 msgid "Uses a secret kept in secure storage"
-msgstr "Uses a secret kept in secure storage"
+msgstr "משתמש בערך סודי שנשמר באחסון מאובטח"
 
 #: src/platform.rs
 msgid "Uses a secret kept in your Keychain"
-msgstr "Uses a secret kept in your Keychain"
+msgstr "משתמש בערך סודי שנשמר ב־Keychain שלך"
 
 #: src/ui/settings/network/mod.rs
 msgid "Uses the server below for prices, news, updates and live feeds."
-msgstr "Uses the server below for prices, news, updates and live feeds."
+msgstr "משתמש בשרת שלמטה לצורך מחירים, חדשות, עדכונים וזרמי נתונים בזמן אמת."
 
 #: src/ui/settings/sync.rs
 msgid "Using the other account's data first saves a copy of this Mac's data that you can restore. Nothing is deleted from either account."
-msgstr "Using the other account's data first saves a copy of this Mac's data that you can restore. Nothing is deleted from either account."
+msgstr "שימוש תחילה בנתונים של החשבון האחר שומר עותק של נתוני מחשב Mac זה שאפשר לשחזר. שום דבר לא נמחק מאף אחד מהחשבונות."
 
 #: src/ui/settings/network/mod.rs
 msgid "Using {server} from the environment"
-msgstr "Using {server} from the environment"
+msgstr "משתמש ב־{server} מתוך משתני הסביבה"
 
 #: src/ui/settings/network/mod.rs
 msgid "Using {server} from the system"
-msgstr "Using {server} from the system"
+msgstr "משתמש ב־{server} מתוך הגדרות המערכת"
 
 #: src/ui/settings/network/mod.rs
 msgid "Using {server} from this page"
-msgstr "Using {server} from this page"
+msgstr "משתמש ב־{server} מתוך העמוד הזה"
 
 #: src/model/watchlist/text.rs
 msgid "VCI markets are written like FPT or VNINDEX"
-msgstr "VCI markets are written like FPT or VNINDEX"
+msgstr "שווקי VCI נכתבים בסמלים כגון FPT או VNINDEX"
 
 #: src/ui/settings/graphics.rs
 msgid "VSync"
@@ -23862,11 +23862,11 @@ msgstr "VWAP"
 
 #: src/ui/portfolio/import_preview.rs
 msgid "Validating and importing…"
-msgstr "Validating and importing…"
+msgstr "מאמת ומייבא…"
 
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Valuation"
-msgstr "Valuation"
+msgstr "הערכת שווי"
 
 #: src/ui/portfolio/holdings.rs
 #: src/ui/portfolio/transaction_editor.rs
@@ -23877,71 +23877,71 @@ msgstr "ערך"
 
 #: src/ui/portfolio/statistics/range.rs
 msgid "Value Range"
-msgstr "Value Range"
+msgstr "טווח ערכים"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Value area high and low"
-msgstr "Value area high and low"
+msgstr "השיא והשפל של אזור הערך"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Value area line style"
-msgstr "Value area line style"
+msgstr "סגנון הקווים של אזור הערך"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Value area lines"
-msgstr "Value area lines"
+msgstr "קווי אזור הערך"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Value area volume"
-msgstr "Value area volume"
+msgstr "נפח המסחר באזור הערך"
 
 #: src/model/portfolio/card.rs
 msgid "Value over time, from one day to all time"
-msgstr "Value over time, from one day to all time"
+msgstr "שווי לאורך זמן, מיום אחד ועד לכל התקופה"
 
 #: src/ui/portfolio/empty.rs
 msgid "Value, profit and allocation fill this page."
-msgstr "Value, profit and allocation fill this page."
+msgstr "השווי, הרווח וההקצאה ימלאו את העמוד הזה."
 
 #: src/ui/portfolio/empty.rs
 msgid "Value, profit and allocation follow the market."
-msgstr "Value, profit and allocation follow the market."
+msgstr "השווי, הרווח וההקצאה מתעדכנים בהתאם לשוק."
 
 #: src/ui/portfolio/charts.rs
 msgid "Values hidden"
-msgstr "Values hidden"
+msgstr "הערכים מוסתרים"
 
 #: src/ui/portfolio/asset_detail.rs
 msgid "Values in {currency}"
-msgstr "Values in {currency}"
+msgstr "ערכים ב־{currency}"
 
 #: src/ui/portfolio/holdings.rs
 msgid "Values in {currency} · Double-click a row for its transactions"
-msgstr "Values in {currency} · Double-click a row for its transactions"
+msgstr "ערכים ב־{currency} · לחץ פעמיים על שורה כדי לראות את העסקאות שלה"
 
 #: src/ui/workspace/cursor_menu.rs
 msgid "Values tooltip on long press"
-msgstr "Values tooltip on long press"
+msgstr "הצג חלונית ערכים בלחיצה ממושכת"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Variables"
-msgstr "Variables"
+msgstr "משתנים"
 
 #: src/model/editor_theme/roles.rs
 msgid "Variables and identifiers"
-msgstr "Variables and identifiers"
+msgstr "משתנים ומזהים"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Variables appear here when the script is stopped at a breakpoint or a step."
-msgstr "Variables appear here when the script is stopped at a breakpoint or a step."
+msgstr "משתנים יופיעו כאן כאשר הסקריפט נעצר בנקודת עצירה או במהלך צעד."
 
 #: src/model/editor_theme/roles.rs
 msgid "Variables the script declares, including loop variables."
-msgstr "Variables the script declares, including loop variables."
+msgstr "המשתנים שהסקריפט מגדיר, כולל משתני לולאה."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Variance"
-msgstr "Variance"
+msgstr "שונות"
 
 #: src/ui/chart/symbol_picker/results.rs
 #: src/ui/market_flow/flow.rs
@@ -23950,24 +23950,24 @@ msgstr "זירת מסחר"
 
 #: src/ui/settings/about.rs
 msgid "Version {version}"
-msgstr "Version {version}"
+msgstr "גרסה {version}"
 
 #: src/ui/settings/about.rs
 msgid "Version {version} - {date}"
-msgstr "Version {version} - {date}"
+msgstr "גרסה {version} - {date}"
 
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/text.rs
 msgid "Vertical"
-msgstr "Vertical"
+msgstr "אנכי"
 
 #: src/model/fib/gann.rs
 msgid "Vertical background"
-msgstr "Vertical background"
+msgstr "רקע אנכי"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Vertical grid lines"
-msgstr "Vertical grid lines"
+msgstr "קווי רשת אנכיים"
 
 #: src/model/drawings/tool.rs
 msgid "Vertical line"
@@ -23975,19 +23975,19 @@ msgstr "קו אנכי"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Vertical scales remain independent."
-msgstr "Vertical scales remain independent."
+msgstr "קני המידה האנכיים נשארים עצמאיים."
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Vietnam indices"
-msgstr "Vietnam indices"
+msgstr "מדדי וייטנאם"
 
 #: src/model/portfolio/mod.rs
 msgid "Vietnamese Dong"
-msgstr "Vietnamese Dong"
+msgstr "דונג וייטנאמי"
 
 #: src/pine_studio/menu_bar/mod.rs
 msgid "View"
-msgstr "View"
+msgstr "תצוגה"
 
 #: src/ui/portfolio/overview/top_holdings.rs
 msgid "View All"
@@ -23995,7 +23995,7 @@ msgstr "הצגת הכול"
 
 #: src/ui/mcp/activity.rs
 msgid "View All Activity…"
-msgstr "View All Activity…"
+msgstr "הצג את כל הפעילות…"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "View Price Alerts"
@@ -24004,42 +24004,42 @@ msgstr "הצגת התראות מחיר"
 #: src/ui/workspace/tool_sidebar.rs
 msgid "View Price Alerts, {count} new"
 msgid_plural "View Price Alerts, {count} new"
-msgstr[0] "View Price Alerts, {count} new"
-msgstr[1] "View Price Alerts, {count} new"
-msgstr[2] "View Price Alerts, {count} new"
-msgstr[3] "View Price Alerts, {count} new"
+msgstr[0] "הצג התראת מחיר חדשה אחת ({count})"
+msgstr[1] "הצג שתי התראות מחיר חדשות ({count})"
+msgstr[2] "הצג {count} התראות מחיר חדשות"
+msgstr[3] "הצג {count} התראות מחיר חדשות"
 
 #: src/ui/window/update_sheet/mod.rs
 msgid "View Release"
-msgstr "View Release"
+msgstr "הצג גרסה"
 
 #: src/ui/settings/about.rs
 msgid "View Release…"
-msgstr "View Release…"
+msgstr "הצג גרסה…"
 
 #: src/ui/portfolio/holdings.rs
 msgid "View Transactions"
-msgstr "View Transactions"
+msgstr "הצג עסקאות"
 
 #: src/ui/settings/broker_words.rs
 msgid "View and Trade digital assets are needed (Bitvavo shows orders and trades only to a key that can trade). Never tick Withdraw digital assets: DegenView does not use it."
-msgstr "View and Trade digital assets are needed (Bitvavo shows orders and trades only to a key that can trade). Never tick Withdraw digital assets: DegenView does not use it."
+msgstr "נדרשות ההרשאות View ו־Trade עבור נכסים דיגיטליים (Bitvavo מציגה הוראות ועסקאות רק למפתח שמורשה לסחור). לעולם אל תסמן Withdraw digital assets: ‏DegenView אינה משתמשת בהרשאה הזו."
 
 #: src/ui/settings/brokers.rs
 msgid "View balances and orders"
-msgstr "View balances and orders"
+msgstr "הצג יתרות והוראות"
 
 #: src/ui/settings/broker_words.rs
 msgid "View lets DegenView read balances and orders. Trade lets it place and cancel orders. Transfer is never needed."
-msgstr "View lets DegenView read balances and orders. Trade lets it place and cancel orders. Transfer is never needed."
+msgstr "הרשאת View מאפשרת ל־DegenView לקרוא יתרות והוראות. הרשאת Trade מאפשרת לה לשלוח ולבטל הוראות. אין צורך בהרשאת Transfer."
 
 #: src/ui/settings/brokers.rs
 msgid "View only"
-msgstr "View only"
+msgstr "צפייה בלבד"
 
 #: src/ui/window/tab_bar/mod.rs
 msgid "View project on GitHub"
-msgstr "View project on GitHub"
+msgstr "הצג את הפרויקט ב־GitHub"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Viewing"
@@ -28870,7 +28870,7 @@ msgstr "Minimize"
 #: src/native_bridge.rs
 msgctxt "menu bar"
 msgid "View"
-msgstr "View"
+msgstr "תצוגה"
 
 #: src/native_bridge.rs
 msgctxt "menu bar"
@@ -29063,7 +29063,7 @@ msgstr "Sending…"
 #: src/trading/broker/backend.rs
 msgctxt "order status"
 msgid "Unconfirmed"
-msgstr "Unconfirmed"
+msgstr "לא אושר"
 
 #: src/trading/broker/backend.rs
 #: src/trading/model.rs
