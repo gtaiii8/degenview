@@ -9761,7 +9761,7 @@ msgstr "הסתר אפשרויות מתקדמות"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Hide all"
-msgstr "Hide all"
+msgstr "הסתר הכול"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Hide all drawings"
@@ -9769,79 +9769,79 @@ msgstr "הסתרת כל הציורים"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Hide choices"
-msgstr "Hide choices"
+msgstr "הסתר אפשרויות"
 
 #: src/ui/alert/lines.rs
 msgid "Hide details"
-msgstr "Hide details"
+msgstr "הסתר פרטים"
 
 #: src/ui/alert/lines.rs
 msgid "Hide details · drag to change the price"
-msgstr "Hide details · drag to change the price"
+msgstr "הסתר פרטים · גרור כדי לשנות את המחיר"
 
 #: src/ui/alert/lines.rs
 msgid "Hide details, {caption}"
-msgstr "Hide details, {caption}"
+msgstr "הסתר פרטים, {caption}"
 
 #: src/ui/chart/card/events.rs
 msgid "Hide events on chart"
-msgstr "Hide events on chart"
+msgstr "הסתר אירועים בגרף"
 
 #: src/ui/workspace/favorites_bar.rs
 msgid "Hide favorites toolbar"
-msgstr "Hide favorites toolbar"
+msgstr "הסתר את סרגל המועדפים"
 
 #: src/ui/chart/legend/mod.rs
 msgid "Hide indicators legend"
-msgstr "Hide indicators legend"
+msgstr "הסתר את מקרא האינדיקטורים"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Hide object tree ({shortcut})"
-msgstr "Hide object tree ({shortcut})"
+msgstr "הסתר את עץ האובייקטים ({shortcut})"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Hide on the chart"
-msgstr "Hide on the chart"
+msgstr "הסתר בגרף"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Hide panel"
-msgstr "Hide panel"
+msgstr "הסתר חלונית"
 
 #: src/ui/portfolio/tab/bar.rs
 msgid "Hide portfolio values"
-msgstr "Hide portfolio values"
+msgstr "הסתר את ערכי תיק ההשקעות"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Hide settings"
-msgstr "Hide settings"
+msgstr "הסתר הגדרות"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Hide the debugger"
-msgstr "Hide the debugger"
+msgstr "הסתר את מנפה השגיאות"
 
 #: src/pine_studio/rail.rs
 msgid "Hide the preview chart"
-msgstr "Hide the preview chart"
+msgstr "הסתר את גרף התצוגה המקדימה"
 
 #: src/ui/trade/panel_header.rs
 msgid "Hide trading on charts"
-msgstr "Hide trading on charts"
+msgstr "הסתר מסחר בגרפים"
 
 #: src/native_bridge.rs
 msgid "Hide {app}"
-msgstr "Hide {app}"
+msgstr "הסתר את {app}"
 
 #: src/ui/pine/style_view.rs
 msgid "Hide {output}"
-msgstr "Hide {output}"
+msgstr "הסתר את {output}"
 
 #: src/ui/kit/field.rs
 msgid "Hide {title}"
-msgstr "Hide {title}"
+msgstr "הסתר את {title}"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Hiding a button group hides only the buttons: the wheel, the trackpad and the keyboard still work."
-msgstr "Hiding a button group hides only the buttons: the wheel, the trackpad and the keyboard still work."
+msgstr "הסתרת קבוצת כפתורים מסתירה את הכפתורים בלבד: הגלגלת, משטח המגע והמקלדת ממשיכים לפעול."
 
 #: src/model/chart/table.rs
 #: src/model/labels.rs
@@ -9852,43 +9852,43 @@ msgstr "גבוה"
 
 #: src/ui/calendar/mod.rs
 msgid "High importance"
-msgstr "High importance"
+msgstr "חשיבות גבוהה"
 
 #: src/ui/chart/settings/style.rs
 msgid "High line"
-msgstr "High line"
+msgstr "קו גבוה"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "High resolution (2×)"
-msgstr "High resolution (2×)"
+msgstr "רזולוציה גבוהה (2×)"
 
 #: src/ui/portfolio/statistics/range.rs
 msgid "High · {date}"
-msgstr "High · {date}"
+msgstr "שיא · {date}"
 
 #: src/model/labels.rs
 msgid "High-Low Bars"
-msgstr "High-Low Bars"
+msgstr "נרות שיא־שפל"
 
 #: src/model/labels.rs
 msgid "High/Low"
-msgstr "High/Low"
+msgstr "שיא/שפל"
 
 #: src/ui/setup/words.rs
 msgid "Higher request limits with a free Basic plan key"
-msgstr "Higher request limits with a free Basic plan key"
+msgstr "מכסת בקשות גבוהה יותר באמצעות מפתח חינמי של תוכנית Basic"
 
 #: src/model/drawings/tool.rs
 msgid "Highlighter"
-msgstr "Highlighter"
+msgstr "מדגיש"
 
 #: src/pine_studio/debug/panel/mod.rs
 msgid "Historical"
-msgstr "Historical"
+msgstr "היסטורי"
 
 #: src/ui/chart/symbol_picker/dashboards.rs
 msgid "Historical 0–100 index chart"
-msgstr "Historical 0–100 index chart"
+msgstr "גרף היסטורי של מדד בטווח 0–100"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Historical Replay"
@@ -9896,36 +9896,36 @@ msgstr "שחזור היסטורי"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Historical Replay — add a market chart first"
-msgstr "Historical Replay — add a market chart first"
+msgstr "הפעלה חוזרת של ההיסטוריה — תחילה הוסף גרף שוק"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Historical bar, never notifies · {frequency}"
-msgstr "Historical bar, never notifies · {frequency}"
+msgstr "נר היסטורי, אינו שולח התראות לעולם · {frequency}"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Historical exchange rates loaded"
-msgstr "Historical exchange rates loaded"
+msgstr "שערי חליפין היסטוריים נטענו"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Historical frequencies of this chart's bars, with their sample sizes. Not predictions, not advice."
-msgstr "Historical frequencies of this chart's bars, with their sample sizes. Not predictions, not advice."
+msgstr "התדירויות ההיסטוריות של הנרות בגרף הזה, יחד עם גודל המדגם שלהן. אלה אינן תחזיות או המלצות."
 
 #: src/ui/chart/session_stats_view/text.rs
 msgid "Historical frequency of this chart's bars, not a prediction."
-msgstr "Historical frequency of this chart's bars, not a prediction."
+msgstr "התדירות ההיסטורית של הנרות בגרף הזה, לא תחזית."
 
 #: src/ui/chart/symbol_picker/dashboards.rs
 msgid "Historical market-sentiment chart"
-msgstr "Historical market-sentiment chart"
+msgstr "גרף היסטורי של סנטימנט השוק"
 
 #: src/ui/chart/card/header.rs
 #: src/ui/replay/bar.rs
 msgid "Historical replay"
-msgstr "Historical replay"
+msgstr "הפעלה חוזרת של נתונים היסטוריים"
 
 #: src/ui/replay/bar.rs
 msgid "Historical replay, {state}"
-msgstr "Historical replay, {state}"
+msgstr "הפעלה חוזרת של נתונים היסטוריים, {state}"
 
 #: src/ui/alert/center.rs
 #: src/ui/broker/panel.rs
@@ -9935,35 +9935,35 @@ msgstr "היסטוריה"
 
 #: src/ui/portfolio/charts.rs
 msgid "History Unavailable"
-msgstr "History Unavailable"
+msgstr "ההיסטוריה אינה זמינה"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "History address"
-msgstr "History address"
+msgstr "כתובת ההיסטוריה"
 
 #: src/ui/portfolio/charts.rs
 msgid "History builds from transaction dates and available market candles."
-msgstr "History builds from transaction dates and available market candles."
+msgstr "ההיסטוריה נבנית מתאריכי העסקאות ומנרות השוק הזמינים."
 
 #: src/ui/portfolio/cards/value_chart.rs
 msgid "History builds from transaction dates and market candles."
-msgstr "History builds from transaction dates and market candles."
+msgstr "ההיסטוריה נבנית מתאריכי העסקאות ומנרות השוק."
 
 #: src/ui/settings/tiingo.rs
 msgid "History is kept on this computer"
-msgstr "History is kept on this computer"
+msgstr "ההיסטוריה נשמרת במחשב הזה"
 
 #: src/ui/setup/words.rs
 msgid "History kept on this computer, within the free plan's limits"
-msgstr "History kept on this computer, within the free plan's limits"
+msgstr "ההיסטוריה נשמרת במחשב הזה, במסגרת המגבלות של התוכנית החינמית"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Hit count"
-msgstr "Hit count"
+msgstr "מספר הפעמים שהתנאי התקיים"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Hits are the times the condition held, counted across bars."
-msgstr "Hits are the times the condition held, counted across bars."
+msgstr "הפגיעות הן הפעמים שבהן התנאי התקיים, בספירה לאורך הנרות."
 
 #: src/trading/broker/backend.rs
 #: src/ui/portfolio/asset_detail.rs
@@ -9973,20 +9973,20 @@ msgstr "החזקות"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Holdings, cost basis, P&L, allocation, and later history will be recalculated."
-msgstr "Holdings, cost basis, P&L, allocation, and later history will be recalculated."
+msgstr "ההחזקות, עלות הרכישה, הרווח וההפסד, ההקצאה וההיסטוריה העתידית יחושבו מחדש."
 
 #: src/model/labels.rs
 msgid "Hollow Candles"
-msgstr "Hollow Candles"
+msgstr "נרות חלולים"
 
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/text.rs
 msgid "Horizontal"
-msgstr "Horizontal"
+msgstr "אופקי"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Horizontal grid lines"
-msgstr "Horizontal grid lines"
+msgstr "קווי רשת אופקיים"
 
 #: src/model/drawings/tool.rs
 msgid "Horizontal line"
@@ -9994,7 +9994,7 @@ msgstr "קו אופקי"
 
 #: src/model/drawings/tool.rs
 msgid "Horizontal ray"
-msgstr "Horizontal ray"
+msgstr "קרן אופקית"
 
 #: src/ui/settings/network/mod.rs
 msgid "Host"
@@ -10002,7 +10002,7 @@ msgstr "מארח"
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "Host your own"
-msgstr "Host your own"
+msgstr "אחסן בשרת שלך"
 
 #: src/ui/settings/snapshots.rs
 msgid "Hosting"
@@ -10010,182 +10010,182 @@ msgstr "אחסון"
 
 #: src/ui/settings/network/mod.rs
 msgid "Hosts that connect directly"
-msgstr "Hosts that connect directly"
+msgstr "שרתים שמתחברים ישירות"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Hottest block"
-msgstr "Hottest block"
+msgstr "בלוק החם ביותר"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Hottest function"
-msgstr "Hottest function"
+msgstr "הפונקציה האיטית ביותר"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Hottest line"
-msgstr "Hottest line"
+msgstr "השורה האיטית ביותר"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Hottest lines"
-msgstr "Hottest lines"
+msgstr "השורות האיטיות ביותר"
 
 #: src/ui/market_flow/flow.rs
 #: src/ui/market_flow/mod.rs
 msgid "Hour"
-msgstr "Hour"
+msgstr "שעה"
 
 #: src/model/session_stats/mod.rs
 msgid "Hourly bars blur the open"
-msgstr "Hourly bars blur the open"
+msgstr "נרות שעתיים מטשטשים את מחיר הפתיחה"
 
 #: src/model/session_stats/mod.rs
 msgid "Hourly bars: a day's open is its first bar's open, which may be a pre-market price."
-msgstr "Hourly bars: a day's open is its first bar's open, which may be a pre-market price."
+msgstr "בנרות שעתיים: מחיר הפתיחה היומי הוא מחיר הפתיחה של הנר הראשון באותו יום, שעשוי להיות מחיר טרום־מסחר."
 
 #: src/model/drawings/style.rs
 msgid "Hourly candles"
-msgstr "Hourly candles"
+msgstr "נרות שעתיים"
 
 #: src/ui/kit/timeframe_picker/grid.rs
 #: src/ui/kit/timeframe_picker/sidebar.rs
 msgid "Hours"
-msgstr "Hours"
+msgstr "שעות"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Hours from 00 to 23."
-msgstr "Hours from 00 to 23."
+msgstr "שעות מ־00 עד 23."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Hours from 1 to 12, with AM or PM."
-msgstr "Hours from 1 to 12, with AM or PM."
+msgstr "שעות מ־1 עד 12, בציון AM או PM."
 
 #: src/model/labels.rs
 msgid "Hours go from 1 to {max}"
-msgstr "Hours go from 1 to {max}"
+msgstr "מספר השעות נע בין 1 ל־{max}"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "How every chart writes dates and times, on the crosshair, the time tags and the time axis."
-msgstr "How every chart writes dates and times, on the crosshair, the time tags and the time axis."
+msgstr "כיצד כל גרף מציג תאריכים ושעות בכוונת, בתוויות הזמן ובציר הזמן."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "How far from the VWAP, either side."
-msgstr "How far from the VWAP, either side."
+msgstr "המרחק מ־VWAP, בכל אחד מהצדדים."
 
 #: src/ui/chart/settings/status_line.rs
 msgid "How far the bar moved, beside the chart's title."
-msgstr "How far the bar moved, beside the chart's title."
+msgstr "מידת התנועה של הנר, לצד כותרת הגרף."
 
 #: src/pine_studio/profiler/marks.rs
 msgid "How it was measured"
-msgstr "How it was measured"
+msgstr "אופן המדידה"
 
 #: src/ui/webhook/settings.rs
 msgid "How it works"
-msgstr "How it works"
+msgstr "איך זה עובד"
 
 #: src/ui/drawing/properties/style.rs
 msgid "How long the arrow spans."
-msgstr "How long the arrow spans."
+msgstr "משך הזמן שהחץ מכסה."
 
 #: src/ui/drawing/properties/style.rs
 msgid "How many bars the arrow spans."
-msgstr "How many bars the arrow spans."
+msgstr "מספר הנרות שהחץ מכסה."
 
 #: src/ui/chart/settings/style.rs
 msgid "How many previous lines a close has to break to turn the trend."
-msgstr "How many previous lines a close has to break to turn the trend."
+msgstr "כמה קווים קודמים מחיר הסגירה חייב לפרוץ כדי לשנות את המגמה."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "How many rows the range is cut into."
-msgstr "How many rows the range is cut into."
+msgstr "לכמה שורות מחולק הטווח."
 
 #: src/pine_studio/bar.rs
 msgid "How much history the script runs over"
-msgstr "How much history the script runs over"
+msgstr "כמה היסטוריה הסקריפט מנתח"
 
 #: src/ui/snapshot_studio/window/footer.rs
 msgid "How much of the price axis the image shows. Drag the ruler left to zoom in, right to zoom out; double-click to reset."
-msgstr "How much of the price axis the image shows. Drag the ruler left to zoom in, right to zoom out; double-click to reset."
+msgstr "איזה חלק מציר המחיר מוצג בתמונה. גרור את הסרגל שמאלה כדי להגדיל וימינה כדי להקטין; לחץ פעמיים כדי לאפס."
 
 #: src/ui/snapshot_studio/window/footer.rs
 msgid "How much of the time axis the image shows. Drag the ruler left to zoom in, right to zoom out; double-click to reset."
-msgstr "How much of the time axis the image shows. Drag the ruler left to zoom in, right to zoom out; double-click to reset."
+msgstr "איזה חלק מציר הזמן מוצג בתמונה. גרור את הסרגל שמאלה כדי להגדיל וימינה כדי להקטין; לחץ פעמיים כדי לאפס."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "How much the ranges and the path wander, in percent."
-msgstr "How much the ranges and the path wander, in percent."
+msgstr "מידת הפיזור של הטווחים ושל המסלול, באחוזים."
 
 #: src/ui/alert/editor.rs
 msgid "How often"
-msgstr "How often"
+msgstr "באיזו תדירות"
 
 #: src/model/session_stats/mod.rs
 msgid "How often a later bar broke the first bar's high"
-msgstr "How often a later bar broke the first bar's high"
+msgstr "באיזו תדירות נר מאוחר יותר פרץ את השיא של הנר הראשון"
 
 #: src/model/session_stats/mod.rs
 msgid "How often a later bar broke the first bar's low"
-msgstr "How often a later bar broke the first bar's low"
+msgstr "באיזו תדירות נר מאוחר יותר פרץ את השפל של הנר הראשון"
 
 #: src/model/session_stats/mod.rs
 msgid "How often the day closed above its open"
-msgstr "How often the day closed above its open"
+msgstr "באיזו תדירות היום נסגר מעל מחיר הפתיחה שלו"
 
 #: src/model/session_stats/mod.rs
 msgid "How often the day's high broke the prior day's high"
-msgstr "How often the day's high broke the prior day's high"
+msgstr "באיזו תדירות השיא היומי פרץ את השיא של היום הקודם"
 
 #: src/model/session_stats/mod.rs
 msgid "How often the day's low broke the prior day's low"
-msgstr "How often the day's low broke the prior day's low"
+msgstr "באיזו תדירות השפל היומי ירד מתחת לשפל של היום הקודם"
 
 #: src/model/session_stats/mod.rs
 msgid "How often the gap was filled"
-msgstr "How often the gap was filled"
+msgstr "באיזו תדירות פער המחיר נסגר"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "How prices are written on the axis, the crosshair and the readouts."
-msgstr "How prices are written on the axis, the crosshair and the readouts."
+msgstr "כיצד מחירים מוצגים בציר, בכוונת ובתצוגות הערכים."
 
 #: src/pine_studio/drawer/intro.rs
 msgid "How problems show up"
-msgstr "How problems show up"
+msgstr "כיצד מוצגות בעיות"
 
 #: src/model/pine/bundled/mod.rs
 msgid "How recently the highest high and lowest low happened."
-msgstr "How recently the highest high and lowest low happened."
+msgstr "כמה זמן עבר מאז שהתרחשו השיא הגבוה ביותר והשפל הנמוך ביותר."
 
 #: src/model/portfolio/card.rs
 msgid "How the portfolio splits across assets"
-msgstr "How the portfolio splits across assets"
+msgstr "כיצד תיק ההשקעות מתחלק בין הנכסים"
 
 #: src/ui/chart/settings/style.rs
 msgid "How the price is drawn. Each type remembers its own settings."
-msgstr "How the price is drawn. Each type remembers its own settings."
+msgstr "כיצד המחיר מוצג בגרף. לכל סוג גרף יש הגדרות משלו."
 
 #: src/pine_studio/drawer/intro.rs
 msgid "How to read a report"
-msgstr "How to read a report"
+msgstr "כיצד לקרוא דוח"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "How to work with logs"
-msgstr "How to work with logs"
+msgstr "כיצד לעבוד עם יומני רישום"
 
 #: src/pine_studio/ai/panel.rs
 msgid "How would I add an alert to this?"
-msgstr "How would I add an alert to this?"
+msgstr "איך אפשר להוסיף לזה התראה?"
 
 #: src/ui/portfolio/empty.rs
 msgid "How your portfolio has performed"
-msgstr "How your portfolio has performed"
+msgstr "כיצד תיק ההשקעות שלך ביצע"
 
 #: src/ui/kit/color_picker/inline.rs
 #: src/ui/kit/color_picker/mod.rs
 msgid "Hue"
-msgstr "Hue"
+msgstr "גוון"
 
 #: src/model/watchlist/text.rs
 msgid "Hyperliquid markets are written like BTC, xyz:SP500 or PURR/USDC"
-msgstr "Hyperliquid markets are written like BTC, xyz:SP500 or PURR/USDC"
+msgstr "שווקי Hyperliquid נכתבים בפורמט כגון BTC,‏ xyz:SP500 או PURR/USDC"
 
 #: src/ui/fundamentals/labels.rs
 msgid "H{part} '{year}"
