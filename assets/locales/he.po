@@ -16084,7 +16084,7 @@ msgstr "פרטיות"
 
 #: src/ui/settings/broker_words.rs
 msgid "Private key"
-msgstr "Private key"
+msgstr "מפתח פרטי"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Problems"
@@ -18449,7 +18449,7 @@ msgstr "Secret can't be in the host"
 
 #: src/ui/settings/broker_words.rs
 msgid "Secret key"
-msgstr "Secret key"
+msgstr "מפתח סודי"
 
 #: src/platform.rs
 msgid "Secret not found in Windows Credential Manager"
@@ -19306,7 +19306,7 @@ msgstr "התנתק"
 
 #: src/ui/settings/network/mod.rs
 msgid "Sign in"
-msgstr "התחברות"
+msgstr "התחבר"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Sign in on Alpaca's website instead of copying API keys."
@@ -19398,7 +19398,7 @@ msgstr "התחברות"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Sign-in failed"
-msgstr "Sign-in failed"
+msgstr "ההתחברות נכשלה"
 
 #: src/ui/mcp/activity.rs
 msgid "Sign-in refused"
