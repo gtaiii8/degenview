@@ -18327,15 +18327,15 @@ msgstr "חפש מטבעות קריפטוגרפיים, מניות ושווקי ת
 
 #: src/ui/settings/pine_studio/font_picker/mod.rs
 msgid "Search fonts"
-msgstr "Search fonts"
+msgstr "חפש גופנים"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Search indices"
-msgstr "Search indices"
+msgstr "חפש מדדים"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Search logs"
-msgstr "Search logs"
+msgstr "חפש יומנים"
 
 #: src/ui/chart/settings/compare.rs
 #: src/ui/workspace/empty_state/mod.rs
@@ -18345,15 +18345,15 @@ msgstr "חפש שווקים"
 #: src/ui/chart/symbol_picker/search.rs
 #: src/ui/portfolio/asset_picker.rs
 msgid "Search markets (e.g. Bitcoin, Fed, election)"
-msgstr "Search markets (e.g. Bitcoin, Fed, election)"
+msgstr "חפש שווקים (למשל Bitcoin, הבנק הפדרלי, בחירות)"
 
 #: src/model/mcp/mod.rs
 msgid "Search markets, read quotes and company data"
-msgstr "Search markets, read quotes and company data"
+msgstr "חפש שווקים וקרא הצעות מחיר ונתוני חברות"
 
 #: src/model/editor_theme/roles.rs
 msgid "Search matches"
-msgstr "Search matches"
+msgstr "חפש התאמות"
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Search scripts"
@@ -18361,7 +18361,7 @@ msgstr "חפש סקריפטים"
 
 #: src/ui/chart/symbol_picker/results.rs
 msgid "Search stocks and crypto"
-msgstr "Search stocks and crypto"
+msgstr "חפש מניות ומטבעות קריפטוגרפיים"
 
 #: src/ui/chart/card/header.rs
 #: src/ui/workspace/toolbar.rs
@@ -18370,57 +18370,57 @@ msgstr "חפש סמל"
 
 #: src/ui/workspace/toolbar.rs
 msgid "Search symbol ({shortcut})"
-msgstr "Search symbol ({shortcut})"
+msgstr "חפש סמל ({shortcut})"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Search symbol…"
-msgstr "Search symbol…"
+msgstr "חפש סמל…"
 
 #: src/model/mcp/mod.rs
 msgid "Search the data providers for symbols, read the last price, 24-hour change and volume of a market, read the economic calendar, and read a US stock's company data: financial statements, earnings, dividends and SEC filings."
-msgstr "Search the data providers for symbols, read the last price, 24-hour change and volume of a market, read the economic calendar, and read a US stock's company data: financial statements, earnings, dividends and SEC filings."
+msgstr "חפש סמלים אצל ספקי הנתונים, קרא את המחיר האחרון, את השינוי ב־24 השעות האחרונות ואת נפח המסחר בשוק, עיין בלוח השנה הכלכלי וקרא נתוני חברות של מניות אמריקאיות: דוחות כספיים, רווחים, דיבידנדים ודיווחים ל־SEC."
 
 #: src/ui/chart/symbol_picker/mod.rs
 msgid "Search to add to {list}…"
-msgstr "Search to add to {list}…"
+msgstr "חפש כדי להוסיף אל {list}…"
 
 #: src/ui/mcp/activity.rs
 msgid "Search tool, id or error code"
-msgstr "Search tool, id or error code"
+msgstr "חפש כלי, מזהה או קוד שגיאה"
 
 #: src/ui/chart/indicator_host.rs
 msgid "Search {total} indicators, concepts or aliases"
-msgstr "Search {total} indicators, concepts or aliases"
+msgstr "חפש בין {total} אינדיקטורים, מושגים או שמות חלופיים"
 
 #: src/pine_studio/library/picker.rs
 msgid "Search {total} scripts, names and code"
-msgstr "Search {total} scripts, names and code"
+msgstr "חפש בין {total} סקריפטים, שמות וקוד"
 
 #: src/ui/portfolio/cmc_import.rs
 #: src/ui/tradingview/choose/mod.rs
 #: src/ui/tradingview/choose/symbols.rs
 msgid "Searching exchanges…"
-msgstr "Searching exchanges…"
+msgstr "מחפש בורסות…"
 
 #: src/model/drawings/style.rs
 msgid "Second and minute candles"
-msgstr "Second and minute candles"
+msgstr "נרות של שניות ודקות"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Second arm"
-msgstr "Second arm"
+msgstr "הזרוע השנייה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Second line"
-msgstr "Second line"
+msgstr "השורה השנייה"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Second wave X"
-msgstr "Second wave X"
+msgstr "גל X שני"
 
 #: src/model/app_theme/color.rs
 msgid "Secondary text"
-msgstr "Secondary text"
+msgstr "טקסט משני"
 
 #: src/ui/kit/timeframe_picker/grid.rs
 #: src/ui/kit/timeframe_picker/sidebar.rs
@@ -18429,11 +18429,11 @@ msgstr "שניות"
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Seconds between those messages"
-msgstr "Seconds between those messages"
+msgstr "מספר השניות בין ההודעות האלה"
 
 #: src/model/labels.rs
 msgid "Seconds go from 1 to {max}"
-msgstr "Seconds go from 1 to {max}"
+msgstr "מספר השניות חייב להיות בין 1 ל־{max}"
 
 #: src/ui/webhook/editor.rs
 msgid "Secret"
@@ -18441,11 +18441,11 @@ msgstr "Secret"
 
 #: src/ui/settings/api_keys.rs
 msgid "Secret Key"
-msgstr "Secret Key"
+msgstr "מפתח סודי"
 
 #: src/ui/webhook/settings.rs
 msgid "Secret can't be in the host"
-msgstr "Secret can't be in the host"
+msgstr "אסור שהסוד יופיע בשם המארח"
 
 #: src/ui/settings/broker_words.rs
 msgid "Secret key"
@@ -18453,23 +18453,23 @@ msgstr "מפתח סודי"
 
 #: src/platform.rs
 msgid "Secret not found in Windows Credential Manager"
-msgstr "Secret not found in Windows Credential Manager"
+msgstr "הסוד לא נמצא ב־Windows Credential Manager"
 
 #: src/platform.rs
 msgid "Secret not found in secure storage"
-msgstr "Secret not found in secure storage"
+msgstr "הסוד לא נמצא באחסון המאובטח"
 
 #: src/platform.rs
 msgid "Secret not found in your Keychain"
-msgstr "Secret not found in your Keychain"
+msgstr "הסוד לא נמצא ב־Keychain שלך"
 
 #: src/model/webhook/policy.rs
 msgid "Secrets are limited to {max} characters."
-msgstr "Secrets are limited to {max} characters."
+msgstr "אורך הסודות מוגבל ל־{max} תווים."
 
 #: src/ui/watchlist/sidebar/mod.rs
 msgid "Sections group symbols under a heading."
-msgstr "Sections group symbols under a heading."
+msgstr "מקטעים מקבצים סמלים תחת כותרת."
 
 #: src/model/drawings/tool.rs
 msgid "Sector"
@@ -18481,11 +18481,11 @@ msgstr "אבטחה"
 
 #: src/ui/calendar/release_popover.rs
 msgid "See all economic events"
-msgstr "See all economic events"
+msgstr "הצג את כל האירועים הכלכליים"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "See all {symbol} earnings"
-msgstr "See all {symbol} earnings"
+msgstr "הצג את כל דוחות הרווח של {symbol}"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "See how a strategy would have traded."
@@ -19314,83 +19314,83 @@ msgstr "התחבר באתר של Alpaca במקום להעתיק מפתחות API
 
 #: src/ui/settings/api_keys.rs
 msgid "Sign in to Bitpanda and open API keys in your account settings."
-msgstr "Sign in to Bitpanda and open API keys in your account settings."
+msgstr "התחבר ל־Bitpanda ופתח את מפתחות ה־API בהגדרות החשבון שלך."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to Bitpanda in a web browser and open API Keys in your account settings (app.bitpanda.com/my-account/apikey)."
-msgstr "Sign in to Bitpanda in a web browser and open API Keys in your account settings (app.bitpanda.com/my-account/apikey)."
+msgstr "התחבר ל־Bitpanda בדפדפן ופתח את API Keys בהגדרות החשבון שלך (app.bitpanda.com/my-account/apikey)."
 
 #: src/ui/doji/transcript.rs
 msgid "Sign in to Claude Code: run `claude auth login`."
-msgstr "Sign in to Claude Code: run `claude auth login`."
+msgstr "התחבר ל־Claude Code באמצעות הפקודה `claude auth login`."
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "Sign in to ImgBB, or create a free account."
-msgstr "Sign in to ImgBB, or create a free account."
+msgstr "התחבר ל־ImgBB או צור חשבון בחינם."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to OKX on the site your account was registered with (okx.com, app.okx.com for the US and Australia, or my.okx.com for the EEA) and open Profile > API (Trading > API). Choose the same region below: OKX runs a separate service for each, and a key works only on its own."
-msgstr "Sign in to OKX on the site your account was registered with (okx.com, app.okx.com for the US and Australia, or my.okx.com for the EEA) and open Profile > API (Trading > API). Choose the same region below: OKX runs a separate service for each, and a key works only on its own."
+msgstr "התחבר ל־OKX באתר שבו נרשם החשבון שלך (okx.com, ‏app.okx.com עבור ארה״ב ואוסטרליה, או my.okx.com עבור האזור הכלכלי האירופי) ופתח Profile > API ‏(Trading > API). בחר למטה את אותו אזור: ל־OKX יש שירות נפרד לכל אזור, ומפתח פועל רק באזור שלו."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to app.alpaca.markets (a free account is enough) and switch to your paper account."
-msgstr "Sign in to app.alpaca.markets (a free account is enough) and switch to your paper account."
+msgstr "התחבר אל app.alpaca.markets (מספיק חשבון חינמי) ועבור לחשבון המסחר המדומה שלך."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to app.alpaca.markets and switch to your live account (Alpaca's trading API for a funded brokerage account; US stocks and ETFs only)."
-msgstr "Sign in to app.alpaca.markets and switch to your live account (Alpaca's trading API for a funded brokerage account; US stocks and ETFs only)."
+msgstr "התחבר אל app.alpaca.markets ועבור לחשבון המסחר האמיתי שלך (ממשק המסחר של Alpaca לחשבון ברוקראז' ממומן; מניות וקרנות סל אמריקאיות בלבד)."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to binance.com and open Account > API Management."
-msgstr "Sign in to binance.com and open Account > API Management."
+msgstr "התחבר ל־binance.com ופתח Account > API Management."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to bingx.com and open the API management page of your account (Account > API management)."
-msgstr "Sign in to bingx.com and open the API management page of your account (Account > API management)."
+msgstr "התחבר ל־bingx.com ופתח את עמוד ניהול ה־API בחשבון שלך (Account > API management)."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to bitget.com and open API key management. Create a system-generated API key and choose a passphrase."
-msgstr "Sign in to bitget.com and open API key management. Create a system-generated API key and choose a passphrase."
+msgstr "התחבר ל־bitget.com ופתח את ניהול מפתחות ה־API. צור מפתח API שנוצר על ידי המערכת ובחר סיסמת גישה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to bitget.com and switch to demo trading."
-msgstr "Sign in to bitget.com and switch to demo trading."
+msgstr "התחבר ל־bitget.com ועבור למסחר הדגמה."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to bitvavo.com and open Settings, then API (account.bitvavo.com/user/api)."
-msgstr "Sign in to bitvavo.com and open Settings, then API (account.bitvavo.com/user/api)."
+msgstr "התחבר ל־bitvavo.com ופתח את Settings ולאחר מכן API ‏(account.bitvavo.com/user/api)."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to bybit.com and open Account > API. Only the global bybit.com works: accounts of Bybit's regional sites (such as the EU, Netherlands, Turkey or Kazakhstan sites) use other servers."
-msgstr "Sign in to bybit.com and open Account > API. Only the global bybit.com works: accounts of Bybit's regional sites (such as the EU, Netherlands, Turkey or Kazakhstan sites) use other servers."
+msgstr "התחבר ל־bybit.com ופתח Account > API. רק האתר הגלובלי bybit.com נתמך: חשבונות באתרים האזוריים של Bybit (למשל באיחוד האירופי, בהולנד, בטורקיה או בקזחסטן) משתמשים בשרתים אחרים."
 
 #: src/ui/settings/sync.rs
 msgid "Sign in to iCloud to delete."
-msgstr "Sign in to iCloud to delete."
+msgstr "התחבר ל־iCloud כדי למחוק."
 
 #: src/ui/settings/sync.rs
 msgid "Sign in to iCloud to sync"
-msgstr "Sign in to iCloud to sync"
+msgstr "התחבר ל־iCloud כדי לסנכרן"
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to kraken.com and open the API settings of your account (Settings, then API)."
-msgstr "Sign in to kraken.com and open the API settings of your account (Settings, then API)."
+msgstr "התחבר ל־kraken.com ופתח את הגדרות ה־API של החשבון שלך (Settings ואז API)."
 
 #: src/ui/settings/broker_words.rs
 msgid "Sign in to robinhood.com in a web browser, open your crypto account settings (robinhood.com/account/crypto) and select Add key."
-msgstr "Sign in to robinhood.com in a web browser, open your crypto account settings (robinhood.com/account/crypto) and select Add key."
+msgstr "התחבר ל־robinhood.com בדפדפן, פתח את הגדרות חשבון הקריפטו שלך (robinhood.com/account/crypto) ובחר Add key."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Sign in with Alpaca"
-msgstr "Sign in with Alpaca"
+msgstr "התחבר באמצעות Alpaca"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Sign in with a password"
-msgstr "Sign in with a password"
+msgstr "התחבר באמצעות סיסמה"
 
 #: src/ui/settings/api_keys.rs
 msgid "Sign up for the free Basic plan."
-msgstr "Sign up for the free Basic plan."
+msgstr "הירשם לתוכנית Basic החינמית."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "Sign-in"
@@ -19402,28 +19402,28 @@ msgstr "ההתחברות נכשלה"
 
 #: src/ui/mcp/activity.rs
 msgid "Sign-in refused"
-msgstr "Sign-in refused"
+msgstr "ההתחברות נדחתה"
 
 #: src/ui/settings/ai.rs
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Signed in"
-msgstr "Signed in"
+msgstr "התחברת"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Signed in with Alpaca."
-msgstr "Signed in with Alpaca."
+msgstr "התחברת באמצעות Alpaca."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Signed out."
-msgstr "Signed out."
+msgstr "התנתקת."
 
 #: src/service/alpaca_sign_in/loopback.rs
 msgid "Signing in with Alpaca was cancelled. You can close this tab."
-msgstr "Signing in with Alpaca was cancelled. You can close this tab."
+msgstr "ההתחברות באמצעות Alpaca בוטלה. אפשר לסגור את הכרטיסייה הזאת."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Signing out does not remove DegenView from your Connected Apps at Alpaca."
-msgstr "Signing out does not remove DegenView from your Connected Apps at Alpaca."
+msgstr "התנתקות אינה מסירה את DegenView מרשימת Connected Apps שלך ב־Alpaca."
 
 #: src/model/drawings/tool.rs
 msgid "Signpost"
@@ -19435,7 +19435,7 @@ msgstr "מדומה"
 
 #: src/host/mcp/confirmation.rs
 msgid "Simulated money."
-msgstr "Simulated money."
+msgstr "כסף מדומה."
 
 #: src/pine_studio/drawer/simulation.rs
 msgid "Simulation"
@@ -19443,23 +19443,23 @@ msgstr "Simulation"
 
 #: src/model/watchlist/daily_change.rs
 msgid "Since the previous close"
-msgstr "Since the previous close"
+msgstr "מאז שער הסגירה הקודם"
 
 #: src/ui/setup/words.rs
 msgid "Since you last went through setup, DegenView added these."
-msgstr "Since you last went through setup, DegenView added these."
+msgstr "מאז שעברת על תהליך ההגדרה בפעם הקודמת, DegenView הוסיף את הפריטים האלה."
 
 #: src/model/drawings/tool.rs
 msgid "Sine line"
-msgstr "Sine line"
+msgstr "קו סינוס"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Six averages (SMA, EMA, WMA or HMA) from a first length in equal steps. A fanned-out ribbon means a strong trend, a tangle means a range, and the order of the lines flips when the trend does."
-msgstr "Six averages (SMA, EMA, WMA or HMA) from a first length in equal steps. A fanned-out ribbon means a strong trend, a tangle means a range, and the order of the lines flips when the trend does."
+msgstr "שישה ממוצעים (SMA, EMA, WMA או HMA) שמתחילים מתקופה ראשונה ומתקדמים במרווחים שווים. סרט ממוצעים שנפתח כלפי חוץ מצביע על מגמה חזקה, הסתבכות של הקווים מצביעה על דשדוש, וסדר הקווים מתהפך כאשר כיוון המגמה מתהפך."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Six moving averages of increasing length."
-msgstr "Six moving averages of increasing length."
+msgstr "שישה ממוצעים נעים באורך הולך וגדל."
 
 #: src/trading/confirm.rs
 #: src/trading/edit/mod.rs
@@ -19474,11 +19474,11 @@ msgstr "כמות"
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgid "Size applies to the Styled look"
-msgstr "Size applies to the Styled look"
+msgstr "הגודל חל על המראה המעוצב"
 
 #: src/ui/chart/settings/style.rs
 msgid "Size in price units"
-msgstr "Size in price units"
+msgstr "גודל ביחידות מחיר"
 
 #: src/ui/kit/matching.rs
 #: src/ui/setup/mod.rs
@@ -19487,11 +19487,11 @@ msgstr "דלג"
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Skip Item"
-msgstr "Skip Item"
+msgstr "דלג על הפריט"
 
 #: src/ui/settings/network/mod.rs
 msgid "Skip the proxy"
-msgstr "Skip the proxy"
+msgstr "עקוף את שרת ה־Proxy"
 
 #: src/ui/kit/matching.rs
 #: src/ui/setup/finish_page.rs
@@ -19501,19 +19501,19 @@ msgstr "דולג"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Skipped series the source does not have: {names}. Edit the source to add them."
-msgstr "Skipped series the source does not have: {names}. Edit the source to add them."
+msgstr "הסדרות הבאות דולגו משום שאינן קיימות במקור הנתונים: {names}. ערוך את המקור כדי להוסיף אותן."
 
 #: src/ui/portfolio/cmc_import.rs
 msgid "Skipped unless you match it"
-msgstr "Skipped unless you match it"
+msgstr "דולג אלא אם כן תמצא לו התאמה"
 
 #: src/model/portfolio/csv.rs
 msgid "Skipped {count} transactions for unmapped tickers: {tickers}. Only mapped tickers will be imported."
 msgid_plural "Skipped {count} transactions for unmapped tickers: {tickers}. Only mapped tickers will be imported."
-msgstr[0] "Skipped {count} transactions for unmapped tickers: {tickers}. Only mapped tickers will be imported."
-msgstr[1] "Skipped {count} transactions for unmapped tickers: {tickers}. Only mapped tickers will be imported."
-msgstr[2] "Skipped {count} transactions for unmapped tickers: {tickers}. Only mapped tickers will be imported."
-msgstr[3] "Skipped {count} transactions for unmapped tickers: {tickers}. Only mapped tickers will be imported."
+msgstr[0] "דולגה עסקה אחת עבור סמל שלא מופה: {tickers}. ייובאו רק עסקאות של סמלים שמופו."
+msgstr[1] "דולגו {count} עסקאות עבור סמלים שלא מופו: {tickers}. ייובאו רק עסקאות של סמלים שמופו."
+msgstr[2] "דולגו {count} עסקאות עבור סמלים שלא מופו: {tickers}. ייובאו רק עסקאות של סמלים שמופו."
+msgstr[3] "דולגו {count} עסקאות עבור סמלים שלא מופו: {tickers}. ייובאו רק עסקאות של סמלים שמופו."
 
 #: src/model/drawings/style.rs
 msgid "Skull"
@@ -19529,15 +19529,15 @@ msgstr "קטן"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Small prices"
-msgstr "Small prices"
+msgstr "מחירים קטנים"
 
 #: src/ui/chart/session_stats_view/result.rs
 msgid "Small sample"
-msgstr "Small sample"
+msgstr "מדגם קטן"
 
 #: src/ui/settings/data_sources/sheet/mod.rs
 msgid "Smallest price step"
-msgstr "Smallest price step"
+msgstr "צעד המחיר הקטן ביותר"
 
 #: src/ui/settings/graphics.rs
 msgid "Smoother"
@@ -19549,7 +19549,7 @@ msgstr "זריז"
 
 #: src/ui/replay/date_sheet.rs
 msgid "Snaps to the bar at {date} {time}"
-msgstr "Snaps to the bar at {date} {time}"
+msgstr "נצמד לנר בתאריך {date} בשעה {time}"
 
 #: src/ui/settings/window.rs
 msgid "Snapshots"
@@ -19565,31 +19565,31 @@ msgstr "Solid"
 
 #: src/ui/mcp/activity.rs
 msgid "Some activity was not recorded"
-msgstr "Some activity was not recorded"
+msgstr "חלק מהפעילות לא תועדה"
 
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Some colors are hard to read"
-msgstr "Some colors are hard to read"
+msgstr "קשה לקרוא חלק מהצבעים"
 
 #: src/ui/tradingview/done.rs
 msgid "Some things couldn’t be added"
-msgstr "Some things couldn’t be added"
+msgstr "לא ניתן היה להוסיף חלק מהפריטים"
 
 #: src/ui/market_flow/flow.rs
 msgid "Some venues were not connected for all of it."
-msgstr "Some venues were not connected for all of it."
+msgstr "חלק מזירות המסחר לא היו מחוברות במשך כל התקופה."
 
 #: src/ui/setup/words.rs
 msgid "Something New to Set Up"
-msgstr "Something New to Set Up"
+msgstr "משהו חדש שצריך להגדיר"
 
 #: src/host/custom/mod.rs
 msgid "Something is still missing."
-msgstr "Something is still missing."
+msgstr "עדיין חסר משהו."
 
 #: src/ui/settings/sync.rs
 msgid "Something went wrong syncing"
-msgstr "Something went wrong syncing"
+msgstr "אירעה שגיאה במהלך הסנכרון"
 
 #: src/ui/doji/engine.rs
 msgid "Sonnet"
@@ -19608,7 +19608,7 @@ msgstr "צליל"
 
 #: src/ui/alert/editor.rs
 msgid "Sound alert"
-msgstr "Sound alert"
+msgstr "התראת צליל"
 
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/coordinates.rs
@@ -19625,15 +19625,15 @@ msgstr "קוד מקור"
 
 #: src/ui/settings/about.rs
 msgid "Source code, issues and releases"
-msgstr "Source code, issues and releases"
+msgstr "קוד המקור, דיווחי תקלות וגרסאות"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Source: {source}"
-msgstr "Source: {source}"
+msgstr "מקור: {source}"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Special cash dividend"
-msgstr "Special cash dividend"
+msgstr "דיבידנד מיוחד במזומן"
 
 #: src/ui/replay/bar.rs
 msgid "Speed"
@@ -19646,11 +19646,11 @@ msgstr "Spend"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Spend an amount"
-msgstr "Spend an amount"
+msgstr "הוצא סכום"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Spend an amount of {unit}"
-msgstr "Spend an amount of {unit}"
+msgstr "הוצא סכום של {unit}"
 
 #: src/ui/chart/card/events.rs
 #: src/ui/fundamentals/event_popover.rs
@@ -19663,7 +19663,7 @@ msgstr "פיצולי מניות"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Splits not loaded"
-msgstr "Splits not loaded"
+msgstr "פיצולי מניות לא נטענו"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Spot"
@@ -19675,7 +19675,7 @@ msgstr "מרווח"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Spread {spread}"
-msgstr "Spread {spread}"
+msgstr "מרווח {spread}"
 
 #: src/model/chart/snapshot/studio.rs
 #: src/model/drawings/style.rs
@@ -19688,11 +19688,11 @@ msgstr "Stack"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Stacked {size} in the last 10 s"
-msgstr "Stacked {size} in the last 10 s"
+msgstr "נוספה כמות של {size} לצד ההיצע במהלך 10 השניות האחרונות"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Staking Reward"
-msgstr "Staking Reward"
+msgstr "תגמול סטייקינג"
 
 #: src/model/watchlist/quote.rs
 #: src/ui/alert/script_list.rs
@@ -19707,23 +19707,23 @@ msgstr "Standard"
 
 #: src/model/chart/snapshot/mod.rs
 msgid "Standard (1×)"
-msgstr "Standard (1×)"
+msgstr "רגיל (1×)"
 
 #: src/ui/alert/pine_editor.rs
 msgid "Standard bars"
-msgstr "Standard bars"
+msgstr "נרות רגילים"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Standard deviations"
-msgstr "Standard deviations"
+msgstr "סטיות תקן"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Standard deviations above the line."
-msgstr "Standard deviations above the line."
+msgstr "סטיות תקן מעל הקו."
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Standard deviations from the line, negative for below."
-msgstr "Standard deviations from the line, negative for below."
+msgstr "סטיות תקן ביחס לקו; ערך שלילי מציין מתחת לקו."
 
 #: src/model/drawings/style.rs
 msgid "Star"
@@ -19731,11 +19731,11 @@ msgstr "Star"
 
 #: src/ui/workspace/empty_state/tabs.rs
 msgid "Star a market in the watchlist and it will show up here."
-msgstr "Star a market in the watchlist and it will show up here."
+msgstr "סמן שוק בכוכב ברשימת המעקב והוא יופיע כאן."
 
 #: src/ui/kit/timeframe_picker/header.rs
 msgid "Star one to put it on the toolbar"
-msgstr "Star one to put it on the toolbar"
+msgstr "סמן אחד בכוכב כדי להוסיף אותו לסרגל הכלים"
 
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/style.rs
@@ -19748,19 +19748,19 @@ msgstr "התחל הפעלה חוזרת"
 
 #: src/ui/settings/sync.rs
 msgid "Start Syncing"
-msgstr "Start Syncing"
+msgstr "התחל סנכרון"
 
 #: src/ui/settings/ibkr.rs
 msgid "Start Trader Workstation or IB Gateway and sign in to your Interactive Brokers account."
-msgstr "Start Trader Workstation or IB Gateway and sign in to your Interactive Brokers account."
+msgstr "הפעל את Trader Workstation או את IB Gateway והתחבר לחשבון Interactive Brokers שלך."
 
 #: src/service/provider_message.rs
 msgid "Start Trader Workstation or IB Gateway and turn on its API to use Interactive Brokers charts"
-msgstr "Start Trader Workstation or IB Gateway and turn on its API to use Interactive Brokers charts"
+msgstr "הפעל את Trader Workstation או את IB Gateway והפעל את ה־API שלו כדי להשתמש בגרפים של Interactive Brokers."
 
 #: src/ui/settings/brokers.rs
 msgid "Start a market buy as an amount to spend"
-msgstr "Start a market buy as an amount to spend"
+msgstr "התחל פקודת קנייה בשוק לפי סכום להוצאה"
 
 #: src/ui/workspace/empty_state/mod.rs
 msgid "Start a new chart"
@@ -19768,64 +19768,64 @@ msgstr "פתיחת גרף חדש"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Start bar"
-msgstr "Start bar"
+msgstr "נר התחלה"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Start debugging"
-msgstr "Start debugging"
+msgstr "התחל בניפוי שגיאות"
 
 #: src/ui/replay/bar.rs
 msgid "Start from a random bar, leaving room to play forward"
-msgstr "Start from a random bar, leaving room to play forward"
+msgstr "התחל מנר אקראי והשאר מקום להתקדם קדימה"
 
 #: src/ui/settings/app_themes/mod.rs
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Start from a theme you like, then change what you want."
-msgstr "Start from a theme you like, then change what you want."
+msgstr "התחל מערכת עיצוב שאהבת ושנה את מה שתרצה."
 
 #: src/ui/replay/bar.rs
 msgid "Start from the first bar the chart has loaded"
-msgstr "Start from the first bar the chart has loaded"
+msgstr "התחל מהנר הראשון שנטען בגרף"
 
 #: src/ui/replay/overlay.rs
 msgid "Start here"
-msgstr "Start here"
+msgstr "התחל כאן"
 
 #: src/ui/chart/settings/templates/mod.rs
 msgid "Start new charts with this template"
-msgstr "Start new charts with this template"
+msgstr "השתמש בתבנית הזאת כברירת מחדל עבור גרפים חדשים"
 
 #: src/ui/replay/date_sheet.rs
 msgid "Start of data"
-msgstr "Start of data"
+msgstr "תחילת הנתונים"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Start of move"
-msgstr "Start of move"
+msgstr "תחילת המהלך"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Start of the file"
-msgstr "Start of the file"
+msgstr "תחילת הקובץ"
 
 #: src/ui/settings/data_sources/detail.rs
 msgid "Start of what arrived last"
-msgstr "Start of what arrived last"
+msgstr "תחילת המידע שהתקבל לאחרונה"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Start over"
-msgstr "Start over"
+msgstr "התחל מחדש"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Start over with a fresh balance."
-msgstr "Start over with a fresh balance."
+msgstr "התחל מחדש עם יתרה חדשה."
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Start profiling"
-msgstr "Start profiling"
+msgstr "התחל ניתוח ביצועים"
 
 #: src/model/mcp/mod.rs
 msgid "Start, step, seek and stop a workspace's replay. While it runs every chart in the workspace shows the past, and the candle tools read it."
-msgstr "Start, step, seek and stop a workspace's replay. While it runs every chart in the workspace shows the past, and the candle tools read it."
+msgstr "התחל, התקדם בצעדים, דלג ועצור את ההפעלה החוזרת של סביבת העבודה. בזמן ההפעלה כל הגרפים בסביבה מציגים את העבר, וכלי הנרות קוראים את הנתונים האלה."
 
 #: src/mcp/state.rs
 msgid "Starting"
@@ -19841,15 +19841,15 @@ msgstr "מתחיל…"
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Starts where the chart does, so the axis reads this market's own change."
-msgstr "Starts where the chart does, so the axis reads this market's own change."
+msgstr "מתחיל באותה נקודה כמו הגרף, כך שהציר מציג את השינוי של השוק עצמו."
 
 #: src/ui/chart/settings/overlay.rs
 msgid "Starts where the chart does. Use the Percent or Indexed axis to read it as a change."
-msgstr "Starts where the chart does. Use the Percent or Indexed axis to read it as a change."
+msgstr "מתחיל באותה נקודה כמו הגרף. השתמש בציר אחוזים או בציר מנורמל כדי להציג את השינוי."
 
 #: src/ui/settings/broker_words.rs
 msgid "Starts with AK for a live account, PK for a paper account"
-msgstr "Starts with AK for a live account, PK for a paper account"
+msgstr "מתחיל ב־AK עבור חשבון אמיתי וב־PK עבור חשבון מסחר מדומה"
 
 #: src/ui/fundamentals/financials/mod.rs
 msgid "Statements"
@@ -19864,7 +19864,7 @@ msgstr "Statistics"
 
 #: src/ui/portfolio/empty.rs
 msgid "Statistics need a transaction to start from."
-msgstr "Statistics need a transaction to start from."
+msgstr "כדי לחשב סטטיסטיקה נדרשת עסקה ראשונה."
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stats"
@@ -19872,7 +19872,7 @@ msgstr "Stats"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stats plate"
-msgstr "Stats plate"
+msgstr "לוח סטטיסטיקה"
 
 #: src/model/watchlist/mod.rs
 #: src/ui/broker/panel.rs
@@ -19885,15 +19885,15 @@ msgstr "מצב"
 
 #: src/ui/chart/settings/mod.rs
 msgid "Status line"
-msgstr "Status line"
+msgstr "שורת מצב"
 
 #: src/ui/replay/bar.rs
 msgid "Step Back (Shift–Left Arrow)"
-msgstr "Step Back (Shift–Left Arrow)"
+msgstr "צעד אחורה (Shift–חץ שמאלה)"
 
 #: src/ui/replay/bar.rs
 msgid "Step Forward (Shift–Right Arrow)"
-msgstr "Step Forward (Shift–Right Arrow)"
+msgstr "צעד קדימה (Shift–חץ ימינה)"
 
 #: src/model/labels.rs
 msgid "Step Line"
@@ -19901,31 +19901,31 @@ msgstr "קו מדורג"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Step bar: run to the first statement of the next bar"
-msgstr "Step bar: run to the first statement of the next bar"
+msgstr "התקדם לנר הבא: הרץ עד לפקודה הראשונה בנר הבא"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Step into a function call"
-msgstr "Step into a function call"
+msgstr "היכנס לתוך קריאה לפונקציה"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Step out: run until the function returns"
-msgstr "Step out: run until the function returns"
+msgstr "צא מהפונקציה: הרץ עד שהפונקציה תחזיר ערך"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Step over: run this statement and stop at the next one"
-msgstr "Step over: run this statement and stop at the next one"
+msgstr "דלג מעל: הרץ את הפקודה הזאת ועצור בפקודה הבאה"
 
 #: src/ui/setup/progress.rs
 msgid "Step {at} of {of}"
-msgstr "Step {at} of {of}"
+msgstr "צעד {at} מתוך {of}"
 
 #: src/ui/replay/bar.rs
 msgid "Step {number} of {count}"
-msgstr "Step {number} of {count}"
+msgstr "צעד {number} מתוך {count}"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Steps of the chart's last printed price place."
-msgstr "Steps of the chart's last printed price place."
+msgstr "גודל הצעדים של הספרה האחרונה במחיר המוצג בגרף."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Stochastic"
@@ -19941,15 +19941,15 @@ msgstr "מניה"
 
 #: src/pine_studio/preview/chart.rs
 msgid "Stock candles come from Alpaca. Add your keys in Settings to test on stocks."
-msgstr "Stock candles come from Alpaca. Add your keys in Settings to test on stocks."
+msgstr "נתוני הנרות של המניות מגיעים מ־Alpaca. הוסף את המפתחות שלך בהגדרות כדי לבדוק מסחר במניות."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Stock data, dividends and splits use this sign-in."
-msgstr "Stock data, dividends and splits use this sign-in."
+msgstr "נתוני מניות, דיבידנדים ופיצולים משתמשים בחיבור הזה."
 
 #: src/ui/fundamentals/labels.rs
 msgid "Stock dividend"
-msgstr "Stock dividend"
+msgstr "דיבידנד מניות"
 
 #: src/ui/chart/symbol_picker/search.rs
 #: src/ui/portfolio/asset_picker.rs
@@ -19958,19 +19958,19 @@ msgstr "מניות"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgid "Stocks & forex"
-msgstr "Stocks & forex"
+msgstr "מניות ומט״ח"
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Stocks already work through Yahoo Finance. A free Alpaca account adds years of intraday history and an official data feed."
-msgstr "Stocks already work through Yahoo Finance. A free Alpaca account adds years of intraday history and an official data feed."
+msgstr "מניות כבר נתמכות באמצעות Yahoo Finance. חשבון Alpaca חינמי מוסיף היסטוריה תוך־יומית של שנים וערוץ נתונים רשמי."
 
 #: src/ui/chart/symbol_picker/notice.rs
 msgid "Stocks could not be searched"
-msgstr "Stocks could not be searched"
+msgstr "לא ניתן היה לחפש מניות"
 
 #: src/ui/settings/market_data.rs
 msgid "Stocks, forex, metals and coins"
-msgstr "Stocks, forex, metals and coins"
+msgstr "מניות, מט״ח, מתכות ומטבעות"
 
 #: src/ui/drawing/layer/forecast_shapes.rs
 #: src/ui/drawing/properties/coordinates.rs
@@ -19980,19 +19980,19 @@ msgstr "Stop"
 
 #: src/ui/alert/center.rs
 msgid "Stop Watching on This Mac"
-msgstr "Stop Watching on This Mac"
+msgstr "הפסק לעקוב במחשב Mac זה"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Stop at bar"
-msgstr "Stop at bar"
+msgstr "עצור בנר"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Stop comparing all {count} markets?"
-msgstr "Stop comparing all {count} markets?"
+msgstr "להפסיק להשוות את כל {count} השווקים?"
 
 #: src/ui/chart/settings/compare.rs
 msgid "Stop comparing this market?"
-msgstr "Stop comparing this market?"
+msgstr "להפסיק להשוות את השוק הזה?"
 
 #: src/pine_studio/debug/panel/toolbar.rs
 msgid "Stop debugging"
@@ -20000,7 +20000,7 @@ msgstr "עצור את ניפוי השגיאות"
 
 #: src/ui/replay/overlay.rs
 msgid "Stop here"
-msgstr "Stop here"
+msgstr "עצור כאן"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Stop loss"
@@ -20014,7 +20014,7 @@ msgstr "מחיר Stop"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Stop reached"
-msgstr "Stop reached"
+msgstr "נקודת העצירה הושגה"
 
 #: src/pine_studio/debug/mod.rs
 msgid "Stop the script at a breakpoint to evaluate expressions."
@@ -29452,5 +29452,6 @@ msgstr "אזור"
 msgctxt "window button"
 msgid "Minimize"
 msgstr "מזער"
+
 
 
