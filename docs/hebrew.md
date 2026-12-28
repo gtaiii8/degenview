@@ -5,10 +5,10 @@
 The Hebrew build is designed to run beside the original DegenView without sharing its database or drawings.
 
 - Original installation: remains in its existing installation folder.
-- Hebrew program: installs under `%LOCALAPPDATA%\\Programs\\DegenView Hebrew`.
-- Original user data: `%APPDATA%\\es.nico.degenview`.
-- Hebrew user data: `%APPDATA%\\DegenView Hebrew\\Data`.
-- Hebrew cache: `%LOCALAPPDATA%\\DegenView Hebrew\\Cache`.
+- Hebrew program: installs under `%LOCALAPPDATA%\Programs\DegenView Hebrew`.
+- Original user data: `%APPDATA%\es.nico.degenview`.
+- Hebrew user data: `%APPDATA%\DegenView Hebrew\Data`.
+- Hebrew cache: `%LOCALAPPDATA%\DegenView Hebrew\Cache`.
 
 The Hebrew launcher sets `DEGENVIEW_DATA_DIR` and `DEGENVIEW_CACHE_DIR` before starting the app. The same paths are forwarded when the app relaunches after an update. The Hebrew build also has a different application ID, a separate Windows installer identity and separate secure-storage service names for API keys and broker credentials. It therefore does not overwrite the original app's data or saved credentials.
 
@@ -54,11 +54,11 @@ The Hebrew instance starts with its own empty data folder; it does not read, cha
 
 To make a separate copy of your existing workspace, first close **both** DegenView applications. Copy the entire contents of:
 
-`%APPDATA%\\es.nico.degenview`
+`%APPDATA%\es.nico.degenview`
 
 into:
 
-`%APPDATA%\\DegenView Hebrew\\Data`
+`%APPDATA%\DegenView Hebrew\Data`
 
 Then start the Hebrew build. This creates an independent snapshot of the database, drawings, scripts and settings. After the copy, changes made in one installation do not appear in the other. Do not point both applications at the same folder.
 
