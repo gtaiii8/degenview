@@ -4142,7 +4142,7 @@ msgstr "Checking…"
 
 #: src/model/watchlist/mod.rs
 msgid "Chg"
-msgstr "Chg"
+msgstr "שינוי"
 
 #: src/model/watchlist/mod.rs
 msgid "Chg%"
@@ -6686,7 +6686,7 @@ msgstr "Degree"
 
 #: src/ui/alert/center.rs
 msgid "Delayed"
-msgstr "Delayed"
+msgstr "מושהה"
 
 #: src/model/alert/notification.rs
 msgid "Delayed {symbol} price alert"
@@ -7116,7 +7116,7 @@ msgstr "Dismiss All"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Distance"
-msgstr "Distance"
+msgstr "מרחק"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Distance of the close below the recent high, 0 to -100."
@@ -8160,7 +8160,7 @@ msgstr "Entire layout"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/paper/tables.rs
 msgid "Entry"
-msgstr "Entry"
+msgstr "כניסה"
 
 #: src/ui/mcp/activity.rs
 msgid "Entry id: {id}"
@@ -11366,7 +11366,7 @@ msgstr "Limited"
 #: src/ui/chart/settings/overlay.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Line"
-msgstr "Line"
+msgstr "קו"
 
 #: src/model/pattern/bars.rs
 msgid "Line - Close"
@@ -11662,7 +11662,7 @@ msgstr "Lists its markets in the symbol search. DXFEED: before a symbol searches
 #: src/ui/chart/card/crosshair.rs
 #: src/ui/replay/bar.rs
 msgid "Live"
-msgstr "Live"
+msgstr "אמיתי"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Live Preview"
@@ -14870,7 +14870,7 @@ msgstr "Overlays"
 
 #: src/model/labels.rs
 msgid "Overnight"
-msgstr "Overnight"
+msgstr "לילה"
 
 #: src/ui/watchlist/rows.rs
 msgid "Overnight {price} ({percent})"
@@ -16008,7 +16008,7 @@ msgstr "Priced holdings appear here."
 #: src/ui/drawing/properties/fib_pages.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Prices"
-msgstr "Prices"
+msgstr "מחירים"
 
 #: src/ui/portfolio/transactions.rs
 msgid "Prices and fees in {currency}"
@@ -16742,7 +16742,7 @@ msgstr "Regression trend"
 
 #: src/model/chart/price_scale.rs
 msgid "Regular"
-msgstr "Regular"
+msgstr "שעות מסחר רגילות"
 
 #: src/ui/fundamentals/financials/dividends.rs
 msgid "Regular dividends per share by year"
@@ -18198,7 +18198,7 @@ msgstr "Scale text"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Scales"
-msgstr "Scales"
+msgstr "קני מידה"
 
 #: src/model/drawings/mod.rs
 msgid "Schiff"
@@ -19431,7 +19431,7 @@ msgstr "Signpost"
 
 #: src/ui/trade/connect_list.rs
 msgid "Simulated"
-msgstr "Simulated"
+msgstr "מדומה"
 
 #: src/host/mcp/confirmation.rs
 msgid "Simulated money."
@@ -20030,7 +20030,7 @@ msgstr "Stop triggered; PAPER stop-limit activated"
 
 #: src/model/broker/ticket.rs
 msgid "Stop-limit"
-msgstr "Stop-limit"
+msgstr "Stop-Limit"
 
 #: src/model/broker/ticket.rs
 msgid "Stop-market"
@@ -22750,7 +22750,7 @@ msgstr "זעיר"
 
 #: src/ui/mcp/activity.rs
 msgid "To"
-msgstr "To"
+msgstr "אל"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "To add a symbol and send it a value:"
@@ -28273,7 +28273,7 @@ msgstr "סיום"
 #: src/model/labels.rs
 msgctxt "Oanda environment"
 msgid "Live"
-msgstr "Live"
+msgstr "אמיתי"
 
 #: src/model/labels.rs
 msgctxt "Oanda environment"
@@ -28319,7 +28319,7 @@ msgstr "LMT"
 #: src/model/paper/format.rs
 msgctxt "badge"
 msgid "LONG"
-msgstr "LONG"
+msgstr "לונג"
 
 #: src/model/paper/format.rs
 msgctxt "badge"
@@ -28334,7 +28334,7 @@ msgstr "SELL"
 #: src/model/paper/format.rs
 msgctxt "badge"
 msgid "SHORT"
-msgstr "SHORT"
+msgstr "שורט"
 
 #: src/model/paper/format.rs
 msgctxt "badge"
@@ -28364,7 +28364,7 @@ msgstr "D"
 #: src/ui/settings/brokers.rs
 msgctxt "badge on a broker not yet checked with a real key"
 msgid "Experimental"
-msgstr "Experimental"
+msgstr "ניסיוני"
 
 #: src/ui/settings/brokers.rs
 msgctxt "badge on a broker that only takes customers in the United States"
@@ -28389,17 +28389,17 @@ msgstr "שינוי"
 #: src/model/labels.rs
 msgctxt "chart type"
 msgid "Line"
-msgstr "Line"
+msgstr "קו"
 
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
 msgid "built-in function"
-msgstr "built-in function"
+msgstr "פונקציה מובנית"
 
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
 msgid "built-in variable"
-msgstr "built-in variable"
+msgstr "משתנה מובנה"
 
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
@@ -28414,7 +28414,7 @@ msgstr "שדה"
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
 msgid "keyword"
-msgstr "keyword"
+msgstr "מילת מפתח"
 
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
@@ -28424,312 +28424,312 @@ msgstr "שיטה"
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
 msgid "namespace"
-msgstr "namespace"
+msgstr "מרחב שמות"
 
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
 msgid "type"
-msgstr "type"
+msgstr "טיפוס"
 
 #: src/pine_studio/editor/completion.rs
 msgctxt "completion kind"
 msgid "your symbol"
-msgstr "your symbol"
+msgstr "הסמל שלך"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Australia"
-msgstr "Australia"
+msgstr "אוסטרליה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Austria"
-msgstr "Austria"
+msgstr "אוסטריה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Belgium"
-msgstr "Belgium"
+msgstr "בלגיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Brazil"
-msgstr "Brazil"
+msgstr "ברזיל"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Bulgaria"
-msgstr "Bulgaria"
+msgstr "בולגריה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Canada"
-msgstr "Canada"
+msgstr "קנדה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "China"
-msgstr "China"
+msgstr "סין"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Croatia"
-msgstr "Croatia"
+msgstr "קרואטיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Czech Republic"
-msgstr "Czech Republic"
+msgstr "צ׳כיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Denmark"
-msgstr "Denmark"
+msgstr "דנמרק"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Egypt"
-msgstr "Egypt"
+msgstr "מצרים"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Estonia"
-msgstr "Estonia"
+msgstr "אסטוניה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "European Union"
-msgstr "European Union"
+msgstr "האיחוד האירופי"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Finland"
-msgstr "Finland"
+msgstr "פינלנד"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "France"
-msgstr "France"
+msgstr "צרפת"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Georgia"
-msgstr "Georgia"
+msgstr "גאורגיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Germany"
-msgstr "Germany"
+msgstr "גרמניה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Greece"
-msgstr "Greece"
+msgstr "יוון"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Hong Kong"
-msgstr "Hong Kong"
+msgstr "הונג קונג"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Hungary"
-msgstr "Hungary"
+msgstr "הונגריה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "India"
-msgstr "India"
+msgstr "הודו"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Indonesia"
-msgstr "Indonesia"
+msgstr "אינדונזיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Ireland"
-msgstr "Ireland"
+msgstr "אירלנד"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Israel"
-msgstr "Israel"
+msgstr "ישראל"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Italy"
-msgstr "Italy"
+msgstr "איטליה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Japan"
-msgstr "Japan"
+msgstr "יפן"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Kazakhstan"
-msgstr "Kazakhstan"
+msgstr "קזחסטן"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Latvia"
-msgstr "Latvia"
+msgstr "לטביה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Lithuania"
-msgstr "Lithuania"
+msgstr "ליטא"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Malaysia"
-msgstr "Malaysia"
+msgstr "מלזיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Mexico"
-msgstr "Mexico"
+msgstr "מקסיקו"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Netherlands"
-msgstr "Netherlands"
+msgstr "הולנד"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "New Zealand"
-msgstr "New Zealand"
+msgstr "ניו זילנד"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Norway"
-msgstr "Norway"
+msgstr "נורווגיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Philippines"
-msgstr "Philippines"
+msgstr "הפיליפינים"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Poland"
-msgstr "Poland"
+msgstr "פולין"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Portugal"
-msgstr "Portugal"
+msgstr "פורטוגל"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Romania"
-msgstr "Romania"
+msgstr "רומניה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Russia"
-msgstr "Russia"
+msgstr "רוסיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Saudi Arabia"
-msgstr "Saudi Arabia"
+msgstr "ערב הסעודית"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Singapore"
-msgstr "Singapore"
+msgstr "סינגפור"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Slovakia"
-msgstr "Slovakia"
+msgstr "סלובקיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Slovenia"
-msgstr "Slovenia"
+msgstr "סלובניה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "South Africa"
-msgstr "South Africa"
+msgstr "דרום אפריקה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "South Korea"
-msgstr "South Korea"
+msgstr "דרום קוריאה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Spain"
-msgstr "Spain"
+msgstr "ספרד"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Sweden"
-msgstr "Sweden"
+msgstr "שוודיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Switzerland"
-msgstr "Switzerland"
+msgstr "שווייץ"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Taiwan"
-msgstr "Taiwan"
+msgstr "טאיוואן"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Thailand"
-msgstr "Thailand"
+msgstr "תאילנד"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Turkey"
-msgstr "Turkey"
+msgstr "טורקיה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Ukraine"
-msgstr "Ukraine"
+msgstr "אוקראינה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "United Arab Emirates"
-msgstr "United Arab Emirates"
+msgstr "איחוד האמירויות הערביות"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "United Kingdom"
-msgstr "United Kingdom"
+msgstr "בריטניה"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "United States"
-msgstr "United States"
+msgstr "ארצות הברית"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "Vietnam"
-msgstr "Vietnam"
+msgstr "וייטנאם"
 
 #: src/ui/calendar/countries.rs
 msgctxt "country"
 msgid "World"
-msgstr "World"
+msgstr "העולם"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Business"
-msgstr "Business"
+msgstr "עסקים"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Consumer"
-msgstr "Consumer"
+msgstr "צרכנות"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
@@ -28739,22 +28739,22 @@ msgstr "GDP"
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Government"
-msgstr "Government"
+msgstr "ממשל"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Holidays"
-msgstr "Holidays"
+msgstr "חגים"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Housing"
-msgstr "Housing"
+msgstr "דיור"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Jobs"
-msgstr "Jobs"
+msgstr "תעסוקה"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
@@ -28764,12 +28764,12 @@ msgstr "שווקים"
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Money"
-msgstr "Money"
+msgstr "כספים"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
 msgid "Prices"
-msgstr "Prices"
+msgstr "מחירים"
 
 #: src/ui/calendar/panel.rs
 msgctxt "economic category"
@@ -28789,12 +28789,12 @@ msgstr "n"
 #: src/model/drawings/style.rs
 msgctxt "icon"
 msgid "Scales"
-msgstr "Scales"
+msgstr "קני מידה"
 
 #: src/ui/tradingview/mod.rs
 msgctxt "import step"
 msgid "Choose"
-msgstr "Choose"
+msgstr "בחר"
 
 #: src/ui/tradingview/mod.rs
 msgctxt "import step"
@@ -28824,7 +28824,7 @@ msgstr "I"
 #: src/ui/paper/tables.rs
 msgctxt "journal entry"
 msgid "Entry"
-msgstr "Entry"
+msgstr "כניסה"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgctxt "logpoint tag"
@@ -28839,7 +28839,7 @@ msgstr "צלב"
 #: src/ui/broker/positions.rs
 msgctxt "margin mode"
 msgid "Isolated"
-msgstr "Isolated"
+msgstr "מבודד"
 
 #: src/ui/chart/symbol_picker/search.rs
 msgctxt "market kind"
@@ -28865,7 +28865,7 @@ msgstr "עזרה"
 #: src/native_bridge.rs
 msgctxt "menu bar"
 msgid "Minimize"
-msgstr "Minimize"
+msgstr "מזער"
 
 #: src/native_bridge.rs
 msgctxt "menu bar"
@@ -28875,7 +28875,7 @@ msgstr "תצוגה"
 #: src/native_bridge.rs
 msgctxt "menu bar"
 msgid "Window"
-msgstr "Window"
+msgstr "חלון"
 
 #: src/ui/market_flow/flow.rs
 msgctxt "net over the last 5 minutes, column head"
@@ -28914,7 +28914,7 @@ msgstr "קנייה"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Breakeven"
-msgstr "Breakeven"
+msgstr "נקודת איזון"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 #: src/ui/chart/symbol_picker/options/rows.rs
@@ -28925,7 +28925,7 @@ msgstr "Delta"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Distance"
-msgstr "Distance"
+msgstr "מרחק"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
@@ -28941,7 +28941,7 @@ msgstr "אחרון"
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
 msgid "Open int."
-msgstr "Open int."
+msgstr "ריבית פתוחה"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 #: src/ui/chart/symbol_picker/options/rows.rs
@@ -28952,7 +28952,7 @@ msgstr "מחיר מימוש"
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgctxt "option chain column"
 msgid "Theo price"
-msgstr "Theo price"
+msgstr "מחיר תיאורטי"
 
 #: src/ui/chart/symbol_picker/options/rows.rs
 msgctxt "option chain column"
@@ -28967,27 +28967,27 @@ msgstr "מכירה"
 #: src/trading/model.rs
 msgctxt "order duration"
 msgid "Day"
-msgstr "Day"
+msgstr "יומי"
 
 #: src/trading/model.rs
 msgctxt "order duration"
 msgid "Fill or kill"
-msgstr "Fill or kill"
+msgstr "מלא או בטל"
 
 #: src/trading/model.rs
 msgctxt "order duration"
 msgid "Good til cancelled"
-msgstr "Good til cancelled"
+msgstr "בתוקף עד לביטול"
 
 #: src/trading/model.rs
 msgctxt "order duration"
 msgid "Immediate or cancel"
-msgstr "Immediate or cancel"
+msgstr "בצע מיד או בטל"
 
 #: src/model/paper/note.rs
 msgctxt "order role in a sentence"
 msgid "Entry"
-msgstr "Entry"
+msgstr "כניסה"
 
 #: src/model/paper/note.rs
 msgctxt "order role in a sentence"
@@ -29090,13 +29090,13 @@ msgstr "עצירה"
 #: src/trading/model.rs
 msgctxt "order type"
 msgid "Stop limit"
-msgstr "Stop limit"
+msgstr "Stop-Limit"
 
 #: src/trading/broker/backend.rs
 #: src/trading/paper/backend.rs
 msgctxt "order type"
 msgid "Stop-limit"
-msgstr "Stop-limit"
+msgstr "Stop-Limit"
 
 #: src/model/paper/note.rs
 msgctxt "order type in a sentence"
@@ -29121,17 +29121,17 @@ msgstr "StopLimit"
 #: src/model/labels.rs
 msgctxt "overnight price tag"
 msgid "Overnight"
-msgstr "Overnight"
+msgstr "לילה"
 
 #: src/ui/broker/positions.rs
 msgctxt "position side"
 msgid "LONG"
-msgstr "LONG"
+msgstr "לונג"
 
 #: src/ui/broker/positions.rs
 msgctxt "position side"
 msgid "SHORT"
-msgstr "SHORT"
+msgstr "שורט"
 
 #: src/model/labels.rs
 msgctxt "post-market price tag"
@@ -29141,7 +29141,7 @@ msgstr "פרסם"
 #: src/model/labels.rs
 msgctxt "pre-market price tag"
 msgid "Pre"
-msgstr "Pre"
+msgstr "טרום־מסחר"
 
 #: src/model/chart/table.rs
 #: src/model/labels.rs
@@ -29193,7 +29193,7 @@ msgstr "לבנה"
 #: src/ui/chart/card/values_tooltip.rs
 msgctxt "readout label"
 msgid "Chg"
-msgstr "Chg"
+msgstr "שינוי"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
@@ -29203,7 +29203,7 @@ msgstr "מאת"
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
 msgid "Line"
-msgstr "Line"
+msgstr "קו"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
@@ -29213,7 +29213,7 @@ msgstr "שוק"
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
 msgid "To"
-msgstr "To"
+msgstr "אל"
 
 #: src/ui/chart/card/crosshair.rs
 msgctxt "readout label"
@@ -29258,7 +29258,7 @@ msgstr "התחלה"
 #: src/ui/pine/settings_popover.rs
 msgctxt "script inputs"
 msgid "Auto apply"
-msgstr "Auto apply"
+msgstr "החלה אוטומטית"
 
 #: src/ui/pine/settings_popover.rs
 msgctxt "script inputs"
@@ -29370,32 +29370,32 @@ msgstr "24 hours"
 #: src/model/labels.rs
 msgctxt "trading session"
 msgid "Extended"
-msgstr "Extended"
+msgstr "שעות מסחר מורחבות"
 
 #: src/model/labels.rs
 msgctxt "trading session"
 msgid "Regular"
-msgstr "Regular"
+msgstr "שעות מסחר רגילות"
 
 #: src/service/update/check.rs
 msgctxt "update channel"
 msgid "Release Candidate"
-msgstr "Release Candidate"
+msgstr "גרסת מועמדת לשחרור"
 
 #: src/service/update/check.rs
 msgctxt "update channel"
 msgid "Stable"
-msgstr "Stable"
+msgstr "יציבה"
 
 #: src/trading/model.rs
 msgctxt "venue kind"
 msgid "Live"
-msgstr "Live"
+msgstr "אמיתי"
 
 #: src/trading/model.rs
 msgctxt "venue kind"
 msgid "Simulated"
-msgstr "Simulated"
+msgstr "מדומה"
 
 #: src/trading/model.rs
 msgctxt "venue kind"
@@ -29421,27 +29421,27 @@ msgstr "עמודות"
 #: src/model/watchlist/quote.rs
 msgctxt "watchlist status"
 msgid "Delayed"
-msgstr "Delayed"
+msgstr "מושהה"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgctxt "what a link syncs, in a list"
 msgid "date range"
-msgstr "date range"
+msgstr "טווח תאריכים"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgctxt "what a link syncs, in a list"
 msgid "interval"
-msgstr "interval"
+msgstr "טווח זמן"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgctxt "what a link syncs, in a list"
 msgid "symbol"
-msgstr "symbol"
+msgstr "סמל"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgctxt "what a link syncs, in a list"
 msgid "time"
-msgstr "time"
+msgstr "זמן"
 
 #: src/ui/snapshot_studio/window/toolbar.rs
 msgctxt "what the image shows"
@@ -29451,4 +29451,4 @@ msgstr "שטח"
 #: src/ui/window/chrome.rs
 msgctxt "window button"
 msgid "Minimize"
-msgstr "Minimize"
+msgstr "מזער"
