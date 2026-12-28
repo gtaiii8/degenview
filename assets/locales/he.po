@@ -1800,31 +1800,31 @@ msgstr "לאפשר ל־„{client}” לרשום סמל מתוך הנתונים 
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to remove a chart?"
-msgstr "Allow “{client}” to remove a chart?"
+msgstr "לאפשר ל־„{client}” להסיר גרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to remove a script from a chart?"
-msgstr "Allow “{client}” to remove a script from a chart?"
+msgstr "לאפשר ל־„{client}” להסיר סקריפט מגרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to remove an indicator from a chart?"
-msgstr "Allow “{client}” to remove an indicator from a chart?"
+msgstr "לאפשר ל־„{client}” להסיר אינדיקטור מגרף?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to remove from a watchlist?"
-msgstr "Allow “{client}” to remove from a watchlist?"
+msgstr "לאפשר ל־„{client}” להסיר פריט מרשימת מעקב?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to resume a price alert?"
-msgstr "Allow “{client}” to resume a price alert?"
+msgstr "לאפשר ל־„{client}” לחדש התראת מחיר?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to save a script over its saved version?"
-msgstr "Allow “{client}” to save a script over its saved version?"
+msgstr "לאפשר ל־„{client}” לשמור סקריפט במקום הגרסה השמורה שלו?"
 
 #: src/model/mcp/operation.rs
 msgid "Allow “{client}” to write a script draft?"
-msgstr "Allow “{client}” to write a script draft?"
+msgstr "לאפשר ל־„{client}” לכתוב טיוטת סקריפט?"
 
 #: src/ui/settings/brokers.rs
 msgid "Allowed"
@@ -1832,96 +1832,96 @@ msgstr "מותר"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Alpaca did not accept the sign-in for market data: {reason}"
-msgstr "Alpaca did not accept the sign-in for market data: {reason}"
+msgstr "Alpaca לא אישרה את ההתחברות לקבלת נתוני שוק: {reason}"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Alpaca did not give DegenView access."
-msgstr "Alpaca did not give DegenView access."
+msgstr "Alpaca לא העניקה ל־DegenView גישה."
 
 #: src/pine_studio/preview/chart.rs
 msgid "Alpaca isn't set up"
-msgstr "Alpaca isn't set up"
+msgstr "Alpaca עדיין לא הוגדרה"
 
 #: src/ui/settings/broker_words.rs
 msgid "Alpaca keys cannot be limited to reading: anyone who holds this key and its secret can place and cancel orders in the account. Keep them private, and if they ever leak, regenerate the key at once."
-msgstr "Alpaca keys cannot be limited to reading: anyone who holds this key and its secret can place and cancel orders in the account. Keep them private, and if they ever leak, regenerate the key at once."
+msgstr "לא ניתן להגביל מפתחות Alpaca להרשאת קריאה בלבד: כל מי שמחזיק במפתח ובמפתח הסודי שלו יכול לשלוח ולבטל הוראות בחשבון. שמור אותם בסוד, ואם הם נחשפים, צור מפתח חדש מיד."
 
 #: src/ui/fundamentals/financials/dividends.rs
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Alpaca lists no dividend for this security."
-msgstr "Alpaca lists no dividend for this security."
+msgstr "Alpaca אינה מציגה דיבידנד עבור נייר הערך הזה."
 
 #: src/ui/settings/api_keys.rs
 msgid "Alpaca only shows the secret once."
-msgstr "Alpaca only shows the secret once."
+msgstr "Alpaca מציגה את המפתח הסודי פעם אחת בלבד."
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Alpaca refused the sign-in. Try again."
-msgstr "Alpaca refused the sign-in. Try again."
+msgstr "Alpaca דחתה את ההתחברות. נסה שוב."
 
 #: src/service/provider_message.rs
 msgid "Alpaca refused your login. Check it in Settings"
-msgstr "Alpaca refused your login. Check it in Settings"
+msgstr "Alpaca דחתה את פרטי ההתחברות שלך. בדוק אותם בהגדרות."
 
 #: src/ui/settings/broker_words.rs
 msgid "Alpaca's keys all read and trade; none can be restricted, and none can move funds. DegenView only places orders you review and confirm."
-msgstr "Alpaca's keys all read and trade; none can be restricted, and none can move funds. DegenView only places orders you review and confirm."
+msgstr "כל מפתחות Alpaca מאפשרים קריאה ומסחר; לא ניתן להגביל אותם, אך אף אחד מהם אינו יכול להעביר כספים. DegenView שולחת רק הוראות שאתה בודק ומאשר."
 
 #: src/model/watchlist/mod.rs
 msgid "Already in Watchlist"
-msgstr "Already in Watchlist"
+msgstr "כבר נמצא ברשימת המעקב"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Already in {list}"
-msgstr "Already in {list}"
+msgstr "כבר נמצא ב־{list}"
 
 #: src/host/mcp/confirmation.rs
 msgid "Also deletes {count} section."
 msgid_plural "Also deletes {count} sections."
-msgstr[0] "Also deletes {count} section."
-msgstr[1] "Also deletes {count} sections."
-msgstr[2] "Also deletes {count} sections."
-msgstr[3] "Also deletes {count} sections."
+msgstr[0] "מוחק גם מקטע אחד ({count})."
+msgstr[1] "מוחק גם שני מקטעים ({count})."
+msgstr[2] "מוחק גם {count} מקטעים."
+msgstr[3] "מוחק גם {count} מקטעים."
 
 #: src/ui/webhook/picker.rs
 msgid "Also post this alert to your own server or bot."
-msgstr "Also post this alert to your own server or bot."
+msgstr "שלח את ההתראה הזו גם לשרת או לבוט שלך."
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Altcoin Market Cap"
-msgstr "Altcoin Market Cap"
+msgstr "שווי שוק האלטקוינים"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Altcoin Season"
-msgstr "Altcoin Season"
+msgstr "עונת האלטקוינים"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Altcoin Season  100"
-msgstr "Altcoin Season  100"
+msgstr "עונת האלטקוינים  100"
 
 #: src/ui/settings/mcp/security.rs
 msgid "Always required"
-msgstr "Always required"
+msgstr "נדרש תמיד"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Always show"
-msgstr "Always show"
+msgstr "הצג תמיד"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Always show stats"
-msgstr "Always show stats"
+msgstr "הצג סטטיסטיקה תמיד"
 
 #: src/ui/drawing/layer/menu.rs
 msgid "Always stats"
-msgstr "Always stats"
+msgstr "סטטיסטיקה תמיד"
 
 #: src/model/chart/canvas/mod.rs
 msgid "Always visible"
-msgstr "Always visible"
+msgstr "גלוי תמיד"
 
 #: src/model/watchlist/mod.rs
 msgid "Ambiguous Section"
-msgstr "Ambiguous Section"
+msgstr "מקטע לא חד־משמעי"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 #: src/ui/fundamentals/event_popover.rs
@@ -1929,139 +1929,139 @@ msgstr "Ambiguous Section"
 #: src/ui/fundamentals/financials/overview.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Amount"
-msgstr "Amount"
+msgstr "כמות"
 
 #: src/service/snapshot/providers/imgbb.rs
 msgid "An API key has no spaces and is at most 128 plain characters."
-msgstr "An API key has no spaces and is at most 128 plain characters."
+msgstr "מפתח API אינו מכיל רווחים ואורכו עד 128 תווים רגילים."
 
 #: src/ui/chart/settings/events.rs
 msgid "An E on each day a company's results became public."
-msgstr "An E on each day a company's results became public."
+msgstr "סימון E בכל יום שבו תוצאות החברה פורסמו לציבור."
 
 #: src/model/pine/bundled/mod.rs
 msgid "An EMA with bands a multiple of the ATR away."
-msgstr "An EMA with bands a multiple of the ATR away."
+msgstr "EMA עם רצועות במרחק של מכפלה של ATR."
 
 #: src/ui/settings/network/mod.rs
 msgid "An HTTP proxy that allows CONNECT, as most do."
-msgstr "An HTTP proxy that allows CONNECT, as most do."
+msgstr "שרת Proxy מסוג HTTP שתומך ב־CONNECT, כמו רוב השרתים מסוג זה."
 
 #: src/ui/chart/settings/events.rs
 msgid "An S on each day the shares first trade split."
-msgstr "An S on each day the shares first trade split."
+msgstr "סימון S בכל יום שבו המניות נסחרות לראשונה לאחר פיצול."
 
 #: src/ui/settings/api_keys.rs
 msgid "An access token works only in the environment it was generated in."
-msgstr "An access token works only in the environment it was generated in."
+msgstr "אסימון גישה פועל רק בסביבה שבה הוא נוצר."
 
 #: src/ui/alert/pine_editor.rs
 msgid "An active alert already uses these settings."
-msgstr "An active alert already uses these settings."
+msgstr "התראה פעילה כבר משתמשת בהגדרות האלה."
 
 #: src/ui/settings/mcp/permissions_sheet.rs
 msgid "An address or a range, like 192.168.1.20 or 10.0.0.0/8. A request from anywhere else is refused as if the token were wrong."
-msgstr "An address or a range, like 192.168.1.20 or 10.0.0.0/8. A request from anywhere else is refused as if the token were wrong."
+msgstr "כתובת או טווח כתובות, כגון 192.168.1.20 או 10.0.0.0/8. בקשה מכל כתובת אחרת תידחה כאילו האסימון שגוי."
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "An address that answers with JSON, JSON Lines or CSV, asked again and again."
-msgstr "An address that answers with JSON, JSON Lines or CSV, asked again and again."
+msgstr "כתובת שמחזירה JSON,‏ JSON Lines או CSV, ונשלחות אליה בקשות חוזרות."
 
 #: src/model/labels.rs
 msgid "An alert level must be above zero."
-msgstr "An alert level must be above zero."
+msgstr "רמת ההתראה חייבת להיות גבוהה מאפס."
 
 #: src/ui/alert/center.rs
 msgid "An alert that fires once waits here until you re-enable it."
-msgstr "An alert that fires once waits here until you re-enable it."
+msgstr "התראה שמופעלת פעם אחת ממתינה כאן עד שתפעיל אותה מחדש."
 
 #: src/trading/broker/backend.rs
 msgid "An estimate: {assets} could not be priced and is left out."
-msgstr "An estimate: {assets} could not be priced and is left out."
+msgstr "הערכה: לא ניתן היה לקבוע מחיר עבור {assets}, ולכן הם הושמטו."
 
 #: src/service/snapshot/providers/self_hosted.rs
 msgid "An https:// address that takes the image and answers with a link."
-msgstr "An https:// address that takes the image and answers with a link."
+msgstr "כתובת https:// שמקבלת את התמונה ומשיבה בקישור."
 
 #: src/ui/alert/editor.rs
 msgid "An identical alert already exists"
-msgstr "An identical alert already exists"
+msgstr "כבר קיימת התראה זהה"
 
 #: src/pine_studio/drawer/intro.rs
 msgid "An indicator lists the alerts it raises."
-msgstr "An indicator lists the alerts it raises."
+msgstr "אינדיקטור מציג את ההתראות שהוא יוצר."
 
 #: src/ui/settings/data_sources/sheet/request.rs
 msgid "An interrupted read then goes on where it stopped instead of starting over."
-msgstr "An interrupted read then goes on where it stopped instead of starting over."
+msgstr "קריאה שנקטעה ממשיכה מהמקום שבו נעצרה, במקום להתחיל מחדש."
 
 #: src/model/editor_theme/roles.rs
 msgid "An outline around matching brackets. Fully transparent draws none."
-msgstr "An outline around matching brackets. Fully transparent draws none."
+msgstr "מסגרת סביב סוגריים תואמים. שקיפות מלאה פירושה שלא תוצג מסגרת."
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "Anchor"
-msgstr "Anchor"
+msgstr "נקודת עיגון"
 
 #: src/model/drawings/tool.rs
 msgid "Anchored VWAP"
-msgstr "Anchored VWAP"
+msgstr "VWAP מעוגן"
 
 #: src/model/drawings/tool.rs
 msgid "Anchored volume profile"
-msgstr "Anchored volume profile"
+msgstr "פרופיל נפח מעוגן"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Angle"
-msgstr "Angle"
+msgstr "זווית"
 
 #: src/model/fib/gann.rs
 msgid "Angles"
-msgstr "Angles"
+msgstr "זוויות"
 
 #: src/ui/fundamentals/financials/overview.rs
 msgid "Announced"
-msgstr "Announced"
+msgstr "הוכרז"
 
 #: src/ui/fundamentals/financials/earnings.rs
 msgid "Announcement"
-msgstr "Announcement"
+msgstr "הודעה"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Announcement date"
-msgstr "Announcement date"
+msgstr "תאריך ההכרזה"
 
 #: src/ui/fundamentals/labels.rs
 msgid "Annual"
-msgstr "Annual"
+msgstr "שנתי"
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Annual report"
-msgstr "Annual report"
+msgstr "דוח שנתי"
 
 #: src/mcp/transport/tls.rs
 msgid "Another DegenView has held {path} for {count} second; try again in a moment"
 msgid_plural "Another DegenView has held {path} for {count} seconds; try again in a moment"
-msgstr[0] "Another DegenView has held {path} for {count} second; try again in a moment"
-msgstr[1] "Another DegenView has held {path} for {count} seconds; try again in a moment"
-msgstr[2] "Another DegenView has held {path} for {count} seconds; try again in a moment"
-msgstr[3] "Another DegenView has held {path} for {count} seconds; try again in a moment"
+msgstr[0] "תהליך DegenView אחר מחזיק את {path} במשך שנייה אחת ({count}); נסה שוב בעוד רגע."
+msgstr[1] "תהליך DegenView אחר מחזיק את {path} במשך שתי שניות ({count}); נסה שוב בעוד רגע."
+msgstr[2] "תהליך DegenView אחר מחזיק את {path} במשך {count} שניות; נסה שוב בעוד רגע."
+msgstr[3] "תהליך DegenView אחר מחזיק את {path} במשך {count} שניות; נסה שוב בעוד רגע."
 
 #: src/ui/settings/sync.rs
 msgid "Another Mac deleted it. Everything on this Mac is still here."
-msgstr "Another Mac deleted it. Everything on this Mac is still here."
+msgstr "מחשב Mac אחר מחק אותו. כל הנתונים במחשב Mac הזה עדיין נמצאים כאן."
 
 #: src/model/pine/bundled/mod.rs
 msgid "Another market or your own series, below the chart with its own scale."
-msgstr "Another market or your own series, below the chart with its own scale."
+msgstr "שוק נוסף או סדרת נתונים משלך, מתחת לגרף ובקנה מידה משלה."
 
 #: src/ui/portfolio/sheets.rs
 msgid "Another portfolio already has this name"
-msgstr "Another portfolio already has this name"
+msgstr "לתיק השקעות אחר כבר יש שם זהה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Another series already has this symbol."
-msgstr "Another series already has this symbol."
+msgstr "סדרת נתונים אחרת כבר משתמשת בסמל הזה."
 
 #: src/pine_studio/ai/panel.rs
 msgid "Answer or discard the proposed change first."
@@ -2735,19 +2735,19 @@ msgstr "ניטור ברקע זמין"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Background preview, a gradient"
-msgstr "Background preview, a gradient"
+msgstr "תצוגה מקדימה של הרקע, מעבר צבע"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Background preview, one color"
-msgstr "Background preview, one color"
+msgstr "תצוגה מקדימה של הרקע, צבע אחיד"
 
 #: src/model/editor_theme/roles.rs
 msgid "Backslash sequences inside a string, such as \\n."
-msgstr "Backslash sequences inside a string, such as \\n."
+msgstr "רצפי Escape בתוך מחרוזת, כגון ‎\\n."
 
 #: src/ui/chart/settings/scripts/mod.rs
 msgid "Backtest"
-msgstr "Backtest"
+msgstr "בדיקת עבר (Backtest)"
 
 #: src/trading/paper/stats.rs
 msgid "Balance"
@@ -2755,49 +2755,49 @@ msgstr "יתרה"
 
 #: src/ui/paper/account_sheet.rs
 msgid "Balance resets to {amount}."
-msgstr "Balance resets to {amount}."
+msgstr "היתרה מתאפסת ל־{amount}."
 
 #: src/ui/fundamentals/labels.rs
 msgid "Balance sheet"
-msgstr "Balance sheet"
+msgstr "מאזן"
 
 #: src/ui/broker/panel.rs
 msgid "Balances"
-msgstr "Balances"
+msgstr "יתרות"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Band color"
-msgstr "Band color"
+msgstr "צבע הרצועה"
 
 #: src/ui/drawing/properties/forecast_pages.rs
 msgid "Band {number}"
-msgstr "Band {number}"
+msgstr "רצועה {number}"
 
 #: src/model/app_theme/color.rs
 msgid "Banners and flyouts"
-msgstr "Banners and flyouts"
+msgstr "כרזות וחלוניות קופצות"
 
 #: src/model/chart/context/mod.rs
 #: src/ui/chart/settings/status_line.rs
 msgid "Bar change values"
-msgstr "Bar change values"
+msgstr "ערכי השינוי של הנר"
 
 #: src/pine_studio/debug/panel/mod.rs
 #: src/pine_studio/drawer/figures.rs
 msgid "Bar {bar}"
-msgstr "Bar {bar}"
+msgstr "נר {bar}"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Bar {index} is past the last bar"
-msgstr "Bar {index} is past the last bar"
+msgstr "נר {index} נמצא אחרי הנר האחרון"
 
 #: src/pine_studio/debug/panel/bar_break.rs
 msgid "Bar {index} is past the last bar ({last})"
-msgstr "Bar {index} is past the last bar ({last})"
+msgstr "נר {index} נמצא אחרי הנר האחרון ({last})"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Bar {time}"
-msgstr "Bar {time}"
+msgstr "נר {time}"
 
 #: src/model/labels.rs
 #: src/model/pattern/bars.rs
@@ -2808,23 +2808,23 @@ msgstr "עמודות"
 
 #: src/pine_studio/profiler/ui.rs
 msgid "Bars and shares appear beside the code."
-msgstr "Bars and shares appear beside the code."
+msgstr "מספר הנרות והחלק היחסי מופיעים לצד הקוד."
 
 #: src/ui/chart/settings/style.rs
 msgid "Bars as"
-msgstr "Bars as"
+msgstr "הצג נרות בתור"
 
 #: src/ui/chart/settings/canvas.rs
 msgid "Bars of empty space after the newest bar."
-msgstr "Bars of empty space after the newest bar."
+msgstr "מספר הנרות הריקים שיופיעו אחרי הנר העדכני ביותר."
 
 #: src/model/indicators/catalog.rs
 msgid "Bars of the volume traded in each candle, coloured by whether the candle closed up or down. Not available on line charts, which carry no volume."
-msgstr "Bars of the volume traded in each candle, coloured by whether the candle closed up or down. Not available on line charts, which carry no volume."
+msgstr "עמודות שמציגות את נפח המסחר בכל נר, בצבעים שמציינים אם הנר נסגר בעלייה או בירידה. לא זמין בגרפי קו, שאינם כוללים נתוני נפח."
 
 #: src/model/drawings/tool.rs
 msgid "Bars pattern"
-msgstr "Bars pattern"
+msgstr "תבנית נרות"
 
 #: src/ui/portfolio/sheets.rs
 msgid "Base currency"
@@ -2832,11 +2832,11 @@ msgstr "מטבע בסיס"
 
 #: src/ui/chart/settings/style.rs
 msgid "Base level"
-msgstr "Base level"
+msgstr "רמת בסיס"
 
 #: src/ui/drawing/properties/levels.rs
 msgid "Base line"
-msgstr "Base line"
+msgstr "קו בסיס"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Based on"
@@ -2845,33 +2845,33 @@ msgstr "מבוסס על"
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Based on {theme} · no colors changed"
-msgstr "Based on {theme} · no colors changed"
+msgstr "מבוסס על {theme} · לא שונו צבעים"
 
 #: src/ui/settings/app_themes/editor.rs
 #: src/ui/settings/pine_studio/theme_editor/mod.rs
 msgid "Based on {theme} · {count} color changed"
 msgid_plural "Based on {theme} · {count} colors changed"
-msgstr[0] "Based on {theme} · {count} color changed"
-msgstr[1] "Based on {theme} · {count} colors changed"
-msgstr[2] "Based on {theme} · {count} colors changed"
-msgstr[3] "Based on {theme} · {count} colors changed"
+msgstr[0] "מבוסס על {theme} · שונה צבע אחד ({count})"
+msgstr[1] "מבוסס על {theme} · שונו שני צבעים ({count})"
+msgstr[2] "מבוסס על {theme} · שונו {count} צבעים"
+msgstr[3] "מבוסס על {theme} · שונו {count} צבעים"
 
 #: src/ui/settings/theme_parts.rs
 msgid "Based on: {current}"
-msgstr "Based on: {current}"
+msgstr "מבוסס על: {current}"
 
 #: src/model/labels.rs
 msgid "Baseline"
-msgstr "Baseline"
+msgstr "קו בסיס"
 
 #: src/ui/fundamentals/labels.rs
 #: src/ui/fundamentals/summary/model.rs
 msgid "Basic EPS"
-msgstr "Basic EPS"
+msgstr "רווח בסיסי למניה (EPS)"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Bearer token"
-msgstr "Bearer token"
+msgstr "אסימון Bearer"
 
 #: src/model/chart/table.rs
 #: src/ui/chart/card/paint.rs
@@ -2880,39 +2880,39 @@ msgstr "דובי"
 
 #: src/ui/chart/card/values_tooltip.rs
 msgid "Bearish flip"
-msgstr "Bearish flip"
+msgstr "היפוך למגמת ירידה"
 
 #: src/ui/settings/alpaca_sign_in.rs
 msgid "Before authorizing, learn more about DegenView."
-msgstr "Before authorizing, learn more about DegenView."
+msgstr "לפני מתן ההרשאה, קרא מידע נוסף על DegenView."
 
 #: src/ui/fundamentals/event_popover.rs
 msgid "Before market open"
-msgstr "Before market open"
+msgstr "לפני פתיחת המסחר"
 
 #: src/ui/doji/transcript.rs
 msgid "Before you ask"
-msgstr "Before you ask"
+msgstr "לפני שתשאל"
 
 #: src/model/alert/mod.rs
 msgid "Bell"
-msgstr "Bell"
+msgstr "פעמון"
 
 #: src/model/alert/draft/mod.rs
 msgid "Below"
-msgstr "Below"
+msgstr "מתחת"
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Below 0.001 every zero is written out. Automatic places keep three digits after them."
-msgstr "Below 0.001 every zero is written out. Automatic places keep three digits after them."
+msgstr "מתחת ל־0.001 כל האפסים מוצגים במלואם. במצב אוטומטי נשמרות שלוש ספרות אחרי האפסים."
 
 #: src/ui/chart/settings/appearance.rs
 msgid "Below 0.001 the small number counts the zeros after the point: 0.0₅278 is 0.00000278, whatever the decimal places."
-msgstr "Below 0.001 the small number counts the zeros after the point: 0.0₅278 is 0.00000278, whatever the decimal places."
+msgstr "מתחת ל־0.001 המספר הקטן מציין את מספר האפסים אחרי הנקודה: 0.0₅278 שווה ל־0.00000278, ללא תלות במספר הספרות העשרוניות."
 
 #: src/pine_studio/library/prefs.rs
 msgid "Below Code"
-msgstr "Below Code"
+msgstr "מתחת לקוד"
 
 #: src/ui/portfolio/overview/summary.rs
 msgid "Best Performer"
@@ -2920,11 +2920,11 @@ msgstr "הביצועים הטובים ביותר"
 
 #: src/ui/settings/data_sources/sheet/database.rs
 msgid "Best one that may only read."
-msgstr "Best one that may only read."
+msgstr "האפשרות הטובה ביותר שמאפשרת קריאה בלבד."
 
 #: src/ui/portfolio/cards/top_performers.rs
 msgid "Best · {ticker}"
-msgstr "Best · {ticker}"
+msgstr "הטוב ביותר · {ticker}"
 
 #: src/ui/market_flow/book/ladder.rs
 #: src/ui/settings/data_sources/words.rs
@@ -2937,47 +2937,47 @@ msgstr "קנייה / מכירה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Bid and ask"
-msgstr "Bid and ask"
+msgstr "מחיר קנייה ומחיר מכירה"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Bid size"
-msgstr "Bid size"
+msgstr "כמות קנייה"
 
 #: src/ui/trade/order_sheet/form.rs
 msgid "Bid {price}"
-msgstr "Bid {price}"
+msgstr "מחיר קנייה {price}"
 
 #: src/ui/market_flow/book/ladder.rs
 msgid "Bid {size} ({worth})"
-msgstr "Bid {size} ({worth})"
+msgstr "כמות קנייה {size} ({worth})"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Bill Williams' histogram: a 5-period average of the midpoint minus a 34-period one. Green bars are rising and red bars falling; crossing zero is a momentum shift."
-msgstr "Bill Williams' histogram: a 5-period average of the midpoint minus a 34-period one. Green bars are rising and red bars falling; crossing zero is a momentum shift."
+msgstr "היסטוגרמת Bill Williams: ממוצע של 5 תקופות לנקודת האמצע, פחות ממוצע של 34 תקופות. עמודות ירוקות מציינות עלייה ואדומות ירידה; חציית קו האפס מעידה על שינוי במומנטום."
 
 #: src/ui/market_flow/mod.rs
 msgid "Binance and Bybit announce them as they happen."
-msgstr "Binance and Bybit announce them as they happen."
+msgstr "Binance ו־Bybit מדווחות עליהם בזמן התרחשותם."
 
 #: src/ui/market_flow/flow.rs
 msgid "Binance and Bybit spot and perpetual {asset}USDT, and Bitvavo {asset}-EUR. A market they do not list stays empty."
-msgstr "Binance and Bybit spot and perpetual {asset}USDT, and Bitvavo {asset}-EUR. A market they do not list stays empty."
+msgstr "שווקי Spot וחוזים תמידיים של {asset}USDT ב־Binance וב־Bybit, ו־{asset}-EUR ב־Bitvavo. שוק שאינו מופיע אצלן יישאר ריק."
 
 #: src/ui/market_flow/mod.rs
 msgid "Binance sends at most the latest liquidation of each market a second, and Bybit's 60 busiest markets are followed, so a busy moment adds up to less than it was."
-msgstr "Binance sends at most the latest liquidation of each market a second, and Bybit's 60 busiest markets are followed, so a busy moment adds up to less than it was."
+msgstr "Binance שולחת לכל היותר אירוע חיסול אחד, העדכני ביותר, לכל שוק בכל שנייה. ב־Bybit מתבצע מעקב אחר 60 השווקים הפעילים ביותר בלבד, ולכן ברגעים עמוסים הנתונים המצטברים נמוכים מהיקף הפעילות בפועל."
 
 #: src/ui/settings/broker_words.rs
 msgid "Bind the key to this computer's public IP address. Bitget then refuses the key from anywhere else."
-msgstr "Bind the key to this computer's public IP address. Bitget then refuses the key from anywhere else."
+msgstr "קשר את המפתח לכתובת ה־IP הציבורית של המחשב הזה. לאחר מכן Bitget תדחה שימוש במפתח מכל כתובת אחרת."
 
 #: src/model/portfolio/mod.rs
 msgid "Bitcoin"
-msgstr "Bitcoin"
+msgstr "ביטקוין"
 
 #: src/ui/chart/cmc_gauge.rs
 msgid "Bitcoin Season"
-msgstr "Bitcoin Season"
+msgstr "עונת הביטקוין"
 
 #: src/ui/chart/picker_kit/suggestions.rs
 msgid "Bitcoin price"
@@ -2985,16 +2985,16 @@ msgstr "מחיר הביטקוין"
 
 #: src/model/watchlist/text.rs
 msgid "Bitpanda markets are written BASE-QUOTE, like BTC-EUR"
-msgstr "Bitpanda markets are written BASE-QUOTE, like BTC-EUR"
+msgstr "שווקי Bitpanda נכתבים בפורמט BASE-QUOTE, לדוגמה BTC-EUR"
 
 #: src/model/watchlist/text.rs
 msgid "Bitvavo markets are written BASE-QUOTE, like BTC-EUR"
-msgstr "Bitvavo markets are written BASE-QUOTE, like BTC-EUR"
+msgstr "שווקי Bitvavo נכתבים בפורמט BASE-QUOTE, לדוגמה BTC-EUR"
 
 #: src/model/tab/link/mod.rs
 #: src/model/watchlist/mod.rs
 msgid "Blue"
-msgstr "Blue"
+msgstr "כחול"
 
 #: src/ui/chart/settings/style.rs
 msgid "Body"
@@ -3003,12 +3003,12 @@ msgstr "גוף הנר"
 #: src/ui/drawing/properties/tests.rs
 #: src/ui/drawing/properties/text.rs
 msgid "Bold"
-msgstr "Bold"
+msgstr "מודגש"
 
 #: src/model/indicators/mod.rs
 #: src/ui/chart/settings/indicators.rs
 msgid "Bollinger Bands"
-msgstr "Bollinger Bands"
+msgstr "רצועות בולינגר"
 
 #: src/model/indicators/catalog.rs
 msgid "Bollinger Bands, 20 periods and 2 deviations."
@@ -29012,7 +29012,7 @@ msgstr "SELL"
 #: src/ui/trade/order_sheet/form.rs
 msgctxt "order size"
 msgid "Amount"
-msgstr "Amount"
+msgstr "כמות"
 
 #: src/trading/paper/backend.rs
 msgctxt "order status"
