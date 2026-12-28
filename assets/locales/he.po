@@ -9346,7 +9346,7 @@ msgstr "GMT+2/+3, שעון קיץ אמריקאי"
 
 #: src/ui/settings/graphics.rs
 msgid "GPU"
-msgstr "מעבד גרפי (GPU)"
+msgstr "GPU"
 
 #: src/model/drawings/tool.rs
 msgid "Gann"
@@ -22988,7 +22988,7 @@ msgstr "Trading session: {session}"
 
 #: src/ui/trade/order_sheet/mod.rs
 msgid "Trading settings"
-msgstr "Trading settings"
+msgstr "הגדרות מסחר"
 
 #: src/ui/setup/step_page.rs
 #: src/ui/tradingview/welcome/mod.rs
