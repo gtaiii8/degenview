@@ -41,7 +41,7 @@ AppSupportURL=https://github.com/gtaiii8/degenview/issues
 ; app can write to, which is what the self-updater needs; an all-users install under Program Files
 ; could not update itself. So there is no PrivilegesRequiredOverridesAllowed.
 PrivilegesRequired=lowest
-DefaultDirName={autopf}\DegenView
+DefaultDirName={autopf}\DegenView Hebrew
 DisableProgramGroupPage=yes
 ArchitecturesAllowed={#ArchAllowed}
 ArchitecturesInstallIn64BitMode={#ArchAllowed}
@@ -95,18 +95,18 @@ Source: "..\..\assets\fonts\OFL-NotoSansDevanagari.txt"; DestDir: "{app}\license
 Source: "..\..\assets\fonts\README.md"; DestDir: "{app}\licenses"; DestName: "FONTS.md"; Flags: ignoreversion
 
 [Icons]
-Name: "{autoprograms}\DegenView"; Filename: "{app}\degenview.exe"
-Name: "{autodesktop}\DegenView"; Filename: "{app}\degenview.exe"; Tasks: desktopicon
+Name: "{autoprograms}\DegenView Hebrew"; Filename: "{app}\Run-DegenView-Hebrew.bat"; IconFilename: "{app}\degenview.exe"
+Name: "{autodesktop}\DegenView Hebrew"; Filename: "{app}\Run-DegenView-Hebrew.bat"; IconFilename: "{app}\degenview.exe"; Tasks: desktopicon
 
 [Registry]
 ; The name and icon Windows notifications show under. The app rewrites both at each start
 ; (`service::alert::macos_notifications`); uninstalling takes them away.
-Root: HKCU; Subkey: "Software\Classes\AppUserModelId\es.nico.degenview"; ValueType: string; ValueName: "DisplayName"; ValueData: "DegenView"; Flags: uninsdeletekey
+Root: HKCU; Subkey: "Software\Classes\AppUserModelId\es.nico.degenview.hebrew"; ValueType: string; ValueName: "DisplayName"; ValueData: "DegenView Hebrew"; Flags: uninsdeletekey
 
 [Run]
-Filename: "{app}\degenview.exe"; Description: "{cm:LaunchProgram,DegenView}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Run-DegenView-Hebrew.bat"; Description: "{cm:LaunchProgram,DegenView Hebrew}"; Flags: nowait postinstall skipifsilent
 
 [UninstallDelete]
-; What the self-updater leaves next to the exe. The user's data (%APPDATA%\es.nico.degenview) and
+; What the self-updater leaves next to the exe. The Hebrew instance's data (%APPDATA%\DegenView Hebrew) and
 ; cache are not the installer's and are kept.
 Type: filesandordirs; Name: "{app}\.DegenView-update"
