@@ -2998,7 +2998,7 @@ msgstr "כחול"
 
 #: src/ui/chart/settings/style.rs
 msgid "Body"
-msgstr "גוף"
+msgstr "גוף הנר"
 
 #: src/ui/drawing/properties/tests.rs
 #: src/ui/drawing/properties/text.rs
@@ -3038,12 +3038,12 @@ msgstr "ערך ספרים למניה"
 #: src/ui/chart/settings/style.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Border"
-msgstr "מסגרת"
+msgstr "גבול"
 
 #: src/ui/drawing/layer/menu.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Border color"
-msgstr "צבע המסגרת"
+msgstr "צבע הגבול"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Border style"
@@ -3145,7 +3145,7 @@ msgstr "פורץ את השפל של היום הקודם"
 #: src/ui/chart/settings/compare.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Bring forward"
-msgstr "העבר לחזית"
+msgstr "העבר קדימה"
 
 #: src/ui/setup/words.rs
 msgid "Bring layouts, drawings, watchlists and scripts over"
@@ -7954,7 +7954,7 @@ msgstr "מופעל"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/style.rs
 msgid "End"
-msgstr "סוף"
+msgstr "סיום"
 
 #: src/ui/drawing/properties/coordinates.rs
 msgid "End bar"
@@ -8778,7 +8778,7 @@ msgstr "מסמכים שהוגשו"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Fill"
-msgstr "ביצוע"
+msgstr "מילוי"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill above"
@@ -8809,7 +8809,7 @@ msgstr "מילוי מתחת למחיר הסגירה"
 #: src/ui/drawing/properties/tests.rs
 #: src/workspace/mod.rs
 msgid "Fill color"
-msgstr "צבע מילוי"
+msgstr "צבע המילוי"
 
 #: src/platform.rs
 msgid "Fill in this Mac's address on the local network"
@@ -9765,7 +9765,7 @@ msgstr "הסתר הכול"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Hide all drawings"
-msgstr "הסתרת כל הציורים"
+msgstr "הסתר את כל הציורים"
 
 #: src/ui/chart/symbol_picker/footer.rs
 msgid "Hide choices"
@@ -11853,7 +11853,7 @@ msgstr "נעל"
 
 #: src/ui/workspace/tool_sidebar.rs
 msgid "Lock all drawings"
-msgstr "נעילת כל הציורים"
+msgstr "נעל את כל הציורים"
 
 #: src/model/chart/context/mod.rs
 msgid "Lock vertical cursor line by time"
@@ -14466,7 +14466,7 @@ msgstr "Only {observed} of the last minute was observed: the sockets were not co
 
 #: src/ui/kit/color_picker/mod.rs
 msgid "Opacity"
-msgstr "Opacity"
+msgstr "אטימות"
 
 #: src/ui/drawing/properties/content.rs
 msgid "Opacity (%)"
@@ -15702,7 +15702,7 @@ msgstr "חלק"
 #: src/ui/drawing/properties/style.rs
 #: src/ui/drawing/properties/text.rs
 msgid "Position"
-msgstr "פוזיציה"
+msgstr "מיקום"
 
 #: src/model/drawings/tool.rs
 msgid "Position forecast"
@@ -18664,7 +18664,7 @@ msgstr "שלח ככותרת X-API-Key"
 #: src/ui/chart/settings/compare.rs
 #: src/ui/drawing/layer/menu.rs
 msgid "Send backward"
-msgstr "העבר שכבה אחת לאחור"
+msgstr "העבר לאחור"
 
 #: src/model/chart/context/mod.rs
 msgid "Send behind chart"
@@ -19740,7 +19740,7 @@ msgstr "Star one to put it on the toolbar"
 #: src/ui/drawing/properties/coordinates.rs
 #: src/ui/drawing/properties/style.rs
 msgid "Start"
-msgstr "התחל"
+msgstr "התחלה"
 
 #: src/ui/replay/date_sheet.rs
 msgid "Start Replay"
@@ -29253,7 +29253,7 @@ msgstr "חדש"
 #: src/ui/replay/bar.rs
 msgctxt "replay button"
 msgid "Start"
-msgstr "התחל"
+msgstr "התחלה"
 
 #: src/ui/pine/settings_popover.rs
 msgctxt "script inputs"
