@@ -85,7 +85,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 ; The exe carries no version resource, so Inno cannot compare versions: install what this setup holds.
 Source: "{#ExePath}"; DestDir: "{app}"; DestName: "degenview.exe"; Flags: ignoreversion
-Source: "Run-DegenView-Hebrew.bat"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\\..\\Run-DegenView-Hebrew.bat"; DestDir: "{app}"; Flags: ignoreversion
 ; The fonts built into the app are under the SIL OFL, which wants its text to come with them.
 Source: "..\..\assets\fonts\OFL-JetBrainsMono.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
 Source: "..\..\assets\fonts\OFL-NotoSansSymbols2.txt"; DestDir: "{app}\licenses"; Flags: ignoreversion
