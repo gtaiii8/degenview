@@ -11484,67 +11484,67 @@ msgstr "Line {line}: Modified since last save"
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: fee currency is missing or unsupported."
-msgstr "Line {line}: fee currency is missing or unsupported."
+msgstr "שורה {line}: מטבע העמלה חסר או אינו נתמך."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: invalid date, token, type, price, amount, or total value."
-msgstr "Line {line}: invalid date, token, type, price, amount, or total value."
+msgstr "שורה {line}: התאריך, האסימון, הסוג, המחיר, הכמות או הערך הכולל אינם תקינים."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: invalid source, type, quantity, currency, or ISO-8601 date."
-msgstr "Line {line}: invalid source, type, quantity, currency, or ISO-8601 date."
+msgstr "שורה {line}: המקור, הסוג, הכמות, המטבע או התאריך בפורמט ISO-8601 אינם תקינים."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: missing asset_id."
-msgstr "Line {line}: missing asset_id."
+msgstr "שורה {line}: חסר asset_id."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: more than one portfolio is named \"{name}\"."
-msgstr "Line {line}: more than one portfolio is named \"{name}\"."
+msgstr "שורה {line}: יותר מתיק השקעות אחד נקרא בשם \"{name}\"."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: no external_id; repeat imports cannot be deduplicated reliably."
-msgstr "Line {line}: no external_id; repeat imports cannot be deduplicated reliably."
+msgstr "שורה {line}: חסר external_id; לא ניתן למנוע באופן אמין ייבוא כפול."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: supply the historical {currency} → USD rate or skip this transaction."
-msgstr "Line {line}: supply the historical {currency} → USD rate or skip this transaction."
+msgstr "שורה {line}: ספק את שער החליפין ההיסטורי מ־{currency} ל־USD או דלג על העסקה הזו."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: the fee is not a number of zero or more."
-msgstr "Line {line}: the fee is not a number of zero or more."
+msgstr "שורה {line}: העמלה אינה מספר שאינו שלילי."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: the price is not a number of zero or more."
-msgstr "Line {line}: the price is not a number of zero or more."
+msgstr "שורה {line}: המחיר אינו מספר שאינו שלילי."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: this market can't be held in a portfolio."
-msgstr "Line {line}: this market can't be held in a portfolio."
+msgstr "שורה {line}: לא ניתן להחזיק את השוק הזה בתיק השקעות."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: total value differs from price × amount."
-msgstr "Line {line}: total value differs from price × amount."
+msgstr "שורה {line}: הערך הכולל שונה ממכפלת המחיר בכמות."
 
 #: src/model/portfolio/csv.rs
 msgid "Line {line}: unknown portfolio."
-msgstr "Line {line}: unknown portfolio."
+msgstr "שורה {line}: תיק השקעות לא מוכר."
 
 #: src/ui/alert/script_list.rs
 msgid "Line {line}: {message}"
-msgstr "Line {line}: {message}"
+msgstr "שורה {line}: {message}"
 
 #: src/pine_studio/debug/mod.rs
 msgid "Line {line}: {reason}"
-msgstr "Line {line}: {reason}"
+msgstr "שורה {line}: {reason}"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Line {line}: {snippet}"
-msgstr "Line {line}: {snippet}"
+msgstr "שורה {line}: {snippet}"
 
 #: src/model/pine/bundled/mod.rs
 msgid "Linear Regression Bands"
-msgstr "Linear Regression Bands"
+msgstr "רצועות רגרסיה ליניארית"
 
 #: src/model/chart/context/mod.rs
 #: src/model/drawings/tool.rs
@@ -11554,27 +11554,27 @@ msgstr "קווים"
 
 #: src/model/labels.rs
 msgid "Lines & Areas"
-msgstr "Lines & Areas"
+msgstr "קווים ואזורים"
 
 #: src/model/app_theme/color.rs
 msgid "Lines and controls"
-msgstr "Lines and controls"
+msgstr "קווים ופקדים"
 
 #: src/pine_studio/profiler/marks.rs
 msgid "Lines {first}–{last}"
-msgstr "Lines {first}–{last}"
+msgstr "שורות {first}–{last}"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Lines {first}–{last} modified — Click to compare"
-msgstr "Lines {first}–{last} modified — Click to compare"
+msgstr "שורות {first}–{last} שונו — לחץ כדי להשוות"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Lines {first}–{last}: Added since last save"
-msgstr "Lines {first}–{last}: Added since last save"
+msgstr "שורות {first}–{last}: נוספו מאז השמירה האחרונה"
 
 #: src/pine_studio/editor/gutter/changes.rs
 msgid "Lines {first}–{last}: Modified since last save"
-msgstr "Lines {first}–{last}: Modified since last save"
+msgstr "שורות {first}–{last}: שונו מאז השמירה האחרונה"
 
 #: src/ui/drawing/properties/mod.rs
 msgid "Link"
@@ -11582,11 +11582,11 @@ msgstr "Link"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Link Color"
-msgstr "Link Color"
+msgstr "צבע קישור"
 
 #: src/ui/window/tab_link_menu/mod.rs
 msgid "Link Tabs"
-msgstr "Link Tabs"
+msgstr "קשר לשוניות"
 
 #: src/ui/workspace/link_charts.rs
 msgid "Link charts"
@@ -11594,68 +11594,68 @@ msgstr "קישור גרפים"
 
 #: src/ui/settings/data_sources/words.rs
 msgid "Link header"
-msgstr "Link header"
+msgstr "כותרת קישור"
 
 #: src/ui/window/tab_bar/mod.rs
 msgid "Linked tab: {color} ({synced})"
-msgstr "Linked tab: {color} ({synced})"
+msgstr "לשונית מקושרת: {color} ({synced})"
 
 #: src/model/annotation/link_card.rs
 msgid "Links with a user name or port are not supported."
-msgstr "Links with a user name or port are not supported."
+msgstr "קישורים שמכילים שם משתמש או פורט אינם נתמכים."
 
 #: src/ui/broker/positions.rs
 msgid "Liquidation"
-msgstr "Liquidation"
+msgstr "חיסול פוזיציה"
 
 #: src/ui/market_flow/mod.rs
 #: src/ui/market_flow/tests.rs
 msgid "Liquidations"
-msgstr "Liquidations"
+msgstr "חיסולי פוזיציות"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Liquidity"
-msgstr "Liquidity"
+msgstr "נזילות"
 
 #: src/model/mcp/mod.rs
 msgid "List price alerts."
-msgstr "List price alerts."
+msgstr "הצג את התראות המחיר."
 
 #: src/model/mcp/mod.rs
 msgid "List script alert subscriptions."
-msgstr "List script alert subscriptions."
+msgstr "הצג את המינויים להתראות סקריפטים."
 
 #: src/model/mcp/mod.rs
 msgid "List scripts and chart-applied scripts"
-msgstr "List scripts and chart-applied scripts"
+msgstr "הצג סקריפטים וסקריפטים שהוחלו על גרפים"
 
 #: src/model/mcp/mod.rs
 msgid "List scripts and the scripts applied to charts."
-msgstr "List scripts and the scripts applied to charts."
+msgstr "הצג סקריפטים ואת הסקריפטים שהוחלו על הגרפים."
 
 #: src/model/mcp/mod.rs
 msgid "List the trend lines, rectangles and other drawings on a chart."
-msgstr "List the trend lines, rectangles and other drawings on a chart."
+msgstr "הצג את קווי המגמה, המלבנים ושאר הציורים בגרף."
 
 #: src/model/mcp/mod.rs
 msgid "List watchlists and the markets in them."
-msgstr "List watchlists and the markets in them."
+msgstr "הצג את רשימות המעקב ואת השווקים שבהן."
 
 #: src/model/mcp/mod.rs
 msgid "List your data sources and read their symbols, values and problems. Without it no tool returns a value of your own data, on a chart or anywhere else. Passwords and tokens are never returned."
-msgstr "List your data sources and read their symbols, values and problems. Without it no tool returns a value of your own data, on a chart or anywhere else. Passwords and tokens are never returned."
+msgstr "הצג את מקורות הנתונים שלך וקרא את הסמלים, הערכים והבעיות שלהם. בלעדיו אף כלי לא יחזיר ערך מהנתונים האישיים שלך, בגרף או בכל מקום אחר. סיסמאות ואסימונים לעולם אינם מוחזרים."
 
 #: src/ui/settings/data_sources/mod.rs
 msgid "Listening"
-msgstr "Listening"
+msgstr "מקשיב"
 
 #: src/mcp/mod.rs
 msgid "Listening on a network interface needs a TLS certificate; refusing to serve bearer tokens over plain HTTP"
-msgstr "Listening on a network interface needs a TLS certificate; refusing to serve bearer tokens over plain HTTP"
+msgstr "האזנה בממשק רשת דורשת אישור TLS; לא יישלחו אסימוני Bearer באמצעות HTTP לא מוצפן."
 
 #: src/ui/settings/dxfeed.rs
 msgid "Lists its markets in the symbol search. DXFEED: before a symbol searches it alone."
-msgstr "Lists its markets in the symbol search. DXFEED: before a symbol searches it alone."
+msgstr "מציג את השווקים שלו בחיפוש הסמלים. הוסף DXFEED: לפני סמל כדי לחפש רק בו."
 
 #: src/model/watchlist/quote.rs
 #: src/ui/alert/editor.rs
@@ -11666,126 +11666,126 @@ msgstr "אמיתי"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Live Preview"
-msgstr "Live Preview"
+msgstr "תצוגה מקדימה בזמן אמת"
 
 #: src/pine_studio/drawer/mod.rs
 msgid "Live bar, notifies · {frequency}"
-msgstr "Live bar, notifies · {frequency}"
+msgstr "נר בזמן אמת, שולח התראות · {frequency}"
 
 #: src/ui/portfolio/empty.rs
 #: src/ui/portfolio/tab/mod.rs
 msgid "Live market value"
-msgstr "Live market value"
+msgstr "שווי שוק בזמן אמת"
 
 #: src/ui/settings/window.rs
 msgid "Live prices and history from MetaTrader 5 on this computer."
-msgstr "Live prices and history from MetaTrader 5 on this computer."
+msgstr "מחירים והיסטוריה בזמן אמת מ־MetaTrader 5 במחשב הזה."
 
 #: src/ui/settings/data_sources/kinds.rs
 msgid "Live prices from your MetaTrader 5 account, through a small bridge app."
-msgstr "Live prices from your MetaTrader 5 account, through a small bridge app."
+msgstr "מחירים בזמן אמת מחשבון MetaTrader 5 שלך, באמצעות יישום גשר קטן."
 
 #: src/ui/setup/words.rs
 msgid "Live quotes and candles for US stocks and ETFs from an official feed, with years of intraday history"
-msgstr "Live quotes and candles for US stocks and ETFs from an official feed, with years of intraday history"
+msgstr "ציטוטי מחירים ונרות בזמן אמת למניות וקרנות סל אמריקאיות, ממקור נתונים רשמי ועם היסטוריה תוך־יומית של שנים."
 
 #: src/ui/setup/words.rs
 msgid "Live quotes and candles, searched with DXFEED: before a symbol"
-msgstr "Live quotes and candles, searched with DXFEED: before a symbol"
+msgstr "ציטוטי מחירים ונרות בזמן אמת, בחיפוש עם הקידומת DXFEED: לפני הסמל."
 
 #: src/ui/broker/panel.rs
 msgid "Live trading"
-msgstr "Live trading"
+msgstr "מסחר אמיתי"
 
 #: src/ui/broker/chart_trading.rs
 msgid "Live {side} at {broker}"
-msgstr "Live {side} at {broker}"
+msgstr "{side} אמיתי ב־{broker}"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Buy {symbol} at market…"
-msgstr "Live · Buy {symbol} at market…"
+msgstr "מסחר אמיתי · קנה את {symbol} במחיר השוק…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Buy {symbol} limit @ {price}…"
-msgstr "Live · Buy {symbol} limit @ {price}…"
+msgstr "מסחר אמיתי · קנה את {symbol} בלימיט במחיר {price}…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Buy {symbol} limit…"
-msgstr "Live · Buy {symbol} limit…"
+msgstr "מסחר אמיתי · קנה את {symbol} בלימיט…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Buy {symbol} stop-limit @ {price}…"
-msgstr "Live · Buy {symbol} stop-limit @ {price}…"
+msgstr "מסחר אמיתי · קנה את {symbol} ב־Stop-Limit במחיר {price}…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Buy {symbol} stop-limit…"
-msgstr "Live · Buy {symbol} stop-limit…"
+msgstr "מסחר אמיתי · קנה את {symbol} ב־Stop-Limit…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Sell {symbol} at market…"
-msgstr "Live · Sell {symbol} at market…"
+msgstr "מסחר אמיתי · מכור את {symbol} במחיר השוק…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Sell {symbol} limit @ {price}…"
-msgstr "Live · Sell {symbol} limit @ {price}…"
+msgstr "מסחר אמיתי · מכור את {symbol} בלימיט במחיר {price}…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Sell {symbol} limit…"
-msgstr "Live · Sell {symbol} limit…"
+msgstr "מסחר אמיתי · מכור את {symbol} בלימיט…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Sell {symbol} stop-limit @ {price}…"
-msgstr "Live · Sell {symbol} stop-limit @ {price}…"
+msgstr "מסחר אמיתי · מכור את {symbol} ב־Stop-Limit במחיר {price}…"
 
 #: src/model/chart/context/mod.rs
 msgid "Live · Sell {symbol} stop-limit…"
-msgstr "Live · Sell {symbol} stop-limit…"
+msgstr "מסחר אמיתי · מכור את {symbol} ב־Stop-Limit…"
 
 #: src/ui/broker/chart_trading.rs
 msgid "Live: buy at {broker}. Opens the order ticket; nothing is sent from here."
-msgstr "Live: buy at {broker}. Opens the order ticket; nothing is sent from here."
+msgstr "מסחר אמיתי: קנייה דרך {broker}. נפתח טופס ההוראה; שום דבר לא נשלח מכאן."
 
 #: src/ui/broker/chart_trading.rs
 msgid "Live: sell at {broker}. Opens the order ticket; nothing is sent from here."
-msgstr "Live: sell at {broker}. Opens the order ticket; nothing is sent from here."
+msgstr "מסחר אמיתי: מכירה דרך {broker}. נפתח טופס ההוראה; שום דבר לא נשלח מכאן."
 
 #: src/ui/replay/date_sheet.rs
 msgid "Load a chart with data first."
-msgstr "Load a chart with data first."
+msgstr "תחילה טען גרף שמכיל נתונים."
 
 #: src/ui/settings/market_data.rs
 msgid "Load earnings dates and company filings from the SEC."
-msgstr "Load earnings dates and company filings from the SEC."
+msgstr "טען את מועדי פרסום הדוחות ואת מסמכי החברות מה־SEC."
 
 #: src/ui/broker/panel.rs
 msgid "Load more"
-msgstr "Load more"
+msgstr "טען עוד"
 
 #: src/ui/broker/panel.rs
 msgid "Load older fills"
-msgstr "Load older fills"
+msgstr "טען ביצועים ישנים יותר"
 
 #: src/ui/kit/loading.rs
 msgid "Loading"
-msgstr "Loading"
+msgstr "טוען"
 
 #: src/ui/fundamentals/financials/mod.rs
 #: src/ui/fundamentals/summary/mod.rs
 msgid "Loading filings…"
-msgstr "Loading filings…"
+msgstr "טוען מסמכים…"
 
 #: src/ui/replay/bar.rs
 #: src/ui/settings/data_sources/words.rs
 msgid "Loading history"
-msgstr "Loading history"
+msgstr "טוען היסטוריה"
 
 #: src/ui/broker/panel.rs
 msgid "Loading history…"
-msgstr "Loading history…"
+msgstr "טוען היסטוריה…"
 
 #: src/ui/drawing/layer/draw.rs
 msgid "Loading image…"
-msgstr "Loading image…"
+msgstr "טוען תמונה…"
 
 #: src/ui/alert/script_list.rs
 #: src/ui/chart/card/body.rs
@@ -11795,40 +11795,40 @@ msgstr "Loading image…"
 #: src/ui/portfolio/cards/value_chart.rs
 #: src/ui/portfolio/overview/history.rs
 msgid "Loading market data…"
-msgstr "Loading market data…"
+msgstr "טוען נתוני שוק…"
 
 #: src/ui/portfolio/tab/mod.rs
 msgid "Loading market value…"
-msgstr "Loading market value…"
+msgstr "טוען שווי שוק…"
 
 #: src/ui/kit/menu/model.rs
 #: src/ui/settings/ai.rs
 msgid "Loading models…"
-msgstr "Loading models…"
+msgstr "טוען מודלים…"
 
 #: src/ui/chart/card/body.rs
 msgid "Loading older candles for the replay…"
-msgstr "Loading older candles for the replay…"
+msgstr "טוען נרות ישנים יותר עבור ההפעלה החוזרת…"
 
 #: src/ui/portfolio/overview/hero.rs
 msgid "Loading portfolio value…"
-msgstr "Loading portfolio value…"
+msgstr "טוען את שווי תיק ההשקעות…"
 
 #: src/ui/portfolio/holdings.rs
 msgid "Loading prices…"
-msgstr "Loading prices…"
+msgstr "טוען מחירים…"
 
 #: src/ui/chart/symbol_picker/detail/mod.rs
 msgid "Loading price…"
-msgstr "Loading price…"
+msgstr "טוען מחיר…"
 
 #: src/ui/calendar/panel.rs
 msgid "Loading the economic calendar…"
-msgstr "Loading the economic calendar…"
+msgstr "טוען את לוח השנה הכלכלי…"
 
 #: src/ui/settings/pine_studio/mod.rs
 msgid "Loading “{name}”…"
-msgstr "Loading “{name}”…"
+msgstr "טוען את „{name}”…"
 
 #: src/pine_studio/debug/panel/tree.rs
 #: src/ui/alert/pine_editor.rs
@@ -11840,11 +11840,11 @@ msgstr "בטעינה…"
 
 #: src/ui/replay/date_sheet.rs
 msgid "Local time"
-msgstr "Local time"
+msgstr "שעה מקומית"
 
 #: src/ui/settings/storage.rs
 msgid "Location"
-msgstr "Location"
+msgstr "מיקום"
 
 #: src/ui/chart/object_tree/mod.rs
 #: src/ui/drawing/layer/menu.rs
@@ -11857,27 +11857,27 @@ msgstr "נעילת כל הציורים"
 
 #: src/model/chart/context/mod.rs
 msgid "Lock vertical cursor line by time"
-msgstr "Lock vertical cursor line by time"
+msgstr "נעל את קו הסמן האנכי לפי זמן"
 
 #: src/pine_studio/debug/panel/lists.rs
 msgid "Log a message instead of stopping"
-msgstr "Log a message instead of stopping"
+msgstr "רשום הודעה במקום לעצור"
 
 #: src/ui/settings/data_sources/push.rs
 msgid "Log in to your account in MetaTrader 5"
-msgstr "Log in to your account in MetaTrader 5"
+msgstr "התחבר לחשבון שלך ב־MetaTrader 5"
 
 #: src/model/chart/price_scale.rs
 msgid "Logarithmic"
-msgstr "Logarithmic"
+msgstr "לוגריתמי"
 
 #: src/ui/pine/logs_view/mod.rs
 msgid "Logging is disabled"
-msgstr "Logging is disabled"
+msgstr "הרישום מושבת"
 
 #: src/ui/settings/window.rs
 msgid "Login Items Settings"
-msgstr "Login Items Settings"
+msgstr "הגדרות פריטי התחברות"
 
 #: src/ui/settings/storage.rs
 msgid "Logos"
