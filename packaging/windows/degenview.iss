@@ -77,6 +77,7 @@ Name: "ru"; MessagesFile: "compiler:Languages\Russian.isl"
 ; Inno Setup ships no Hindi file either.
 Name: "hi"; MessagesFile: "Hindi.isl"
 Name: "pl"; MessagesFile: "compiler:Languages\Polish.isl"
+Name: "he"; MessagesFile: "compiler:Languages\Hebrew.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked

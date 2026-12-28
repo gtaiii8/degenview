@@ -742,9 +742,10 @@ fn the_plural_formulas_translators_write_agree_with_cldr() {
     use super::plural_forms::PluralForms;
     use icu_plurals::PluralRules;
 
-    let formulas: [(&str, usize, &str); 12] = [
+    let formulas: [(&str, usize, &str); 13] = [
         ("de", 2, "n != 1"),
         ("es", 2, "n != 1"),
+        ("he", 4, "n==1 ? 0 : n==2 ? 1 : n!=0 && n%10==0 ? 2 : 3"),
         ("hi", 2, "n > 1"),
         ("zh", 1, "0"),
         ("zh-Hant", 1, "0"),
@@ -797,6 +798,23 @@ fn the_plural_formulas_translators_write_agree_with_cldr() {
             "{tag}: the counts reach more forms than nplurals says"
         );
     }
+}
+
+#[test]
+fn hebrew_is_offered_for_israeli_system_locales() {
+    let offered: Vec<Locale> = Locale::all().filter(|locale| locale.is_natural()).collect();
+    for requested in ["he", "he-IL", "he_IL"] {
+        assert_eq!(Locale::negotiate(&[requested], &offered).tag(), "he", "{requested}");
+    }
+}
+
+#[test]
+fn egui_uses_bidirectional_layout_for_hebrew_and_ltr_for_english() {
+    let ctx = eframe::egui::Context::default();
+    ctx.set_locale("he");
+    assert!(ctx.is_rtl());
+    ctx.set_locale("en");
+    assert!(!ctx.is_rtl());
 }
 
 // MARK: Names in sentences

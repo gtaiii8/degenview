@@ -330,3 +330,13 @@ icu_plurals = "2.4.0"
 degenview-brokers = { version = "=0.15.1", features = ["testing"] }
 degenview-fundamentals = { version = "=0.1.2", default-features = false, features = ["testing"] }
 parquet = { version = "60.2.0", default-features = false }
+
+
+# Temporary, exact-commit patch for Hebrew/RTL support (upstream egui PR #8836).
+# Replace with a crates.io release once the same RTL APIs and fixes are released upstream.
+[patch.crates-io]
+emath = { git = "https://github.com/ahmedhosnypro/egui", rev = "c7a39e3e38ee234b33430a40800876ecf7c133af" }
+epaint = { git = "https://github.com/ahmedhosnypro/egui", rev = "c7a39e3e38ee234b33430a40800876ecf7c133af" }
+egui = { git = "https://github.com/ahmedhosnypro/egui", rev = "c7a39e3e38ee234b33430a40800876ecf7c133af" }
+egui-winit = { git = "https://github.com/ahmedhosnypro/egui", rev = "c7a39e3e38ee234b33430a40800876ecf7c133af" }
+egui-wgpu = { git = "https://github.com/ahmedhosnypro/egui", rev = "c7a39e3e38ee234b33430a40800876ecf7c133af" }
