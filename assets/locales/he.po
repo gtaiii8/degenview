@@ -3546,7 +3546,7 @@ msgstr "בטל הוראת קניית סטופ מדומה במחיר {price}"
 #: src/model/mcp/mod.rs
 #: src/model/mcp/operation.rs
 msgid "Cancel paper orders"
-msgstr "בטל הוראות מסחר מדומות"
+msgstr "ביטול הוראות מסחר מדומות"
 
 #: src/ui/paper/chart_trading.rs
 msgid "Cancel paper sell limit order at {price}"
@@ -4661,7 +4661,7 @@ msgstr "סגור פוזיציית לונג מדומה, {size}"
 #: src/model/mcp/mod.rs
 #: src/model/mcp/operation.rs
 msgid "Close paper positions"
-msgstr "סגור פוזיציות מסחר מדומות"
+msgstr "סגירת פוזיציות מסחר מדומות"
 
 #: src/model/mcp/mod.rs
 msgid "Close paper positions at the market, one or all of an account's."
@@ -16436,7 +16436,7 @@ msgstr "Read plot and style options of applied scripts."
 
 #: src/model/mcp/mod.rs
 msgid "Read portfolios"
-msgstr "Read portfolios"
+msgstr "קריאת תיקי השקעות"
 
 #: src/model/mcp/mod.rs
 msgid "Read portfolios, what they hold and what it is worth, and their transactions. Nothing can be changed."
@@ -16496,7 +16496,7 @@ msgstr[3] "Read the script · {count} lines"
 
 #: src/model/mcp/mod.rs
 msgid "Read watchlists"
-msgstr "Read watchlists"
+msgstr "קריאת רשימות מעקב"
 
 #: src/model/mcp/mod.rs
 msgid "Read workspaces and charts"
