@@ -72,7 +72,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $dir = Join-Path $env:RUNNER_TEMP 'DegenViewRefused'
           $key = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$($env:APP_ID)_is1"
-          $setup = Get-Item dist\DegenView-Hebrew-v0.0.0-check-windows-x64-setup.exe
+          $setup = Get-Item dist\DegenView-v0.0.0-check-windows-x64-setup.exe
           $run = Start-Process -Wait -PassThru -FilePath $setup.FullName `
             -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/DIR=$dir"
           Write-Host "exit code $($run.ExitCode)"
@@ -84,7 +84,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $setup = Get-Item "dist\DegenView-Hebrew-v0.0.0-check-windows-$($env:ARCH)-setup.exe"
+          $setup = Get-Item "dist\DegenView-v0.0.0-check-windows-$($env:ARCH)-setup.exe"
           $dir = Join-Path $env:RUNNER_TEMP 'DegenViewInstall'
           $key = "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\$($env:APP_ID)_is1"
           $data = Join-Path $env:APPDATA 'es.nico.degenview'
@@ -134,7 +134,7 @@ jobs:
           bash ./tools/windows-installer.sh v0.0.0-signed stub/degenview.exe $env:ARCH
           if ($LASTEXITCODE -ne 0) { throw "the signed installer did not build" }
 
-          $setup = Get-Item "dist\DegenView-Hebrew-v0.0.0-signed-windows-$($env:ARCH)-setup.exe"
+          $setup = Get-Item "dist\DegenView-v0.0.0-signed-windows-$($env:ARCH)-setup.exe"
           $dir = Join-Path $env:RUNNER_TEMP 'DegenViewSigned'
           Start-Process -Wait -FilePath $setup.FullName `
             -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/DIR=$dir"
