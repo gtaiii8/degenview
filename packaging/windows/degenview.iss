@@ -55,7 +55,7 @@ SolidCompression=yes
 CloseApplications=yes
 RestartApplications=no
 OutputDir=..\..\dist
-OutputBaseFilename=DegenView-Hebrew-{#Tag}-windows-{#Arch}-setup
+OutputBaseFilename=DegenView-{#Tag}-windows-{#Arch}-setup
 ShowLanguageDialog=auto
 ; Set by tools/windows-installer.sh, which names the `sign` tool. The uninstaller is signed too.
 #ifdef Sign
@@ -104,7 +104,7 @@ Name: "{autodesktop}\DegenView Hebrew"; Filename: "{app}\Run-DegenView-Hebrew.ba
 Root: HKCU; Subkey: "Software\Classes\AppUserModelId\es.nico.degenview.hebrew"; ValueType: string; ValueName: "DisplayName"; ValueData: "DegenView Hebrew"; Flags: uninsdeletekey
 
 [Run]
-Filename: "{app}\Run-DegenView-Hebrew.bat"; Description: "{cm:LaunchProgram,DegenView Hebrew}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\Run-DegenView-Hebrew.bat"; Description: "{cm:LaunchProgram,DegenView Hebrew}"; Flags: nowait postinstall skipifsilent shellexec
 
 [UninstallDelete]
 ; What the self-updater leaves next to the exe. The Hebrew instance's data (%APPDATA%\DegenView Hebrew) and
