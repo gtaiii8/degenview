@@ -8778,7 +8778,7 @@ msgstr "מסמכים שהוגשו"
 
 #: src/ui/drawing/properties/style.rs
 msgid "Fill"
-msgstr "מילוי"
+msgstr "ביצוע"
 
 #: src/ui/chart/settings/style.rs
 msgid "Fill above"
@@ -8922,7 +8922,7 @@ msgstr "נתונים כספיים…"
 
 #: src/pine_studio/editor/find.rs
 msgid "Find"
-msgstr "חיפוש"
+msgstr "מצא"
 
 #: src/pine_studio/menu_bar/edit.rs
 msgid "Find Next"
@@ -9721,7 +9721,7 @@ msgstr "מוסתר"
 #: src/ui/settings/brokers.rs
 #: src/ui/webhook/editor.rs
 msgid "Hide"
-msgstr "הסתרה"
+msgstr "הסתר"
 
 #: src/pine_studio/ai/panel.rs
 msgid "Hide Doji"
