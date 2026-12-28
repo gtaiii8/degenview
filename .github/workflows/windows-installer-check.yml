@@ -95,7 +95,7 @@ jobs:
             -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', "/DIR=$dir"
 
           foreach ($path in @(
-              "$dir\degenview.exe", "$dir\unins000.exe",
+              "$dir\degenview.exe", "$dir\Run-DegenView-Hebrew.bat", "$dir\unins000.exe",
               "$dir\licenses\OFL-JetBrainsMono.txt", "$dir\licenses\OFL-NotoSansSymbols2.txt", "$dir\licenses\OFL-Inter.txt", "$dir\licenses\OFL-NotoSansSC.txt", "$dir\licenses\OFL-NotoSansDevanagari.txt",
               "$dir\licenses\FONTS.md",
               "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\DegenView Hebrew.lnk")) {
